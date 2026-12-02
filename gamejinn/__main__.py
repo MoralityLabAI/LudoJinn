@@ -32,6 +32,7 @@ def main():
     generate.add_argument("request", type=Path, help="JSON with brief, inputs and output_fields")
     generate.add_argument("--run", type=Path, help="Experiment directory with the frozen selection")
     generate.add_argument("--key-file", type=Path)
+    generate.add_argument("--renderer", choices=("tml", "hf"), default="tml")
     generate.add_argument("--max-tokens", type=int, default=1200)
     generate.add_argument("--candidate", action="store_true", help="Use the selected trained bundle as an exploratory run")
     grade = commands.add_parser("grade")
@@ -68,16 +69,18 @@ def main():
         checkpoints = {}
         effort = 0.2
         router_path = None
+        renderer = args.renderer
         if args.run:
             router_path = args.run / "router.npz"
             plan = json.loads((args.run / "plan.json").read_text(encoding="ascii"))
             effort = plan["config"]["effort"]
+            renderer = plan["config"].get("renderer", "tml")
             selection = json.loads((args.run / "selection.json").read_text(encoding="ascii"))
             if args.candidate or selection["promoted_dev"] != "base":
                 checkpoints = selection["sampling"]
         elif args.candidate:
             parser.error("--candidate requires --run")
-        backend = TinkerBackend(args.key_file, effort=effort)
+        backend = TinkerBackend(args.key_file, effort=effort, renderer=renderer)
         result = ControlMesh(load_router(router_path)).run(request, backend, checkpoints, args.max_tokens)
     elif args.command == "grade":
         cases = list(make_cases(args.split))

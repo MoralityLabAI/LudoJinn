@@ -9,6 +9,7 @@ from gamejinn import experiment
 from gamejinn.control import ControlMesh, RecursiveRouter
 from gamejinn.data import TRACKS, make_cases
 from gamejinn.experiment import compare, training_rows
+from gamejinn.inkling_tokenizer import final_text
 from gamejinn.storyworld import export_case
 from gamejinn.verify import assess, parse
 
@@ -29,6 +30,12 @@ def test_cases_are_split_by_world_and_all_reference_artifacts_pass():
         assert {case.competency for case in cases} == set(TRACKS)
         for case in cases:
             assert assess(case, dumps(case.reference))["pass"], case.id
+
+
+def test_windows_tokenizer_extracts_only_the_published_answer():
+    assert final_text('<|content_thinking|>draft<|end_message|>') == ""
+    sample = '<|content_thinking|>draft<|end_message|><|message_model|><|content_text|>{"x":1}<|end_message|>'
+    assert final_text(sample) == '{"x":1}'
 
 
 def test_router_refines_and_serializes(tmp_path, router):
@@ -123,8 +130,9 @@ def test_experiment_resumes_and_freezes_before_heldout(tmp_path, monkeypatch):
     run = tmp_path / "pilot"
 
     class Backend:
-        def __init__(self, key_file, *, effort):
+        def __init__(self, key_file, *, effort, renderer):
             assert effort == 0.2
+            assert renderer == "tml"
 
         def train(self, rows, *, rank, learning_rate, batch_size, seed, name, parent):
             assert len(rows) == 24

@@ -147,6 +147,7 @@ def main():
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--max-tokens", type=int, default=1200)
     parser.add_argument("--effort", type=float, default=0.2)
+    parser.add_argument("--renderer", choices=("tml", "hf"), default="tml")
     parser.add_argument("--baseline-only", action="store_true")
     parser.add_argument("--confirm", action="store_true")
     args = parser.parse_args()
@@ -164,12 +165,14 @@ def main():
             "skills": {p.parent.name: digest(p.read_text(encoding="utf-8")) for p in sorted(SKILLS.glob("*/SKILL.md"))},
             "protocol": "v1:first-attempt macro competency pass; two calls; heldout after freeze",
             "config": {k: v for k, v in vars(args).items()
-                       if k not in {"out", "key_file", "workers", "confirm", "baseline_only"}}}
+                       if k not in {"out", "key_file", "workers", "confirm", "baseline_only", "renderer"}}}
+    if args.renderer != "tml":
+        plan["config"]["renderer"] = args.renderer
     prereg = out / "plan.json"
     if prereg.exists() and json.loads(prereg.read_text(encoding="ascii")) != plan:
         parser.error("Existing run has a different plan. Choose a new --out directory.")
     store(prereg, plan)
-    backend = TinkerBackend(args.key_file, effort=args.effort)
+    backend = TinkerBackend(args.key_file, effort=args.effort, renderer=args.renderer)
     train = list(make_cases("train"))
     router = RecursiveRouter.fit(train)
     router.save(out / "router.npz")

@@ -42,6 +42,8 @@ To generate a new artifact, pass a JSON request containing `brief`, `inputs` and
 
 The measured development baseline passed 14 of 27 cases on the first attempt with reasoning effort 0.2. The committed [baseline receipt](benchmarks/pilot-baseline.json) includes the competency breakdown, the earlier effort calibration and the EvalMath audit hashes.
 
+On native Windows, install `.[tinker-windows]` and run `python -m gamejinn.experiment --renderer hf --out runs/inky-mini-windows --confirm`. This text-only path uses the released Inkling tokenizer and chat template. Tinker runs both training and sampling. Use a fresh output directory so the candidate and baseline always share a renderer.
+
 ## Upstream integrations
 
 Export an original encounter to the SweepWeave schema. The GPTStoryworld checkout supplies its validator and minified SWMD converter.
