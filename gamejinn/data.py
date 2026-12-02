@@ -36,6 +36,11 @@ ROOTS = {
         ("Wrenlock", "Omi", "lock keeper", "iron gauge", "upstream growers", "downstream fishers", "tide reversals"),
         ("Pearldown", "Tavi", "rope maker", "windlass grip", "cliff runners", "quarry stewards", "rockfall"),
     ),
+    "routing_test": (
+        ("Alderbank", "Pela", "reed cutter", "reed knife", "basket makers", "marsh wardens", "reed blight"),
+        ("Flintmere", "Daro", "kiln stoker", "draft pin", "brick makers", "charcoal sellers", "a fuel shortage"),
+        ("Spindlewash", "Mako", "tide clerk", "slate board", "net menders", "toll collectors", "a spring tide"),
+    ),
 }
 
 

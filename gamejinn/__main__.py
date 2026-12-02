@@ -8,7 +8,7 @@ from pathlib import Path
 from .control import ControlMesh, RecursiveRouter
 from .data import TRACKS, make_cases
 from .evalmath import audit
-from .experiment import manifest
+from .experiment import digest, manifest
 from .storyworld import export_case, verify_and_convert
 from .tinker_backend import TinkerBackend
 from .verify import assess
@@ -23,7 +23,7 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("manifest")
     dataset = commands.add_parser("dataset")
-    dataset.add_argument("split", choices=("train", "dev", "test"))
+    dataset.add_argument("split", choices=("train", "dev", "test", "routing_test"))
     dataset.add_argument("--references", action="store_true")
     route = commands.add_parser("route")
     route.add_argument("brief")
@@ -31,12 +31,13 @@ def main():
     generate = commands.add_parser("generate")
     generate.add_argument("request", type=Path, help="JSON with brief, inputs and output_fields")
     generate.add_argument("--run", type=Path, help="Experiment directory with the frozen selection")
+    generate.add_argument("--routing-run", type=Path, help="Use the guarded routing experiment deployment")
     generate.add_argument("--key-file", type=Path)
     generate.add_argument("--renderer", choices=("tml", "hf"), default="tml")
     generate.add_argument("--max-tokens", type=int, default=1200)
     generate.add_argument("--candidate", action="store_true", help="Use the selected trained bundle as an exploratory run")
     grade = commands.add_parser("grade")
-    grade.add_argument("split", choices=("train", "dev", "test"))
+    grade.add_argument("split", choices=("train", "dev", "test", "routing_test"))
     grade.add_argument("artifact", type=Path, help="JSON map of case IDs to submitted objects")
     sweep = commands.add_parser("sweepweave")
     sweep.add_argument("case_id", help="Training encounter case ID")
@@ -46,6 +47,7 @@ def main():
     run_audit = commands.add_parser("audit")
     run_audit.add_argument("run", type=Path)
     run_audit.add_argument("--evalmath", type=Path, required=True)
+    run_audit.add_argument("--parent-run", type=Path, help="Parent pilot directory for a routing confirmation")
     args = parser.parse_args()
     if args.command == "manifest":
         result = manifest()
@@ -61,6 +63,8 @@ def main():
         result = {"skill": skill, "confidence": passes[-1][skill],
                   "track": TRACKS[skill] if passes[-1][skill] >= 0.55 else None, "passes": passes}
     elif args.command == "generate":
+        if args.routing_run and (not args.run or args.candidate):
+            parser.error("--routing-run requires --run and uses the deployment gate")
         request = json.loads(args.request.read_text(encoding="utf-8"))
         if not (type(request) is dict and set(request) == {"brief", "inputs", "output_fields"}
                 and type(request["brief"]) is str and type(request["inputs"]) is dict
@@ -78,6 +82,13 @@ def main():
             selection = json.loads((args.run / "selection.json").read_text(encoding="ascii"))
             if args.candidate or selection["promoted_dev"] != "base":
                 checkpoints = selection["sampling"]
+            if args.routing_run:
+                routing = json.loads((args.routing_run / "report.json").read_text(encoding="ascii"))
+                frozen = json.loads((args.routing_run / "selection.json").read_text(encoding="ascii"))
+                if routing["frozen"] != frozen or frozen["parent_plan_sha256"] != digest(plan):
+                    raise ValueError("Routing report does not match the frozen parent trial")
+                confirmed = routing.get("confirmation", {}).get("decision", {}).get("promote")
+                checkpoints = frozen["sampling"] if confirmed and routing["dev_decision"]["promote"] else {}
         elif args.candidate:
             parser.error("--candidate requires --run")
         backend = TinkerBackend(args.key_file, effort=effort, renderer=renderer)
@@ -99,7 +110,7 @@ def main():
         if args.gptstoryworld:
             result.update(verify_and_convert(args.gptstoryworld, args.out))
     else:
-        result = audit(args.evalmath, args.run)
+        result = audit(args.evalmath, args.run, parent=args.parent_run)
     print(json.dumps(result, indent=2, ensure_ascii=True))
 
 

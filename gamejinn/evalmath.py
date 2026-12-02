@@ -3,6 +3,7 @@
 import hashlib
 import importlib.util
 import json
+from dataclasses import asdict
 from fractions import Fraction
 
 from .data import make_cases
@@ -17,25 +18,34 @@ def load_module(path):
     return module
 
 
-def audit(repo, run):
+def audit(repo, run, parent=None):
     source = repo / "src" / "spiral_ln"
     identity_source = source / "evaluation_frozen_evidence.py"
     inference_source = source / "evaluation_finite_sample.py"
     identity = load_module(identity_source)
     inference = load_module(inference_source)
-    plan = json.loads((run / "plan.json").read_text(encoding="ascii"))
+    plan = json.loads(((parent or run) / "plan.json").read_text(encoding="ascii"))
     if plan["manifest"] != manifest():
         raise ValueError("Current fixture manifest differs from the run")
     report_path = run / "report.json"
     report = json.loads(report_path.read_text(encoding="ascii")) if report_path.exists() else {}
     selection = report.get("frozen")
-    if selection and (digest(plan) != selection["plan_sha256"] or plan != report["protocol"]):
-        raise ValueError("Report protocol differs from frozen selection")
-    split = "test" if "heldout" in report else "dev"
+    if parent:
+        split = "routing_test"
+        if (not selection or digest(plan) != selection["parent_plan_sha256"]
+                or selection["routing_test_sha256"] != digest([asdict(case) for case in make_cases(split)])):
+            raise ValueError("Routing selection differs from its parent plan or confirmation fixtures")
+        if "confirmation" not in report:
+            raise ValueError("Routing confirmation has no paired results yet")
+        arms = [("base", {}), ("routed", selection["sampling"])]
+    else:
+        if selection and (digest(plan) != selection["plan_sha256"] or plan != report["protocol"]):
+            raise ValueError("Report protocol differs from frozen selection")
+        split = "test" if "heldout" in report else "dev"
+        arms = [("base", {})]
+        if split == "test":
+            arms.append((selection["selected_trained"], selection["sampling"]))
     rows = list(make_cases(split))
-    arms = [("base", {})]
-    if split == "test":
-        arms.append((selection["selected_trained"], selection["sampling"]))
     grouped = {}
     observed_count = 0
     task_identity = {}

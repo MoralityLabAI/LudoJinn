@@ -44,6 +44,17 @@ The measured development baseline passed 14 of 27 cases on the first attempt wit
 
 On native Windows, install `.[tinker-windows]` and run `python -m gamejinn.experiment --renderer hf --out runs/inky-mini-windows --confirm`. This text-only path uses the released Inkling tokenizer and chat template. Tinker runs both training and sampling. Use a fresh output directory so the candidate and baseline always share a renderer.
 
+Download the frozen candidate's three PEFT adapters with `python -m gamejinn.export --run runs/inky-mini-windows --out runs/inky-mini-windows/adapter-bundle`. The bundle manifest binds each adapter to its training and sampling checkpoint, base model, LoRA rank, and file hashes. Supply the Inkling 2 Mini base model explicitly when loading the provider's PEFT export.
+
+The follow-up routing trial selects a deployment separately for each track using the original development scores. It can keep a specialist and fall back to the base model for other skills. The frozen route gets a fresh 27-case comparison across three worlds. The runtime accepts a routed deployment only after it clears the guard on development and confirmation.
+
+```sh
+python -m gamejinn.routing_trial --run runs/inky-mini-windows --out runs/inky-mini-routing
+python -m gamejinn generate request.json --run runs/inky-mini-windows --routing-run runs/inky-mini-routing
+```
+
+The completed Tinker pilot trained three adapters in each of two rounds. The strongest complete adapter set tied the base on the initial held-out macro score at 64.6%. The follow-up uses the round-one Systems and Narrative adapters and the base model for Visual. On fresh confirmation worlds, it passed 17 of 27 cases versus 13 of 27 for the base, raising the macro score from 47.9% to 64.6%. Performance and game design humanities accounted for the increase. The complete scorecards, six training receipts, promotion decisions, and EvalMath hashes are in the [Tinker pilot report](benchmarks/tinker-pilot.json).
+
 ## Upstream integrations
 
 Export an original encounter to the SweepWeave schema. The GPTStoryworld checkout supplies its validator and minified SWMD converter.
@@ -56,6 +67,7 @@ Audit the frozen experiment with EvalMath’s exact operative-input identity and
 
 ```sh
 python -m gamejinn audit runs/inky-mini-v1-low --evalmath /path/to/EvalMath
+python -m gamejinn audit runs/inky-mini-routing --parent-run runs/inky-mini-windows --evalmath /path/to/EvalMath
 ```
 
 See the [benchmark notes](benchmarks/methodology.md) for traceability to the underlying work.

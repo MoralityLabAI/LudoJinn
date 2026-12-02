@@ -4,6 +4,8 @@ The first benchmark targets original 8-bit and 16-bit-style action RPGs. Every w
 
 The primary outcome is strict first-attempt pass, averaged with equal weight per competency. A secondary outcome applies the same score after one publicly verifiable format repair. Coverage, generated token counts, root counts, and paired world outcomes travel with both scores. Case variants share world and generator structure. Count worlds for paired analysis and describe the shared generators when interpreting results. Holdout access is controlled by the experiment order. The public fixture generators also allow reproduction and scorer auditing.
 
+The routing follow-up uses the same guard within each specialist's competencies and selects its checkpoint using the development scorecard. It freezes the selected route and a new three-world fixture digest before sampling. The initial pilot's held-out worlds remain a separate readout.
+
 ## Benchmark sources and implementation
 
 - **GameDevBench** grades localized engine changes involving scenes and assets. GameJinn uses executable checks on artifact semantics, including edge topology, event ordering, and sprite constraints. [ICML paper](https://proceedings.mlr.press/v306/chi26a.html)

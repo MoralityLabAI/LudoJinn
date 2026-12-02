@@ -10,6 +10,7 @@ from gamejinn.control import ControlMesh, RecursiveRouter
 from gamejinn.data import TRACKS, make_cases
 from gamejinn.experiment import compare, training_rows
 from gamejinn.inkling_tokenizer import final_text
+from gamejinn.routing_trial import select_tracks
 from gamejinn.storyworld import export_case
 from gamejinn.verify import assess, parse
 
@@ -21,7 +22,7 @@ def router():
 
 def test_cases_are_split_by_world_and_all_reference_artifacts_pass():
     roots = set()
-    for split, count in (("train", 216), ("dev", 27), ("test", 27)):
+    for split, count in (("train", 216), ("dev", 27), ("test", 27), ("routing_test", 27)):
         cases = list(make_cases(split))
         local_roots = {case.root for case in cases}
         assert not roots & local_roots
@@ -121,6 +122,22 @@ def test_selection_guards_regression_and_training_uses_train():
     criteria = Counter("counterfactual" in target for _, target in rows)
     assert len(rows) == 24 and criteria[True] > criteria[False]
     assert all(row in training_rows(cases, "narrative", 120, 42) for row in rows)
+
+
+def test_routing_keeps_improving_tracks_and_guards_each_skill():
+    baseline = dict.fromkeys(TRACKS, 0.5)
+    challenger = dict(baseline, performance=1.0, game_design_humanities=1.0, art_assets=0,
+                      character_design=1.0)
+    sampling = {"visual": "pixel", "systems": "engine", "narrative": "story"}
+    report = {
+        "protocol": {"gate": {"min_gain": 0.02, "max_drop": 0.34}},
+        "base_dev": {"first": {"by_competency": baseline}},
+        "candidates": [{"arm": "round-1", "sampling": sampling,
+                        "dev": {"first": {"by_competency": challenger}}}],
+    }
+    choices, selected = select_tracks(report)
+    assert choices["visual"]["arm"] == "base"
+    assert selected == {"narrative": "story", "systems": "engine"}
 
 
 def test_experiment_resumes_and_freezes_before_heldout(tmp_path, monkeypatch):

@@ -1,0 +1,730 @@
+{
+  "adapter_pilot": {
+    "base_dev": {
+      "final": {
+        "by_competency": {
+          "art_assets": 0.6666666666666666,
+          "character_design": 0,
+          "debugging": 1,
+          "engine_architecture": 0.5,
+          "game_design_humanities": 0,
+          "game_design_math": 1,
+          "game_writing": 1,
+          "performance": 0
+        },
+        "case_count": 27,
+        "macro_pass": 0.5208333333333334,
+        "root_count": 3,
+        "strict_passes": 14
+      },
+      "first": {
+        "by_competency": {
+          "art_assets": 0.6666666666666666,
+          "character_design": 0,
+          "debugging": 1,
+          "engine_architecture": 0.5,
+          "game_design_humanities": 0,
+          "game_design_math": 1,
+          "game_writing": 1,
+          "performance": 0
+        },
+        "case_count": 27,
+        "macro_pass": 0.5208333333333334,
+        "root_count": 3,
+        "strict_passes": 14
+      },
+      "generated_tokens": 18483,
+      "model_calls": 33,
+      "route_correct": 27
+    },
+    "candidates": [
+      {
+        "arm": "round-1",
+        "decision": {
+          "competency_delta": {
+            "art_assets": -0.6666666666666666,
+            "character_design": 0,
+            "debugging": -0.33333333333333337,
+            "engine_architecture": 0.0,
+            "game_design_humanities": 0.6666666666666666,
+            "game_design_math": 0,
+            "game_writing": 0,
+            "performance": 0.6666666666666666
+          },
+          "macro_delta": 0.04166666666666663,
+          "promote": false
+        },
+        "dev": {
+          "final": {
+            "by_competency": {
+              "art_assets": 0,
+              "character_design": 0,
+              "debugging": 0.6666666666666666,
+              "engine_architecture": 0.5,
+              "game_design_humanities": 0.6666666666666666,
+              "game_design_math": 1,
+              "game_writing": 1,
+              "performance": 0.6666666666666666
+            },
+            "case_count": 27,
+            "macro_pass": 0.5625,
+            "root_count": 3,
+            "strict_passes": 15
+          },
+          "first": {
+            "by_competency": {
+              "art_assets": 0,
+              "character_design": 0,
+              "debugging": 0.6666666666666666,
+              "engine_architecture": 0.5,
+              "game_design_humanities": 0.6666666666666666,
+              "game_design_math": 1,
+              "game_writing": 1,
+              "performance": 0.6666666666666666
+            },
+            "case_count": 27,
+            "macro_pass": 0.5625,
+            "root_count": 3,
+            "strict_passes": 15
+          },
+          "generated_tokens": 19636,
+          "model_calls": 35,
+          "route_correct": 27
+        },
+        "paired_roots_vs_base": {
+          "Deerweir": {
+            "cases": 9,
+            "losses": 1,
+            "wins": 1
+          },
+          "Kettleholt": {
+            "cases": 9,
+            "losses": 0,
+            "wins": 2
+          },
+          "Slateford": {
+            "cases": 9,
+            "losses": 2,
+            "wins": 1
+          }
+        },
+        "sampling": {
+          "narrative": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:2/sampler_weights/gamejinn-narrative-1",
+          "systems": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:1/sampler_weights/gamejinn-systems-1",
+          "visual": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:0/sampler_weights/gamejinn-visual-1"
+        }
+      },
+      {
+        "arm": "round-2",
+        "decision": {
+          "competency_delta": {
+            "art_assets": -0.6666666666666666,
+            "character_design": 0,
+            "debugging": 0,
+            "engine_architecture": 0.0,
+            "game_design_humanities": 0.6666666666666666,
+            "game_design_math": 0,
+            "game_writing": 0,
+            "performance": 0
+          },
+          "macro_delta": 0.0,
+          "promote": false
+        },
+        "dev": {
+          "final": {
+            "by_competency": {
+              "art_assets": 0,
+              "character_design": 0,
+              "debugging": 1,
+              "engine_architecture": 0.5,
+              "game_design_humanities": 0.6666666666666666,
+              "game_design_math": 1,
+              "game_writing": 1,
+              "performance": 0
+            },
+            "case_count": 27,
+            "macro_pass": 0.5208333333333334,
+            "root_count": 3,
+            "strict_passes": 14
+          },
+          "first": {
+            "by_competency": {
+              "art_assets": 0,
+              "character_design": 0,
+              "debugging": 1,
+              "engine_architecture": 0.5,
+              "game_design_humanities": 0.6666666666666666,
+              "game_design_math": 1,
+              "game_writing": 1,
+              "performance": 0
+            },
+            "case_count": 27,
+            "macro_pass": 0.5208333333333334,
+            "root_count": 3,
+            "strict_passes": 14
+          },
+          "generated_tokens": 19653,
+          "model_calls": 35,
+          "route_correct": 27
+        },
+        "paired_roots_vs_base": {
+          "Deerweir": {
+            "cases": 9,
+            "losses": 1,
+            "wins": 0
+          },
+          "Kettleholt": {
+            "cases": 9,
+            "losses": 0,
+            "wins": 1
+          },
+          "Slateford": {
+            "cases": 9,
+            "losses": 1,
+            "wins": 1
+          }
+        },
+        "sampling": {
+          "narrative": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:4/sampler_weights/gamejinn-narrative-2",
+          "systems": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:5/sampler_weights/gamejinn-systems-2",
+          "visual": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:3/sampler_weights/gamejinn-visual-2"
+        }
+      }
+    ],
+    "frozen": {
+      "plan_sha256": "726b21aa1861df4339490d6440a8116ca64341b4d188550d5cf94014c75a4bb8",
+      "promoted_dev": "base",
+      "sampling": {
+        "narrative": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:2/sampler_weights/gamejinn-narrative-1",
+        "systems": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:1/sampler_weights/gamejinn-systems-1",
+        "visual": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:0/sampler_weights/gamejinn-visual-1"
+      },
+      "selected_trained": "round-1"
+    },
+    "heldout": {
+      "base": {
+        "final": {
+          "by_competency": {
+            "art_assets": 0.6666666666666666,
+            "character_design": 0,
+            "debugging": 1,
+            "engine_architecture": 0.8333333333333334,
+            "game_design_humanities": 0,
+            "game_design_math": 1,
+            "game_writing": 1,
+            "performance": 0.6666666666666666
+          },
+          "case_count": 27,
+          "macro_pass": 0.6458333333333334,
+          "root_count": 3,
+          "strict_passes": 18
+        },
+        "first": {
+          "by_competency": {
+            "art_assets": 0.6666666666666666,
+            "character_design": 0,
+            "debugging": 1,
+            "engine_architecture": 0.8333333333333334,
+            "game_design_humanities": 0,
+            "game_design_math": 1,
+            "game_writing": 1,
+            "performance": 0.6666666666666666
+          },
+          "case_count": 27,
+          "macro_pass": 0.6458333333333334,
+          "root_count": 3,
+          "strict_passes": 18
+        },
+        "generated_tokens": 15258,
+        "model_calls": 30,
+        "route_correct": 27
+      },
+      "decision": {
+        "competency_delta": {
+          "art_assets": -0.6666666666666666,
+          "character_design": 0,
+          "debugging": 0,
+          "engine_architecture": -0.33333333333333337,
+          "game_design_humanities": 1,
+          "game_design_math": 0,
+          "game_writing": 0,
+          "performance": 0.0
+        },
+        "macro_delta": 0.0,
+        "promote": false
+      },
+      "paired_roots": {
+        "Pearldown": {
+          "cases": 9,
+          "losses": 1,
+          "wins": 1
+        },
+        "Rainbarrow": {
+          "cases": 9,
+          "losses": 2,
+          "wins": 1
+        },
+        "Wrenlock": {
+          "cases": 9,
+          "losses": 1,
+          "wins": 1
+        }
+      },
+      "trained": {
+        "final": {
+          "by_competency": {
+            "art_assets": 0,
+            "character_design": 0,
+            "debugging": 1,
+            "engine_architecture": 0.5,
+            "game_design_humanities": 1,
+            "game_design_math": 1,
+            "game_writing": 1,
+            "performance": 0.6666666666666666
+          },
+          "case_count": 27,
+          "macro_pass": 0.6458333333333334,
+          "root_count": 3,
+          "strict_passes": 17
+        },
+        "first": {
+          "by_competency": {
+            "art_assets": 0,
+            "character_design": 0,
+            "debugging": 1,
+            "engine_architecture": 0.5,
+            "game_design_humanities": 1,
+            "game_design_math": 1,
+            "game_writing": 1,
+            "performance": 0.6666666666666666
+          },
+          "case_count": 27,
+          "macro_pass": 0.6458333333333334,
+          "root_count": 3,
+          "strict_passes": 17
+        },
+        "generated_tokens": 18622,
+        "model_calls": 34,
+        "route_correct": 27
+      }
+    },
+    "protocol": {
+      "config": {
+        "batch_size": 8,
+        "effort": 0.2,
+        "examples_per_adapter": 24,
+        "learning_rate": 0.0002,
+        "max_tokens": 1200,
+        "rank": 16,
+        "renderer": "hf",
+        "rounds": 2
+      },
+      "gate": {
+        "max_drop": 0.34,
+        "min_gain": 0.02
+      },
+      "manifest": {
+        "dev": {
+          "cases": 27,
+          "roots": [
+            "Deerweir",
+            "Kettleholt",
+            "Slateford"
+          ],
+          "sha256": "3150d750bfdb8b7b225d2e323ebde2cb5bff7dbd164a34efa321dc4e7ff51549"
+        },
+        "test": {
+          "cases": 27,
+          "roots": [
+            "Pearldown",
+            "Rainbarrow",
+            "Wrenlock"
+          ],
+          "sha256": "ad3dbda4f94bcb0f4944f5611a84a835f5ce410c803f6fda67f437a18f7cd053"
+        },
+        "train": {
+          "cases": 216,
+          "roots": [
+            "Ashbrook",
+            "Brinewick",
+            "Glassmere",
+            "Hushfen",
+            "Mothbank",
+            "Pinefold",
+            "Rillwake",
+            "Saltstep"
+          ],
+          "sha256": "bec1c13f18b702b970e2fcf8e77f38859c7992e0003b051e948a8ba2d60e676d"
+        }
+      },
+      "model": "thinkingmachines/Inkling-2-Mini",
+      "protocol": "v1:first-attempt macro competency pass; two calls; heldout after freeze",
+      "seed": 42,
+      "skills": {
+        "art_assets": "89b8b7990787e3b12d15e530120c4de27db37239e491557a489302960a18945b",
+        "character_design": "86429326a59f7b8c3eb5bff80f79c348d6f001b784737ba89f75e6c57df227a1",
+        "debugging": "248b299469ec876764a3b3e830007f4ee091993a4954f675a731bc5b9b001858",
+        "engine_architecture": "bd11f58d9b352598826524fd6b932f999b4715dc268796f802ad96ef79d320b4",
+        "game_design_humanities": "240c10a9ffec42acfac6dcd7d6b0e5033782966a9feee87566dce5073e12574f",
+        "game_design_math": "00808c2f9448c421cf300490a4cedde53e7d05a666c733ebf9c0997b9d575c2c",
+        "game_writing": "05dbfd15c61eb9ddb58002b3f01f9631108db8f3d6576ee1c5cbf7e5239d06c3",
+        "performance": "1216d222dfcf41e83384c140e1c04cd0e3a3cd36e6843f0a01cec161045a1d39"
+      }
+    }
+  },
+  "evalmath": {
+    "adapter_pilot": {
+      "evidence_class": "descriptive pilot with shared task generators across three worlds",
+      "first_attempt_manifest_sha256": "166a6e26fb5e985682e21aa7cdf1a941d7d503ea87cd8df15b7169d981a3ab42",
+      "identity_manifest_sha256": "56a9db28d9b7b629c7c602aa88796ddee224b992e648ba6bbd39ca664558be32",
+      "paired_case_count": 27,
+      "paired_root_effects": {
+        "Pearldown": "0",
+        "Rainbarrow": "-1/9",
+        "Wrenlock": "0"
+      },
+      "reviewed_cases": 27,
+      "root_count": 3,
+      "root_test": {
+        "method": "exact_cluster_sign_flip",
+        "p": "1"
+      },
+      "source_sha256": {
+        "evaluation_finite_sample.py": "b882e762b6f762540a1551a355ee698d3845609922d3fe577dd78396df1c17c6",
+        "evaluation_frozen_evidence.py": "87e8388cb9185448c57c4f314cf96ba8e1646fb51c388a7b4abdbf3831f9cda7"
+      },
+      "split": "test"
+    },
+    "routing_followup": {
+      "evidence_class": "descriptive pilot with shared task generators across three worlds",
+      "first_attempt_manifest_sha256": "d21a0493a0bd83746dc36e27f373c6b8135b1b51f37625e58cd2f9f8546dbdef",
+      "identity_manifest_sha256": "219f936fd960ddeb863d142f9d1af3d2cf97d5b5836dc283c4374cc8b068297f",
+      "paired_case_count": 27,
+      "paired_root_effects": {
+        "Alderbank": "2/9",
+        "Flintmere": "2/9",
+        "Spindlewash": "0"
+      },
+      "reviewed_cases": 27,
+      "root_count": 3,
+      "root_test": {
+        "method": "exact_cluster_sign_flip",
+        "p": "1/2"
+      },
+      "source_sha256": {
+        "evaluation_finite_sample.py": "b882e762b6f762540a1551a355ee698d3845609922d3fe577dd78396df1c17c6",
+        "evaluation_frozen_evidence.py": "87e8388cb9185448c57c4f314cf96ba8e1646fb51c388a7b4abdbf3831f9cda7"
+      },
+      "split": "routing_test"
+    }
+  },
+  "evidence_class": "measured descriptive pilot",
+  "portable_adapters": {
+    "adapters": {
+      "narrative": {
+        "base_model": "thinkingmachines/Inkling-2-Mini",
+        "files": {
+          "adapter_config.json": {
+            "bytes": 934,
+            "sha256": "57d0cf5c97642f8604766f3940adb82fa90441abbb6f622ef770d37dbcf9420c"
+          },
+          "adapter_model.safetensors": {
+            "bytes": 742290290,
+            "sha256": "7f005ce1fb1b81b2f47ecf8291259debfe768b709369d32f2e6b67b524edcda5"
+          }
+        },
+        "rank": 16,
+        "sampling": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:2/sampler_weights/gamejinn-narrative-1",
+        "tensors": 434,
+        "training": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:2/weights/gamejinn-narrative-1"
+      },
+      "systems": {
+        "base_model": "thinkingmachines/Inkling-2-Mini",
+        "files": {
+          "adapter_config.json": {
+            "bytes": 934,
+            "sha256": "57d0cf5c97642f8604766f3940adb82fa90441abbb6f622ef770d37dbcf9420c"
+          },
+          "adapter_model.safetensors": {
+            "bytes": 742290290,
+            "sha256": "5f8de932f4437116a883c781394d76c8c229b11a91b835bfe14cfcfdb0b12ecf"
+          }
+        },
+        "rank": 16,
+        "sampling": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:1/sampler_weights/gamejinn-systems-1",
+        "tensors": 434,
+        "training": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:1/weights/gamejinn-systems-1"
+      },
+      "visual": {
+        "base_model": "thinkingmachines/Inkling-2-Mini",
+        "files": {
+          "adapter_config.json": {
+            "bytes": 934,
+            "sha256": "57d0cf5c97642f8604766f3940adb82fa90441abbb6f622ef770d37dbcf9420c"
+          },
+          "adapter_model.safetensors": {
+            "bytes": 742290290,
+            "sha256": "0b37c9464a310f0e052bed6ab43173bc7d9ffd76c69209b43979ecf9aa014147"
+          }
+        },
+        "rank": 16,
+        "sampling": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:0/sampler_weights/gamejinn-visual-1",
+        "tensors": 434,
+        "training": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:0/weights/gamejinn-visual-1"
+      }
+    },
+    "base_model": "thinkingmachines/Inkling-2-Mini",
+    "manifest_sha256": "7de4ea177a8606e4ae4df4dc31a6818c8c313da0a2f8d2d3747a6ab39927d779",
+    "selection": {
+      "plan_sha256": "726b21aa1861df4339490d6440a8116ca64341b4d188550d5cf94014c75a4bb8",
+      "promoted_dev": "base",
+      "sampling": {
+        "narrative": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:2/sampler_weights/gamejinn-narrative-1",
+        "systems": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:1/sampler_weights/gamejinn-systems-1",
+        "visual": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:0/sampler_weights/gamejinn-visual-1"
+      },
+      "selected_trained": "round-1"
+    }
+  },
+  "provider": "Tinker",
+  "routing_followup": {
+    "confirmation": {
+      "base": {
+        "final": {
+          "by_competency": {
+            "art_assets": 0.3333333333333333,
+            "character_design": 0,
+            "debugging": 0.6666666666666666,
+            "engine_architecture": 0.5,
+            "game_design_humanities": 0,
+            "game_design_math": 1,
+            "game_writing": 1,
+            "performance": 0.6666666666666666
+          },
+          "case_count": 27,
+          "macro_pass": 0.5208333333333334,
+          "root_count": 3,
+          "strict_passes": 14
+        },
+        "first": {
+          "by_competency": {
+            "art_assets": 0.3333333333333333,
+            "character_design": 0,
+            "debugging": 0.6666666666666666,
+            "engine_architecture": 0.5,
+            "game_design_humanities": 0,
+            "game_design_math": 1,
+            "game_writing": 1,
+            "performance": 0.3333333333333333
+          },
+          "case_count": 27,
+          "macro_pass": 0.47916666666666663,
+          "root_count": 3,
+          "strict_passes": 13
+        },
+        "generated_tokens": 17984,
+        "model_calls": 34,
+        "route_correct": 27
+      },
+      "decision": {
+        "competency_delta": {
+          "art_assets": 0.0,
+          "character_design": 0,
+          "debugging": 0.0,
+          "engine_architecture": 0.0,
+          "game_design_humanities": 1,
+          "game_design_math": 0,
+          "game_writing": 0,
+          "performance": 0.3333333333333333
+        },
+        "macro_delta": 0.16666666666666674,
+        "promote": true
+      },
+      "paired_roots": {
+        "Alderbank": {
+          "cases": 9,
+          "losses": 0,
+          "wins": 2
+        },
+        "Flintmere": {
+          "cases": 9,
+          "losses": 0,
+          "wins": 2
+        },
+        "Spindlewash": {
+          "cases": 9,
+          "losses": 1,
+          "wins": 1
+        }
+      },
+      "routed": {
+        "final": {
+          "by_competency": {
+            "art_assets": 0.3333333333333333,
+            "character_design": 0,
+            "debugging": 0.6666666666666666,
+            "engine_architecture": 0.5,
+            "game_design_humanities": 1,
+            "game_design_math": 1,
+            "game_writing": 1,
+            "performance": 0.6666666666666666
+          },
+          "case_count": 27,
+          "macro_pass": 0.6458333333333334,
+          "root_count": 3,
+          "strict_passes": 17
+        },
+        "first": {
+          "by_competency": {
+            "art_assets": 0.3333333333333333,
+            "character_design": 0,
+            "debugging": 0.6666666666666666,
+            "engine_architecture": 0.5,
+            "game_design_humanities": 1,
+            "game_design_math": 1,
+            "game_writing": 1,
+            "performance": 0.6666666666666666
+          },
+          "case_count": 27,
+          "macro_pass": 0.6458333333333334,
+          "root_count": 3,
+          "strict_passes": 17
+        },
+        "generated_tokens": 19427,
+        "model_calls": 34,
+        "route_correct": 27
+      }
+    },
+    "deployment": {
+      "sampling": {
+        "narrative": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:2/sampler_weights/gamejinn-narrative-1",
+        "systems": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:1/sampler_weights/gamejinn-systems-1"
+      },
+      "status": "routed"
+    },
+    "dev": {
+      "final": {
+        "by_competency": {
+          "art_assets": 0.6666666666666666,
+          "character_design": 0,
+          "debugging": 0.6666666666666666,
+          "engine_architecture": 0.5,
+          "game_design_humanities": 0.6666666666666666,
+          "game_design_math": 1,
+          "game_writing": 1,
+          "performance": 0.6666666666666666
+        },
+        "case_count": 27,
+        "macro_pass": 0.6458333333333333,
+        "root_count": 3,
+        "strict_passes": 17
+      },
+      "first": {
+        "by_competency": {
+          "art_assets": 0.6666666666666666,
+          "character_design": 0,
+          "debugging": 0.6666666666666666,
+          "engine_architecture": 0.5,
+          "game_design_humanities": 0.6666666666666666,
+          "game_design_math": 1,
+          "game_writing": 1,
+          "performance": 0.6666666666666666
+        },
+        "case_count": 27,
+        "macro_pass": 0.6458333333333333,
+        "root_count": 3,
+        "strict_passes": 17
+      },
+      "generated_tokens": 18562,
+      "model_calls": 33,
+      "route_correct": 27
+    },
+    "dev_decision": {
+      "competency_delta": {
+        "art_assets": 0.0,
+        "character_design": 0,
+        "debugging": -0.33333333333333337,
+        "engine_architecture": 0.0,
+        "game_design_humanities": 0.6666666666666666,
+        "game_design_math": 0,
+        "game_writing": 0,
+        "performance": 0.6666666666666666
+      },
+      "macro_delta": 0.12499999999999989,
+      "promote": true
+    },
+    "frozen": {
+      "choices": {
+        "narrative": {
+          "arm": "round-1",
+          "by_skill_delta": {
+            "game_design_humanities": 0.6666666666666666,
+            "game_writing": 0
+          },
+          "macro_delta": 0.3333333333333333
+        },
+        "systems": {
+          "arm": "round-1",
+          "by_skill_delta": {
+            "debugging": -0.33333333333333337,
+            "engine_architecture": 0.0,
+            "game_design_math": 0,
+            "performance": 0.6666666666666666
+          },
+          "macro_delta": 0.08333333333333331
+        },
+        "visual": {
+          "arm": "base",
+          "macro_delta": 0
+        }
+      },
+      "gate": {
+        "max_drop": 0.34,
+        "min_gain": 0.02
+      },
+      "parent_plan_sha256": "726b21aa1861df4339490d6440a8116ca64341b4d188550d5cf94014c75a4bb8",
+      "protocol": "GameJinn track selection v1",
+      "routing_test_sha256": "0ca5b20d94e60cc8939a13799e07c0d17d32fea2b9f01ce4230164d15531771b",
+      "sampling": {
+        "narrative": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:2/sampler_weights/gamejinn-narrative-1",
+        "systems": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:1/sampler_weights/gamejinn-systems-1"
+      }
+    }
+  },
+  "training": {
+    "round-1": {
+      "narrative": {
+        "optimizer_steps": 3,
+        "sampling": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:2/sampler_weights/gamejinn-narrative-1",
+        "training": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:2/weights/gamejinn-narrative-1"
+      },
+      "systems": {
+        "optimizer_steps": 3,
+        "sampling": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:1/sampler_weights/gamejinn-systems-1",
+        "training": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:1/weights/gamejinn-systems-1"
+      },
+      "visual": {
+        "optimizer_steps": 3,
+        "sampling": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:0/sampler_weights/gamejinn-visual-1",
+        "training": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:0/weights/gamejinn-visual-1"
+      }
+    },
+    "round-2": {
+      "narrative": {
+        "optimizer_steps": 3,
+        "sampling": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:4/sampler_weights/gamejinn-narrative-2",
+        "training": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:4/weights/gamejinn-narrative-2"
+      },
+      "systems": {
+        "optimizer_steps": 3,
+        "sampling": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:5/sampler_weights/gamejinn-systems-2",
+        "training": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:5/weights/gamejinn-systems-2"
+      },
+      "visual": {
+        "optimizer_steps": 3,
+        "sampling": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:3/sampler_weights/gamejinn-visual-2",
+        "training": "tinker://e5148621-794e-5ead-aa9d-7565ef633964:train:3/weights/gamejinn-visual-2"
+      }
+    }
+  }
+}
