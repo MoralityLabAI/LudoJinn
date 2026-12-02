@@ -1,0 +1,137 @@
+{
+  "base_model": "thinkingmachines/Inkling-2-Mini",
+  "baseline": {
+    "final": {
+      "by_competency": {
+        "art_assets": 0.6666666666666666,
+        "character_design": 0,
+        "debugging": 1,
+        "engine_architecture": 0.5,
+        "game_design_humanities": 0,
+        "game_design_math": 1,
+        "game_writing": 1,
+        "performance": 0
+      },
+      "case_count": 27,
+      "macro_pass": 0.5208333333333334,
+      "root_count": 3,
+      "strict_passes": 14
+    },
+    "first": {
+      "by_competency": {
+        "art_assets": 0.6666666666666666,
+        "character_design": 0,
+        "debugging": 1,
+        "engine_architecture": 0.5,
+        "game_design_humanities": 0,
+        "game_design_math": 1,
+        "game_writing": 1,
+        "performance": 0
+      },
+      "case_count": 27,
+      "macro_pass": 0.5208333333333334,
+      "root_count": 3,
+      "strict_passes": 14
+    },
+    "generated_tokens": 18504,
+    "model_calls": 33,
+    "route_correct": 27
+  },
+  "evalmath": {
+    "evidence_class": "descriptive pilot with shared task generators across three worlds",
+    "first_attempt_manifest_sha256": "61fbe5f8912140a7e8f66361d1434cfe208144da32e0bbe713b82c8fb55a2f4b",
+    "identity_manifest_sha256": "4c358099ee3e33a63597b9e30f3398e18cb2e11f334bfb87d9771565bbfaf446",
+    "paired_case_count": 0,
+    "paired_root_effects": {},
+    "reviewed_cases": 27,
+    "root_count": 3,
+    "root_test": null,
+    "source_sha256": {
+      "evaluation_finite_sample.py": "b882e762b6f762540a1551a355ee698d3845609922d3fe577dd78396df1c17c6",
+      "evaluation_frozen_evidence.py": "87e8388cb9185448c57c4f314cf96ba8e1646fb51c388a7b4abdbf3831f9cda7"
+    },
+    "split": "dev"
+  },
+  "evidence_class": "observed development baseline and effort calibration",
+  "fixture_manifest": {
+    "dev": {
+      "cases": 27,
+      "roots": [
+        "Deerweir",
+        "Kettleholt",
+        "Slateford"
+      ],
+      "sha256": "3150d750bfdb8b7b225d2e323ebde2cb5bff7dbd164a34efa321dc4e7ff51549"
+    },
+    "test": {
+      "cases": 27,
+      "roots": [
+        "Pearldown",
+        "Rainbarrow",
+        "Wrenlock"
+      ],
+      "sha256": "ad3dbda4f94bcb0f4944f5611a84a835f5ce410c803f6fda67f437a18f7cd053"
+    },
+    "train": {
+      "cases": 216,
+      "roots": [
+        "Ashbrook",
+        "Brinewick",
+        "Glassmere",
+        "Hushfen",
+        "Mothbank",
+        "Pinefold",
+        "Rillwake",
+        "Saltstep"
+      ],
+      "sha256": "bec1c13f18b702b970e2fcf8e77f38859c7992e0003b051e948a8ba2d60e676d"
+    }
+  },
+  "previous_effort_calibration": {
+    "baseline": {
+      "final": {
+        "by_competency": {
+          "art_assets": 0,
+          "character_design": 0,
+          "debugging": 0,
+          "engine_architecture": 0.5,
+          "game_design_humanities": 0,
+          "game_design_math": 0.6666666666666666,
+          "game_writing": 0,
+          "performance": 0
+        },
+        "case_count": 27,
+        "macro_pass": 0.14583333333333331,
+        "root_count": 3,
+        "strict_passes": 5
+      },
+      "first": {
+        "by_competency": {
+          "art_assets": 0,
+          "character_design": 0,
+          "debugging": 0,
+          "engine_architecture": 0.5,
+          "game_design_humanities": 0,
+          "game_design_math": 0.6666666666666666,
+          "game_writing": 0,
+          "performance": 0
+        },
+        "case_count": 27,
+        "macro_pass": 0.14583333333333331,
+        "root_count": 3,
+        "strict_passes": 5
+      },
+      "generated_tokens": 28776,
+      "model_calls": 48,
+      "route_correct": 27
+    },
+    "effort": 0.9
+  },
+  "protocol_sha256": "75b1aeb21edbeecb633338d7874ad62eb0d0c8aa5587b483db8d2fb20b65f1c7",
+  "settings": {
+    "effort": 0.2,
+    "first_call_tokens": 900,
+    "max_tokens": 1200,
+    "temperature": 0
+  }
+}
