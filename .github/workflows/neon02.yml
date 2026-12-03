@@ -44,7 +44,7 @@ jobs:
           name: neon-ludo-02-cpu-evidence
           path: /tmp/neon02-evidence/
   native-hex:
-    if: github.event_name == 'workflow_dispatch' && inputs.native_hex
+    if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.native_hex)
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
@@ -58,6 +58,8 @@ jobs:
           repository: gameautoresearch/gameautoresearch.github.io
           ref: 708509eb569a1c1f7dcbf2461801e8eee1fde1f1
           path: upstream
+          sparse-checkout: |
+            simulators/hex
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
