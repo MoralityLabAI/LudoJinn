@@ -116,6 +116,15 @@ def audit_handoff(directory):
     manifest = json.loads((p / "manifest.json").read_text(encoding="utf-8"))
     problems, rows, seen, content_seen = [], [], set(), set()
     lanes = handoff["released_lanes"]
+    split_counts, quarantined = defaultdict(int), []
+    integrity = {"record_digest_mismatches": 0, "content_digest_mismatches": 0}
+    eval_path = p.parent / "neon-ludo-01-manifests/rq12_hard_long_context.json"
+    if eval_path.is_file():
+        rq12_ids = {row["task_id"] for row in json.loads(eval_path.read_text(encoding="utf-8"))["rows"]}
+    else:
+        rq12_ids = set()
+        problems.append("RQ-12 evaluation manifest missing")
+    rq12_matches = []
     if set(lanes) != set(manifest["lanes"]):
         problems.append("lane sets disagree")
     if set(lanes) != {f.stem for f in p.glob("*.jsonl")}:
@@ -136,6 +145,19 @@ def audit_handoff(directory):
             problems.append(lane + ": byte count disagreement")
         for row in records:
             k, h = row.get("record_sha256"), row.get("content_sha256")
+            split_counts[str(row.get("split"))] += 1
+            record_valid = digest({a:b for a,b in row.items() if a != "record_sha256"}) == k
+            content_valid = digest({"lane": lane, "root": row.get("independent_root"),
+                                    "content": row.get("content")}) == h
+            integrity["record_digest_mismatches"] += int(not record_valid)
+            integrity["content_digest_mismatches"] += int(not content_valid)
+            task_id = (row.get("content") or {}).get("task_id")
+            identity = {"lane": lane, "record_sha256": k, "split": row.get("split"),
+                        "root": row.get("independent_root"), "task_id": task_id}
+            if lane == "long_context_lab_notebooks" and task_id in rq12_ids:
+                rq12_matches.append(identity)
+            if row.get("split") != "train" or row.get("training_eligible") is not True:
+                quarantined.append(identity)
             if not re.fullmatch(r"[0-9a-f]{64}", str(k)) or not re.fullmatch(r"[0-9a-f]{64}", str(h)):
                 problems.append(lane + ": missing or invalid digest")
             if k in seen or h in content_seen:
@@ -158,7 +180,11 @@ def audit_handoff(directory):
             "quarantined_eval_records": manifest.get("quarantined_eval_records"),
             "published_report_quarantine_count": 443,
             "larger_model_training_permitted": handoff.get("larger_model_training_permitted") is True,
-            "requires_independent_rights_review": True}
+            "requires_independent_rights_review": True,
+            "admission_status": "blocked_pending_reconstruction_and_rights_review",
+            "split_counts": dict(split_counts), "integrity": integrity,
+            "unapproved_split_quarantine": quarantined,
+            "rq12_eval_task_id_overlaps": rq12_matches}
 
 
 def score(rows):
