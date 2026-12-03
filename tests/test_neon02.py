@@ -58,6 +58,11 @@ def test_handoff_remains_restricted():
     assert audit["quarantined_eval_records"] == 471
     # Audit findings are retained even if the historical bytes/hashes disagree.
     assert isinstance(audit["problems"], list)
+    assert audit["split_counts"] == {"train": 436, "train_notebook_synth": 65,
+                                     "train_benchmark_receipt": 1}
+    assert len(audit["unapproved_split_quarantine"]) == 66
+    assert len(audit["rq12_eval_task_id_overlaps"]) == 8
+    assert audit["admission_status"].startswith("blocked")
 
 
 def test_metrics_and_cluster_signflip():
@@ -134,3 +139,27 @@ def test_compiled_hex_and_reply_identity():
                         alternatives.append(after)
                 assert alternatives
                 assert min(kernel.distance_list(alternatives,colour)) == min_reply_distance(reference_distance(b,colour))
+
+def test_exporter_unknown_split_fails_closed(tmp_path):
+    from gamejinn.neon_ledger import DataGoblinExporter, DATAGOBLIN_LANES
+    ex = DataGoblinExporter(tmp_path)
+    result = ex.write_record(DATAGOBLIN_LANES[0], benchmark_family="fixture",
+                             independent_root="x", split="train_notebook_synth",
+                             model_identity="native", adapter_identity="none",
+                             context_length=1, resources={}, verifier_result={"pass": True},
+                             receipt_hash="a"*64, content={"x":1})
+    assert result["written"] and not result["training_eligible"]
+    assert ex.manifest()["total_training_records"] == 0
+
+def test_hardware_handoff(tmp_path):
+    from gamejinn.neon02_handoff import prepare, read_rows, checked_scores
+    target = tmp_path/"handoff"
+    m = prepare(target, TRAIN, DEV)
+    assert m["files"]["native_train"]["records"] == 288
+    assert m["files"]["dev_visible"]["records"] == 108
+    assert m["legacy_export_used"] is False
+    visible = read_rows(target/"dev_visible.jsonl")
+    assert all("answer" not in r and "reference" not in r for r in visible)
+    cases = list(fresh_cases("nl02_dev", DEV, count=1))
+    result = checked_scores(cases, [{"case_id":cases[0].id,"answer":json.dumps(cases[0].reference)}])
+    assert len(result) == 9 and sum(r["passed"] for r in result) == 1
