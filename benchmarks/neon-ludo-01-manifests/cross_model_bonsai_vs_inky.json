@@ -1,0 +1,275 @@
+{
+  "schema": "NEON-LUDO-01/cross-model-bonsai-vs-inky/v1",
+  "updated_utc": "2026-12-03T15:49:46.650719+00:00",
+  "neon_dev_complementarity": {
+    "split": "neon_dev",
+    "cases": 54,
+    "both_pass": 39,
+    "only_bonsai_pass": 7,
+    "only_inky_pass": 5,
+    "both_fail": 3,
+    "joint_oracle_union_passes": 51,
+    "joint_oracle_union_rate": 0.9444,
+    "by_competency": {
+      "performance": {
+        "both_pass": 0,
+        "only_bonsai": 1,
+        "only_inky": 2,
+        "both_fail": 3
+      },
+      "character_design": {
+        "both_pass": 1,
+        "only_bonsai": 5,
+        "only_inky": 0,
+        "both_fail": 0
+      },
+      "debugging": {
+        "both_pass": 6,
+        "only_bonsai": 0,
+        "only_inky": 0,
+        "both_fail": 0
+      },
+      "engine_architecture": {
+        "both_pass": 12,
+        "only_bonsai": 0,
+        "only_inky": 0,
+        "both_fail": 0
+      },
+      "game_writing": {
+        "both_pass": 6,
+        "only_bonsai": 0,
+        "only_inky": 0,
+        "both_fail": 0
+      },
+      "game_design_math": {
+        "both_pass": 3,
+        "only_bonsai": 0,
+        "only_inky": 3,
+        "both_fail": 0
+      },
+      "game_design_humanities": {
+        "both_pass": 6,
+        "only_bonsai": 0,
+        "only_inky": 0,
+        "both_fail": 0
+      },
+      "art_assets": {
+        "both_pass": 5,
+        "only_bonsai": 1,
+        "only_inky": 0,
+        "both_fail": 0
+      }
+    }
+  },
+  "neon_confirm_complementarity": {
+    "split": "neon_confirm",
+    "cases": 54,
+    "both_pass": 36,
+    "only_bonsai_pass": 8,
+    "only_inky_pass": 8,
+    "both_fail": 2,
+    "joint_oracle_union_passes": 52,
+    "joint_oracle_union_rate": 0.963,
+    "by_competency": {
+      "performance": {
+        "both_pass": 2,
+        "only_bonsai": 0,
+        "only_inky": 2,
+        "both_fail": 2
+      },
+      "character_design": {
+        "both_pass": 1,
+        "only_bonsai": 5,
+        "only_inky": 0,
+        "both_fail": 0
+      },
+      "debugging": {
+        "both_pass": 6,
+        "only_bonsai": 0,
+        "only_inky": 0,
+        "both_fail": 0
+      },
+      "engine_architecture": {
+        "both_pass": 12,
+        "only_bonsai": 0,
+        "only_inky": 0,
+        "both_fail": 0
+      },
+      "game_writing": {
+        "both_pass": 6,
+        "only_bonsai": 0,
+        "only_inky": 0,
+        "both_fail": 0
+      },
+      "game_design_math": {
+        "both_pass": 0,
+        "only_bonsai": 0,
+        "only_inky": 6,
+        "both_fail": 0
+      },
+      "game_design_humanities": {
+        "both_pass": 5,
+        "only_bonsai": 1,
+        "only_inky": 0,
+        "both_fail": 0
+      },
+      "art_assets": {
+        "both_pass": 4,
+        "only_bonsai": 2,
+        "only_inky": 0,
+        "both_fail": 0
+      }
+    }
+  },
+  "bonsai_sweepweave_validation": {
+    "neon_dev/bonsai25_base": {
+      "checked": 6,
+      "valid": 6,
+      "details": [
+        {
+          "case_id": "bramblewick-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\bramblewick-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "cinderbay-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\cinderbay-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "frostmill-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\frostmill-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "loomhaven-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\loomhaven-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "mossgate-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\mossgate-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "quarryford-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\quarryford-0-encounter.swmd.min.md"
+        }
+      ]
+    },
+    "neon_dev/bonsai25_stage2_adapted": {
+      "checked": 6,
+      "valid": 6,
+      "details": [
+        {
+          "case_id": "bramblewick-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\bramblewick-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "cinderbay-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\cinderbay-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "frostmill-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\frostmill-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "loomhaven-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\loomhaven-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "mossgate-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\mossgate-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "quarryford-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\quarryford-0-encounter.swmd.min.md"
+        }
+      ]
+    },
+    "neon_confirm/bonsai25_base": {
+      "checked": 6,
+      "valid": 6,
+      "details": [
+        {
+          "case_id": "chalkspire-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\chalkspire-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "emberford-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\emberford-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "galewatch-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\galewatch-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "siltreach-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\siltreach-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "tarnhollow-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\tarnhollow-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "thornwell-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\thornwell-0-encounter.swmd.min.md"
+        }
+      ]
+    },
+    "neon_confirm/bonsai25_stage2_adapted": {
+      "checked": 6,
+      "valid": 6,
+      "details": [
+        {
+          "case_id": "chalkspire-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\chalkspire-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "emberford-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\emberford-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "galewatch-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\galewatch-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "siltreach-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\siltreach-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "tarnhollow-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\tarnhollow-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "thornwell-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\thornwell-0-encounter.swmd.min.md"
+        }
+      ]
+    }
+  },
+  "datagoblin_handoff_totals": {
+    "total_training_records": 502,
+    "estimated_training_tokens": 348165,
+    "evaluation_item_count": 471
+  }
+}

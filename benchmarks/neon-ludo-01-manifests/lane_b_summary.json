@@ -1,0 +1,1432 @@
+{
+  "schema": "NEON-LUDO-01/lane-b-report/v1",
+  "model": "<LOCAL_USER_HOME>\\models\\ternary-bonsai-2.5-27b\\Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+  "datasets": {
+    "stage1": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\stage1_original_train.jsonl",
+      "rows": 216
+    },
+    "stage2": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\stage2_orig_plus_inky.jsonl",
+      "rows": 395,
+      "inky_teachers": 179
+    },
+    "stage3": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\stage3_with_notebooks.jsonl",
+      "rows": 403,
+      "notebook_rows": 8
+    },
+    "val_dev": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\val_dev.jsonl",
+      "rows": 27
+    }
+  },
+  "inference_context_profile": [
+    {
+      "ctx_size": 4096,
+      "target_prompt_tokens": 3194,
+      "mode": "inference",
+      "feasible": true,
+      "vram_loaded_mib": 5988,
+      "vram_after_mib": 6160,
+      "power_w": 102.9,
+      "prompt_tokens": 3650,
+      "completion_tokens": 50,
+      "wall_s": 4.358,
+      "prefill_tok_s": 998.24,
+      "decode_tok_s": 74.61,
+      "needle_exact_pass": true
+    },
+    {
+      "ctx_size": 8192,
+      "target_prompt_tokens": 6389,
+      "mode": "inference",
+      "feasible": true,
+      "vram_loaded_mib": 6126,
+      "vram_after_mib": 6298,
+      "power_w": 143.96,
+      "prompt_tokens": 7591,
+      "completion_tokens": 50,
+      "wall_s": 7.531,
+      "prefill_tok_s": 1105.18,
+      "decode_tok_s": 75.32,
+      "needle_exact_pass": true
+    },
+    {
+      "ctx_size": 16384,
+      "target_prompt_tokens": 12779,
+      "mode": "inference",
+      "feasible": true,
+      "vram_loaded_mib": 6400,
+      "vram_after_mib": 6572,
+      "power_w": 159.01,
+      "prompt_tokens": 15418,
+      "completion_tokens": 50,
+      "wall_s": 13.891,
+      "prefill_tok_s": 1174.77,
+      "decode_tok_s": 67.54,
+      "needle_exact_pass": true
+    },
+    {
+      "ctx_size": 32768,
+      "target_prompt_tokens": 25559,
+      "mode": "inference",
+      "feasible": true,
+      "vram_loaded_mib": 6948,
+      "vram_after_mib": 7120,
+      "power_w": 152.79,
+      "prompt_tokens": 31102,
+      "completion_tokens": 50,
+      "wall_s": 29.91,
+      "prefill_tok_s": 1070.73,
+      "decode_tok_s": 60.14,
+      "needle_exact_pass": true
+    },
+    {
+      "ctx_size": 65536,
+      "target_prompt_tokens": 51118,
+      "mode": "inference",
+      "feasible": true,
+      "vram_loaded_mib": 8071,
+      "vram_after_mib": 8216,
+      "power_w": 75.32,
+      "prompt_tokens": 63038,
+      "completion_tokens": 50,
+      "wall_s": 70.706,
+      "prefill_tok_s": 903.6,
+      "decode_tok_s": 56.24,
+      "needle_exact_pass": true
+    }
+  ],
+  "training_context_profile": [
+    {
+      "seq_len": 1024,
+      "mode": "training_ptq1_lora_grad_ckpt",
+      "base_mib": 5879.0,
+      "lora_params": 54394880,
+      "feasible": true,
+      "step_s": 10.859,
+      "seq_tok_s": 94.3,
+      "peak_allocated_mib": 7977.3,
+      "peak_reserved_mib": 9110.0
+    },
+    {
+      "seq_len": 2048,
+      "mode": "training_ptq1_lora_grad_ckpt",
+      "base_mib": 5879.0,
+      "lora_params": 54394880,
+      "feasible": true,
+      "step_s": 16.575,
+      "seq_tok_s": 123.6,
+      "peak_allocated_mib": 9870.0,
+      "peak_reserved_mib": 11274.0
+    },
+    {
+      "seq_len": 4096,
+      "mode": "training_ptq1_lora_grad_ckpt",
+      "base_mib": 5879.0,
+      "lora_params": 54394880,
+      "feasible": false,
+      "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 1.50 GiB. GPU 0 has a total capacity of 15.92 GiB of which 835.00 MiB is free. 14.33 GiB allowed; Of the allocated memory 12.51 GiB is allocated by PyTorch, and 1.23 GiB is reserved ",
+      "peak_allocated_mib": 13667.0
+    },
+    {
+      "seq_len": 8192,
+      "mode": "training_ptq1_lora_grad_ckpt",
+      "feasible": false,
+      "error": "skipped_above_oom_frontier_4096"
+    },
+    {
+      "seq_len": 16384,
+      "mode": "training_ptq1_lora_grad_ckpt",
+      "feasible": false,
+      "error": "skipped_above_oom_frontier_4096"
+    },
+    {
+      "seq_len": 32768,
+      "mode": "training_ptq1_lora_grad_ckpt",
+      "feasible": false,
+      "error": "skipped_above_oom_frontier_4096"
+    },
+    {
+      "seq_len": 65536,
+      "mode": "training_ptq1_lora_grad_ckpt",
+      "feasible": false,
+      "error": "skipped_above_oom_frontier_4096"
+    }
+  ],
+  "arm_c_base_dev": {
+    "split": "dev",
+    "arm": "bonsai25_base",
+    "lora_gguf": null,
+    "first": {
+      "macro_pass": 0.25,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0,
+        "debugging": 0,
+        "art_assets": 0,
+        "character_design": 0,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 0
+      },
+      "strict_passes": 9,
+      "case_count": 27,
+      "root_count": 3
+    },
+    "final": {
+      "macro_pass": 0.25,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0,
+        "debugging": 0,
+        "art_assets": 0,
+        "character_design": 0,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 0
+      },
+      "strict_passes": 9,
+      "case_count": 27,
+      "root_count": 3
+    },
+    "generated_tokens": 3105,
+    "model_calls": 27,
+    "wall_s_sum": 60.04
+  },
+  "arm_c_base_neon_dev": {
+    "split": "neon_dev",
+    "arm": "bonsai25_base",
+    "lora_gguf": null,
+    "first": {
+      "macro_pass": 0.2916666666666667,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0,
+        "debugging": 0,
+        "art_assets": 0.16666666666666666,
+        "character_design": 0.16666666666666666,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 0
+      },
+      "strict_passes": 20,
+      "case_count": 54,
+      "root_count": 6
+    },
+    "final": {
+      "macro_pass": 0.2916666666666667,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0,
+        "debugging": 0,
+        "art_assets": 0.16666666666666666,
+        "character_design": 0.16666666666666666,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 0
+      },
+      "strict_passes": 20,
+      "case_count": 54,
+      "root_count": 6
+    },
+    "generated_tokens": 6235,
+    "model_calls": 54,
+    "wall_s_sum": 446.43
+  },
+  "datasets_refreshed": {
+    "stage1": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\stage1_original_train.jsonl",
+      "rows": 216
+    },
+    "stage2": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\stage2_orig_plus_inky.jsonl",
+      "rows": 395,
+      "inky_teachers": 179
+    },
+    "stage3": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\stage3_with_notebooks.jsonl",
+      "rows": 403,
+      "notebook_rows": 8
+    },
+    "val_dev": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\val_dev.jsonl",
+      "rows": 27
+    }
+  },
+  "stage1_training": {
+    "canary": "neon_ludo_bonsai25_stage1_original",
+    "completed_steps": 24,
+    "optimizer_updates": 24,
+    "lora_params": 54394880,
+    "base_packed_allocated_mib": 5879.02734375,
+    "base_eval": {
+      "loss": 0.8437364271089628,
+      "token_acc": 0.8176623376623376,
+      "tf_greedy_em": 0.0,
+      "tokens": 1925,
+      "items": 27,
+      "s": 42.09260940551758,
+      "peak_allocated_mib": 6657.15576171875
+    },
+    "final_eval": {
+      "step": 24,
+      "loss": 0.02219633836541083,
+      "token_acc": 0.9937662337662337,
+      "tf_greedy_em": 0.8148148148148148,
+      "tokens": 1925,
+      "items": 27
+    },
+    "evals": [
+      {
+        "step": 8,
+        "loss": 0.16997842785599943,
+        "token_acc": 0.9548051948051948,
+        "tf_greedy_em": 0.18518518518518517,
+        "tokens": 1925,
+        "items": 27
+      },
+      {
+        "step": 16,
+        "loss": 0.03063809277949395,
+        "token_acc": 0.9896103896103896,
+        "tf_greedy_em": 0.5185185185185185,
+        "tokens": 1925,
+        "items": 27
+      },
+      {
+        "step": 24,
+        "loss": 0.02219633836541083,
+        "token_acc": 0.9937662337662337,
+        "tf_greedy_em": 0.8148148148148148,
+        "tokens": 1925,
+        "items": 27
+      }
+    ],
+    "reload": {
+      "modules_loaded": 400,
+      "zeroed_eval_8": {
+        "loss": 1.0649878831204778,
+        "token_acc": 0.7784431137724551,
+        "tf_greedy_em": 0.0,
+        "tokens": 501,
+        "items": 8
+      },
+      "reloaded_eval": {
+        "loss": 0.02219633836541083,
+        "token_acc": 0.9937662337662337,
+        "tf_greedy_em": 0.8148148148148148,
+        "tokens": 1925,
+        "items": 27
+      },
+      "matches_final_loss": true,
+      "matches_final_em": true
+    },
+    "adapter_safetensors": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage1_original\\adapter.safetensors",
+      "bytes": 217661384,
+      "tensors": 800,
+      "params": 54394880
+    },
+    "adapter_gguf": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage1_original\\adapter.gguf",
+      "bytes": 217634432,
+      "tensors": 800,
+      "alpha": 16,
+      "adapter_quant": "none",
+      "distinct_values_per_tensor_max": 139127
+    },
+    "confirm": null,
+    "train": {
+      "wall_s": 711.9547481536865,
+      "target_tokens": 7501,
+      "seq_tokens": 37205,
+      "seq_tok_s": 52.25753476114007,
+      "target_tok_s": 10.535781971329437,
+      "first_loss": 0.4606265432647552,
+      "last_loss": 0.032887852241810143,
+      "peak_allocated_mib": 8037.79833984375,
+      "peak_reserved_mib": 8654.0,
+      "max_grad_norm": 0.5754583477973938,
+      "gpu": {
+        "util_mean": 89.89595375722543,
+        "mem_used_max_mib": 8904.0,
+        "power_mean_w": 127.00696531791908,
+        "power_limit_min_w": 15.0,
+        "n": 346
+      }
+    },
+    "run": {
+      "utc": "2026-12-03T13:30:18+00:00",
+      "git_commit": "21de70780ae34e36187a07ec4d3ddaf4329982c5",
+      "git_dirty": false,
+      "python": "3.12.14",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "torch": "2.11.0+cu128",
+      "cuda": "12.8",
+      "tokenizers": "0.23.2",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU, 577.05, 147.83 W",
+      "argv": [
+        "<LOCAL_USER_HOME>\\OneDrive\\Documents\\GitHub\\adapter-bits\\experiments\\bonsai-gym\\scripts\\canary.py",
+        "--config",
+        "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage1_original\\config.json"
+      ],
+      "args": {
+        "config": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage1_original\\config.json"
+      },
+      "gguf": {
+        "path": "<LOCAL_USER_HOME>\\models\\ternary-bonsai-2.5-27b\\Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+        "size": 5993834848,
+        "sha256_sidecar": null
+      }
+    }
+  },
+  "stage1_eval_dev": {
+    "split": "dev",
+    "arm": "bonsai25_stage1_orig",
+    "lora_gguf": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage1_original\\adapter.gguf",
+    "first": {
+      "macro_pass": 0.7916666666666666,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0.3333333333333333,
+        "debugging": 1,
+        "art_assets": 1,
+        "character_design": 1,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 1
+      },
+      "strict_passes": 22,
+      "case_count": 27,
+      "root_count": 3
+    },
+    "final": {
+      "macro_pass": 0.7916666666666666,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0.3333333333333333,
+        "debugging": 1,
+        "art_assets": 1,
+        "character_design": 1,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 1
+      },
+      "strict_passes": 22,
+      "case_count": 27,
+      "root_count": 3
+    },
+    "generated_tokens": 1915,
+    "model_calls": 27,
+    "wall_s_sum": 51.95
+  },
+  "stage2_training": {
+    "canary": "neon_ludo_bonsai25_stage2_orig_plus_inky_nb",
+    "completed_steps": 30,
+    "optimizer_updates": 30,
+    "lora_params": 54394880,
+    "base_packed_allocated_mib": 5879.02734375,
+    "base_eval": {
+      "loss": 0.8437364271089628,
+      "token_acc": 0.8176623376623376,
+      "tf_greedy_em": 0.0,
+      "tokens": 1925,
+      "items": 27,
+      "s": 43.52574896812439,
+      "peak_allocated_mib": 6657.15576171875
+    },
+    "final_eval": {
+      "step": 30,
+      "loss": 0.045632863896233694,
+      "token_acc": 0.9911688311688311,
+      "tf_greedy_em": 0.6296296296296297,
+      "tokens": 1925,
+      "items": 27
+    },
+    "evals": [
+      {
+        "step": 10,
+        "loss": 0.22000302760632007,
+        "token_acc": 0.9397402597402598,
+        "tf_greedy_em": 0.18518518518518517,
+        "tokens": 1925,
+        "items": 27
+      },
+      {
+        "step": 20,
+        "loss": 0.06768357693374931,
+        "token_acc": 0.9792207792207792,
+        "tf_greedy_em": 0.37037037037037035,
+        "tokens": 1925,
+        "items": 27
+      },
+      {
+        "step": 30,
+        "loss": 0.045632863896233694,
+        "token_acc": 0.9911688311688311,
+        "tf_greedy_em": 0.6296296296296297,
+        "tokens": 1925,
+        "items": 27
+      }
+    ],
+    "reload": {
+      "modules_loaded": 400,
+      "zeroed_eval_8": {
+        "loss": 1.0649878831204778,
+        "token_acc": 0.7784431137724551,
+        "tf_greedy_em": 0.0,
+        "tokens": 501,
+        "items": 8
+      },
+      "reloaded_eval": {
+        "loss": 0.045632863896233694,
+        "token_acc": 0.9911688311688311,
+        "tf_greedy_em": 0.6296296296296297,
+        "tokens": 1925,
+        "items": 27
+      },
+      "matches_final_loss": true,
+      "matches_final_em": true
+    },
+    "adapter_safetensors": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage2_orig_plus_inky_nb\\adapter.safetensors",
+      "bytes": 217661416,
+      "tensors": 800,
+      "params": 54394880
+    },
+    "adapter_gguf": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage2_orig_plus_inky_nb\\adapter.gguf",
+      "bytes": 217634432,
+      "tensors": 800,
+      "alpha": 16,
+      "adapter_quant": "none",
+      "distinct_values_per_tensor_max": 139136
+    },
+    "confirm": null,
+    "train": {
+      "wall_s": 2617.7809603214264,
+      "target_tokens": 17407,
+      "seq_tokens": 82755,
+      "seq_tok_s": 31.612652568853147,
+      "target_tok_s": 6.649525022850907,
+      "first_loss": 0.33322590949551373,
+      "last_loss": 0.0888063125459573,
+      "peak_allocated_mib": 8294.1416015625,
+      "peak_reserved_mib": 8596.0,
+      "max_grad_norm": 1.0445178747177124,
+      "gpu": {
+        "util_mean": 57.41243862520458,
+        "mem_used_max_mib": 8846.0,
+        "power_mean_w": 99.42206219312602,
+        "power_limit_min_w": 15.0,
+        "n": 1222
+      }
+    },
+    "run": {
+      "utc": "2026-12-03T14:17:25+00:00",
+      "git_commit": "21de70780ae34e36187a07ec4d3ddaf4329982c5",
+      "git_dirty": false,
+      "python": "3.12.14",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "torch": "2.11.0+cu128",
+      "cuda": "12.8",
+      "tokenizers": "0.23.2",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU, 577.05, 128.65 W",
+      "argv": [
+        "<LOCAL_USER_HOME>\\OneDrive\\Documents\\GitHub\\adapter-bits\\experiments\\bonsai-gym\\scripts\\canary.py",
+        "--config",
+        "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage2_orig_plus_inky_nb\\config.json"
+      ],
+      "args": {
+        "config": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage2_orig_plus_inky_nb\\config.json"
+      },
+      "gguf": {
+        "path": "<LOCAL_USER_HOME>\\models\\ternary-bonsai-2.5-27b\\Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+        "size": 5993834848,
+        "sha256_sidecar": null
+      }
+    }
+  },
+  "arm_d_adapted_dev": {
+    "split": "dev",
+    "arm": "bonsai25_stage2_adapted",
+    "lora_gguf": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage2_orig_plus_inky_nb\\adapter.gguf",
+    "first": {
+      "macro_pass": 0.75,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0.3333333333333333,
+        "debugging": 1,
+        "art_assets": 1,
+        "character_design": 0.6666666666666666,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 1
+      },
+      "strict_passes": 21,
+      "case_count": 27,
+      "root_count": 3
+    },
+    "final": {
+      "macro_pass": 0.75,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0.3333333333333333,
+        "debugging": 1,
+        "art_assets": 1,
+        "character_design": 0.6666666666666666,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 1
+      },
+      "strict_passes": 21,
+      "case_count": 27,
+      "root_count": 3
+    },
+    "generated_tokens": 1910,
+    "model_calls": 27,
+    "wall_s_sum": 89.29
+  },
+  "arm_d_adapted_neon_dev": {
+    "split": "neon_dev",
+    "arm": "bonsai25_stage2_adapted",
+    "lora_gguf": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage2_orig_plus_inky_nb\\adapter.gguf",
+    "first": {
+      "macro_pass": 0.8333333333333334,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0.16666666666666666,
+        "debugging": 1,
+        "art_assets": 1,
+        "character_design": 1,
+        "game_writing": 1,
+        "game_design_math": 0.5,
+        "game_design_humanities": 1
+      },
+      "strict_passes": 46,
+      "case_count": 54,
+      "root_count": 6
+    },
+    "final": {
+      "macro_pass": 0.8333333333333334,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0.16666666666666666,
+        "debugging": 1,
+        "art_assets": 1,
+        "character_design": 1,
+        "game_writing": 1,
+        "game_design_math": 0.5,
+        "game_design_humanities": 1
+      },
+      "strict_passes": 46,
+      "case_count": 54,
+      "root_count": 6
+    },
+    "generated_tokens": 3878,
+    "model_calls": 54,
+    "wall_s_sum": 178.85
+  },
+  "arm_e_long_context_study": {
+    "schema": "NEON-LUDO-01/bonsai-long-context-study/v1",
+    "max_feasible_ctx": 65536,
+    "by_context_length": {
+      "4096": {
+        "pass_rate": 1.0,
+        "passes": "3/3",
+        "mean_wall_s": 4.39
+      },
+      "8192": {
+        "pass_rate": 1.0,
+        "passes": "3/3",
+        "mean_wall_s": 8.1
+      },
+      "16384": {
+        "pass_rate": 1.0,
+        "passes": "3/3",
+        "mean_wall_s": 16.28
+      },
+      "32768": {
+        "pass_rate": 1.0,
+        "passes": "3/3",
+        "mean_wall_s": 34.43
+      },
+      "65536": {
+        "pass_rate": 1.0,
+        "passes": "3/3",
+        "mean_wall_s": 80.2
+      }
+    },
+    "by_memory_strategy": {
+      "full_context": {
+        "pass_rate": 1.0,
+        "passes": "6/6",
+        "mean_prompt_tokens": 14832.7,
+        "mean_wall_s": 18.13
+      },
+      "selective_retrieval": {
+        "pass_rate": 0.8333,
+        "passes": "5/6",
+        "mean_prompt_tokens": 498.2,
+        "mean_wall_s": 1.62
+      },
+      "compacted_history": {
+        "pass_rate": 0.8333,
+        "passes": "5/6",
+        "mean_prompt_tokens": 231.5,
+        "mean_wall_s": 1.33
+      },
+      "periodic_summary": {
+        "pass_rate": 0.8333,
+        "passes": "5/6",
+        "mean_prompt_tokens": 270.0,
+        "mean_wall_s": 1.32
+      }
+    },
+    "by_hard_multihop_strategy": {
+      "full_context": {
+        "pass_rate": 1.0,
+        "passes": "4/4",
+        "mean_prompt_tokens": 14773.8,
+        "mean_wall_s": 18.01
+      },
+      "selective_retrieval": {
+        "pass_rate": 0.75,
+        "passes": "3/4",
+        "mean_prompt_tokens": 344.2,
+        "mean_wall_s": 1.16
+      },
+      "compacted_history": {
+        "pass_rate": 0.0,
+        "passes": "0/4",
+        "mean_prompt_tokens": 126.0,
+        "mean_wall_s": 0.87
+      },
+      "periodic_summary": {
+        "pass_rate": 0.0,
+        "passes": "0/4",
+        "mean_prompt_tokens": 467.0,
+        "mean_wall_s": 1.31
+      }
+    },
+    "rows": [
+      {
+        "study": "context_scaling",
+        "ctx_target": 4096,
+        "strategy": "full_context",
+        "task_id": "lc-multifile-contract",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 3379,
+        "wall_s": 4.43,
+        "prefill_tok_s": 916.5,
+        "decode_tok_s": 52.82
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 4096,
+        "strategy": "full_context",
+        "task_id": "lc-early-decision-retention",
+        "dimension": "retention_of_earlier_design_decisions",
+        "passed": true,
+        "prompt_tokens": 3388,
+        "wall_s": 4.31,
+        "prefill_tok_s": 940.92,
+        "decode_tok_s": 56.45
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 4096,
+        "strategy": "full_context",
+        "task_id": "lc-playtest-log-diagnosis",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 3396,
+        "wall_s": 4.423,
+        "prefill_tok_s": 947.12,
+        "decode_tok_s": 57.39
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 8192,
+        "strategy": "full_context",
+        "task_id": "lc-multifile-contract",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 6994,
+        "wall_s": 8.074,
+        "prefill_tok_s": 960.47,
+        "decode_tok_s": 53.48
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 8192,
+        "strategy": "full_context",
+        "task_id": "lc-early-decision-retention",
+        "dimension": "retention_of_earlier_design_decisions",
+        "passed": true,
+        "prompt_tokens": 7002,
+        "wall_s": 8.026,
+        "prefill_tok_s": 963.16,
+        "decode_tok_s": 55.26
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 8192,
+        "strategy": "full_context",
+        "task_id": "lc-playtest-log-diagnosis",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 7000,
+        "wall_s": 8.197,
+        "prefill_tok_s": 958.95,
+        "decode_tok_s": 56.09
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "lc-multifile-contract",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 14239,
+        "wall_s": 16.032,
+        "prefill_tok_s": 941.47,
+        "decode_tok_s": 51.01
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "lc-early-decision-retention",
+        "dimension": "retention_of_earlier_design_decisions",
+        "passed": true,
+        "prompt_tokens": 14236,
+        "wall_s": 16.323,
+        "prefill_tok_s": 934.65,
+        "decode_tok_s": 50.24
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "lc-playtest-log-diagnosis",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 14244,
+        "wall_s": 16.472,
+        "prefill_tok_s": 930.37,
+        "decode_tok_s": 52.25
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 32768,
+        "strategy": "full_context",
+        "task_id": "lc-multifile-contract",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 28702,
+        "wall_s": 34.228,
+        "prefill_tok_s": 873.75,
+        "decode_tok_s": 47.48
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 32768,
+        "strategy": "full_context",
+        "task_id": "lc-early-decision-retention",
+        "dimension": "retention_of_earlier_design_decisions",
+        "passed": true,
+        "prompt_tokens": 28691,
+        "wall_s": 34.257,
+        "prefill_tok_s": 865.9,
+        "decode_tok_s": 45.43
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 32768,
+        "strategy": "full_context",
+        "task_id": "lc-playtest-log-diagnosis",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 28727,
+        "wall_s": 34.818,
+        "prefill_tok_s": 856.22,
+        "decode_tok_s": 47.52
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 65536,
+        "strategy": "full_context",
+        "task_id": "lc-multifile-contract",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 58154,
+        "wall_s": 79.63,
+        "prefill_tok_s": 742.38,
+        "decode_tok_s": 41.71
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 65536,
+        "strategy": "full_context",
+        "task_id": "lc-early-decision-retention",
+        "dimension": "retention_of_earlier_design_decisions",
+        "passed": true,
+        "prompt_tokens": 58189,
+        "wall_s": 79.438,
+        "prefill_tok_s": 748.53,
+        "decode_tok_s": 43.46
+      },
+      {
+        "study": "context_scaling",
+        "ctx_target": 65536,
+        "strategy": "full_context",
+        "task_id": "lc-playtest-log-diagnosis",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 58160,
+        "wall_s": 81.532,
+        "prefill_tok_s": 727.14,
+        "decode_tok_s": 41.85
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "lc-multifile-contract",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 14807,
+        "wall_s": 18.328,
+        "prefill_tok_s": 874.31,
+        "decode_tok_s": 50.01
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "lc-early-decision-retention",
+        "dimension": "retention_of_earlier_design_decisions",
+        "passed": true,
+        "prompt_tokens": 14814,
+        "wall_s": 18.056,
+        "prefill_tok_s": 876.1,
+        "decode_tok_s": 46.64
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "lc-playtest-log-diagnosis",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 14832,
+        "wall_s": 18.223,
+        "prefill_tok_s": 869.64,
+        "decode_tok_s": 47.09
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "lc-reuse-failed-experiments",
+        "dimension": "reuse_of_failed_experiments",
+        "passed": true,
+        "prompt_tokens": 14863,
+        "wall_s": 18.358,
+        "prefill_tok_s": 861.51,
+        "decode_tok_s": 48.86
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "lc-successive-revisions",
+        "dimension": "planning_across_successive_revisions",
+        "passed": true,
+        "prompt_tokens": 14833,
+        "wall_s": 17.835,
+        "prefill_tok_s": 877.64,
+        "decode_tok_s": 48.59
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "lc-notebook-research-decision",
+        "dimension": "research_decisions_from_lab_notebook",
+        "passed": true,
+        "prompt_tokens": 14847,
+        "wall_s": 17.978,
+        "prefill_tok_s": 872.79,
+        "decode_tok_s": 48.08
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "hard-lc-override-chain",
+        "dimension": "retention_and_revision_override",
+        "passed": true,
+        "prompt_tokens": 14785,
+        "wall_s": 18.001
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "hard-lc-distributed-damage",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 14763,
+        "wall_s": 17.949
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "hard-lc-experiment-elimination",
+        "dimension": "reuse_of_failed_experiments",
+        "passed": true,
+        "prompt_tokens": 14753,
+        "wall_s": 17.885
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "full_context",
+        "task_id": "hard-lc-multifile-dep",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 14794,
+        "wall_s": 18.201
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "selective_retrieval",
+        "task_id": "lc-multifile-contract",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 485,
+        "wall_s": 1.694,
+        "prefill_tok_s": 669.61,
+        "decode_tok_s": 50.73
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "selective_retrieval",
+        "task_id": "lc-early-decision-retention",
+        "dimension": "retention_of_earlier_design_decisions",
+        "passed": true,
+        "prompt_tokens": 490,
+        "wall_s": 1.524,
+        "prefill_tok_s": 688.06,
+        "decode_tok_s": 51.11
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "selective_retrieval",
+        "task_id": "lc-playtest-log-diagnosis",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 503,
+        "wall_s": 1.651,
+        "prefill_tok_s": 677.46,
+        "decode_tok_s": 50.3
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "selective_retrieval",
+        "task_id": "lc-reuse-failed-experiments",
+        "dimension": "reuse_of_failed_experiments",
+        "passed": false,
+        "prompt_tokens": 526,
+        "wall_s": 1.709,
+        "prefill_tok_s": 677.73,
+        "decode_tok_s": 52.6
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "selective_retrieval",
+        "task_id": "lc-successive-revisions",
+        "dimension": "planning_across_successive_revisions",
+        "passed": true,
+        "prompt_tokens": 491,
+        "wall_s": 1.606,
+        "prefill_tok_s": 639.39,
+        "decode_tok_s": 50.01
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "selective_retrieval",
+        "task_id": "lc-notebook-research-decision",
+        "dimension": "research_decisions_from_lab_notebook",
+        "passed": true,
+        "prompt_tokens": 494,
+        "wall_s": 1.549,
+        "prefill_tok_s": 679.88,
+        "decode_tok_s": 50.31
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "selective_retrieval",
+        "task_id": "hard-lc-override-chain",
+        "dimension": "retention_and_revision_override",
+        "passed": true,
+        "prompt_tokens": 358,
+        "wall_s": 1.175
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "selective_retrieval",
+        "task_id": "hard-lc-distributed-damage",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 333,
+        "wall_s": 1.209
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "selective_retrieval",
+        "task_id": "hard-lc-experiment-elimination",
+        "dimension": "reuse_of_failed_experiments",
+        "passed": false,
+        "prompt_tokens": 348,
+        "wall_s": 1.103
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "selective_retrieval",
+        "task_id": "hard-lc-multifile-dep",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 338,
+        "wall_s": 1.143
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "compacted_history",
+        "task_id": "lc-multifile-contract",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 218,
+        "wall_s": 1.456,
+        "prefill_tok_s": 451.07,
+        "decode_tok_s": 51.7
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "compacted_history",
+        "task_id": "lc-early-decision-retention",
+        "dimension": "retention_of_earlier_design_decisions",
+        "passed": true,
+        "prompt_tokens": 222,
+        "wall_s": 1.23,
+        "prefill_tok_s": 481.28,
+        "decode_tok_s": 49.03
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "compacted_history",
+        "task_id": "lc-playtest-log-diagnosis",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 237,
+        "wall_s": 1.462,
+        "prefill_tok_s": 485.32,
+        "decode_tok_s": 50.53
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "compacted_history",
+        "task_id": "lc-reuse-failed-experiments",
+        "dimension": "reuse_of_failed_experiments",
+        "passed": false,
+        "prompt_tokens": 260,
+        "wall_s": 1.312,
+        "prefill_tok_s": 504.77,
+        "decode_tok_s": 54.65
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "compacted_history",
+        "task_id": "lc-successive-revisions",
+        "dimension": "planning_across_successive_revisions",
+        "passed": true,
+        "prompt_tokens": 225,
+        "wall_s": 1.29,
+        "prefill_tok_s": 451.82,
+        "decode_tok_s": 50.39
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "compacted_history",
+        "task_id": "lc-notebook-research-decision",
+        "dimension": "research_decisions_from_lab_notebook",
+        "passed": true,
+        "prompt_tokens": 227,
+        "wall_s": 1.205,
+        "prefill_tok_s": 507.19,
+        "decode_tok_s": 51.52
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "compacted_history",
+        "task_id": "hard-lc-override-chain",
+        "dimension": "retention_and_revision_override",
+        "passed": false,
+        "prompt_tokens": 124,
+        "wall_s": 0.936
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "compacted_history",
+        "task_id": "hard-lc-distributed-damage",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": false,
+        "prompt_tokens": 131,
+        "wall_s": 0.952
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "compacted_history",
+        "task_id": "hard-lc-experiment-elimination",
+        "dimension": "reuse_of_failed_experiments",
+        "passed": false,
+        "prompt_tokens": 127,
+        "wall_s": 0.78
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "compacted_history",
+        "task_id": "hard-lc-multifile-dep",
+        "dimension": "multi_file_game_dev",
+        "passed": false,
+        "prompt_tokens": 122,
+        "wall_s": 0.825
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "periodic_summary",
+        "task_id": "lc-multifile-contract",
+        "dimension": "multi_file_game_dev",
+        "passed": true,
+        "prompt_tokens": 257,
+        "wall_s": 1.367,
+        "prefill_tok_s": 527.85,
+        "decode_tok_s": 52.57
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "periodic_summary",
+        "task_id": "lc-early-decision-retention",
+        "dimension": "retention_of_earlier_design_decisions",
+        "passed": true,
+        "prompt_tokens": 258,
+        "wall_s": 1.174,
+        "prefill_tok_s": 552.95,
+        "decode_tok_s": 54.55
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "periodic_summary",
+        "task_id": "lc-playtest-log-diagnosis",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": true,
+        "prompt_tokens": 276,
+        "wall_s": 1.483,
+        "prefill_tok_s": 491.44,
+        "decode_tok_s": 54.55
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "periodic_summary",
+        "task_id": "lc-reuse-failed-experiments",
+        "dimension": "reuse_of_failed_experiments",
+        "passed": false,
+        "prompt_tokens": 299,
+        "wall_s": 1.411,
+        "prefill_tok_s": 526.75,
+        "decode_tok_s": 54.06
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "periodic_summary",
+        "task_id": "lc-successive-revisions",
+        "dimension": "planning_across_successive_revisions",
+        "passed": true,
+        "prompt_tokens": 264,
+        "wall_s": 1.204,
+        "prefill_tok_s": 562.26,
+        "decode_tok_s": 54.69
+      },
+      {
+        "study": "memory_strategy_comparison",
+        "ctx_target": 16384,
+        "strategy": "periodic_summary",
+        "task_id": "lc-notebook-research-decision",
+        "dimension": "research_decisions_from_lab_notebook",
+        "passed": true,
+        "prompt_tokens": 266,
+        "wall_s": 1.259,
+        "prefill_tok_s": 558.03,
+        "decode_tok_s": 54.56
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "periodic_summary",
+        "task_id": "hard-lc-override-chain",
+        "dimension": "retention_and_revision_override",
+        "passed": false,
+        "prompt_tokens": 458,
+        "wall_s": 1.284
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "periodic_summary",
+        "task_id": "hard-lc-distributed-damage",
+        "dimension": "diagnosis_across_lengthy_playtest_logs",
+        "passed": false,
+        "prompt_tokens": 474,
+        "wall_s": 1.433
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "periodic_summary",
+        "task_id": "hard-lc-experiment-elimination",
+        "dimension": "reuse_of_failed_experiments",
+        "passed": false,
+        "prompt_tokens": 472,
+        "wall_s": 1.215
+      },
+      {
+        "study": "hard_multihop_strategy",
+        "ctx_target": 16384,
+        "strategy": "periodic_summary",
+        "task_id": "hard-lc-multifile-dep",
+        "dimension": "multi_file_game_dev",
+        "passed": false,
+        "prompt_tokens": 464,
+        "wall_s": 1.29
+      }
+    ]
+  },
+  "arm_c_base_neon_confirm": {
+    "split": "neon_confirm",
+    "arm": "bonsai25_base",
+    "lora_gguf": null,
+    "first": {
+      "macro_pass": 0.2604166666666667,
+      "by_competency": {
+        "engine_architecture": 0.9166666666666666,
+        "performance": 0,
+        "debugging": 0,
+        "art_assets": 0.16666666666666666,
+        "character_design": 0,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 0
+      },
+      "strict_passes": 18,
+      "case_count": 54,
+      "root_count": 6
+    },
+    "final": {
+      "macro_pass": 0.2604166666666667,
+      "by_competency": {
+        "engine_architecture": 0.9166666666666666,
+        "performance": 0,
+        "debugging": 0,
+        "art_assets": 0.16666666666666666,
+        "character_design": 0,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 0
+      },
+      "strict_passes": 18,
+      "case_count": 54,
+      "root_count": 6
+    },
+    "generated_tokens": 6373,
+    "model_calls": 54,
+    "wall_s_sum": 107.87
+  },
+  "arm_d_adapted_neon_confirm": {
+    "split": "neon_confirm",
+    "arm": "bonsai25_stage2_adapted",
+    "lora_gguf": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage1_original\\adapter.gguf",
+    "first": {
+      "macro_pass": 0.7916666666666666,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0.3333333333333333,
+        "debugging": 1,
+        "art_assets": 1,
+        "character_design": 1,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 1
+      },
+      "strict_passes": 44,
+      "case_count": 54,
+      "root_count": 6
+    },
+    "final": {
+      "macro_pass": 0.7916666666666666,
+      "by_competency": {
+        "engine_architecture": 1,
+        "performance": 0.3333333333333333,
+        "debugging": 1,
+        "art_assets": 1,
+        "character_design": 1,
+        "game_writing": 1,
+        "game_design_math": 0,
+        "game_design_humanities": 1
+      },
+      "strict_passes": 44,
+      "case_count": 54,
+      "root_count": 6
+    },
+    "generated_tokens": 3926,
+    "model_calls": 54,
+    "wall_s_sum": 103.02
+  },
+  "checkpoint_hashes": {
+    "stage1_adapter_gguf": "6b22ae99a6d1f93193866e07e66673e78c93cc5745f582542a3361900b47ca7d",
+    "stage1_adapter_safetensors": "417d10c29e45acd05b94b7162f9db450ba437215807ff1e8d9a444ccd466db1e",
+    "stage2_adapter_gguf": "4d6f017fba204345217759f1e7286a4225451195a6cf53e876f8f180fd4d41a5",
+    "stage2_adapter_safetensors": "3db2d78d664d44df38b719175285053b6fc3bae53a8e3377fc86ac774b4ac5ca",
+    "best_lora": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage1_original\\adapter.gguf"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "handoff_id": "neon-ludo-01-datagoblin-handoff-v1",
+  "policy_version": "neon-ludo-01-rights-and-split-policy/v1",
+  "policy_hash": "60b38e6c73f401006b14254154b1595da99e41786c0947386e8ab2eef5cc8b73",
+  "source_dataset_manifest_sha256": "30e0498bf19b9cee1c0d54af97683550822c483a9cf90c9b530f431b65f11ea6",
+  "sorter_output_is_authority": false,
+  "released_lanes": {
+    "verified_game_dev_solutions": {
+      "records": 228,
+      "estimated_tokens": 177053,
+      "sha256": "b7d66cf2dc741b5abb431a74440f4fcbbf77cb148b57dd809c9d0c771ed197f0"
+    },
+    "repair_trajectories": {
+      "records": 35,
+      "estimated_tokens": 17634,
+      "sha256": "2e86c674237c01ff1869a9ca410f2e2d16d8858f5b30a947062430366d073677"
+    },
+    "research_taste_annotations": {
+      "records": 21,
+      "estimated_tokens": 7190,
+      "sha256": "45eaabcf89060f904e8dcc7b4a4aa6db9fe8c5c608fecc9679263e53c491446c"
+    },
+    "experiment_proposals_predictions": {
+      "records": 23,
+      "estimated_tokens": 9572,
+      "sha256": "e94549ea2f26998968ca3b738b243268fc758877db175deff5386280ac7f8c0d"
+    },
+    "dory_controller_observations_actions": {
+      "records": 48,
+      "estimated_tokens": 46808,
+      "sha256": "3a8d9a005d98b12af4efa059cbfc1dd6a322bdfdcdde54032d5d4d5906e1566c"
+    },
+    "optimization_attempts": {
+      "records": 12,
+      "estimated_tokens": 4937,
+      "sha256": "6c5bd260e2004d21c06156eb958312ad8692a90aedb366baeb983ca45472cf84"
+    },
+    "long_context_lab_notebooks": {
+      "records": 65,
+      "estimated_tokens": 17895,
+      "sha256": "1364da47db792d644a0fcc7363439178e30806725870b5a6529941b1dfd874fd"
+    },
+    "cross_model_disagreement_adjudication": {
+      "records": 39,
+      "estimated_tokens": 19791,
+      "sha256": "1f9dca2e99c4eae13ccced734d64e0ecd3cc441a0a656bcb21036c5c62272695"
+    },
+    "creative_mechanics_induction": {
+      "records": 18,
+      "estimated_tokens": 7428,
+      "sha256": "bbc18525109d2e0011a8ea549676fd1807cff622d642a31bf2ad0617a39c0f34"
+    },
+    "agonizing_trajectories": {
+      "records": 13,
+      "estimated_tokens": 39857,
+      "sha256": "95ceecb483c194b2f2b65e40781dbae18bcc5e0ed27a3d8688f9228564a5c9a8"
+    }
+  },
+  "evaluation_item_count": 471,
+  "evaluation_commitment_hash": "09079b126d068816b3c0773ed81485bbb7bbdbc4251a47c625c0b23e1f3246e9",
+  "evaluation_items_exported_to_training": false,
+  "raw_content_in_manifest": false,
+  "dedup_audit": "Scanned 12 DataGoblin manifests/shards (7029 unique keys/hashes); cross_repo_overlaps=0, internal_dups=0, eval_violations=0.",
+  "deletion_audit": "Zero copyrighted third-party records admitted; all dev/test/neon_dev/neon_confirm/confirm items quarantined outside training lanes.",
+  "larger_model_training_permitted": false,
+  "next_gate": "DataGoblin Agonist-03 human/policy review before larger-model admission",
+  "training_rights_breakdown": {
+    "first_party_moralitylabai_synthetic_and_free_tier_rollout": 482,
+    "permissive_mit_upstream_gameautoresearch_synthetic_play": 20
+  },
+  "datagoblin_manifests_checked": [
+    {
+      "file": "pre-train/data-sets/game-design/manifests/source_index.jsonl",
+      "rows": 2104
+    },
+    {
+      "file": "Agonist/fixtures/tastes.jsonl",
+      "rows": 3
+    },
+    {
+      "file": "pre-train/data-sets/game-design/hol-01/pilot/train-0000.jsonl",
+      "rows": 128
+    },
+    {
+      "file": "pre-train/data-sets/game-design/hol-01/pilot/train-0001.jsonl",
+      "rows": 128
+    },
+    {
+      "file": "pre-train/data-sets/game-design/hol-01/pilot/train-0002.jsonl",
+      "rows": 128
+    },
+    {
+      "file": "pre-train/data-sets/game-design/hol-01/pilot/train-0003.jsonl",
+      "rows": 128
+    },
+    {
+      "file": "pre-train/data-sets/game-design/hol-234/pilot/train-0000.jsonl",
+      "rows": 128
+    },
+    {
+      "file": "pre-train/data-sets/game-design/hol-234/pilot/train-0001.jsonl",
+      "rows": 128
+    },
+    {
+      "file": "pre-train/data-sets/game-design/hol-234/pilot/train-0002.jsonl",
+      "rows": 128
+    },
+    {
+      "file": "pre-train/data-sets/game-design/hol-234/pilot/train-0003.jsonl",
+      "rows": 128
+    },
+    {
+      "file": "pre-train/data-sets/game-design/hol-234/pilot/train-0004.jsonl",
+      "rows": 128
+    },
+    {
+      "file": "pre-train/data-sets/game-design/hol-234/pilot/train-0005.jsonl",
+      "rows": 128
+    }
+  ],
+  "total_training_records": 502,
+  "estimated_training_tokens": 348165
+}

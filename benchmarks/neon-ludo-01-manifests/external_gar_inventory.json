@@ -1,0 +1,137 @@
+{
+  "schema": "NEON-LUDO-01/external-game-autoresearch-inventory/v1",
+  "upstream_repo": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+  "upstream_commit": "708509eb569a1c1f7dcbf2461801e8eee1fde1f1",
+  "license_summary": "MIT (original benchmark code); vendored engine licenses preserved in upstream vendor/",
+  "license_sha256": "7fca3b21969cec609b408490c8adae53a2b92a70d5505fbdb54fb09e297a848a",
+  "skill_sha256": "341a3b2f13815371a92860ac65a8883c36c58cc7ed5778525a0259b5dc8ff142",
+  "catalog_sha256": "054dc08412d42fd6b084a921de69b48365e84c40d654aa1ec8b43497e85c8145",
+  "game_count": 7,
+  "games": {
+    "clash": {
+      "name": "Clash Royale",
+      "benchmark_id": "clash-autoresearch-short-v1",
+      "contract_path": "simulators/clash/autoresearch/benchmark-short-v1.json",
+      "contract_sha256": "dc2d1da04f87bb4b33211a4262270717aba4d50b08bdd8b0abebc5121e1e8474",
+      "upstream_engines": [
+        "vendor/engines/crforge"
+      ],
+      "primary_metric": "equal_opponent_equal_seat_game_points",
+      "score_scale": [
+        0,
+        100
+      ],
+      "rules_id": null,
+      "engine_description": null,
+      "native_windows_cpu_ready": false,
+      "native_status_note": "Requires Linux/JAX/Rust/Node native toolchain (upstream contract validated; preserved without synthetic approximation)"
+    },
+    "doudizhu": {
+      "name": "Dou Dizhu",
+      "benchmark_id": "doudizhu-fixed-role-research-v2",
+      "contract_path": "simulators/doudizhu/autoresearch/benchmark.json",
+      "contract_sha256": "6b74bc53dc11c1f77957f0f844ac5c15ad7db91ea172456bbe38c9226c75fe21",
+      "upstream_engines": [
+        "vendor/engines/DouZero"
+      ],
+      "primary_metric": "role_opponent_balanced_win_probability_times_100",
+      "score_scale": [
+        0,
+        100
+      ],
+      "rules_id": "douzero-fixed-role-v1",
+      "engine_description": "frozen native CPU and resident CUDA; pinned DouZero oracle",
+      "native_windows_cpu_ready": false,
+      "native_status_note": "Requires Linux/JAX/Rust/Node native toolchain (upstream contract validated; preserved without synthetic approximation)"
+    },
+    "generals": {
+      "name": "Generals.io",
+      "benchmark_id": "generals-autoresearch-medium-v2",
+      "contract_path": "simulators/generals/autoresearch/benchmark.json",
+      "contract_sha256": "2c6f7ade9c06b575749271731bd5044f5a32a1be8368531e19235a18878dd43d",
+      "upstream_engines": [
+        "vendor/engines/generals-bots"
+      ],
+      "primary_metric": "panel_points",
+      "score_scale": [
+        0,
+        100
+      ],
+      "rules_id": null,
+      "engine_description": null,
+      "native_windows_cpu_ready": false,
+      "native_status_note": "Requires Linux/JAX/Rust/Node native toolchain (upstream contract validated; preserved without synthetic approximation)"
+    },
+    "hex": {
+      "name": "Hex 13x13",
+      "benchmark_id": "hex13-no-swap-research-v1",
+      "contract_path": "simulators/hex/autoresearch/benchmark.json",
+      "contract_sha256": "40e69100cbbe1b4a8e253130a9e7ca76f605b001369b4fa226bb059b55e0a2ba",
+      "upstream_engines": [
+        "vendor/engines/benzene"
+      ],
+      "primary_metric": "panel_win_rate_times_100",
+      "score_scale": [
+        0,
+        100
+      ],
+      "rules_id": "hex13-no-swap-v1",
+      "engine_description": "frozen batched PyTorch engine (GPU and CPU), checked against an independent BFS reference",
+      "native_windows_cpu_ready": true,
+      "native_status_note": "Native PyTorch CPU HexGames engine + calibrated heuristic ladder verified (15/15 upstream tests pass on Windows CPU)"
+    },
+    "pokemon": {
+      "name": "Pok\u00e9mon",
+      "benchmark_id": "pokemon-3v3-v1",
+      "contract_path": "simulators/pokemon/autoresearch/benchmark.json",
+      "contract_sha256": "51fbbf864765b7a63152db8b3ee6cd341675ae2c600a14eb1e76f7f56543fe2c",
+      "upstream_engines": [
+        "vendor/engines/pokemon-showdown",
+        "vendor/engines/poke-env"
+      ],
+      "primary_metric": "balanced_panel_game_points",
+      "score_scale": [
+        0,
+        100
+      ],
+      "rules_id": null,
+      "engine_description": null,
+      "native_windows_cpu_ready": false,
+      "native_status_note": "Requires Linux/JAX/Rust/Node native toolchain (upstream contract validated; preserved without synthetic approximation)"
+    },
+    "polytopia": {
+      "name": "Polytopia",
+      "benchmark_id": "polytopia-bardur-1v1-11-drylands-v1",
+      "contract_path": "simulators/polytopia/autoresearch/benchmark.json",
+      "contract_sha256": "7fbb778e9cbdbe8f44890fb097f6ab10e13763e9120e7ab54ab010aa05ccc554",
+      "upstream_engines": [],
+      "primary_metric": "balanced paired-seat game points",
+      "score_scale": [
+        0,
+        100
+      ],
+      "rules_id": null,
+      "engine_description": null,
+      "native_windows_cpu_ready": false,
+      "native_status_note": "Requires Linux/JAX/Rust/Node native toolchain (upstream contract validated; preserved without synthetic approximation)"
+    },
+    "tavern": {
+      "name": "Hearthstone Battlegrounds",
+      "benchmark_id": "tavern-four-small-v1",
+      "contract_path": "simulators/tavern/autoresearch/evaluation_v2/benchmark.json",
+      "contract_sha256": "9ba360f56236b3d64a60cde0e497a475fae2805770fcd68519b6596b769380a8",
+      "upstream_engines": [
+        "vendor/engines/AutoTavern"
+      ],
+      "primary_metric": "mean_natural_placement_points",
+      "score_scale": [
+        0,
+        100
+      ],
+      "rules_id": null,
+      "engine_description": null,
+      "native_windows_cpu_ready": false,
+      "native_status_note": "Requires Linux/JAX/Rust/Node native toolchain (upstream contract validated; preserved without synthetic approximation)"
+    }
+  }
+}

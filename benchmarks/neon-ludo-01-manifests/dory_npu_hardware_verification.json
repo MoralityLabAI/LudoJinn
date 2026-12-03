@@ -1,0 +1,102 @@
+{
+  "schema": "NEON-LUDO-01/dory-npu-verification/v1",
+  "model": "NVIDIA-Nemotron-Labs-Dory1.0-4B",
+  "model_dir": "<NPU_MODELS_ROOT>\\dory-1.0-4b-npu",
+  "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+  "load_s": 1.593,
+  "gpu_vram_before_mib": 9040,
+  "gpu_vram_after_mib": 9040,
+  "gpu_vram_delta_mib": 0,
+  "parity_checks": [
+    {
+      "loops": 1,
+      "execution": "xdna2_npu",
+      "prompt_tokens": 72,
+      "npu_s": 3.6949,
+      "cpu_s": 46.9329,
+      "speedup_vs_cpu": 12.702,
+      "cosine_similarity": 0.998718,
+      "kl_div_cpu_to_npu": 0.026502,
+      "top1_match": true,
+      "top5_overlap": 4,
+      "top5_npu": [
+        " A",
+        "\"\n\n",
+        " B",
+        " current",
+        "\"\n"
+      ],
+      "top5_cpu": [
+        " A",
+        "\"\n\n",
+        " current",
+        " B",
+        " "
+      ],
+      "npu_dispatches_delta": {
+        "dequant_calls": 304,
+        "mm_calls": 304,
+        "gemv_calls": 0
+      }
+    },
+    {
+      "loops": 2,
+      "execution": "xdna2_npu",
+      "prompt_tokens": 72,
+      "npu_s": 5.3641,
+      "cpu_s": 68.5335,
+      "speedup_vs_cpu": 12.776,
+      "cosine_similarity": 0.99741,
+      "kl_div_cpu_to_npu": 0.067917,
+      "top1_match": true,
+      "top5_overlap": 4,
+      "top5_npu": [
+        " A",
+        "\"\n\n",
+        " Answer",
+        "\"\n",
+        " B"
+      ],
+      "top5_cpu": [
+        " A",
+        "\"\n\n",
+        " Answer",
+        " Response",
+        "\"\n"
+      ],
+      "npu_dispatches_delta": {
+        "dequant_calls": 464,
+        "mm_calls": 464,
+        "gemv_calls": 0
+      }
+    }
+  ],
+  "batched_npu_benchmark": {
+    "execution": "xdna2_npu",
+    "batch_size": 4,
+    "seq_len": 72,
+    "total_tokens": 288,
+    "wall_s": 8.6061,
+    "tokens_per_s": 33.46,
+    "decisions_per_s": 0.465,
+    "npu_dispatches_delta": {
+      "dequant_calls": 464,
+      "mm_calls": 464,
+      "gemv_calls": 0
+    }
+  },
+  "operator_coverage": {
+    "npu_accelerated_ops": [
+      "dequant_q4_1 (AIE2P dequant.xclbin)",
+      "batched_bf16_gemm (AIE2P mm.xclbin: q/k/v/gate/o_proj, mlp gate/up/down_proj)"
+    ],
+    "cpu_fallback_ops": [
+      "token_embedding lookup (Q8_0 on CPU)",
+      "L2Norm / RoPE / nGPT hypersphere interpolation (FP32 on CPU)",
+      "GQA scaled dot-product attention & KV cache (FP32 on CPU)",
+      "lm_head projection (CPU when lm_head_xclbin=None)"
+    ],
+    "npu_projection_layers": 36,
+    "preloaded_npu_weight_bos": 288
+  }
+}

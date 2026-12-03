@@ -1,0 +1,41 @@
+{
+  "schema": "NEON-LUDO-01/hf-adapters-manifest/v1",
+  "uploaded_utc": "2026-12-03T15:56:52.767451+00:00",
+  "repo_id": "AlephFunk/neon-ludo-01-bonsai-2.5-27b-lora",
+  "repo_uri": "https://huggingface.co/AlephFunk/neon-ludo-01-bonsai-2.5-27b-lora",
+  "base_model": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+  "files": [
+    {
+      "stage": "stage1_original",
+      "file": "stage1_original/adapter.gguf",
+      "bytes": 217634432,
+      "sha256": "6b22ae99a6d1f93193866e07e66673e78c93cc5745f582542a3361900b47ca7d",
+      "blob_uri": "https://huggingface.co/AlephFunk/neon-ludo-01-bonsai-2.5-27b-lora/blob/main/stage1_original/adapter.gguf",
+      "resolve_uri": "https://huggingface.co/AlephFunk/neon-ludo-01-bonsai-2.5-27b-lora/resolve/main/stage1_original/adapter.gguf"
+    },
+    {
+      "stage": "stage1_original",
+      "file": "stage1_original/adapter.safetensors",
+      "bytes": 217661384,
+      "sha256": "417d10c29e45acd05b94b7162f9db450ba437215807ff1e8d9a444ccd466db1e",
+      "blob_uri": "https://huggingface.co/AlephFunk/neon-ludo-01-bonsai-2.5-27b-lora/blob/main/stage1_original/adapter.safetensors",
+      "resolve_uri": "https://huggingface.co/AlephFunk/neon-ludo-01-bonsai-2.5-27b-lora/resolve/main/stage1_original/adapter.safetensors"
+    },
+    {
+      "stage": "stage2_orig_plus_inky_nb",
+      "file": "stage2_orig_plus_inky_nb/adapter.gguf",
+      "bytes": 217634432,
+      "sha256": "4d6f017fba204345217759f1e7286a4225451195a6cf53e876f8f180fd4d41a5",
+      "blob_uri": "https://huggingface.co/AlephFunk/neon-ludo-01-bonsai-2.5-27b-lora/blob/main/stage2_orig_plus_inky_nb/adapter.gguf",
+      "resolve_uri": "https://huggingface.co/AlephFunk/neon-ludo-01-bonsai-2.5-27b-lora/resolve/main/stage2_orig_plus_inky_nb/adapter.gguf"
+    },
+    {
+      "stage": "stage2_orig_plus_inky_nb",
+      "file": "stage2_orig_plus_inky_nb/adapter.safetensors",
+      "bytes": 217661416,
+      "sha256": "3db2d78d664d44df38b719175285053b6fc3bae53a8e3377fc86ac774b4ac5ca",
+      "blob_uri": "https://huggingface.co/AlephFunk/neon-ludo-01-bonsai-2.5-27b-lora/blob/main/stage2_orig_plus_inky_nb/adapter.safetensors",
+      "resolve_uri": "https://huggingface.co/AlephFunk/neon-ludo-01-bonsai-2.5-27b-lora/resolve/main/stage2_orig_plus_inky_nb/adapter.safetensors"
+    }
+  ]
+}

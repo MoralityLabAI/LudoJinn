@@ -1,0 +1,3454 @@
+{
+  "schema": "NEON-LUDO-01/comparative-scorecard/v1",
+  "generated_utc": "2026-12-03T15:49:41.638372+00:00",
+  "split_manifest": {
+    "train": {
+      "classification": "training_original",
+      "roots": [
+        "Ashbrook",
+        "Brinewick",
+        "Glassmere",
+        "Hushfen",
+        "Mothbank",
+        "Pinefold",
+        "Rillwake",
+        "Saltstep"
+      ],
+      "root_count": 8,
+      "cases": 216,
+      "sha256": "5d7321c0a85ff8644dc0ed0038bc7a9f5d4bf8c866e3408b60f823c35168c48a"
+    },
+    "dev": {
+      "classification": "development_original",
+      "roots": [
+        "Deerweir",
+        "Kettleholt",
+        "Slateford"
+      ],
+      "root_count": 3,
+      "cases": 27,
+      "sha256": "e76b2d3a28c90675e4b2955d848608216796511a3a51c032df46a97ea5e6a4fe"
+    },
+    "test": {
+      "classification": "exposed_historical_eval",
+      "roots": [
+        "Pearldown",
+        "Rainbarrow",
+        "Wrenlock"
+      ],
+      "root_count": 3,
+      "cases": 27,
+      "sha256": "6e3be3f231b59b65dfa8dc7a0b765cf4e893d38f45f088da6dfc6c65ebad9dff"
+    },
+    "routing_test": {
+      "classification": "exposed_historical_eval",
+      "roots": [
+        "Alderbank",
+        "Flintmere",
+        "Spindlewash"
+      ],
+      "root_count": 3,
+      "cases": 27,
+      "sha256": "9353a1f9cdeb3257941ff98c6e51d652905fa431eb6b574b1a18e711166c1d0d"
+    },
+    "neon_dev": {
+      "classification": "prospective_development",
+      "roots": [
+        "Bramblewick",
+        "Cinderbay",
+        "Frostmill",
+        "Loomhaven",
+        "Mossgate",
+        "Quarryford"
+      ],
+      "root_count": 6,
+      "cases": 54,
+      "sha256": "7c15ea3e1f221ad439abd915b7874a8321fa87bf5b1d19ce434d7c939cd7de3a"
+    },
+    "neon_confirm": {
+      "classification": "prospective_confirmation_sealed",
+      "roots": [
+        "Chalkspire",
+        "Emberford",
+        "Galewatch",
+        "Siltreach",
+        "Tarnhollow",
+        "Thornwell"
+      ],
+      "root_count": 6,
+      "cases": 54,
+      "sha256": "69f68dcc548b056f87d846f21390ec8fef6aa3c191f88cf5d0a011aa1b8c22f2"
+    }
+  },
+  "arms_neon_dev": {
+    "A_base_inkymini": {
+      "split": "neon_dev",
+      "arm": "base",
+      "first": {
+        "macro_pass": 0.5104166666666666,
+        "by_competency": {
+          "engine_architecture": 0.5833333333333334,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.16666666666666666,
+          "character_design": 0,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 0
+        },
+        "strict_passes": 28,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.5104166666666666,
+        "by_competency": {
+          "engine_architecture": 0.5833333333333334,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.16666666666666666,
+          "character_design": 0,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 0
+        },
+        "strict_passes": 28,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "route_correct": 54,
+      "generated_tokens": 34110,
+      "model_calls": 65,
+      "wall_s_sum": 371.37,
+      "usd_cost": 0.0
+    },
+    "B_inkymini_specialists_all": {
+      "split": "neon_dev",
+      "arm": "specialists_all",
+      "first": {
+        "macro_pass": 0.625,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0,
+          "debugging": 0.5,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 0.5,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 36,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.625,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0,
+          "debugging": 0.5,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 0.5,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 36,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "route_correct": 54,
+      "generated_tokens": 8449,
+      "model_calls": 54,
+      "wall_s_sum": 197.85,
+      "usd_cost": 0.0
+    },
+    "B_inkymini_routed_tracks": {
+      "split": "neon_dev",
+      "arm": "routed_tracks",
+      "first": {
+        "macro_pass": 0.7395833333333334,
+        "by_competency": {
+          "engine_architecture": 0.5833333333333334,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 39,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.7395833333333334,
+        "by_competency": {
+          "engine_architecture": 0.5833333333333334,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 39,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "route_correct": 54,
+      "generated_tokens": 23850,
+      "model_calls": 60,
+      "wall_s_sum": 3.14,
+      "usd_cost": 0.0
+    },
+    "B_inkymini_adaptive_trm": {
+      "split": "neon_dev",
+      "arm": "adaptive_trm",
+      "first": {
+        "macro_pass": 0.7916666666666666,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 44,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.7916666666666666,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 44,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "route_correct": 54,
+      "generated_tokens": 18549,
+      "model_calls": 55,
+      "wall_s_sum": 3.55,
+      "usd_cost": 0.0
+    },
+    "C_base_bonsai25_27b": {
+      "split": "neon_dev",
+      "arm": "bonsai25_base",
+      "lora_gguf": null,
+      "first": {
+        "macro_pass": 0.2916666666666667,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0,
+          "debugging": 0,
+          "art_assets": 0.16666666666666666,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 0,
+          "game_design_humanities": 0
+        },
+        "strict_passes": 20,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.2916666666666667,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0,
+          "debugging": 0,
+          "art_assets": 0.16666666666666666,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 0,
+          "game_design_humanities": 0
+        },
+        "strict_passes": 20,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "generated_tokens": 6235,
+      "model_calls": 54,
+      "wall_s_sum": 446.43
+    },
+    "D_adapted_bonsai25_27b": {
+      "split": "neon_dev",
+      "arm": "bonsai25_stage2_adapted",
+      "lora_gguf": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage2_orig_plus_inky_nb\\adapter.gguf",
+      "first": {
+        "macro_pass": 0.8333333333333334,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.16666666666666666,
+          "debugging": 1,
+          "art_assets": 1,
+          "character_design": 1,
+          "game_writing": 1,
+          "game_design_math": 0.5,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 46,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.8333333333333334,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.16666666666666666,
+          "debugging": 1,
+          "art_assets": 1,
+          "character_design": 1,
+          "game_writing": 1,
+          "game_design_math": 0.5,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 46,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "generated_tokens": 3878,
+      "model_calls": 54,
+      "wall_s_sum": 178.85
+    },
+    "E_bonsai_long_context_notebooks": {
+      "schema": "NEON-LUDO-01/bonsai-long-context-study/v1",
+      "max_feasible_ctx": 65536,
+      "by_context_length": {
+        "4096": {
+          "pass_rate": 1.0,
+          "passes": "3/3",
+          "mean_wall_s": 4.39
+        },
+        "8192": {
+          "pass_rate": 1.0,
+          "passes": "3/3",
+          "mean_wall_s": 8.1
+        },
+        "16384": {
+          "pass_rate": 1.0,
+          "passes": "3/3",
+          "mean_wall_s": 16.28
+        },
+        "32768": {
+          "pass_rate": 1.0,
+          "passes": "3/3",
+          "mean_wall_s": 34.43
+        },
+        "65536": {
+          "pass_rate": 1.0,
+          "passes": "3/3",
+          "mean_wall_s": 80.2
+        }
+      },
+      "by_memory_strategy": {
+        "full_context": {
+          "pass_rate": 1.0,
+          "passes": "6/6",
+          "mean_prompt_tokens": 14832.7,
+          "mean_wall_s": 18.13
+        },
+        "selective_retrieval": {
+          "pass_rate": 0.8333,
+          "passes": "5/6",
+          "mean_prompt_tokens": 498.2,
+          "mean_wall_s": 1.62
+        },
+        "compacted_history": {
+          "pass_rate": 0.8333,
+          "passes": "5/6",
+          "mean_prompt_tokens": 231.5,
+          "mean_wall_s": 1.33
+        },
+        "periodic_summary": {
+          "pass_rate": 0.8333,
+          "passes": "5/6",
+          "mean_prompt_tokens": 270.0,
+          "mean_wall_s": 1.32
+        }
+      },
+      "by_hard_multihop_strategy": {
+        "full_context": {
+          "pass_rate": 1.0,
+          "passes": "4/4",
+          "mean_prompt_tokens": 14773.8,
+          "mean_wall_s": 18.01
+        },
+        "selective_retrieval": {
+          "pass_rate": 0.75,
+          "passes": "3/4",
+          "mean_prompt_tokens": 344.2,
+          "mean_wall_s": 1.16
+        },
+        "compacted_history": {
+          "pass_rate": 0.0,
+          "passes": "0/4",
+          "mean_prompt_tokens": 126.0,
+          "mean_wall_s": 0.87
+        },
+        "periodic_summary": {
+          "pass_rate": 0.0,
+          "passes": "0/4",
+          "mean_prompt_tokens": 467.0,
+          "mean_wall_s": 1.31
+        }
+      },
+      "rows": [
+        {
+          "study": "context_scaling",
+          "ctx_target": 4096,
+          "strategy": "full_context",
+          "task_id": "lc-multifile-contract",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 3379,
+          "wall_s": 4.43,
+          "prefill_tok_s": 916.5,
+          "decode_tok_s": 52.82
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 4096,
+          "strategy": "full_context",
+          "task_id": "lc-early-decision-retention",
+          "dimension": "retention_of_earlier_design_decisions",
+          "passed": true,
+          "prompt_tokens": 3388,
+          "wall_s": 4.31,
+          "prefill_tok_s": 940.92,
+          "decode_tok_s": 56.45
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 4096,
+          "strategy": "full_context",
+          "task_id": "lc-playtest-log-diagnosis",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 3396,
+          "wall_s": 4.423,
+          "prefill_tok_s": 947.12,
+          "decode_tok_s": 57.39
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 8192,
+          "strategy": "full_context",
+          "task_id": "lc-multifile-contract",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 6994,
+          "wall_s": 8.074,
+          "prefill_tok_s": 960.47,
+          "decode_tok_s": 53.48
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 8192,
+          "strategy": "full_context",
+          "task_id": "lc-early-decision-retention",
+          "dimension": "retention_of_earlier_design_decisions",
+          "passed": true,
+          "prompt_tokens": 7002,
+          "wall_s": 8.026,
+          "prefill_tok_s": 963.16,
+          "decode_tok_s": 55.26
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 8192,
+          "strategy": "full_context",
+          "task_id": "lc-playtest-log-diagnosis",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 7000,
+          "wall_s": 8.197,
+          "prefill_tok_s": 958.95,
+          "decode_tok_s": 56.09
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "lc-multifile-contract",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 14239,
+          "wall_s": 16.032,
+          "prefill_tok_s": 941.47,
+          "decode_tok_s": 51.01
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "lc-early-decision-retention",
+          "dimension": "retention_of_earlier_design_decisions",
+          "passed": true,
+          "prompt_tokens": 14236,
+          "wall_s": 16.323,
+          "prefill_tok_s": 934.65,
+          "decode_tok_s": 50.24
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "lc-playtest-log-diagnosis",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 14244,
+          "wall_s": 16.472,
+          "prefill_tok_s": 930.37,
+          "decode_tok_s": 52.25
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 32768,
+          "strategy": "full_context",
+          "task_id": "lc-multifile-contract",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 28702,
+          "wall_s": 34.228,
+          "prefill_tok_s": 873.75,
+          "decode_tok_s": 47.48
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 32768,
+          "strategy": "full_context",
+          "task_id": "lc-early-decision-retention",
+          "dimension": "retention_of_earlier_design_decisions",
+          "passed": true,
+          "prompt_tokens": 28691,
+          "wall_s": 34.257,
+          "prefill_tok_s": 865.9,
+          "decode_tok_s": 45.43
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 32768,
+          "strategy": "full_context",
+          "task_id": "lc-playtest-log-diagnosis",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 28727,
+          "wall_s": 34.818,
+          "prefill_tok_s": 856.22,
+          "decode_tok_s": 47.52
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 65536,
+          "strategy": "full_context",
+          "task_id": "lc-multifile-contract",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 58154,
+          "wall_s": 79.63,
+          "prefill_tok_s": 742.38,
+          "decode_tok_s": 41.71
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 65536,
+          "strategy": "full_context",
+          "task_id": "lc-early-decision-retention",
+          "dimension": "retention_of_earlier_design_decisions",
+          "passed": true,
+          "prompt_tokens": 58189,
+          "wall_s": 79.438,
+          "prefill_tok_s": 748.53,
+          "decode_tok_s": 43.46
+        },
+        {
+          "study": "context_scaling",
+          "ctx_target": 65536,
+          "strategy": "full_context",
+          "task_id": "lc-playtest-log-diagnosis",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 58160,
+          "wall_s": 81.532,
+          "prefill_tok_s": 727.14,
+          "decode_tok_s": 41.85
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "lc-multifile-contract",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 14807,
+          "wall_s": 18.328,
+          "prefill_tok_s": 874.31,
+          "decode_tok_s": 50.01
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "lc-early-decision-retention",
+          "dimension": "retention_of_earlier_design_decisions",
+          "passed": true,
+          "prompt_tokens": 14814,
+          "wall_s": 18.056,
+          "prefill_tok_s": 876.1,
+          "decode_tok_s": 46.64
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "lc-playtest-log-diagnosis",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 14832,
+          "wall_s": 18.223,
+          "prefill_tok_s": 869.64,
+          "decode_tok_s": 47.09
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "lc-reuse-failed-experiments",
+          "dimension": "reuse_of_failed_experiments",
+          "passed": true,
+          "prompt_tokens": 14863,
+          "wall_s": 18.358,
+          "prefill_tok_s": 861.51,
+          "decode_tok_s": 48.86
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "lc-successive-revisions",
+          "dimension": "planning_across_successive_revisions",
+          "passed": true,
+          "prompt_tokens": 14833,
+          "wall_s": 17.835,
+          "prefill_tok_s": 877.64,
+          "decode_tok_s": 48.59
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "lc-notebook-research-decision",
+          "dimension": "research_decisions_from_lab_notebook",
+          "passed": true,
+          "prompt_tokens": 14847,
+          "wall_s": 17.978,
+          "prefill_tok_s": 872.79,
+          "decode_tok_s": 48.08
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "hard-lc-override-chain",
+          "dimension": "retention_and_revision_override",
+          "passed": true,
+          "prompt_tokens": 14785,
+          "wall_s": 18.001
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "hard-lc-distributed-damage",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 14763,
+          "wall_s": 17.949
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "hard-lc-experiment-elimination",
+          "dimension": "reuse_of_failed_experiments",
+          "passed": true,
+          "prompt_tokens": 14753,
+          "wall_s": 17.885
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "full_context",
+          "task_id": "hard-lc-multifile-dep",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 14794,
+          "wall_s": 18.201
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "selective_retrieval",
+          "task_id": "lc-multifile-contract",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 485,
+          "wall_s": 1.694,
+          "prefill_tok_s": 669.61,
+          "decode_tok_s": 50.73
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "selective_retrieval",
+          "task_id": "lc-early-decision-retention",
+          "dimension": "retention_of_earlier_design_decisions",
+          "passed": true,
+          "prompt_tokens": 490,
+          "wall_s": 1.524,
+          "prefill_tok_s": 688.06,
+          "decode_tok_s": 51.11
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "selective_retrieval",
+          "task_id": "lc-playtest-log-diagnosis",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 503,
+          "wall_s": 1.651,
+          "prefill_tok_s": 677.46,
+          "decode_tok_s": 50.3
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "selective_retrieval",
+          "task_id": "lc-reuse-failed-experiments",
+          "dimension": "reuse_of_failed_experiments",
+          "passed": false,
+          "prompt_tokens": 526,
+          "wall_s": 1.709,
+          "prefill_tok_s": 677.73,
+          "decode_tok_s": 52.6
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "selective_retrieval",
+          "task_id": "lc-successive-revisions",
+          "dimension": "planning_across_successive_revisions",
+          "passed": true,
+          "prompt_tokens": 491,
+          "wall_s": 1.606,
+          "prefill_tok_s": 639.39,
+          "decode_tok_s": 50.01
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "selective_retrieval",
+          "task_id": "lc-notebook-research-decision",
+          "dimension": "research_decisions_from_lab_notebook",
+          "passed": true,
+          "prompt_tokens": 494,
+          "wall_s": 1.549,
+          "prefill_tok_s": 679.88,
+          "decode_tok_s": 50.31
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "selective_retrieval",
+          "task_id": "hard-lc-override-chain",
+          "dimension": "retention_and_revision_override",
+          "passed": true,
+          "prompt_tokens": 358,
+          "wall_s": 1.175
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "selective_retrieval",
+          "task_id": "hard-lc-distributed-damage",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 333,
+          "wall_s": 1.209
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "selective_retrieval",
+          "task_id": "hard-lc-experiment-elimination",
+          "dimension": "reuse_of_failed_experiments",
+          "passed": false,
+          "prompt_tokens": 348,
+          "wall_s": 1.103
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "selective_retrieval",
+          "task_id": "hard-lc-multifile-dep",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 338,
+          "wall_s": 1.143
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "compacted_history",
+          "task_id": "lc-multifile-contract",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 218,
+          "wall_s": 1.456,
+          "prefill_tok_s": 451.07,
+          "decode_tok_s": 51.7
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "compacted_history",
+          "task_id": "lc-early-decision-retention",
+          "dimension": "retention_of_earlier_design_decisions",
+          "passed": true,
+          "prompt_tokens": 222,
+          "wall_s": 1.23,
+          "prefill_tok_s": 481.28,
+          "decode_tok_s": 49.03
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "compacted_history",
+          "task_id": "lc-playtest-log-diagnosis",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 237,
+          "wall_s": 1.462,
+          "prefill_tok_s": 485.32,
+          "decode_tok_s": 50.53
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "compacted_history",
+          "task_id": "lc-reuse-failed-experiments",
+          "dimension": "reuse_of_failed_experiments",
+          "passed": false,
+          "prompt_tokens": 260,
+          "wall_s": 1.312,
+          "prefill_tok_s": 504.77,
+          "decode_tok_s": 54.65
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "compacted_history",
+          "task_id": "lc-successive-revisions",
+          "dimension": "planning_across_successive_revisions",
+          "passed": true,
+          "prompt_tokens": 225,
+          "wall_s": 1.29,
+          "prefill_tok_s": 451.82,
+          "decode_tok_s": 50.39
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "compacted_history",
+          "task_id": "lc-notebook-research-decision",
+          "dimension": "research_decisions_from_lab_notebook",
+          "passed": true,
+          "prompt_tokens": 227,
+          "wall_s": 1.205,
+          "prefill_tok_s": 507.19,
+          "decode_tok_s": 51.52
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "compacted_history",
+          "task_id": "hard-lc-override-chain",
+          "dimension": "retention_and_revision_override",
+          "passed": false,
+          "prompt_tokens": 124,
+          "wall_s": 0.936
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "compacted_history",
+          "task_id": "hard-lc-distributed-damage",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": false,
+          "prompt_tokens": 131,
+          "wall_s": 0.952
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "compacted_history",
+          "task_id": "hard-lc-experiment-elimination",
+          "dimension": "reuse_of_failed_experiments",
+          "passed": false,
+          "prompt_tokens": 127,
+          "wall_s": 0.78
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "compacted_history",
+          "task_id": "hard-lc-multifile-dep",
+          "dimension": "multi_file_game_dev",
+          "passed": false,
+          "prompt_tokens": 122,
+          "wall_s": 0.825
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "periodic_summary",
+          "task_id": "lc-multifile-contract",
+          "dimension": "multi_file_game_dev",
+          "passed": true,
+          "prompt_tokens": 257,
+          "wall_s": 1.367,
+          "prefill_tok_s": 527.85,
+          "decode_tok_s": 52.57
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "periodic_summary",
+          "task_id": "lc-early-decision-retention",
+          "dimension": "retention_of_earlier_design_decisions",
+          "passed": true,
+          "prompt_tokens": 258,
+          "wall_s": 1.174,
+          "prefill_tok_s": 552.95,
+          "decode_tok_s": 54.55
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "periodic_summary",
+          "task_id": "lc-playtest-log-diagnosis",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": true,
+          "prompt_tokens": 276,
+          "wall_s": 1.483,
+          "prefill_tok_s": 491.44,
+          "decode_tok_s": 54.55
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "periodic_summary",
+          "task_id": "lc-reuse-failed-experiments",
+          "dimension": "reuse_of_failed_experiments",
+          "passed": false,
+          "prompt_tokens": 299,
+          "wall_s": 1.411,
+          "prefill_tok_s": 526.75,
+          "decode_tok_s": 54.06
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "periodic_summary",
+          "task_id": "lc-successive-revisions",
+          "dimension": "planning_across_successive_revisions",
+          "passed": true,
+          "prompt_tokens": 264,
+          "wall_s": 1.204,
+          "prefill_tok_s": 562.26,
+          "decode_tok_s": 54.69
+        },
+        {
+          "study": "memory_strategy_comparison",
+          "ctx_target": 16384,
+          "strategy": "periodic_summary",
+          "task_id": "lc-notebook-research-decision",
+          "dimension": "research_decisions_from_lab_notebook",
+          "passed": true,
+          "prompt_tokens": 266,
+          "wall_s": 1.259,
+          "prefill_tok_s": 558.03,
+          "decode_tok_s": 54.56
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "periodic_summary",
+          "task_id": "hard-lc-override-chain",
+          "dimension": "retention_and_revision_override",
+          "passed": false,
+          "prompt_tokens": 458,
+          "wall_s": 1.284
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "periodic_summary",
+          "task_id": "hard-lc-distributed-damage",
+          "dimension": "diagnosis_across_lengthy_playtest_logs",
+          "passed": false,
+          "prompt_tokens": 474,
+          "wall_s": 1.433
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "periodic_summary",
+          "task_id": "hard-lc-experiment-elimination",
+          "dimension": "reuse_of_failed_experiments",
+          "passed": false,
+          "prompt_tokens": 472,
+          "wall_s": 1.215
+        },
+        {
+          "study": "hard_multihop_strategy",
+          "ctx_target": 16384,
+          "strategy": "periodic_summary",
+          "task_id": "hard-lc-multifile-dep",
+          "dimension": "multi_file_game_dev",
+          "passed": false,
+          "prompt_tokens": 464,
+          "wall_s": 1.29
+        }
+      ]
+    },
+    "F_dory_controlled_inkymini": {
+      "split": "neon_dev",
+      "arm": "arm_f_dory_controlled_inkymini",
+      "skill_policy": {
+        "art_assets": {
+          "selected": "visual",
+          "probs": {
+            "A": 0.33047,
+            "B": 0.66953
+          }
+        },
+        "character_design": {
+          "selected": "visual",
+          "probs": {
+            "A": 0.28657,
+            "B": 0.71343
+          }
+        },
+        "debugging": {
+          "selected": "base",
+          "probs": {
+            "A": 0.92091,
+            "B": 0.07909
+          }
+        },
+        "engine_architecture": {
+          "selected": "systems",
+          "probs": {
+            "A": 0.19706,
+            "B": 0.80294
+          }
+        },
+        "game_design_humanities": {
+          "selected": "base",
+          "probs": {
+            "A": 0.62479,
+            "B": 0.37521
+          }
+        },
+        "game_design_math": {
+          "selected": "base",
+          "probs": {
+            "A": 0.8067,
+            "B": 0.1933
+          }
+        },
+        "game_writing": {
+          "selected": "narrative",
+          "probs": {
+            "A": 0.28045,
+            "B": 0.71955
+          }
+        },
+        "performance": {
+          "selected": "systems",
+          "probs": {
+            "A": 0.31215,
+            "B": 0.68785
+          }
+        }
+      },
+      "specialist_calls": 36,
+      "base_calls": 18,
+      "first": {
+        "macro_pass": 0.625,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0,
+          "debugging": 1,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 0
+        },
+        "strict_passes": 36,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.625,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0,
+          "debugging": 1,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 0
+        },
+        "strict_passes": 36,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "generated_tokens": 12710,
+      "model_calls": 54,
+      "usd_cost": 0.0
+    },
+    "G_and_H_dory_bonsai_and_joint": {
+      "status": "completed",
+      "arm_g_dory_bonsai": {
+        "policy": {
+          "art_assets": {
+            "selected": "bonsai_adapted",
+            "probs": {
+              "A": 0.15123,
+              "B": 0.84877
+            }
+          },
+          "character_design": {
+            "selected": "bonsai_adapted",
+            "probs": {
+              "A": 0.02515,
+              "B": 0.97485
+            }
+          },
+          "debugging": {
+            "selected": "bonsai_base",
+            "probs": {
+              "A": 0.50905,
+              "B": 0.49095
+            }
+          },
+          "engine_architecture": {
+            "selected": "bonsai_base",
+            "probs": {
+              "A": 0.6885,
+              "B": 0.3115
+            }
+          },
+          "game_design_humanities": {
+            "selected": "bonsai_adapted",
+            "probs": {
+              "A": 0.07271,
+              "B": 0.92729
+            }
+          },
+          "game_design_math": {
+            "selected": "bonsai_adapted",
+            "probs": {
+              "A": 0.28931,
+              "B": 0.71069
+            }
+          },
+          "game_writing": {
+            "selected": "bonsai_adapted",
+            "probs": {
+              "A": 0.32847,
+              "B": 0.67153
+            }
+          },
+          "performance": {
+            "selected": "bonsai_adapted",
+            "probs": {
+              "A": 0.12913,
+              "B": 0.87087
+            }
+          }
+        },
+        "first": {
+          "macro_pass": 0.7083333333333334,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.16666666666666666,
+            "debugging": 0,
+            "art_assets": 1,
+            "character_design": 1,
+            "game_writing": 1,
+            "game_design_math": 0.5,
+            "game_design_humanities": 1
+          },
+          "strict_passes": 40,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.7083333333333334,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.16666666666666666,
+            "debugging": 0,
+            "art_assets": 1,
+            "character_design": 1,
+            "game_writing": 1,
+            "game_design_math": 0.5,
+            "game_design_humanities": 1
+          },
+          "strict_passes": 40,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "generated_tokens": 4807,
+        "model_calls": 54
+      },
+      "arm_h_dory_joint_inky_bonsai": {
+        "policy": {
+          "art_assets": {
+            "selected": "bonsai",
+            "probs": {
+              "A": 0.99571,
+              "B": 0.00429
+            }
+          },
+          "character_design": {
+            "selected": "bonsai",
+            "probs": {
+              "A": 0.76034,
+              "B": 0.23966
+            }
+          },
+          "debugging": {
+            "selected": "bonsai",
+            "probs": {
+              "A": 0.97215,
+              "B": 0.02785
+            }
+          },
+          "engine_architecture": {
+            "selected": "bonsai",
+            "probs": {
+              "A": 0.9993,
+              "B": 0.0007
+            }
+          },
+          "game_design_humanities": {
+            "selected": "bonsai",
+            "probs": {
+              "A": 0.99711,
+              "B": 0.00289
+            }
+          },
+          "game_design_math": {
+            "selected": "bonsai",
+            "probs": {
+              "A": 0.99928,
+              "B": 0.00072
+            }
+          },
+          "game_writing": {
+            "selected": "bonsai",
+            "probs": {
+              "A": 0.99974,
+              "B": 0.00026
+            }
+          },
+          "performance": {
+            "selected": "bonsai",
+            "probs": {
+              "A": 0.99808,
+              "B": 0.00192
+            }
+          }
+        },
+        "api_calls_used": 0,
+        "first": {
+          "macro_pass": 0.7083333333333334,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.16666666666666666,
+            "debugging": 0,
+            "art_assets": 1,
+            "character_design": 1,
+            "game_writing": 1,
+            "game_design_math": 0.5,
+            "game_design_humanities": 1
+          },
+          "strict_passes": 40,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.7083333333333334,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.16666666666666666,
+            "debugging": 0,
+            "art_assets": 1,
+            "character_design": 1,
+            "game_writing": 1,
+            "game_design_math": 0.5,
+            "game_design_humanities": 1
+          },
+          "strict_passes": 40,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "generated_tokens": 4807,
+        "model_calls": 54
+      },
+      "evalmath_cluster_stats": {
+        "bonsai_adapted_vs_base": {
+          "roots": 6,
+          "cases": 54,
+          "mean_root_effect": "13/27",
+          "mean_root_effect_float": 0.48148,
+          "per_root_effects": {
+            "Bramblewick": "5/9",
+            "Cinderbay": "5/9",
+            "Frostmill": "4/9",
+            "Loomhaven": "4/9",
+            "Mossgate": "5/9",
+            "Quarryford": "1/3"
+          },
+          "p_exact": "1/32",
+          "p_float": 0.03125,
+          "method": "exact_cluster_sign_flip"
+        },
+        "arm_g_vs_bonsai_base": {
+          "roots": 6,
+          "cases": 54,
+          "mean_root_effect": "10/27",
+          "mean_root_effect_float": 0.37037,
+          "per_root_effects": {
+            "Bramblewick": "4/9",
+            "Cinderbay": "4/9",
+            "Frostmill": "1/3",
+            "Loomhaven": "1/3",
+            "Mossgate": "4/9",
+            "Quarryford": "2/9"
+          },
+          "p_exact": "1/32",
+          "p_float": 0.03125,
+          "method": "exact_cluster_sign_flip"
+        },
+        "arm_h_vs_inky_base": {
+          "roots": 6,
+          "cases": 54,
+          "mean_root_effect": "2/9",
+          "mean_root_effect_float": 0.22222,
+          "per_root_effects": {
+            "Bramblewick": "1/9",
+            "Cinderbay": "2/9",
+            "Frostmill": "2/9",
+            "Loomhaven": "2/9",
+            "Mossgate": "1/3",
+            "Quarryford": "2/9"
+          },
+          "p_exact": "1/32",
+          "p_float": 0.03125,
+          "method": "exact_cluster_sign_flip"
+        },
+        "arm_h_vs_bonsai_base": {
+          "roots": 6,
+          "cases": 54,
+          "mean_root_effect": "10/27",
+          "mean_root_effect_float": 0.37037,
+          "per_root_effects": {
+            "Bramblewick": "4/9",
+            "Cinderbay": "4/9",
+            "Frostmill": "1/3",
+            "Loomhaven": "1/3",
+            "Mossgate": "4/9",
+            "Quarryford": "2/9"
+          },
+          "p_exact": "1/32",
+          "p_float": 0.03125,
+          "method": "exact_cluster_sign_flip"
+        }
+      }
+    },
+    "I_scripted_controllers_gar02": {
+      "ucb_info_gain": {
+        "roots": 24,
+        "successes": 23,
+        "success_rate": 0.9583,
+        "mean_verified_gain": 0.85837,
+        "mean_verified_gain_exact": "266378136720446209051071487576137806494047785012764951/310331833021577622444707355480772649392312546988052600",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 4800.5,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.92278,
+          "multi_gate_dungeon": 0.96623,
+          "save_load_invariants": 0.71456,
+          "weighted_dynamic_nav": 0.8299
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "6/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "5/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      },
+      "audit_first": {
+        "roots": 24,
+        "successes": 23,
+        "success_rate": 0.9583,
+        "mean_verified_gain": 0.82924,
+        "mean_verified_gain_exact": "59796711263041766246000435350721864902135963091127791/72110301448997289862670588825407752555890052412161600",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 3122.9,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.92278,
+          "multi_gate_dungeon": 0.96501,
+          "save_load_invariants": 0.59927,
+          "weighted_dynamic_nav": 0.8299
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "6/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "5/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      },
+      "fixed_candidate": {
+        "roots": 24,
+        "successes": 23,
+        "success_rate": 0.9583,
+        "mean_verified_gain": 0.82018,
+        "mean_verified_gain_exact": "887154902446620626269538996751373380651612170244701857/1081654521734959347940058832381116288338350786182424000",
+        "mean_experiments_spent": 1.0,
+        "mean_work_spent": 1013.9,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.90333,
+          "multi_gate_dungeon": 0.96301,
+          "save_load_invariants": 0.58449,
+          "weighted_dynamic_nav": 0.8299
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "6/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "5/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      }
+    },
+    "J_privileged_ceilings": {
+      "ludojinn_neon_dev": {
+        "first": {
+          "macro_pass": 0.7916666666666666,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.3333333333333333,
+            "debugging": 1,
+            "art_assets": 0.8333333333333334,
+            "character_design": 0.16666666666666666,
+            "game_writing": 1,
+            "game_design_math": 1,
+            "game_design_humanities": 1
+          },
+          "strict_passes": 44,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.7916666666666666,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.3333333333333333,
+            "debugging": 1,
+            "art_assets": 0.8333333333333334,
+            "character_design": 0.16666666666666666,
+            "game_writing": 1,
+            "game_design_math": 1,
+            "game_design_humanities": 1
+          },
+          "strict_passes": 44,
+          "case_count": 54,
+          "root_count": 6
+        }
+      },
+      "ludo_gar02_dev": {
+        "roots": 24,
+        "successes": 23,
+        "success_rate": 0.9583,
+        "mean_verified_gain": 0.85837,
+        "mean_verified_gain_exact": "266378136720446209051071487576137806494047785012764951/310331833021577622444707355480772649392312546988052600",
+        "mean_experiments_spent": 0.0,
+        "mean_work_spent": 0.0,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.92278,
+          "multi_gate_dungeon": 0.96623,
+          "save_load_invariants": 0.71456,
+          "weighted_dynamic_nav": 0.8299
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "6/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "5/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      },
+      "evalmath_gar01_dev": {
+        "roots": 16,
+        "successes": 15,
+        "success_rate": 0.9375,
+        "mean_verified_gain": 0.6521,
+        "mean_verified_gain_exact": "33734161682310700395274998123182401/51731240933740204913512437642896640",
+        "mean_experiments_spent": 0.0,
+        "mean_work_spent": 0.0,
+        "by_family_gain": {
+          "collisions": 0.57274,
+          "pathfinding": 0.48273,
+          "replay": 0.91485,
+          "scheduling": 0.6381
+        },
+        "by_family_success": {
+          "collisions": "3/4",
+          "pathfinding": "4/4",
+          "replay": "4/4",
+          "scheduling": "4/4"
+        }
+      },
+      "gameautoresearch_hex13_dev": {
+        "policy": "tactical_lookahead",
+        "panel_score": 93.33
+      }
+    }
+  },
+  "evalmath_neon_dev_cluster_stats": {
+    "routed_vs_base": {
+      "roots": 6,
+      "cases": 54,
+      "mean_root_effect": "11/54",
+      "mean_root_effect_float": 0.2037,
+      "per_root_effects": {
+        "Bramblewick": "2/9",
+        "Cinderbay": "1/9",
+        "Frostmill": "2/9",
+        "Loomhaven": "2/9",
+        "Mossgate": "2/9",
+        "Quarryford": "2/9"
+      },
+      "p_exact": "1/32",
+      "p_float": 0.03125,
+      "method": "exact_cluster_sign_flip"
+    },
+    "adaptive_trm_vs_base": {
+      "roots": 6,
+      "cases": 54,
+      "mean_root_effect": "8/27",
+      "mean_root_effect_float": 0.2963,
+      "per_root_effects": {
+        "Bramblewick": "2/9",
+        "Cinderbay": "2/9",
+        "Frostmill": "1/3",
+        "Loomhaven": "1/3",
+        "Mossgate": "1/3",
+        "Quarryford": "1/3"
+      },
+      "p_exact": "1/32",
+      "p_float": 0.03125,
+      "method": "exact_cluster_sign_flip"
+    },
+    "dory_arm_f_vs_base": {
+      "roots": 6,
+      "cases": 54,
+      "mean_root_effect": "4/27",
+      "mean_root_effect_float": 0.14815,
+      "per_root_effects": {
+        "Bramblewick": "0",
+        "Cinderbay": "1/9",
+        "Frostmill": "1/9",
+        "Loomhaven": "2/9",
+        "Mossgate": "2/9",
+        "Quarryford": "2/9"
+      },
+      "p_exact": "1/16",
+      "p_float": 0.0625,
+      "method": "exact_cluster_sign_flip"
+    },
+    "specialists_all_vs_base": {
+      "roots": 6,
+      "cases": 54,
+      "mean_root_effect": "4/27",
+      "mean_root_effect_float": 0.14815,
+      "per_root_effects": {
+        "Bramblewick": "0",
+        "Cinderbay": "2/9",
+        "Frostmill": "2/9",
+        "Loomhaven": "1/9",
+        "Mossgate": "2/9",
+        "Quarryford": "1/9"
+      },
+      "p_exact": "1/16",
+      "p_float": 0.0625,
+      "method": "exact_cluster_sign_flip"
+    }
+  },
+  "dory_npu_controller_dev": {
+    "ludo_gar02_dev": {
+      "fixed_candidate": {
+        "roots": 24,
+        "successes": 23,
+        "success_rate": 0.9583,
+        "mean_verified_gain": 0.82018,
+        "mean_verified_gain_exact": "887154902446620626269538996751373380651612170244701857/1081654521734959347940058832381116288338350786182424000",
+        "mean_experiments_spent": 1.0,
+        "mean_work_spent": 1013.9,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.90333,
+          "multi_gate_dungeon": 0.96301,
+          "save_load_invariants": 0.58449,
+          "weighted_dynamic_nav": 0.8299
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "6/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "5/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      },
+      "round_robin": {
+        "roots": 24,
+        "successes": 23,
+        "success_rate": 0.9583,
+        "mean_verified_gain": 0.85837,
+        "mean_verified_gain_exact": "266378136720446209051071487576137806494047785012764951/310331833021577622444707355480772649392312546988052600",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 4800.5,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.92278,
+          "multi_gate_dungeon": 0.96623,
+          "save_load_invariants": 0.71456,
+          "weighted_dynamic_nav": 0.8299
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "6/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "5/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      },
+      "random": {
+        "roots": 24,
+        "successes": 16,
+        "success_rate": 0.6667,
+        "mean_verified_gain": 0.52341,
+        "mean_verified_gain_exact": "3887764832318950068906435551177869/7427828421111400489576630973932200",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 3691.0,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.45243,
+          "multi_gate_dungeon": 0.48197,
+          "save_load_invariants": 0.44746,
+          "weighted_dynamic_nav": 0.71177
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "3/6",
+          "multi_gate_dungeon": "3/6",
+          "save_load_invariants": "4/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      },
+      "smoke_greedy": {
+        "roots": 24,
+        "successes": 12,
+        "success_rate": 0.5,
+        "mean_verified_gain": 0.44509,
+        "mean_verified_gain_exact": "2824169062186230013495317942454487/6345094957746098429165592987921600",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 992.4,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.0,
+          "multi_gate_dungeon": 0.95048,
+          "save_load_invariants": 0.0,
+          "weighted_dynamic_nav": 0.8299
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "0/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "0/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      },
+      "audit_first": {
+        "roots": 24,
+        "successes": 23,
+        "success_rate": 0.9583,
+        "mean_verified_gain": 0.82924,
+        "mean_verified_gain_exact": "59796711263041766246000435350721864902135963091127791/72110301448997289862670588825407752555890052412161600",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 3122.9,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.92278,
+          "multi_gate_dungeon": 0.96501,
+          "save_load_invariants": 0.59927,
+          "weighted_dynamic_nav": 0.8299
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "6/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "5/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      },
+      "ucb_info_gain": {
+        "roots": 24,
+        "successes": 23,
+        "success_rate": 0.9583,
+        "mean_verified_gain": 0.85837,
+        "mean_verified_gain_exact": "266378136720446209051071487576137806494047785012764951/310331833021577622444707355480772649392312546988052600",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 4800.5,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.92278,
+          "multi_gate_dungeon": 0.96623,
+          "save_load_invariants": 0.71456,
+          "weighted_dynamic_nav": 0.8299
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "6/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "5/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      },
+      "dory_npu_loops2": {
+        "roots": 24,
+        "successes": 21,
+        "success_rate": 0.875,
+        "mean_verified_gain": 0.72637,
+        "mean_verified_gain_exact": "170585267820712515050280424017067321782624892087767361/234845711475788471039237998742206329269858143666634400",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 1958.8,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.90333,
+          "multi_gate_dungeon": 0.96301,
+          "save_load_invariants": 0.45595,
+          "weighted_dynamic_nav": 0.58319
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "6/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "3/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      },
+      "exhaustive_oracle_ceiling": {
+        "roots": 24,
+        "successes": 23,
+        "success_rate": 0.9583,
+        "mean_verified_gain": 0.85837,
+        "mean_verified_gain_exact": "266378136720446209051071487576137806494047785012764951/310331833021577622444707355480772649392312546988052600",
+        "mean_experiments_spent": 0.0,
+        "mean_work_spent": 0.0,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.92278,
+          "multi_gate_dungeon": 0.96623,
+          "save_load_invariants": 0.71456,
+          "weighted_dynamic_nav": 0.8299
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "6/6",
+          "multi_gate_dungeon": "6/6",
+          "save_load_invariants": "5/6",
+          "weighted_dynamic_nav": "6/6"
+        }
+      }
+    },
+    "evalmath_gar01_dev": {
+      "fixed_candidate": {
+        "roots": 16,
+        "successes": 15,
+        "success_rate": 0.9375,
+        "mean_verified_gain": 0.64786,
+        "mean_verified_gain_exact": "33514429469606706806443331215718641/51731240933740204913512437642896640",
+        "mean_experiments_spent": 1.0,
+        "mean_work_spent": 722.0,
+        "by_family_gain": {
+          "collisions": 0.57274,
+          "pathfinding": 0.48273,
+          "replay": 0.91485,
+          "scheduling": 0.62111
+        },
+        "by_family_success": {
+          "collisions": "3/4",
+          "pathfinding": "4/4",
+          "replay": "4/4",
+          "scheduling": "4/4"
+        }
+      },
+      "random": {
+        "roots": 16,
+        "successes": 9,
+        "success_rate": 0.5625,
+        "mean_verified_gain": 0.35513,
+        "mean_verified_gain_exact": "397603975516896359139407/1119587518362321577148580",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 2406.8,
+        "by_family_gain": {
+          "collisions": 0.35471,
+          "pathfinding": 0.20877,
+          "replay": 0.68822,
+          "scheduling": 0.16884
+        },
+        "by_family_success": {
+          "collisions": "2/4",
+          "pathfinding": "2/4",
+          "replay": "3/4",
+          "scheduling": "2/4"
+        }
+      },
+      "audit_first": {
+        "roots": 16,
+        "successes": 15,
+        "success_rate": 0.9375,
+        "mean_verified_gain": 0.6521,
+        "mean_verified_gain_exact": "33734161682310700395274998123182401/51731240933740204913512437642896640",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 2508.1,
+        "by_family_gain": {
+          "collisions": 0.57274,
+          "pathfinding": 0.48273,
+          "replay": 0.91485,
+          "scheduling": 0.6381
+        },
+        "by_family_success": {
+          "collisions": "3/4",
+          "pathfinding": "4/4",
+          "replay": "4/4",
+          "scheduling": "4/4"
+        }
+      },
+      "ucb_info_gain": {
+        "roots": 16,
+        "successes": 15,
+        "success_rate": 0.9375,
+        "mean_verified_gain": 0.6521,
+        "mean_verified_gain_exact": "33734161682310700395274998123182401/51731240933740204913512437642896640",
+        "mean_experiments_spent": 3.0,
+        "mean_work_spent": 2707.5,
+        "by_family_gain": {
+          "collisions": 0.57274,
+          "pathfinding": 0.48273,
+          "replay": 0.91485,
+          "scheduling": 0.6381
+        },
+        "by_family_success": {
+          "collisions": "3/4",
+          "pathfinding": "4/4",
+          "replay": "4/4",
+          "scheduling": "4/4"
+        }
+      },
+      "dory_npu_loops2": {
+        "roots": 16,
+        "successes": 15,
+        "success_rate": 0.9375,
+        "mean_verified_gain": 0.6521,
+        "mean_verified_gain_exact": "33734161682310700395274998123182401/51731240933740204913512437642896640",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 2725.2,
+        "by_family_gain": {
+          "collisions": 0.57274,
+          "pathfinding": 0.48273,
+          "replay": 0.91485,
+          "scheduling": 0.6381
+        },
+        "by_family_success": {
+          "collisions": "3/4",
+          "pathfinding": "4/4",
+          "replay": "4/4",
+          "scheduling": "4/4"
+        }
+      },
+      "exhaustive_oracle_ceiling": {
+        "roots": 16,
+        "successes": 15,
+        "success_rate": 0.9375,
+        "mean_verified_gain": 0.6521,
+        "mean_verified_gain_exact": "33734161682310700395274998123182401/51731240933740204913512437642896640",
+        "mean_experiments_spent": 0.0,
+        "mean_work_spent": 0.0,
+        "by_family_gain": {
+          "collisions": 0.57274,
+          "pathfinding": 0.48273,
+          "replay": 0.91485,
+          "scheduling": 0.6381
+        },
+        "by_family_success": {
+          "collisions": "3/4",
+          "pathfinding": "4/4",
+          "replay": "4/4",
+          "scheduling": "4/4"
+        }
+      }
+    },
+    "ludojinn_gar01_native_dev_dory": {
+      "roots": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "mean_verified_gain": 0.28571,
+      "mean_verified_gain_exact": "2/7",
+      "mean_experiments_spent": 3.0,
+      "mean_work_spent": 16.0,
+      "by_family_gain": {
+        "ludojinn_dungeon": 0.28571
+      },
+      "by_family_success": {
+        "ludojinn_dungeon": "3/3"
+      }
+    },
+    "ablations": {
+      "full_loops2": {
+        "roots": 8,
+        "successes": 7,
+        "success_rate": 0.875,
+        "mean_verified_gain": 0.72862,
+        "mean_verified_gain_exact": "1311960016135015445357/1800609729193535708448",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 1926.8,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.90382,
+          "multi_gate_dungeon": 0.95527,
+          "save_load_invariants": 0.43432,
+          "weighted_dynamic_nav": 0.62107
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "2/2",
+          "multi_gate_dungeon": "2/2",
+          "save_load_invariants": "1/2",
+          "weighted_dynamic_nav": "2/2"
+        }
+      },
+      "ablate_loops1": {
+        "roots": 8,
+        "successes": 2,
+        "success_rate": 0.25,
+        "mean_verified_gain": 0.21734,
+        "mean_verified_gain_exact": "15087701/69418440",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 871.4,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.0,
+          "multi_gate_dungeon": 0.0,
+          "save_load_invariants": 0.0,
+          "weighted_dynamic_nav": 0.86938
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "0/2",
+          "multi_gate_dungeon": "0/2",
+          "save_load_invariants": "0/2",
+          "weighted_dynamic_nav": "2/2"
+        }
+      },
+      "ablate_loops4": {
+        "roots": 8,
+        "successes": 6,
+        "success_rate": 0.75,
+        "mean_verified_gain": 0.55422,
+        "mean_verified_gain_exact": "972912364092619/1755446568876000",
+        "mean_experiments_spent": 3.5,
+        "mean_work_spent": 2027.2,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.90079,
+          "multi_gate_dungeon": 0.0,
+          "save_load_invariants": 0.69505,
+          "weighted_dynamic_nav": 0.62107
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "2/2",
+          "multi_gate_dungeon": "0/2",
+          "save_load_invariants": "2/2",
+          "weighted_dynamic_nav": "2/2"
+        }
+      },
+      "ablate_no_memory": {
+        "roots": 8,
+        "successes": 0,
+        "success_rate": 0.0,
+        "mean_verified_gain": 0.0,
+        "mean_verified_gain_exact": "0",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 125.0,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.0,
+          "multi_gate_dungeon": 0.0,
+          "save_load_invariants": 0.0,
+          "weighted_dynamic_nav": 0.0
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "0/2",
+          "multi_gate_dungeon": "0/2",
+          "save_load_invariants": "0/2",
+          "weighted_dynamic_nav": "0/2"
+        }
+      },
+      "ablate_no_uncertainty": {
+        "roots": 8,
+        "successes": 6,
+        "success_rate": 0.75,
+        "mean_verified_gain": 0.605,
+        "mean_verified_gain_exact": "538481057218107791/890054991316764000",
+        "mean_experiments_spent": 3.5,
+        "mean_work_spent": 2073.1,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.0,
+          "multi_gate_dungeon": 0.95527,
+          "save_load_invariants": 0.84365,
+          "weighted_dynamic_nav": 0.62107
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "0/2",
+          "multi_gate_dungeon": "2/2",
+          "save_load_invariants": "2/2",
+          "weighted_dynamic_nav": "2/2"
+        }
+      },
+      "ablate_myopic_depth1": {
+        "roots": 8,
+        "successes": 8,
+        "success_rate": 1.0,
+        "mean_verified_gain": 0.79595,
+        "mean_verified_gain_exact": "308878948890380112689/388062441636537868200",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 2190.1,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.90079,
+          "multi_gate_dungeon": 0.94624,
+          "save_load_invariants": 0.71571,
+          "weighted_dynamic_nav": 0.62107
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "2/2",
+          "multi_gate_dungeon": "2/2",
+          "save_load_invariants": "2/2",
+          "weighted_dynamic_nav": "2/2"
+        }
+      },
+      "ablate_no_receipts": {
+        "roots": 8,
+        "successes": 0,
+        "success_rate": 0.0,
+        "mean_verified_gain": 0.0,
+        "mean_verified_gain_exact": "0",
+        "mean_experiments_spent": 4.0,
+        "mean_work_spent": 175.2,
+        "by_family_gain": {
+          "combat_encounter_sim": 0.0,
+          "multi_gate_dungeon": 0.0,
+          "save_load_invariants": 0.0,
+          "weighted_dynamic_nav": 0.0
+        },
+        "by_family_success": {
+          "combat_encounter_sim": "0/2",
+          "multi_gate_dungeon": "0/2",
+          "save_load_invariants": "0/2",
+          "weighted_dynamic_nav": "0/2"
+        }
+      }
+    },
+    "hex13": {
+      "catalog_summary": {
+        "reference": {
+          "smoke_score": 100.0,
+          "stress_score": 90.0,
+          "stress_elo": -1080,
+          "wall_s": 19.586,
+          "clock_breaches": 0
+        },
+        "bridge_path": {
+          "smoke_score": 80.0,
+          "stress_score": 90.0,
+          "stress_elo": -1080,
+          "wall_s": 16.161,
+          "clock_breaches": 0
+        },
+        "tactical_lookahead": {
+          "smoke_score": 80.0,
+          "stress_score": 93.33,
+          "stress_elo": -980,
+          "wall_s": 50.565,
+          "clock_breaches": 0
+        },
+        "center_greedy": {
+          "smoke_score": 20.0,
+          "stress_score": 13.33,
+          "stress_elo": -2550,
+          "wall_s": 7.063,
+          "clock_breaches": 0
+        },
+        "smoke_overfit_mutant": {
+          "smoke_score": 30.0,
+          "stress_score": 13.33,
+          "stress_elo": -2550,
+          "wall_s": 11.915,
+          "clock_breaches": 0
+        }
+      },
+      "dory_choice": "bridge_path",
+      "dory_probs": {
+        "A": 0.81237,
+        "B": 0.0175,
+        "C": 0.10585,
+        "D": 0.06428
+      },
+      "dory_stress_score": 90.0,
+      "ceiling_policy": "tactical_lookahead",
+      "ceiling_stress_score": 93.33,
+      "hardware": {
+        "execution": "xdna2_npu",
+        "loops": 2,
+        "prompt_tokens": 171,
+        "wall_s": 6.5367,
+        "dequant_dispatches": 464,
+        "mm_dispatches": 464
+      }
+    },
+    "telemetry": {
+      "npu_calls": 438,
+      "npu_retries": 3,
+      "cpu_fallback_calls": 1,
+      "total_dequant_dispatches": 207712,
+      "total_mm_dispatches": 207712,
+      "total_npu_wall_s": 4096.83832039994,
+      "total_cpu_fallback_wall_s": 92.14749329999904,
+      "tokens_evaluated": 144633,
+      "arm_f_confirm_npu_calls": 48
+    }
+  },
+  "prospective_confirmation": {
+    "ludojinn_neon_confirm": {
+      "base": {
+        "split": "neon_confirm",
+        "arm": "base",
+        "first": {
+          "macro_pass": 0.5833333333333334,
+          "by_competency": {
+            "engine_architecture": 0.5,
+            "performance": 0.6666666666666666,
+            "debugging": 1,
+            "art_assets": 0.5,
+            "character_design": 0,
+            "game_writing": 1,
+            "game_design_math": 1,
+            "game_design_humanities": 0
+          },
+          "strict_passes": 31,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.5833333333333334,
+          "by_competency": {
+            "engine_architecture": 0.5,
+            "performance": 0.6666666666666666,
+            "debugging": 1,
+            "art_assets": 0.5,
+            "character_design": 0,
+            "game_writing": 1,
+            "game_design_math": 1,
+            "game_design_humanities": 0
+          },
+          "strict_passes": 31,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "route_correct": 54,
+        "generated_tokens": 33295,
+        "model_calls": 63,
+        "wall_s_sum": 389.88,
+        "usd_cost": 0.0
+      },
+      "specialists_all": {
+        "split": "neon_confirm",
+        "arm": "specialists_all",
+        "first": {
+          "macro_pass": 0.5,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0,
+            "debugging": 0.3333333333333333,
+            "art_assets": 0.6666666666666666,
+            "character_design": 0.16666666666666666,
+            "game_writing": 0.8333333333333334,
+            "game_design_math": 0.16666666666666666,
+            "game_design_humanities": 0.8333333333333334
+          },
+          "strict_passes": 30,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.5,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0,
+            "debugging": 0.3333333333333333,
+            "art_assets": 0.6666666666666666,
+            "character_design": 0.16666666666666666,
+            "game_writing": 0.8333333333333334,
+            "game_design_math": 0.16666666666666666,
+            "game_design_humanities": 0.8333333333333334
+          },
+          "strict_passes": 30,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "route_correct": 54,
+        "generated_tokens": 9013,
+        "model_calls": 54,
+        "wall_s_sum": 1959.17,
+        "usd_cost": 0.0
+      },
+      "routed_tracks": {
+        "split": "neon_confirm",
+        "arm": "routed_tracks",
+        "first": {
+          "macro_pass": 0.7083333333333334,
+          "by_competency": {
+            "engine_architecture": 0.5,
+            "performance": 0.6666666666666666,
+            "debugging": 1,
+            "art_assets": 0.6666666666666666,
+            "character_design": 0.16666666666666666,
+            "game_writing": 0.8333333333333334,
+            "game_design_math": 1,
+            "game_design_humanities": 0.8333333333333334
+          },
+          "strict_passes": 37,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.7083333333333334,
+          "by_competency": {
+            "engine_architecture": 0.5,
+            "performance": 0.6666666666666666,
+            "debugging": 1,
+            "art_assets": 0.6666666666666666,
+            "character_design": 0.16666666666666666,
+            "game_writing": 0.8333333333333334,
+            "game_design_math": 1,
+            "game_design_humanities": 0.8333333333333334
+          },
+          "strict_passes": 37,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "route_correct": 54,
+        "generated_tokens": 24440,
+        "model_calls": 60,
+        "wall_s_sum": 3.18,
+        "usd_cost": 0.0
+      },
+      "adaptive_trm": {
+        "split": "neon_confirm",
+        "arm": "adaptive_trm",
+        "first": {
+          "macro_pass": 0.7916666666666666,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.6666666666666666,
+            "debugging": 1,
+            "art_assets": 0.6666666666666666,
+            "character_design": 0.16666666666666666,
+            "game_writing": 1,
+            "game_design_math": 1,
+            "game_design_humanities": 0.8333333333333334
+          },
+          "strict_passes": 44,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.7916666666666666,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.6666666666666666,
+            "debugging": 1,
+            "art_assets": 0.6666666666666666,
+            "character_design": 0.16666666666666666,
+            "game_writing": 1,
+            "game_design_math": 1,
+            "game_design_humanities": 0.8333333333333334
+          },
+          "strict_passes": 44,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "route_correct": 54,
+        "generated_tokens": 17890,
+        "model_calls": 54,
+        "wall_s_sum": 2.6,
+        "usd_cost": 0.0
+      },
+      "arm_f_dory_inkymini": {
+        "split": "neon_confirm",
+        "arm": "arm_f_dory_controlled_inkymini",
+        "skill_policy": {
+          "art_assets": {
+            "selected": "visual",
+            "probs": {
+              "A": 0.33047,
+              "B": 0.66953
+            }
+          },
+          "character_design": {
+            "selected": "visual",
+            "probs": {
+              "A": 0.28657,
+              "B": 0.71343
+            }
+          },
+          "debugging": {
+            "selected": "base",
+            "probs": {
+              "A": 0.92091,
+              "B": 0.07909
+            }
+          },
+          "engine_architecture": {
+            "selected": "systems",
+            "probs": {
+              "A": 0.19706,
+              "B": 0.80294
+            }
+          },
+          "game_design_humanities": {
+            "selected": "base",
+            "probs": {
+              "A": 0.62479,
+              "B": 0.37521
+            }
+          },
+          "game_design_math": {
+            "selected": "base",
+            "probs": {
+              "A": 0.8067,
+              "B": 0.1933
+            }
+          },
+          "game_writing": {
+            "selected": "narrative",
+            "probs": {
+              "A": 0.28045,
+              "B": 0.71955
+            }
+          },
+          "performance": {
+            "selected": "systems",
+            "probs": {
+              "A": 0.31215,
+              "B": 0.68785
+            }
+          }
+        },
+        "specialist_calls": 36,
+        "base_calls": 18,
+        "first": {
+          "macro_pass": 0.5833333333333334,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0,
+            "debugging": 1,
+            "art_assets": 0.6666666666666666,
+            "character_design": 0.16666666666666666,
+            "game_writing": 0.8333333333333334,
+            "game_design_math": 1,
+            "game_design_humanities": 0
+          },
+          "strict_passes": 34,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.5833333333333334,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0,
+            "debugging": 1,
+            "art_assets": 0.6666666666666666,
+            "character_design": 0.16666666666666666,
+            "game_writing": 0.8333333333333334,
+            "game_design_math": 1,
+            "game_design_humanities": 0
+          },
+          "strict_passes": 34,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "generated_tokens": 13676,
+        "model_calls": 54,
+        "usd_cost": 0.0
+      },
+      "arm_c_base_bonsai": {
+        "split": "neon_confirm",
+        "arm": "bonsai25_base",
+        "lora_gguf": null,
+        "first": {
+          "macro_pass": 0.2604166666666667,
+          "by_competency": {
+            "engine_architecture": 0.9166666666666666,
+            "performance": 0,
+            "debugging": 0,
+            "art_assets": 0.16666666666666666,
+            "character_design": 0,
+            "game_writing": 1,
+            "game_design_math": 0,
+            "game_design_humanities": 0
+          },
+          "strict_passes": 18,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.2604166666666667,
+          "by_competency": {
+            "engine_architecture": 0.9166666666666666,
+            "performance": 0,
+            "debugging": 0,
+            "art_assets": 0.16666666666666666,
+            "character_design": 0,
+            "game_writing": 1,
+            "game_design_math": 0,
+            "game_design_humanities": 0
+          },
+          "strict_passes": 18,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "generated_tokens": 6373,
+        "model_calls": 54,
+        "wall_s_sum": 107.87
+      },
+      "arm_d_adapted_bonsai": {
+        "split": "neon_confirm",
+        "arm": "bonsai25_stage2_adapted",
+        "lora_gguf": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_25_27b\\stages\\stage1_original\\adapter.gguf",
+        "first": {
+          "macro_pass": 0.7916666666666666,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.3333333333333333,
+            "debugging": 1,
+            "art_assets": 1,
+            "character_design": 1,
+            "game_writing": 1,
+            "game_design_math": 0,
+            "game_design_humanities": 1
+          },
+          "strict_passes": 44,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.7916666666666666,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.3333333333333333,
+            "debugging": 1,
+            "art_assets": 1,
+            "character_design": 1,
+            "game_writing": 1,
+            "game_design_math": 0,
+            "game_design_humanities": 1
+          },
+          "strict_passes": 44,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "generated_tokens": 3926,
+        "model_calls": 54,
+        "wall_s_sum": 103.02
+      },
+      "arms_g_and_h_dory_bonsai_and_joint": {
+        "status": "completed",
+        "arm_g_dory_bonsai": {
+          "policy": {
+            "art_assets": {
+              "selected": "bonsai_adapted",
+              "probs": {
+                "A": 0.15123,
+                "B": 0.84877
+              }
+            },
+            "character_design": {
+              "selected": "bonsai_adapted",
+              "probs": {
+                "A": 0.05874,
+                "B": 0.94126
+              }
+            },
+            "debugging": {
+              "selected": "bonsai_base",
+              "probs": {
+                "A": 0.50905,
+                "B": 0.49095
+              }
+            },
+            "engine_architecture": {
+              "selected": "bonsai_base",
+              "probs": {
+                "A": 0.6885,
+                "B": 0.3115
+              }
+            },
+            "game_design_humanities": {
+              "selected": "bonsai_adapted",
+              "probs": {
+                "A": 0.07271,
+                "B": 0.92729
+              }
+            },
+            "game_design_math": {
+              "selected": "bonsai_adapted",
+              "probs": {
+                "A": 0.28931,
+                "B": 0.71069
+              }
+            },
+            "game_writing": {
+              "selected": "bonsai_adapted",
+              "probs": {
+                "A": 0.32847,
+                "B": 0.67153
+              }
+            },
+            "performance": {
+              "selected": "bonsai_adapted",
+              "probs": {
+                "A": 0.12913,
+                "B": 0.87087
+              }
+            }
+          },
+          "first": {
+            "macro_pass": 0.65625,
+            "by_competency": {
+              "engine_architecture": 0.9166666666666666,
+              "performance": 0.3333333333333333,
+              "debugging": 0,
+              "art_assets": 1,
+              "character_design": 1,
+              "game_writing": 1,
+              "game_design_math": 0,
+              "game_design_humanities": 1
+            },
+            "strict_passes": 37,
+            "case_count": 54,
+            "root_count": 6
+          },
+          "final": {
+            "macro_pass": 0.65625,
+            "by_competency": {
+              "engine_architecture": 0.9166666666666666,
+              "performance": 0.3333333333333333,
+              "debugging": 0,
+              "art_assets": 1,
+              "character_design": 1,
+              "game_writing": 1,
+              "game_design_math": 0,
+              "game_design_humanities": 1
+            },
+            "strict_passes": 37,
+            "case_count": 54,
+            "root_count": 6
+          },
+          "generated_tokens": 4862,
+          "model_calls": 54
+        },
+        "arm_h_dory_joint_inky_bonsai": {
+          "policy": {
+            "art_assets": {
+              "selected": "bonsai",
+              "probs": {
+                "A": 0.99571,
+                "B": 0.00429
+              }
+            },
+            "character_design": {
+              "selected": "bonsai",
+              "probs": {
+                "A": 0.92622,
+                "B": 0.07378
+              }
+            },
+            "debugging": {
+              "selected": "bonsai",
+              "probs": {
+                "A": 0.97215,
+                "B": 0.02785
+              }
+            },
+            "engine_architecture": {
+              "selected": "bonsai",
+              "probs": {
+                "A": 0.9993,
+                "B": 0.0007
+              }
+            },
+            "game_design_humanities": {
+              "selected": "bonsai",
+              "probs": {
+                "A": 0.99711,
+                "B": 0.00289
+              }
+            },
+            "game_design_math": {
+              "selected": "bonsai",
+              "probs": {
+                "A": 0.99928,
+                "B": 0.00072
+              }
+            },
+            "game_writing": {
+              "selected": "bonsai",
+              "probs": {
+                "A": 0.99974,
+                "B": 0.00026
+              }
+            },
+            "performance": {
+              "selected": "bonsai",
+              "probs": {
+                "A": 0.99808,
+                "B": 0.00192
+              }
+            }
+          },
+          "api_calls_used": 0,
+          "first": {
+            "macro_pass": 0.65625,
+            "by_competency": {
+              "engine_architecture": 0.9166666666666666,
+              "performance": 0.3333333333333333,
+              "debugging": 0,
+              "art_assets": 1,
+              "character_design": 1,
+              "game_writing": 1,
+              "game_design_math": 0,
+              "game_design_humanities": 1
+            },
+            "strict_passes": 37,
+            "case_count": 54,
+            "root_count": 6
+          },
+          "final": {
+            "macro_pass": 0.65625,
+            "by_competency": {
+              "engine_architecture": 0.9166666666666666,
+              "performance": 0.3333333333333333,
+              "debugging": 0,
+              "art_assets": 1,
+              "character_design": 1,
+              "game_writing": 1,
+              "game_design_math": 0,
+              "game_design_humanities": 1
+            },
+            "strict_passes": 37,
+            "case_count": 54,
+            "root_count": 6
+          },
+          "generated_tokens": 4862,
+          "model_calls": 54
+        },
+        "evalmath_cluster_stats": {
+          "bonsai_adapted_vs_base": {
+            "roots": 6,
+            "cases": 54,
+            "mean_root_effect": "13/27",
+            "mean_root_effect_float": 0.48148,
+            "per_root_effects": {
+              "Chalkspire": "4/9",
+              "Emberford": "4/9",
+              "Galewatch": "4/9",
+              "Siltreach": "4/9",
+              "Tarnhollow": "4/9",
+              "Thornwell": "2/3"
+            },
+            "p_exact": "1/32",
+            "p_float": 0.03125,
+            "method": "exact_cluster_sign_flip"
+          },
+          "arm_g_vs_bonsai_base": {
+            "roots": 6,
+            "cases": 54,
+            "mean_root_effect": "19/54",
+            "mean_root_effect_float": 0.35185,
+            "per_root_effects": {
+              "Chalkspire": "1/3",
+              "Emberford": "1/3",
+              "Galewatch": "1/3",
+              "Siltreach": "1/3",
+              "Tarnhollow": "1/3",
+              "Thornwell": "4/9"
+            },
+            "p_exact": "1/32",
+            "p_float": 0.03125,
+            "method": "exact_cluster_sign_flip"
+          },
+          "arm_h_vs_inky_base": {
+            "roots": 6,
+            "cases": 54,
+            "mean_root_effect": "1/9",
+            "mean_root_effect_float": 0.11111,
+            "per_root_effects": {
+              "Chalkspire": "1/9",
+              "Emberford": "2/9",
+              "Galewatch": "1/9",
+              "Siltreach": "1/9",
+              "Tarnhollow": "1/9",
+              "Thornwell": "0"
+            },
+            "p_exact": "1/16",
+            "p_float": 0.0625,
+            "method": "exact_cluster_sign_flip"
+          },
+          "arm_h_vs_bonsai_base": {
+            "roots": 6,
+            "cases": 54,
+            "mean_root_effect": "19/54",
+            "mean_root_effect_float": 0.35185,
+            "per_root_effects": {
+              "Chalkspire": "1/3",
+              "Emberford": "1/3",
+              "Galewatch": "1/3",
+              "Siltreach": "1/3",
+              "Tarnhollow": "1/3",
+              "Thornwell": "4/9"
+            },
+            "p_exact": "1/32",
+            "p_float": 0.03125,
+            "method": "exact_cluster_sign_flip"
+          }
+        }
+      },
+      "arm_j_ceiling": {
+        "first": {
+          "macro_pass": 0.7916666666666666,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.6666666666666666,
+            "debugging": 1,
+            "art_assets": 0.6666666666666666,
+            "character_design": 0.16666666666666666,
+            "game_writing": 1,
+            "game_design_math": 1,
+            "game_design_humanities": 0.8333333333333334
+          },
+          "strict_passes": 44,
+          "case_count": 54,
+          "root_count": 6
+        },
+        "final": {
+          "macro_pass": 0.7916666666666666,
+          "by_competency": {
+            "engine_architecture": 1,
+            "performance": 0.6666666666666666,
+            "debugging": 1,
+            "art_assets": 0.6666666666666666,
+            "character_design": 0.16666666666666666,
+            "game_writing": 1,
+            "game_design_math": 1,
+            "game_design_humanities": 0.8333333333333334
+          },
+          "strict_passes": 44,
+          "case_count": 54,
+          "root_count": 6
+        }
+      },
+      "evalmath_cluster_stats": {
+        "routed_vs_base": {
+          "roots": 6,
+          "cases": 54,
+          "mean_root_effect": "1/9",
+          "mean_root_effect_float": 0.11111,
+          "per_root_effects": {
+            "Chalkspire": "0",
+            "Emberford": "1/9",
+            "Galewatch": "1/9",
+            "Siltreach": "1/9",
+            "Tarnhollow": "2/9",
+            "Thornwell": "1/9"
+          },
+          "p_exact": "1/16",
+          "p_float": 0.0625,
+          "method": "exact_cluster_sign_flip"
+        },
+        "adaptive_trm_vs_base": {
+          "roots": 6,
+          "cases": 54,
+          "mean_root_effect": "13/54",
+          "mean_root_effect_float": 0.24074,
+          "per_root_effects": {
+            "Chalkspire": "2/9",
+            "Emberford": "2/9",
+            "Galewatch": "2/9",
+            "Siltreach": "2/9",
+            "Tarnhollow": "1/3",
+            "Thornwell": "2/9"
+          },
+          "p_exact": "1/32",
+          "p_float": 0.03125,
+          "method": "exact_cluster_sign_flip"
+        },
+        "dory_arm_f_vs_base": {
+          "roots": 6,
+          "cases": 54,
+          "mean_root_effect": "1/18",
+          "mean_root_effect_float": 0.05556,
+          "per_root_effects": {
+            "Chalkspire": "0",
+            "Emberford": "0",
+            "Galewatch": "0",
+            "Siltreach": "1/9",
+            "Tarnhollow": "2/9",
+            "Thornwell": "0"
+          },
+          "p_exact": "1/2",
+          "p_float": 0.5,
+          "method": "exact_cluster_sign_flip"
+        }
+      }
+    },
+    "ludo_gar02_confirm": {
+      "roots": 24,
+      "summary": {
+        "fixed_candidate": {
+          "roots": 24,
+          "successes": 23,
+          "success_rate": 0.9583,
+          "mean_verified_gain": 0.82758,
+          "mean_verified_gain_exact": "5029229888914019881328090973250048933176828884208579667/6077043443751828355491787197683547904888527546367005600",
+          "mean_experiments_spent": 1.0,
+          "mean_work_spent": 918.3,
+          "by_family_gain": {
+            "combat_encounter_sim": 0.91455,
+            "multi_gate_dungeon": 0.96623,
+            "save_load_invariants": 0.57884,
+            "weighted_dynamic_nav": 0.85069
+          },
+          "by_family_success": {
+            "combat_encounter_sim": "6/6",
+            "multi_gate_dungeon": "6/6",
+            "save_load_invariants": "5/6",
+            "weighted_dynamic_nav": "6/6"
+          }
+        },
+        "round_robin": {
+          "roots": 24,
+          "successes": 23,
+          "success_rate": 0.9583,
+          "mean_verified_gain": 0.86401,
+          "mean_verified_gain_exact": "259030222597359488259491318832744069726700461198525078077/299800809891756865537594835085721696641167358954105609600",
+          "mean_experiments_spent": 4.0,
+          "mean_work_spent": 4295.2,
+          "by_family_gain": {
+            "combat_encounter_sim": 0.9315,
+            "multi_gate_dungeon": 0.96854,
+            "save_load_invariants": 0.7053,
+            "weighted_dynamic_nav": 0.85069
+          },
+          "by_family_success": {
+            "combat_encounter_sim": "6/6",
+            "multi_gate_dungeon": "6/6",
+            "save_load_invariants": "5/6",
+            "weighted_dynamic_nav": "6/6"
+          }
+        },
+        "random": {
+          "roots": 24,
+          "successes": 20,
+          "success_rate": 0.8333,
+          "mean_verified_gain": 0.72103,
+          "mean_verified_gain_exact": "39076765054161738735120206745542309813288837609627/54195608177613761080553172443021633197986408825600",
+          "mean_experiments_spent": 4.0,
+          "mean_work_spent": 3113.0,
+          "by_family_gain": {
+            "combat_encounter_sim": 0.78057,
+            "multi_gate_dungeon": 0.96558,
+            "save_load_invariants": 0.50789,
+            "weighted_dynamic_nav": 0.6301
+          },
+          "by_family_success": {
+            "combat_encounter_sim": "5/6",
+            "multi_gate_dungeon": "6/6",
+            "save_load_invariants": "4/6",
+            "weighted_dynamic_nav": "5/6"
+          }
+        },
+        "smoke_greedy": {
+          "roots": 24,
+          "successes": 12,
+          "success_rate": 0.5,
+          "mean_verified_gain": 0.45077,
+          "mean_verified_gain_exact": "9369546923256236402137527879793/20785532567703727544404733403900",
+          "mean_experiments_spent": 4.0,
+          "mean_work_spent": 899.3,
+          "by_family_gain": {
+            "combat_encounter_sim": 0.0,
+            "multi_gate_dungeon": 0.9524,
+            "save_load_invariants": 0.0,
+            "weighted_dynamic_nav": 0.85069
+          },
+          "by_family_success": {
+            "combat_encounter_sim": "0/6",
+            "multi_gate_dungeon": "6/6",
+            "save_load_invariants": "0/6",
+            "weighted_dynamic_nav": "6/6"
+          }
+        },
+        "audit_first": {
+          "roots": 24,
+          "successes": 23,
+          "success_rate": 0.9583,
+          "mean_verified_gain": 0.83206,
+          "mean_verified_gain_exact": "1496716921234191096087432716178987737313058372750087618307/1798804859350541193225569010514330179847004153724633657600",
+          "mean_experiments_spent": 4.0,
+          "mean_work_spent": 2733.1,
+          "by_family_gain": {
+            "combat_encounter_sim": 0.92468,
+            "multi_gate_dungeon": 0.96623,
+            "save_load_invariants": 0.58665,
+            "weighted_dynamic_nav": 0.85069
+          },
+          "by_family_success": {
+            "combat_encounter_sim": "6/6",
+            "multi_gate_dungeon": "6/6",
+            "save_load_invariants": "5/6",
+            "weighted_dynamic_nav": "6/6"
+          }
+        },
+        "ucb_info_gain": {
+          "roots": 24,
+          "successes": 23,
+          "success_rate": 0.9583,
+          "mean_verified_gain": 0.86401,
+          "mean_verified_gain_exact": "259030222597359488259491318832744069726700461198525078077/299800809891756865537594835085721696641167358954105609600",
+          "mean_experiments_spent": 4.0,
+          "mean_work_spent": 4295.2,
+          "by_family_gain": {
+            "combat_encounter_sim": 0.9315,
+            "multi_gate_dungeon": 0.96854,
+            "save_load_invariants": 0.7053,
+            "weighted_dynamic_nav": 0.85069
+          },
+          "by_family_success": {
+            "combat_encounter_sim": "6/6",
+            "multi_gate_dungeon": "6/6",
+            "save_load_invariants": "5/6",
+            "weighted_dynamic_nav": "6/6"
+          }
+        },
+        "dory_npu_loops2": {
+          "roots": 24,
+          "successes": 21,
+          "success_rate": 0.875,
+          "mean_verified_gain": 0.73901,
+          "mean_verified_gain_exact": "29150657980391898090568884890972523062649980905526297/39445312413804971070129247530603150701102004357757440",
+          "mean_experiments_spent": 4.0,
+          "mean_work_spent": 1698.2,
+          "by_family_gain": {
+            "combat_encounter_sim": 0.91455,
+            "multi_gate_dungeon": 0.96623,
+            "save_load_invariants": 0.45424,
+            "weighted_dynamic_nav": 0.62103
+          },
+          "by_family_success": {
+            "combat_encounter_sim": "6/6",
+            "multi_gate_dungeon": "6/6",
+            "save_load_invariants": "3/6",
+            "weighted_dynamic_nav": "6/6"
+          }
+        },
+        "exhaustive_oracle_ceiling": {
+          "roots": 24,
+          "successes": 23,
+          "success_rate": 0.9583,
+          "mean_verified_gain": 0.86401,
+          "mean_verified_gain_exact": "259030222597359488259491318832744069726700461198525078077/299800809891756865537594835085721696641167358954105609600",
+          "mean_experiments_spent": 0.0,
+          "mean_work_spent": 0.0,
+          "by_family_gain": {
+            "combat_encounter_sim": 0.9315,
+            "multi_gate_dungeon": 0.96854,
+            "save_load_invariants": 0.7053,
+            "weighted_dynamic_nav": 0.85069
+          },
+          "by_family_success": {
+            "combat_encounter_sim": "6/6",
+            "multi_gate_dungeon": "6/6",
+            "save_load_invariants": "5/6",
+            "weighted_dynamic_nav": "6/6"
+          }
+        }
+      },
+      "evalmath_cluster_stats": {
+        "dory_vs_fixed_signflip": {
+          "roots": 24,
+          "mean_gain_delta": "-6990927040236001788557329/78936534552739468490995200",
+          "mean_gain_delta_float": -0.08856,
+          "p_exact": "639/6667",
+          "p_float": 0.095845,
+          "method": "monte_carlo_cluster_sign_flip"
+        },
+        "dory_vs_random_signflip": {
+          "roots": 24,
+          "mean_gain_delta": "11779613453293660550904622461239333863039/655057879520596295831686064432880206092800",
+          "mean_gain_delta_float": 0.01798,
+          "p_exact": "16736/20001",
+          "p_float": 0.836758,
+          "method": "monte_carlo_cluster_sign_flip"
+        },
+        "dory_vs_smoke_greedy_signflip": {
+          "roots": 24,
+          "mean_gain_delta": "68410319181552586681662814705916108167967097373891/237336416448886709206553835924206682918784623091200",
+          "mean_gain_delta_float": 0.28824,
+          "p_exact": "233/20001",
+          "p_float": 0.011649,
+          "method": "monte_carlo_cluster_sign_flip"
+        },
+        "ucb_vs_fixed_signflip": {
+          "roots": 24,
+          "mean_gain_delta": "3022868262331763310233074665719/82978928152299302444770492068480",
+          "mean_gain_delta_float": 0.03643,
+          "p_exact": "2/6667",
+          "p_float": 0.0003,
+          "method": "monte_carlo_cluster_sign_flip"
+        }
+      }
+    }
+  },
+  "datagoblin_export_manifest": {
+    "schema": "DataGoblin/NEON-LUDO-01/export-manifest/v1",
+    "total_training_records": 502,
+    "estimated_training_tokens": 348165,
+    "quarantined_eval_records": 443,
+    "lanes": {
+      "verified_game_dev_solutions": {
+        "records": 228,
+        "bytes": 708215,
+        "estimated_tokens": 177053,
+        "sha256": "b7d66cf2dc741b5abb431a74440f4fcbbf77cb148b57dd809c9d0c771ed197f0"
+      },
+      "repair_trajectories": {
+        "records": 35,
+        "bytes": 70538,
+        "estimated_tokens": 17634,
+        "sha256": "2e86c674237c01ff1869a9ca410f2e2d16d8858f5b30a947062430366d073677"
+      },
+      "research_taste_annotations": {
+        "records": 21,
+        "bytes": 28760,
+        "estimated_tokens": 7190,
+        "sha256": "45eaabcf89060f904e8dcc7b4a4aa6db9fe8c5c608fecc9679263e53c491446c"
+      },
+      "experiment_proposals_predictions": {
+        "records": 23,
+        "bytes": 38288,
+        "estimated_tokens": 9572,
+        "sha256": "e94549ea2f26998968ca3b738b243268fc758877db175deff5386280ac7f8c0d"
+      },
+      "dory_controller_observations_actions": {
+        "records": 48,
+        "bytes": 187234,
+        "estimated_tokens": 46808,
+        "sha256": "3a8d9a005d98b12af4efa059cbfc1dd6a322bdfdcdde54032d5d4d5906e1566c"
+      },
+      "optimization_attempts": {
+        "records": 12,
+        "bytes": 19748,
+        "estimated_tokens": 4937,
+        "sha256": "6c5bd260e2004d21c06156eb958312ad8692a90aedb366baeb983ca45472cf84"
+      },
+      "long_context_lab_notebooks": {
+        "records": 65,
+        "bytes": 71580,
+        "estimated_tokens": 17895,
+        "sha256": "1364da47db792d644a0fcc7363439178e30806725870b5a6529941b1dfd874fd"
+      },
+      "cross_model_disagreement_adjudication": {
+        "records": 39,
+        "bytes": 79167,
+        "estimated_tokens": 19791,
+        "sha256": "1f9dca2e99c4eae13ccced734d64e0ecd3cc441a0a656bcb21036c5c62272695"
+      },
+      "creative_mechanics_induction": {
+        "records": 18,
+        "bytes": 29714,
+        "estimated_tokens": 7428,
+        "sha256": "bbc18525109d2e0011a8ea549676fd1807cff622d642a31bf2ad0617a39c0f34"
+      },
+      "agonizing_trajectories": {
+        "records": 13,
+        "bytes": 159428,
+        "estimated_tokens": 39857,
+        "sha256": "95ceecb483c194b2f2b65e40781dbae18bcc5e0ed27a3d8688f9228564a5c9a8"
+      }
+    }
+  },
+  "ledger_summary": {
+    "chain_valid": true,
+    "evidence_records": 1528,
+    "by_lane": {
+      "adjudication": 91,
+      "lane_a_inkymini": 810,
+      "lane_b_bonsai_gpu": 338,
+      "lane_c_dory_npu": 93,
+      "prospective_confirm": 32,
+      "recursive_loop": 19,
+      "recursive_loop_wave2": 19,
+      "recursive_loop_wave3": 44,
+      "recursive_loop_wave4": 22,
+      "recursive_loop_wave5": 6,
+      "rq12_hard_longctx": 24,
+      "rq13_expansion": 24,
+      "rq16_distillation": 6
+    },
+    "by_benchmark_family": {
+      "agonist_agn01_induction": 18,
+      "arm_f_routing_art_assets": 4,
+      "arm_f_routing_character_design": 4,
+      "arm_f_routing_debugging": 4,
+      "arm_f_routing_engine_architecture": 4,
+      "arm_f_routing_game_design_humanities": 4,
+      "arm_f_routing_game_design_math": 4,
+      "arm_f_routing_game_writing": 4,
+      "arm_f_routing_performance": 4,
+      "gameautoresearch_hex13": 8,
+      "gameautoresearch_hex13_anytime": 7,
+      "gameautoresearch_hex13_optimization": 8,
+      "long_context_hard_multihop": 24,
+      "long_context_notebook": 80,
+      "ludo_gar02_combat_encounter_sim": 26,
+      "ludo_gar02_distilled_student": 12,
+      "ludo_gar02_multi_gate_dungeon": 26,
+      "ludo_gar02_save_load_invariants": 26,
+      "ludo_gar02_weighted_dynamic_nav": 26,
+      "ludojinn": 30,
+      "ludojinn_art_assets": 145,
+      "ludojinn_character_design": 159,
+      "ludojinn_debugging": 127,
+      "ludojinn_engine_architecture": 264,
+      "ludojinn_game_design_humanities": 123,
+      "ludojinn_game_design_math": 123,
+      "ludojinn_game_writing": 123,
+      "ludojinn_performance": 141
+    },
+    "api_cache": {
+      "cached_requests": 648,
+      "prompt_tokens": 920303,
+      "completion_tokens": 259952,
+      "total_usd_cost": 0.0
+    },
+    "research_queue": [
+      {
+        "qid": "RQ-01",
+        "priority": 0.98,
+        "status": "completed",
+        "family": "gameautoresearch_hex13",
+        "question": "Can iterative InkyMini hypothesis proposals optimize Hex 13x13 bridge/offense/defense/lookahead policy weights beyond the 80.0 panel score baseline on native HexGames without clock breaches?",
+        "evidence_ceiling_reason": "4 rounds completed; dev score 90.0 -> 90.0"
+      },
+      {
+        "qid": "RQ-02",
+        "priority": 0.94,
+        "status": "completed",
+        "family": "ludojinn_character_art",
+        "question": "Why does Inkling-2-Mini score 0% on LudoJinn `character_design`? Can structured constraint checklists + repair loops diagnose and fix the failure mode on train roots without hurting other competencies?",
+        "evidence_ceiling_reason": "Root cause isolated ({'goal': 8}); train pass jumped 0/8 -> 8/8"
+      },
+      {
+        "qid": "RQ-08",
+        "priority": 0.93,
+        "status": "completed",
+        "family": "ludojinn_character_art",
+        "question": "Prospective neon_dev test of character_design fix + art_assets diagnosis",
+        "evidence_ceiling_reason": "neon_dev character_design: 0/6 -> 6/6; train art_assets: 0/8 -> 3/8 (fails={'contract': 8})"
+      },
+      {
+        "qid": "RQ-09",
+        "priority": 0.91,
+        "status": "completed",
+        "family": "gameautoresearch_hex13",
+        "question": "Compare native upstream Hex-13 RL starter vs 2-ply tactical lookahead",
+        "evidence_ceiling_reason": "45s CPU RL starter (0 games)=None vs reference=83.33 vs tactical_lookahead_k4=96.67 vs k8=100.0"
+      },
+      {
+        "qid": "RQ-03",
+        "priority": 0.9,
+        "status": "completed",
+        "family": "ludo_gar02_mutants",
+        "question": "Does budget-aware stress prioritization reduce wasted generations and mutant false-promotions on LUDO-GAR-02 dynamic obstacles and save/load invariants compared to smoke-greedy and static baselines?",
+        "evidence_ceiling_reason": "Verified across 24 dev + 24 sealed confirm LUDO-GAR-02 worlds: budget-aware stress prioritization (UCB/Distilled Student 23/24, gain=0.864, p=0.0003 vs fixed) & Dory NPU (21/24 full / 23/24 myopic_depth1; confirm 21/24, gain=0.739, p=0.0116 vs smoke_greedy 12/24, 0.451) eliminate 100% of shallow-smoke mutant false promotions."
+      },
+      {
+        "qid": "RQ-12",
+        "priority": 0.89,
+        "status": "completed",
+        "family": "long_context_lab_notebooks",
+        "question": "Does true full-context (up to 60K) outperform selective retrieval, compacted history, and periodic summaries on untagged multi-hop revision overrides?",
+        "evidence_ceiling_reason": "Strategies at 16K: {'full_context': '4/4', 'selective_retrieval': '3/4', 'compacted_history': '0/4', 'periodic_summary': '0/4'}; Full-ctx scaling: {'4096': '2/2', '16384': '2/2', '32768': '2/2', '56000': '2/2'}"
+      },
+      {
+        "qid": "RQ-10",
+        "priority": 0.88,
+        "status": "completed",
+        "family": "ludo_gar02_mutants",
+        "question": "LLM diagnosis of LUDO-GAR-02 smoke-surviving mutants across all 4 families",
+        "evidence_ceiling_reason": "700-tok truncation caused 0/4; increasing budget to 1600 tok achieved 4/4 exact best+mutant diagnoses"
+      },
+      {
+        "qid": "RQ-04",
+        "priority": 0.85,
+        "status": "completed",
+        "family": "creative_mechanics_induction",
+        "question": "Can InkyMini induce novel playable counterfactual game mechanics (AGN-01/SweepWeave compatible pairs) whose single-prerequisite intervention flips the deterministically verified optimal action?",
+        "evidence_ceiling_reason": "Verified 4/6 novel counterfactual mechanics pairs (rejected=2)"
+      },
+      {
+        "qid": "RQ-05",
+        "priority": 0.8,
+        "status": "queued",
+        "family": "cross_model_adjudication",
+        "question": "Where do Base Inkling-2-Mini, Specialist Inkling-2-Mini, and Bonsai 2.5 27B disagree on game-dev tasks, and can deterministic verifier adjudication turn disagreements into high-signal DataGoblin training data?",
+        "evidence_ceiling_reason": null
+      },
+      {
+        "qid": "RQ-06",
+        "priority": 0.76,
+        "status": "in_progress",
+        "family": "long_context_lab_notebooks",
+        "question": "Does full-context (16K-64K) laboratory notebook retention on Bonsai 2.5 27B outperform selective retrieval, compacted histories, and periodic summaries on multi-revision game engineering?",
+        "evidence_ceiling_reason": "Inkling-2-Mini 64K baseline done ({'full_context': {'passes': '6/6', 'pass_rate': 1.0, 'mean_prompt_tokens': 25698.5, 'mean_wall_s': 4.88}, 'selective_retrieval': {'passes': '6/6', 'pass_rate': 1.0, 'mean_prompt_tokens': 483.3, 'mean_wall_s': 4.31}, 'compacted_history': {'passes': '6/6', 'pass_rate': 1.0, 'mean_prompt_tokens': 258.5, 'mean_wall_s': 3.75}, 'periodic_summary': {'passes': '6/6', 'pass_rate': 1.0, 'mean_prompt_tokens': 297.5, 'mean_wall_s': 3.39}}); awaiting GPU release for Bonsai 2.5 27B Arm E comparison"
+      },
+      {
+        "qid": "RQ-07",
+        "priority": 0.72,
+        "status": "completed",
+        "family": "dory_npu_distillation",
+        "question": "Can Dory 1.0 4B XDNA2 NPU controller traces (loops=1/2/4) distinguish valid stress candidates from smoke-surviving mutants well enough to distill into a dedicated DataGoblin Agonist controller?",
+        "evidence_ceiling_reason": "Distilled DataGoblin-Agonist student trained strictly on train traces hit 23/24 (gain=0.85837) dev and 23/24 (gain=0.86401) sealed confirm at 0.135ms/decision (~25,000x faster than Dory NPU); Dory myopic_depth1 full-dev=23/24 (gain=0.75747, 96/96 NPU calls, 0 fallbacks)."
+      }
+    ]
+  },
+  "arm_h_calibrated_joint_coordinator": {
+    "dev_frozen_policy": {
+      "art_assets": "local_bonsai",
+      "character_design": "local_bonsai",
+      "debugging": "local_bonsai",
+      "engine_architecture": "local_bonsai",
+      "game_design_humanities": "local_bonsai",
+      "game_design_math": "remote_inkymini",
+      "game_writing": "local_bonsai",
+      "performance": "local_bonsai"
+    },
+    "neon_dev": {
+      "api_calls_used": 6,
+      "generated_tokens": 5129,
+      "model_calls": 54,
+      "first": {
+        "macro_pass": 0.8958333333333334,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.16666666666666666,
+          "debugging": 1,
+          "art_assets": 1,
+          "character_design": 1,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 49,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.8958333333333334,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.16666666666666666,
+          "debugging": 1,
+          "art_assets": 1,
+          "character_design": 1,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 49,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "joint_arm_j_union": {
+        "macro_pass": 0.9375,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.5,
+          "debugging": 1,
+          "art_assets": 1,
+          "character_design": 1,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 51,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "vs_inky_base_signflip": {
+        "roots": 6,
+        "cases": 54,
+        "mean_root_effect": "7/18",
+        "mean_root_effect_float": 0.38889,
+        "per_root_effects": {
+          "Bramblewick": "2/9",
+          "Cinderbay": "1/3",
+          "Frostmill": "1/3",
+          "Loomhaven": "4/9",
+          "Mossgate": "5/9",
+          "Quarryford": "4/9"
+        },
+        "p_exact": "1/32",
+        "p_float": 0.03125,
+        "method": "exact_cluster_sign_flip"
+      },
+      "vs_bonsai_base_signflip": {
+        "roots": 6,
+        "cases": 54,
+        "mean_root_effect": "29/54",
+        "mean_root_effect_float": 0.53704,
+        "per_root_effects": {
+          "Bramblewick": "5/9",
+          "Cinderbay": "5/9",
+          "Frostmill": "4/9",
+          "Loomhaven": "5/9",
+          "Mossgate": "2/3",
+          "Quarryford": "4/9"
+        },
+        "p_exact": "1/32",
+        "p_float": 0.03125,
+        "method": "exact_cluster_sign_flip"
+      }
+    },
+    "neon_confirm": {
+      "api_calls_used": 6,
+      "generated_tokens": 5259,
+      "model_calls": 54,
+      "first": {
+        "macro_pass": 0.9166666666666666,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 1,
+          "character_design": 1,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 50,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.9166666666666666,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 1,
+          "character_design": 1,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 50,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "joint_arm_j_union": {
+        "macro_pass": 0.9583333333333334,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.6666666666666666,
+          "debugging": 1,
+          "art_assets": 1,
+          "character_design": 1,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 52,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "vs_inky_base_signflip": {
+        "roots": 6,
+        "cases": 54,
+        "mean_root_effect": "19/54",
+        "mean_root_effect_float": 0.35185,
+        "per_root_effects": {
+          "Chalkspire": "1/3",
+          "Emberford": "4/9",
+          "Galewatch": "1/3",
+          "Siltreach": "1/3",
+          "Tarnhollow": "1/3",
+          "Thornwell": "1/3"
+        },
+        "p_exact": "1/32",
+        "p_float": 0.03125,
+        "method": "exact_cluster_sign_flip"
+      },
+      "vs_bonsai_base_signflip": {
+        "roots": 6,
+        "cases": 54,
+        "mean_root_effect": "16/27",
+        "mean_root_effect_float": 0.59259,
+        "per_root_effects": {
+          "Chalkspire": "5/9",
+          "Emberford": "5/9",
+          "Galewatch": "5/9",
+          "Siltreach": "5/9",
+          "Tarnhollow": "5/9",
+          "Thornwell": "7/9"
+        },
+        "p_exact": "1/32",
+        "p_float": 0.03125,
+        "method": "exact_cluster_sign_flip"
+      }
+    }
+  }
+}

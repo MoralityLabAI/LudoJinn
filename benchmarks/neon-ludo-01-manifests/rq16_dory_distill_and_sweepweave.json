@@ -1,0 +1,212 @@
+{
+  "schema": "NEON-LUDO-01/rq16-dory-distill-and-sweepweave/v1",
+  "updated_utc": "2026-12-03T12:37:03.518471+00:00",
+  "rq16a_distilled_agonist_student": {
+    "checkpoint": "<CAMPAIGN_ROOT>\\checkpoints\\datagoblin_agonist_student\\agonist_student_gar02_v1.json",
+    "checkpoint_sha256": "7408d51fbbcaefb8d77cc7310a51eefdd7422f5774448b8f470532ac39300409",
+    "fit_meta": {
+      "train_decision_steps": 192,
+      "feature_dim": 18,
+      "train_imitation_accuracy": 1.0,
+      "weights_l2_norm": 5.7661
+    },
+    "dev_24_roots": {
+      "roots": 24,
+      "successes": 23,
+      "success_rate": 0.9583,
+      "mean_verified_gain": 0.85837,
+      "mean_verified_gain_exact": "266378136720446209051071487576137806494047785012764951/310331833021577622444707355480772649392312546988052600",
+      "mean_experiments_spent": 4.0,
+      "mean_work_spent": 4800.5,
+      "by_family_gain": {
+        "combat_encounter_sim": 0.92278,
+        "multi_gate_dungeon": 0.96623,
+        "save_load_invariants": 0.71456,
+        "weighted_dynamic_nav": 0.8299
+      },
+      "by_family_success": {
+        "combat_encounter_sim": "6/6",
+        "multi_gate_dungeon": "6/6",
+        "save_load_invariants": "5/6",
+        "weighted_dynamic_nav": "6/6"
+      }
+    },
+    "dev_decision_ms": 0.1337,
+    "confirm_24_roots": {
+      "roots": 24,
+      "successes": 23,
+      "success_rate": 0.9583,
+      "mean_verified_gain": 0.86401,
+      "mean_verified_gain_exact": "259030222597359488259491318832744069726700461198525078077/299800809891756865537594835085721696641167358954105609600",
+      "mean_experiments_spent": 4.0,
+      "mean_work_spent": 4295.2,
+      "by_family_gain": {
+        "combat_encounter_sim": 0.9315,
+        "multi_gate_dungeon": 0.96854,
+        "save_load_invariants": 0.7053,
+        "weighted_dynamic_nav": 0.85069
+      },
+      "by_family_success": {
+        "combat_encounter_sim": "6/6",
+        "multi_gate_dungeon": "6/6",
+        "save_load_invariants": "5/6",
+        "weighted_dynamic_nav": "6/6"
+      }
+    },
+    "confirm_decision_ms": 0.135,
+    "evalmath_student_vs_dory_dev": {
+      "roots": 24,
+      "mean_gain_delta": "58773113435280016621979912986829/445271642586343880192765286607200",
+      "mean_gain_delta_float": 0.13199,
+      "p_exact": "5/20001",
+      "p_float": 0.00025,
+      "method": "monte_carlo_cluster_sign_flip"
+    }
+  },
+  "rq16b_dory_myopic_depth1_dev24": {
+    "summary": {
+      "roots": 24,
+      "successes": 23,
+      "success_rate": 0.9583,
+      "mean_verified_gain": 0.75747,
+      "mean_verified_gain_exact": "1474783124757030081788917189298342881002321493488423101/1946978139122926826292105898286009319009031415128363200",
+      "mean_experiments_spent": 0.0,
+      "mean_work_spent": 0.0,
+      "by_family_gain": {
+        "combat_encounter_sim": 0.90173,
+        "multi_gate_dungeon": 0.95048,
+        "save_load_invariants": 0.5945,
+        "weighted_dynamic_nav": 0.58319
+      },
+      "by_family_success": {
+        "combat_encounter_sim": "6/6",
+        "multi_gate_dungeon": "6/6",
+        "save_load_invariants": "5/6",
+        "weighted_dynamic_nav": "6/6"
+      }
+    },
+    "telemetry": {
+      "npu_calls": 96,
+      "cpu_fallback_calls": 0,
+      "hardware": "AMD Ryzen AI 9 365 XDNA2 (aie2p)"
+    },
+    "evalmath_myopic_vs_full_dev": {
+      "roots": 24,
+      "mean_gain_delta": "9412684085572509603776359185965065366788492679/302646787011072299864966200577689868113029969600",
+      "mean_gain_delta_float": 0.0311,
+      "p_exact": "3689/6667",
+      "p_float": 0.553322,
+      "method": "monte_carlo_cluster_sign_flip"
+    }
+  },
+  "rq16c_neon_confirm_sweepweave": {
+    "base": {
+      "checked": 6,
+      "valid": 6,
+      "details": [
+        {
+          "case_id": "chalkspire-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\chalkspire-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "emberford-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\emberford-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "galewatch-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\galewatch-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "siltreach-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\siltreach-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "tarnhollow-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\tarnhollow-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "thornwell-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\thornwell-0-encounter.swmd.min.md"
+        }
+      ]
+    },
+    "routed_tracks": {
+      "checked": 5,
+      "valid": 5,
+      "details": [
+        {
+          "case_id": "emberford-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\emberford-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "galewatch-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\galewatch-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "siltreach-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\siltreach-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "tarnhollow-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\tarnhollow-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "thornwell-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\thornwell-0-encounter.swmd.min.md"
+        }
+      ]
+    },
+    "adaptive_trm": {
+      "checked": 6,
+      "valid": 6,
+      "details": [
+        {
+          "case_id": "chalkspire-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\chalkspire-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "emberford-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\emberford-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "galewatch-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\galewatch-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "siltreach-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\siltreach-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "tarnhollow-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\tarnhollow-0-encounter.swmd.min.md"
+        },
+        {
+          "case_id": "thornwell-0-encounter",
+          "valid": true,
+          "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\thornwell-0-encounter.swmd.min.md"
+        }
+      ]
+    }
+  },
+  "datagoblin_handoff": {
+    "total_training_records": 481,
+    "estimated_training_tokens": 342519,
+    "evaluation_item_count": 289
+  }
+}
