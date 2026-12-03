@@ -5,7 +5,8 @@ import json
 from dataclasses import asdict
 from pathlib import Path
 
-from .control import ControlMesh, RecursiveRouter
+from .allocation_trial import load_policy
+from .control import MIN_SKILL_CONFIDENCE, ControlMesh, RecursiveRouter
 from .data import TRACKS, make_cases
 from .evalmath import audit
 from .experiment import digest, manifest
@@ -31,11 +32,13 @@ def main():
     generate = commands.add_parser("generate")
     generate.add_argument("request", type=Path, help="JSON with brief, inputs and output_fields")
     generate.add_argument("--run", type=Path, help="Experiment directory with the frozen selection")
-    generate.add_argument("--routing-run", type=Path, help="Use the guarded routing experiment deployment")
+    deployment = generate.add_mutually_exclusive_group()
+    deployment.add_argument("--routing-run", type=Path, help="Use the guarded routing experiment deployment")
+    deployment.add_argument("--allocation-run", type=Path, help="Use the TRM trained on saved paired rollouts")
+    deployment.add_argument("--candidate", action="store_true", help="Use the selected trained bundle as an exploratory run")
     generate.add_argument("--key-file", type=Path)
     generate.add_argument("--renderer", choices=("tml", "hf"), default="tml")
     generate.add_argument("--max-tokens", type=int, default=1200)
-    generate.add_argument("--candidate", action="store_true", help="Use the selected trained bundle as an exploratory run")
     grade = commands.add_parser("grade")
     grade.add_argument("split", choices=("train", "dev", "test", "routing_test"))
     grade.add_argument("artifact", type=Path, help="JSON map of case IDs to submitted objects")
@@ -61,10 +64,10 @@ def main():
         passes = router.route({"brief": args.brief, "output_fields": {}})
         skill = max(passes[-1], key=passes[-1].get)
         result = {"skill": skill, "confidence": passes[-1][skill],
-                  "track": TRACKS[skill] if passes[-1][skill] >= 0.55 else None, "passes": passes}
+                  "track": TRACKS[skill] if passes[-1][skill] >= MIN_SKILL_CONFIDENCE else None, "passes": passes}
     elif args.command == "generate":
-        if args.routing_run and (not args.run or args.candidate):
-            parser.error("--routing-run requires --run and uses the deployment gate")
+        if not args.run and (args.routing_run or args.allocation_run or args.candidate):
+            parser.error("A deployment option requires --run")
         request = json.loads(args.request.read_text(encoding="utf-8"))
         if not (type(request) is dict and set(request) == {"brief", "inputs", "output_fields"}
                 and type(request["brief"]) is str and type(request["inputs"]) is dict
@@ -73,6 +76,7 @@ def main():
         checkpoints = {}
         effort = 0.2
         router_path = None
+        allocator = None
         renderer = args.renderer
         if args.run:
             router_path = args.run / "router.npz"
@@ -82,6 +86,9 @@ def main():
             selection = json.loads((args.run / "selection.json").read_text(encoding="ascii"))
             if args.candidate or selection["promoted_dev"] != "base":
                 checkpoints = selection["sampling"]
+            if args.allocation_run:
+                allocator = load_policy(args.allocation_run, plan, selection, router_path)
+                checkpoints = selection["sampling"]
             if args.routing_run:
                 routing = json.loads((args.routing_run / "report.json").read_text(encoding="ascii"))
                 frozen = json.loads((args.routing_run / "selection.json").read_text(encoding="ascii"))
@@ -89,10 +96,10 @@ def main():
                     raise ValueError("Routing report does not match the frozen parent trial")
                 confirmed = routing.get("confirmation", {}).get("decision", {}).get("promote")
                 checkpoints = frozen["sampling"] if confirmed and routing["dev_decision"]["promote"] else {}
-        elif args.candidate:
-            parser.error("--candidate requires --run")
         backend = TinkerBackend(args.key_file, effort=effort, renderer=renderer)
-        result = ControlMesh(load_router(router_path)).run(request, backend, checkpoints, args.max_tokens)
+        result = ControlMesh(load_router(router_path), allocator=allocator).run(
+            request, backend, checkpoints, args.max_tokens,
+        )
     elif args.command == "grade":
         cases = list(make_cases(args.split))
         entries = json.loads(args.artifact.read_text(encoding="utf-8"))

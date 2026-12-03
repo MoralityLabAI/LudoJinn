@@ -55,6 +55,17 @@ python -m gamejinn generate request.json --run runs/inky-mini-windows --routing-
 
 The completed Tinker pilot trained three adapters in each of two rounds. The strongest complete adapter set tied the base on the initial held-out macro score at 64.6%. The follow-up uses the round-one Systems and Narrative adapters and the base model for Visual. On fresh confirmation worlds, it passed 17 of 27 cases versus 13 of 27 for the base, raising the macro score from 47.9% to 64.6%. Performance and game design humanities accounted for the increase. The complete scorecards, six training receipts, promotion decisions, and EvalMath hashes are in the [Tinker pilot report](benchmarks/tinker-pilot.json).
 
+## TRM allocator trained on rollouts
+
+The allocator uses the frozen skill router's probabilities to estimate how much a compatible expert improves the chance of a first-attempt pass. Three recurrent passes share weights and refine the estimate. The fit used 27 paired development cases from the saved base and round-one rollouts. It makes a specialist call when the estimated gain reaches 15 percentage points. The base model handles the remaining cases.
+
+```sh
+python -m gamejinn.allocation_trial --run runs/inky-mini-windows --routing-run runs/inky-mini-routing --out runs/rollout-trm
+python -m gamejinn generate request.json --run runs/inky-mini-windows --allocation-run artifacts/rollout-trm
+```
+
+On the existing complete test panel, the learned policy replayed 21 of 27 successful first attempts. The base passed 18 and the previous track gate passed 19. It matched the track gate at 17 passes on the second replay and used six specialist calls versus 21 first-attempt specialist calls for that gate. The one-pass ablation selected the same actions on both panels. The evidence covers retrospective replay and the compatible expert logged for each case. [Rollout allocator results](benchmarks/rollout-trm.json)
+
 ## Upstream integrations
 
 Export an original encounter to the SweepWeave schema. The GPTStoryworld checkout supplies its validator and minified SWMD converter.

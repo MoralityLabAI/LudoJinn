@@ -18,6 +18,7 @@ LABELS = tuple(TRACKS)
 FEATURES = 192
 HIDDEN = 32
 RECURSIONS = 3
+MIN_SKILL_CONFIDENCE = 0.55
 DEPENDENCIES = {
     "engine_architecture": ("debugging",),
     "performance": ("engine_architecture",),
@@ -131,10 +132,11 @@ def prompt(visible, skill=None):
 class ControlMesh:
     """Choose a local specialist, reconciliation, or general fallback."""
 
-    def __init__(self, router, calls=2, threshold=0.55):
+    def __init__(self, router, calls=2, threshold=MIN_SKILL_CONFIDENCE, allocator=None):
         if calls not in (1, 2) or not 0 < threshold < 1:
             raise ValueError("Invalid call budget or confidence threshold")
         self.router, self.calls, self.threshold = router, calls, threshold
+        self.allocator = allocator
 
     def run(self, visible, backend, checkpoints, token_limit):
         if token_limit < self.calls:
@@ -148,9 +150,11 @@ class ControlMesh:
                     "public JSON object and required fields", ("creative quality needs a review",))
         operation = "specialize" if confidence >= self.threshold else "general"
         track = TRACKS[skill] if operation == "specialize" else None
+        allocation = self.allocator.select(distribution[-1], track, checkpoints) if self.allocator else None
+        checkpoint = checkpoints.get(track) if allocation is None or allocation["selected"] == track else None
         messages = prompt(visible, skill if track else None)
         allowance = (token_limit * 3 // 4) if self.calls > 1 else token_limit
-        first = backend.sample(checkpoints.get(track), messages, max_tokens=allowance)
+        first = backend.sample(checkpoint, messages, max_tokens=allowance)
         problem = contract(fields, parse(first["text"]))
         attempts = [first]
         if problem and self.calls > 1:
@@ -160,11 +164,11 @@ class ControlMesh:
                 f"Reconcile the artifact contract before output. {problem} "
                 f"Cross-check the {dependency.replace('_', ' ')} constraints already given in the brief."
             )})
-            attempts.append(backend.sample(checkpoints.get(track), revision,
+            attempts.append(backend.sample(checkpoint, revision,
                                            max_tokens=token_limit - first["generated_tokens"]))
             operation = "reconcile"
         state = "valid" if not contract(fields, parse(attempts[-1]["text"])) else "unverified"
-        return {
+        result = {
             "attempts": attempts,
             "route": skill,
             "track": track,
@@ -172,3 +176,6 @@ class ControlMesh:
             "passes": distribution,
             "unit": asdict(replace(unit, local_state=state)),
         }
+        if allocation:
+            result["allocation"] = allocation
+        return result
