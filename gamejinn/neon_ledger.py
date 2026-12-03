@@ -356,7 +356,7 @@ class DataGoblinExporter:
 
         # Strict split isolation: dev / confirmation / exposed splits NEVER enter training pool!
         is_eval_split = split in EVAL_ONLY_SPLITS or split.endswith("_dev") or split.endswith("_confirm")
-        training_eligible = (not is_eval_split) and (rights in ("project_original", "permission_confirmed"))
+        training_eligible = (split in ("train", "nl02_train")) and (not is_eval_split) and (rights in ("project_original", "permission_confirmed"))
         target_dir = self.export_dir if training_eligible else (self.export_dir / "eval_quarantine")
         target_dir.mkdir(parents=True, exist_ok=True)
 
