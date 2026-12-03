@@ -1,0 +1,7 @@
+# GAR-01 native dungeon pilot
+
+Original LudoJinn source and historical receipts: 72fea5f03bd21bf176a2573066c9815276a8f325. EvalMath controller: https://github.com/MoralityLabAI/EvalMath/pull/130 (ac0bcde393b57cf8dd61abe4a9a1576ae7ee03ae). Method inspiration: https://github.com/gameautoresearch/gameautoresearch.github.io/tree/main/.agents/skills/game-autoresearch.
+
+Uses original dungeon verifier with a deliberately detouring baseline, direct route and negative-playtest mutant. The original reference is already direct; this pilot cannot establish improvement over that reference. Work counts proposed transitions, not runtime. Smoke hides gate check but pays full verifier cost. Train has 24 cases across eight worlds; dev has three cases across three worlds. No test/routing_test evaluation. Fixed direct baseline expected to saturate the catalog. No model calls, hosted training or paid model compute. The existing GAR receipt flags native_ludojinn false by design; external report identifies adapter and must not be interpreted as a native certification. Train trajectories remain candidate-only until receipt and provenance review. CI has not yet been observed at authoring time.
+
+Next: independent structurally varied dungeon maps, actual engine measurements and isolated evaluators. Establish a source-pinned native binding and replay receipts before enabling native certification. Compare local Inkling controller against matched fixed and full-search controls; no hosted fallback.
