@@ -1,0 +1,263 @@
+{
+  "schema": "NEON-LUDO-01/rq12-hard-long-context/v1",
+  "updated_utc": "2026-12-03T02:01:57.923758+00:00",
+  "usd_cost": 0.0,
+  "by_context_length": {
+    "4096": {
+      "passes": "2/2",
+      "mean_prompt_tokens": 4090.0
+    },
+    "16384": {
+      "passes": "2/2",
+      "mean_prompt_tokens": 16884.5
+    },
+    "32768": {
+      "passes": "2/2",
+      "mean_prompt_tokens": 33938.0
+    },
+    "56000": {
+      "passes": "2/2",
+      "mean_prompt_tokens": 58163.5
+    }
+  },
+  "by_memory_strategy": {
+    "full_context": {
+      "passes": "4/4",
+      "pass_rate": 1.0,
+      "mean_prompt_tokens": 16882.2
+    },
+    "selective_retrieval": {
+      "passes": "3/4",
+      "pass_rate": 0.75,
+      "mean_prompt_tokens": 340.0
+    },
+    "compacted_history": {
+      "passes": "0/4",
+      "pass_rate": 0.0,
+      "mean_prompt_tokens": 138.5
+    },
+    "periodic_summary": {
+      "passes": "0/4",
+      "pass_rate": 0.0,
+      "mean_prompt_tokens": 458.2
+    }
+  },
+  "rows": [
+    {
+      "study": "hard_context_scaling",
+      "ctx_target": 4096,
+      "strategy": "full_context",
+      "task_id": "hard-lc-override-chain",
+      "passed": true,
+      "prompt_tokens": 4097,
+      "wall_s": 4.2
+    },
+    {
+      "study": "hard_context_scaling",
+      "ctx_target": 4096,
+      "strategy": "full_context",
+      "task_id": "hard-lc-distributed-damage",
+      "passed": true,
+      "prompt_tokens": 4083,
+      "wall_s": 4.75
+    },
+    {
+      "study": "hard_context_scaling",
+      "ctx_target": 16384,
+      "strategy": "full_context",
+      "task_id": "hard-lc-override-chain",
+      "passed": true,
+      "prompt_tokens": 16901,
+      "wall_s": 3.97
+    },
+    {
+      "study": "hard_context_scaling",
+      "ctx_target": 16384,
+      "strategy": "full_context",
+      "task_id": "hard-lc-distributed-damage",
+      "passed": true,
+      "prompt_tokens": 16868,
+      "wall_s": 4.87
+    },
+    {
+      "study": "hard_context_scaling",
+      "ctx_target": 32768,
+      "strategy": "full_context",
+      "task_id": "hard-lc-override-chain",
+      "passed": true,
+      "prompt_tokens": 33929,
+      "wall_s": 5.02
+    },
+    {
+      "study": "hard_context_scaling",
+      "ctx_target": 32768,
+      "strategy": "full_context",
+      "task_id": "hard-lc-distributed-damage",
+      "passed": true,
+      "prompt_tokens": 33947,
+      "wall_s": 4.99
+    },
+    {
+      "study": "hard_context_scaling",
+      "ctx_target": 56000,
+      "strategy": "full_context",
+      "task_id": "hard-lc-override-chain",
+      "passed": true,
+      "prompt_tokens": 58180,
+      "wall_s": 6.05
+    },
+    {
+      "study": "hard_context_scaling",
+      "ctx_target": 56000,
+      "strategy": "full_context",
+      "task_id": "hard-lc-distributed-damage",
+      "passed": true,
+      "prompt_tokens": 58147,
+      "wall_s": 5.96
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "full_context",
+      "task_id": "hard-lc-override-chain",
+      "passed": true,
+      "prompt_tokens": 16901,
+      "wall_s": 3.97
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "full_context",
+      "task_id": "hard-lc-distributed-damage",
+      "passed": true,
+      "prompt_tokens": 16868,
+      "wall_s": 4.87
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "full_context",
+      "task_id": "hard-lc-experiment-elimination",
+      "passed": true,
+      "prompt_tokens": 16881,
+      "wall_s": 4.24
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "full_context",
+      "task_id": "hard-lc-multifile-dep",
+      "passed": true,
+      "prompt_tokens": 16879,
+      "wall_s": 3.75
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "selective_retrieval",
+      "task_id": "hard-lc-override-chain",
+      "passed": true,
+      "prompt_tokens": 358,
+      "wall_s": 3.75
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "selective_retrieval",
+      "task_id": "hard-lc-distributed-damage",
+      "passed": true,
+      "prompt_tokens": 334,
+      "wall_s": 3.72
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "selective_retrieval",
+      "task_id": "hard-lc-experiment-elimination",
+      "passed": false,
+      "prompt_tokens": 332,
+      "wall_s": 6.8
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "selective_retrieval",
+      "task_id": "hard-lc-multifile-dep",
+      "passed": true,
+      "prompt_tokens": 336,
+      "wall_s": 3.73
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "compacted_history",
+      "task_id": "hard-lc-override-chain",
+      "passed": false,
+      "prompt_tokens": 134,
+      "wall_s": 3.94
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "compacted_history",
+      "task_id": "hard-lc-distributed-damage",
+      "passed": false,
+      "prompt_tokens": 145,
+      "wall_s": 3.75
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "compacted_history",
+      "task_id": "hard-lc-experiment-elimination",
+      "passed": false,
+      "prompt_tokens": 140,
+      "wall_s": 3.75
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "compacted_history",
+      "task_id": "hard-lc-multifile-dep",
+      "passed": false,
+      "prompt_tokens": 135,
+      "wall_s": 4.77
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "periodic_summary",
+      "task_id": "hard-lc-override-chain",
+      "passed": false,
+      "prompt_tokens": 454,
+      "wall_s": 4.98
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "periodic_summary",
+      "task_id": "hard-lc-distributed-damage",
+      "passed": false,
+      "prompt_tokens": 465,
+      "wall_s": 4.79
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "periodic_summary",
+      "task_id": "hard-lc-experiment-elimination",
+      "passed": false,
+      "prompt_tokens": 461,
+      "wall_s": 8.79
+    },
+    {
+      "study": "hard_strategy_comparison",
+      "ctx_target": 16384,
+      "strategy": "periodic_summary",
+      "task_id": "hard-lc-multifile-dep",
+      "passed": false,
+      "prompt_tokens": 453,
+      "wall_s": 5.77
+    }
+  ]
+}

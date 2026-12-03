@@ -1,0 +1,252 @@
+{
+  "schema": "NEON-LUDO-01/rq15-anytime-hex-and-gar02-perf/v1",
+  "updated_utc": "2026-12-03T02:39:16.412652+00:00",
+  "rq15a_anytime_hex13_summary": {
+    "anytime_k8_d48ms": {
+      "train_panel": 90.0,
+      "train_max_ms": 138.965,
+      "train_breaches": 98,
+      "dev_panel": 86.67,
+      "dev_elo": -1160,
+      "dev_max_ms": 174.557,
+      "dev_breaches": 84,
+      "promoted": false
+    },
+    "anytime_k8_d35ms": {
+      "train_panel": 90.0,
+      "train_max_ms": 158.995,
+      "train_breaches": 104,
+      "dev_panel": 90.0,
+      "dev_elo": -1080,
+      "dev_max_ms": 163.178,
+      "dev_breaches": 98,
+      "promoted": false
+    },
+    "anytime_k10_d42ms": {
+      "train_panel": 90.0,
+      "train_max_ms": 165.826,
+      "train_breaches": 112,
+      "dev_panel": 96.67,
+      "dev_elo": -840,
+      "dev_max_ms": 161.074,
+      "dev_breaches": 103,
+      "promoted": false
+    },
+    "finding": "Under CPU contention, even 1 unpruned ply-2 opponent sweep (~300 Dijkstra calls) + ply-1 sweep exceeds 80ms; 0/3 promoted over incumbent tactical_lookahead_k4."
+  },
+  "rq15b_gar02_real_us_vs_work_units": {
+    "multi_gate_dungeon": {
+      "reference": {
+        "smoke_mean_us": 109.0,
+        "smoke_mean_work_units": 232.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 1868.25,
+        "stress_p95_us": 3026.0,
+        "stress_mean_work_units": 6671.75,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.28
+      },
+      "cand_a": {
+        "smoke_mean_us": 41.5,
+        "smoke_mean_work_units": 24.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 191.75,
+        "stress_p95_us": 322.95,
+        "stress_mean_work_units": 407.5,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.4706
+      },
+      "cand_b": {
+        "smoke_mean_us": 14.0,
+        "smoke_mean_work_units": 28.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 103.25,
+        "stress_p95_us": 166.45,
+        "stress_mean_work_units": 263.25,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.3922
+      },
+      "cand_c": {
+        "smoke_mean_us": 14.0,
+        "smoke_mean_work_units": 28.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 46.75,
+        "stress_p95_us": 67.75,
+        "stress_mean_work_units": 73.0,
+        "stress_pass_rate": 0.0,
+        "us_per_work_unit": 0.6404
+      },
+      "cand_d": {
+        "smoke_mean_us": 9.0,
+        "smoke_mean_work_units": 24.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 107.0,
+        "stress_p95_us": 204.1,
+        "stress_mean_work_units": 285.75,
+        "stress_pass_rate": 0.5,
+        "us_per_work_unit": 0.3745
+      }
+    },
+    "combat_encounter_sim": {
+      "reference": {
+        "smoke_mean_us": 8.25,
+        "smoke_mean_work_units": 93.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 263.5,
+        "stress_p95_us": 375.35,
+        "stress_mean_work_units": 3686.25,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.0715
+      },
+      "cand_a": {
+        "smoke_mean_us": 24.25,
+        "smoke_mean_work_units": 8.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 191.75,
+        "stress_p95_us": 349.15,
+        "stress_mean_work_units": 419.0,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.4576
+      },
+      "cand_b": {
+        "smoke_mean_us": 19.5,
+        "smoke_mean_work_units": 25.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 218.5,
+        "stress_p95_us": 344.15,
+        "stress_mean_work_units": 369.25,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.5917
+      },
+      "cand_c": {
+        "smoke_mean_us": 10.5,
+        "smoke_mean_work_units": 6.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 62.0,
+        "stress_p95_us": 107.85,
+        "stress_mean_work_units": 225.5,
+        "stress_pass_rate": 0.0,
+        "us_per_work_unit": 0.2749
+      },
+      "cand_d": {
+        "smoke_mean_us": 3.0,
+        "smoke_mean_work_units": 6.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 69.0,
+        "stress_p95_us": 131.35,
+        "stress_mean_work_units": 225.5,
+        "stress_pass_rate": 0.0,
+        "us_per_work_unit": 0.306
+      }
+    },
+    "save_load_invariants": {
+      "reference": {
+        "smoke_mean_us": 2.75,
+        "smoke_mean_work_units": 36.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 55.5,
+        "stress_p95_us": 86.25,
+        "stress_mean_work_units": 2069.5,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.0268
+      },
+      "cand_a": {
+        "smoke_mean_us": 3.5,
+        "smoke_mean_work_units": 17.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 105.75,
+        "stress_p95_us": 178.85,
+        "stress_mean_work_units": 553.75,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.191
+      },
+      "cand_b": {
+        "smoke_mean_us": 4.0,
+        "smoke_mean_work_units": 13.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 93.5,
+        "stress_p95_us": 135.0,
+        "stress_mean_work_units": 535.5,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.1746
+      },
+      "cand_c": {
+        "smoke_mean_us": 2.0,
+        "smoke_mean_work_units": 8.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 31.25,
+        "stress_p95_us": 43.95,
+        "stress_mean_work_units": 200.0,
+        "stress_pass_rate": 0.0,
+        "us_per_work_unit": 0.1562
+      },
+      "cand_d": {
+        "smoke_mean_us": 1.75,
+        "smoke_mean_work_units": 5.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 49.0,
+        "stress_p95_us": 71.5,
+        "stress_mean_work_units": 127.0,
+        "stress_pass_rate": 0.75,
+        "us_per_work_unit": 0.3858
+      }
+    },
+    "weighted_dynamic_nav": {
+      "reference": {
+        "smoke_mean_us": 27.5,
+        "smoke_mean_work_units": 175.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 3405.75,
+        "stress_p95_us": 5392.85,
+        "stress_mean_work_units": 18267.0,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.1864
+      },
+      "cand_a": {
+        "smoke_mean_us": 39.75,
+        "smoke_mean_work_units": 76.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 1428.5,
+        "stress_p95_us": 2403.05,
+        "stress_mean_work_units": 2892.75,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.4938
+      },
+      "cand_b": {
+        "smoke_mean_us": 27.0,
+        "smoke_mean_work_units": 80.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 2884.75,
+        "stress_p95_us": 4074.15,
+        "stress_mean_work_units": 6665.25,
+        "stress_pass_rate": 1.0,
+        "us_per_work_unit": 0.4328
+      },
+      "cand_c": {
+        "smoke_mean_us": 26.25,
+        "smoke_mean_work_units": 76.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 1522.25,
+        "stress_p95_us": 2838.2,
+        "stress_mean_work_units": 2931.5,
+        "stress_pass_rate": 0.5,
+        "us_per_work_unit": 0.5193
+      },
+      "cand_d": {
+        "smoke_mean_us": 27.25,
+        "smoke_mean_work_units": 76.0,
+        "smoke_pass_rate": 1.0,
+        "stress_mean_us": 1002.5,
+        "stress_p95_us": 1612.05,
+        "stress_mean_work_units": 3255.25,
+        "stress_pass_rate": 0.0,
+        "us_per_work_unit": 0.308
+      }
+    }
+  },
+  "datagoblin_handoff_totals": {
+    "total_training_records": 481,
+    "estimated_training_tokens": 342519,
+    "evaluation_item_count": 174
+  }
+}

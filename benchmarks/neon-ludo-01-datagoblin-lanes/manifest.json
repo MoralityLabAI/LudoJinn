@@ -1,0 +1,68 @@
+{
+  "schema": "DataGoblin/NEON-LUDO-01/export-manifest/v1",
+  "total_training_records": 502,
+  "estimated_training_tokens": 348165,
+  "quarantined_eval_records": 471,
+  "lanes": {
+    "verified_game_dev_solutions": {
+      "records": 228,
+      "bytes": 708215,
+      "estimated_tokens": 177053,
+      "sha256": "b7d66cf2dc741b5abb431a74440f4fcbbf77cb148b57dd809c9d0c771ed197f0"
+    },
+    "repair_trajectories": {
+      "records": 35,
+      "bytes": 70538,
+      "estimated_tokens": 17634,
+      "sha256": "2e86c674237c01ff1869a9ca410f2e2d16d8858f5b30a947062430366d073677"
+    },
+    "research_taste_annotations": {
+      "records": 21,
+      "bytes": 28760,
+      "estimated_tokens": 7190,
+      "sha256": "45eaabcf89060f904e8dcc7b4a4aa6db9fe8c5c608fecc9679263e53c491446c"
+    },
+    "experiment_proposals_predictions": {
+      "records": 23,
+      "bytes": 38288,
+      "estimated_tokens": 9572,
+      "sha256": "e94549ea2f26998968ca3b738b243268fc758877db175deff5386280ac7f8c0d"
+    },
+    "dory_controller_observations_actions": {
+      "records": 48,
+      "bytes": 187234,
+      "estimated_tokens": 46808,
+      "sha256": "3a8d9a005d98b12af4efa059cbfc1dd6a322bdfdcdde54032d5d4d5906e1566c"
+    },
+    "optimization_attempts": {
+      "records": 12,
+      "bytes": 19748,
+      "estimated_tokens": 4937,
+      "sha256": "6c5bd260e2004d21c06156eb958312ad8692a90aedb366baeb983ca45472cf84"
+    },
+    "long_context_lab_notebooks": {
+      "records": 65,
+      "bytes": 71580,
+      "estimated_tokens": 17895,
+      "sha256": "1364da47db792d644a0fcc7363439178e30806725870b5a6529941b1dfd874fd"
+    },
+    "cross_model_disagreement_adjudication": {
+      "records": 39,
+      "bytes": 79167,
+      "estimated_tokens": 19791,
+      "sha256": "1f9dca2e99c4eae13ccced734d64e0ecd3cc441a0a656bcb21036c5c62272695"
+    },
+    "creative_mechanics_induction": {
+      "records": 18,
+      "bytes": 29714,
+      "estimated_tokens": 7428,
+      "sha256": "bbc18525109d2e0011a8ea549676fd1807cff622d642a31bf2ad0617a39c0f34"
+    },
+    "agonizing_trajectories": {
+      "records": 13,
+      "bytes": 159428,
+      "estimated_tokens": 39857,
+      "sha256": "95ceecb483c194b2f2b65e40781dbae18bcc5e0ed27a3d8688f9228564a5c9a8"
+    }
+  }
+}

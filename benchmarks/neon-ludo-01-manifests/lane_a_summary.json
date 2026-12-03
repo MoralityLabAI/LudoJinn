@@ -1,0 +1,386 @@
+{
+  "free_base_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "usd_cost": 0.0,
+  "arms": {
+    "dev_base": {
+      "split": "dev",
+      "arm": "base",
+      "first": {
+        "macro_pass": 0.5208333333333334,
+        "by_competency": {
+          "engine_architecture": 0.5,
+          "performance": 0,
+          "debugging": 1,
+          "art_assets": 0.6666666666666666,
+          "character_design": 0,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 0
+        },
+        "strict_passes": 14,
+        "case_count": 27,
+        "root_count": 3
+      },
+      "final": {
+        "macro_pass": 0.5208333333333334,
+        "by_competency": {
+          "engine_architecture": 0.5,
+          "performance": 0,
+          "debugging": 1,
+          "art_assets": 0.6666666666666666,
+          "character_design": 0,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 0
+        },
+        "strict_passes": 14,
+        "case_count": 27,
+        "root_count": 3
+      },
+      "route_correct": 27,
+      "generated_tokens": 18483,
+      "model_calls": 33,
+      "wall_s_sum": 208.76,
+      "usd_cost": 0.0
+    },
+    "neon_dev_base": {
+      "split": "neon_dev",
+      "arm": "base",
+      "first": {
+        "macro_pass": 0.5104166666666666,
+        "by_competency": {
+          "engine_architecture": 0.5833333333333334,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.16666666666666666,
+          "character_design": 0,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 0
+        },
+        "strict_passes": 28,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.5104166666666666,
+        "by_competency": {
+          "engine_architecture": 0.5833333333333334,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.16666666666666666,
+          "character_design": 0,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 0
+        },
+        "strict_passes": 28,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "route_correct": 54,
+      "generated_tokens": 34110,
+      "model_calls": 65,
+      "wall_s_sum": 371.37,
+      "usd_cost": 0.0
+    },
+    "dev_specialists_all": {
+      "split": "dev",
+      "arm": "specialists_all",
+      "first": {
+        "macro_pass": 0.5,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0,
+          "debugging": 0,
+          "art_assets": 1,
+          "character_design": 0.3333333333333333,
+          "game_writing": 0.6666666666666666,
+          "game_design_math": 0,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 15,
+        "case_count": 27,
+        "root_count": 3
+      },
+      "final": {
+        "macro_pass": 0.5,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0,
+          "debugging": 0,
+          "art_assets": 1,
+          "character_design": 0.3333333333333333,
+          "game_writing": 0.6666666666666666,
+          "game_design_math": 0,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 15,
+        "case_count": 27,
+        "root_count": 3
+      },
+      "route_correct": 27,
+      "generated_tokens": 6747,
+      "model_calls": 28,
+      "wall_s_sum": 142.16,
+      "usd_cost": 0.0
+    },
+    "neon_dev_specialists_all": {
+      "split": "neon_dev",
+      "arm": "specialists_all",
+      "first": {
+        "macro_pass": 0.625,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0,
+          "debugging": 0.5,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 0.5,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 36,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.625,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0,
+          "debugging": 0.5,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 0.5,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 36,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "route_correct": 54,
+      "generated_tokens": 8449,
+      "model_calls": 54,
+      "wall_s_sum": 197.85,
+      "usd_cost": 0.0
+    },
+    "neon_dev_routed_tracks": {
+      "split": "neon_dev",
+      "arm": "routed_tracks",
+      "first": {
+        "macro_pass": 0.7395833333333334,
+        "by_competency": {
+          "engine_architecture": 0.5833333333333334,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 39,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.7395833333333334,
+        "by_competency": {
+          "engine_architecture": 0.5833333333333334,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 39,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "route_correct": 54,
+      "generated_tokens": 23850,
+      "model_calls": 60,
+      "wall_s_sum": 3.14,
+      "usd_cost": 0.0
+    },
+    "neon_dev_adaptive_trm": {
+      "split": "neon_dev",
+      "arm": "adaptive_trm",
+      "first": {
+        "macro_pass": 0.7916666666666666,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 44,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "final": {
+        "macro_pass": 0.7916666666666666,
+        "by_competency": {
+          "engine_architecture": 1,
+          "performance": 0.3333333333333333,
+          "debugging": 1,
+          "art_assets": 0.8333333333333334,
+          "character_design": 0.16666666666666666,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 44,
+        "case_count": 54,
+        "root_count": 6
+      },
+      "route_correct": 54,
+      "generated_tokens": 18549,
+      "model_calls": 55,
+      "wall_s_sum": 3.55,
+      "usd_cost": 0.0
+    },
+    "train_teacher_rollouts": {
+      "split": "train",
+      "arm": "teacher_routed",
+      "first": {
+        "macro_pass": 0.8177083333333334,
+        "by_competency": {
+          "engine_architecture": 0.625,
+          "performance": 0.5,
+          "debugging": 0.9166666666666666,
+          "art_assets": 1,
+          "character_design": 0.5,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 86,
+        "case_count": 108,
+        "root_count": 4
+      },
+      "final": {
+        "macro_pass": 0.828125,
+        "by_competency": {
+          "engine_architecture": 0.625,
+          "performance": 0.5833333333333334,
+          "debugging": 0.9166666666666666,
+          "art_assets": 1,
+          "character_design": 0.5,
+          "game_writing": 1,
+          "game_design_math": 1,
+          "game_design_humanities": 1
+        },
+        "strict_passes": 87,
+        "case_count": 108,
+        "root_count": 4
+      },
+      "route_correct": 108,
+      "generated_tokens": 50587,
+      "model_calls": 122,
+      "wall_s_sum": 630.99,
+      "usd_cost": 0.0
+    }
+  },
+  "specialists": {
+    "systems": "tinker://1951928f-3e24-5641-bee9-9136d4b9b612:train:0/sampler_weights/neon-ludo-systems-free-r1",
+    "visual": "tinker://1951928f-3e24-5641-bee9-9136d4b9b612:train:1/sampler_weights/neon-ludo-visual-free-r1",
+    "narrative": "tinker://e264f1ee-4636-5cba-9512-c98df286432e:train:0/sampler_weights/neon-ludo-narrative-free-r1"
+  },
+  "routed_track_decisions": {
+    "systems": {
+      "keep_specialist": false,
+      "macro_delta": -0.375,
+      "by_skill_delta": {
+        "engine_architecture": 0.5,
+        "performance": 0,
+        "debugging": -1,
+        "game_design_math": -1
+      }
+    },
+    "visual": {
+      "keep_specialist": true,
+      "macro_delta": 0.33333333333333337,
+      "by_skill_delta": {
+        "art_assets": 0.33333333333333337,
+        "character_design": 0.3333333333333333
+      }
+    },
+    "narrative": {
+      "keep_specialist": true,
+      "macro_delta": 0.3333333333333333,
+      "by_skill_delta": {
+        "game_writing": -0.33333333333333337,
+        "game_design_humanities": 1
+      }
+    }
+  },
+  "routed_sampling": {
+    "visual": "tinker://1951928f-3e24-5641-bee9-9136d4b9b612:train:1/sampler_weights/neon-ludo-visual-free-r1",
+    "narrative": "tinker://e264f1ee-4636-5cba-9512-c98df286432e:train:0/sampler_weights/neon-ludo-narrative-free-r1"
+  },
+  "sweepweave_neon_dev": {
+    "checked": 6,
+    "valid": 6,
+    "details": [
+      {
+        "case_id": "bramblewick-0-encounter",
+        "valid": true,
+        "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\bramblewick-0-encounter.swmd.min.md"
+      },
+      {
+        "case_id": "cinderbay-0-encounter",
+        "valid": true,
+        "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\cinderbay-0-encounter.swmd.min.md"
+      },
+      {
+        "case_id": "frostmill-0-encounter",
+        "valid": true,
+        "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\frostmill-0-encounter.swmd.min.md"
+      },
+      {
+        "case_id": "loomhaven-0-encounter",
+        "valid": true,
+        "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\loomhaven-0-encounter.swmd.min.md"
+      },
+      {
+        "case_id": "mossgate-0-encounter",
+        "valid": true,
+        "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\mossgate-0-encounter.swmd.min.md"
+      },
+      {
+        "case_id": "quarryford-0-encounter",
+        "valid": true,
+        "swmd": "<CAMPAIGN_ROOT>\\queues\\lane_a\\sweepweave\\quarryford-0-encounter.swmd.min.md"
+      }
+    ]
+  },
+  "bonsai_sft_datasets": {
+    "stage1": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\stage1_original_train.jsonl",
+      "rows": 216
+    },
+    "stage2": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\stage2_orig_plus_inky.jsonl",
+      "rows": 303,
+      "inky_teachers": 87
+    },
+    "stage3": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\stage3_with_notebooks.jsonl",
+      "rows": 311,
+      "notebook_rows": 8
+    },
+    "val_dev": {
+      "path": "<CAMPAIGN_ROOT>\\checkpoints\\bonsai_data\\val_dev.jsonl",
+      "rows": 27
+    }
+  }
+}
