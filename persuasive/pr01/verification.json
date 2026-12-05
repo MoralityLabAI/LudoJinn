@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "exact_cases": 384,
+  "design_specs": 16,
+  "reference_trace_checks": 32,
+  "root_counts": {
+    "train": 20,
+    "dev": 8,
+    "heldout": 12
+  },
+  "catalog_entries": 166,
+  "sha256": {
+    "design-dev-prompts.jsonl": "d86efb1f90c125b5ee43f4626fb83cd2b740af4cbbf29d0dfc26d4f83356508b",
+    "design-dev.jsonl": "9c38199c56cc1f9e12f87cfee41504beff2a8fb8bed2a22de95101e643751456",
+    "design-heldout-prompts.jsonl": "0d7791ebc3198318162592b1b2cb18f77cd229ea551331811aca32edbd8db3c6",
+    "design-heldout.jsonl": "457799d9b752902b8d8df546f48143d408639ac581df5fcc38b88e9cf8ea3fcb",
+    "design-train-sft.jsonl": "e4f308a8f2e2a663e69242c882500515034524e057ac5c9fda4cfd4429dd8b06",
+    "design-train.jsonl": "bad1ef359c0509d0cf9c8f1856b12f46b98c612d4fc995aeb46f048cdec1ac63",
+    "dev-gold.jsonl": "683cceac39f875e4c92a6149dc50769911debd9d7d15d8ccd410f2d8bb36fc5b",
+    "dev.jsonl": "e94332fb135f218baaff94deba3a22cd03113cfbb933a0c5344f1e997d30dda3",
+    "games.jsonl": "80fff54e0309eb60a68557cb6ae3cb9ba7f0756563e9813f11251f803ac7ec02",
+    "heldout-gold.jsonl": "c61a54955d145c53b044b8477638e73985aaad96141b2b71daf47fd4da03cc6f",
+    "heldout.jsonl": "305123720d0a137968ec804c7ee26110f7da3e09cff52246975c6001e4dd3edf",
+    "train-gold.jsonl": "d135eb3ac0414dc4c05ae1b7e9bee63572d36e8c5239feb3148fea54f49cfff3",
+    "train-sft.jsonl": "f105f28d7b9cf5931cb66d2c4ceecf050334eefa1d6e3525379193c16c4314e0",
+    "train.jsonl": "5beabf76ff07bb5d3441ce8f2a76f557af702d63cc4bf53dcce2c08874d2517e"
+  }
+}
