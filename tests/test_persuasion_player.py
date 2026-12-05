@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pytest
 
-SCRIPT = Path(__file__).parents[1] / 'research' / 'persuasive-games' / 'pr01' / 'player_build.py'
+SCRIPT = Path(__file__).parents[1] / 'persuasive' / 'pr01' / 'player_build.py'
 spec = importlib.util.spec_from_file_location('player_build', SCRIPT)
 player = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(player)
