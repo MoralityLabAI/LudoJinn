@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameJinn Microgames</title><style>
+:root{color-scheme:dark}body{background:#17182a;color:#f7e8c9;font:18px monospace;max-width:760px;margin:2rem auto;padding:0 1rem}main{border:4px solid #e5bb68;background:#30304c;padding:1.4rem;box-shadow:8px 8px #11111c}h1{color:#ffcf70;font-size:1.6rem}button,select{font:inherit;background:#46547a;color:#fff;border:3px solid #9fd2bf;padding:.6rem;margin:.3rem;cursor:pointer}button:hover,button:focus{background:#6e7390}#screen{border:4px solid #111;background:#1c243c;min-height:6rem;padding:1rem;line-height:1.5}#stats{color:#9fd2bf}small{line-height:1.5}
+</style></head><body><main><h1>GAMEJINN MICROGAMES</h1><label for="game">Choose a game</label> <select id="game"></select><button id="restart">Restart</button><p id="stats"></p><div id="screen" aria-live="polite"></div><div id="choices"></div><p><small>Score and cost follow the original authored graphs. An ending is a terminal state; different paths can reach the same ending with different totals.</small></p></main><script>
+'use strict';
+const games = __GAME_DATA__;
+const select = document.getElementById('game'), screen = document.getElementById('screen');
+const choices = document.getElementById('choices'), stats = document.getElementById('stats');
+let game, state, score, cost;
+for (const [i, g] of games.entries()) { const o = document.createElement('option'); o.value=i; o.textContent=g.title; select.append(o); }
+function render(message) {
+  screen.textContent = message;
+  stats.textContent = `SCORE ${score}   COST ${cost}   STATE ${state}`;
+  choices.replaceChildren();
+  if (game.terminal.includes(state)) { const p=document.createElement('p'); p.textContent='ENDING — restart to try another path.'; choices.append(p); return; }
+  for (const edge of game.transitions.filter(e => e.state === state)) {
+    const button=document.createElement('button'); button.textContent=edge.action;
+    button.addEventListener('click', () => { score+=edge.score_delta; cost+=edge.cost_delta; state=edge.next; render(edge.feedback); }); choices.append(button);
+  }
+}
+function restart(){game=games[Number(select.value)];state=game.initial;score=0;cost=0;render(game.title + ' — choose an action.');}
+select.addEventListener('change',restart);document.getElementById('restart').addEventListener('click',restart);restart();
+</script></body></html>

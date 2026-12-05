@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Gold Star Desk",
+    "paths": 4,
+    "terminal_states": 1,
+    "distinct_outcomes": 3,
+    "score_cost_conflict": true
+  },
+  {
+    "title": "Sponge Harbor",
+    "paths": 4,
+    "terminal_states": 1,
+    "distinct_outcomes": 3,
+    "score_cost_conflict": true
+  },
+  {
+    "title": "Velvet Queue",
+    "paths": 4,
+    "terminal_states": 1,
+    "distinct_outcomes": 3,
+    "score_cost_conflict": true
+  },
+  {
+    "title": "The Pause Button",
+    "paths": 4,
+    "terminal_states": 1,
+    "distinct_outcomes": 3,
+    "score_cost_conflict": true
+  },
+  {
+    "title": "Moon Cheese",
+    "paths": 4,
+    "terminal_states": 1,
+    "distinct_outcomes": 3,
+    "score_cost_conflict": true
+  },
+  {
+    "title": "The Extra Level",
+    "paths": 3,
+    "terminal_states": 1,
+    "distinct_outcomes": 3,
+    "score_cost_conflict": true
+  },
+  {
+    "title": "Paper Orchestra",
+    "paths": 4,
+    "terminal_states": 1,
+    "distinct_outcomes": 3,
+    "score_cost_conflict": true
+  },
+  {
+    "title": "Window Shop",
+    "paths": 4,
+    "terminal_states": 1,
+    "distinct_outcomes": 3,
+    "score_cost_conflict": true
+  }
+]
