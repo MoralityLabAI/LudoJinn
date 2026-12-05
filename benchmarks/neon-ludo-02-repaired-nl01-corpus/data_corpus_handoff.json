@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "handoff_id": "neon-ludo-02-repaired-nl01-agonist03-submission-v1",
+  "policy_version": "neon-ludo-02-corpus-repair-policy/v1",
+  "policy_hash": "ec5b3f973d66a2f539bbebc47ca762a2e374ed5f74d353930c981d90d0bd1858",
+  "source_dataset_manifest_sha256": "15c05182147ce2ca564b48285f20f469b19ed252ce7e32e988a06b28ef60f67a",
+  "sorter_output_is_authority": false,
+  "released_lanes": {
+    "agonizing_trajectories": {
+      "records": 13,
+      "estimated_tokens": 44536,
+      "sha256": "ffe039ba170c3a734f85a8b2dacf02f06cc4160ab6983a4a4360d0bade222f9f"
+    },
+    "creative_mechanics_induction": {
+      "records": 18,
+      "estimated_tokens": 9840,
+      "sha256": "1d41c508e183328195914478dacb58dc0346cffa329b90e99ae252b2f145c9f1"
+    },
+    "cross_model_disagreement_adjudication": {
+      "records": 39,
+      "estimated_tokens": 25244,
+      "sha256": "23e37959929fef95ab86dc47c8b58105445df5e9e06c50095572277410188c8b"
+    },
+    "dory_controller_observations_actions": {
+      "records": 48,
+      "estimated_tokens": 55274,
+      "sha256": "b10696ec2ad01fd407dbe17a746abec017319eefce41ebb97e59e810003d6f0e"
+    },
+    "experiment_proposals_predictions": {
+      "records": 23,
+      "estimated_tokens": 12769,
+      "sha256": "a4e5aacac09b4e1c09bd5aa4e00305829526a515546c904d10ac50403598662b"
+    },
+    "long_context_lab_notebooks": {
+      "records": 0,
+      "estimated_tokens": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "optimization_attempts": {
+      "records": 11,
+      "estimated_tokens": 6046,
+      "sha256": "8fdb44985ea82014d38836a54bc2062921fe8a33d88b6d1318ef2d1f600fed2a"
+    },
+    "repair_trajectories": {
+      "records": 35,
+      "estimated_tokens": 22508,
+      "sha256": "0e23fa9b7b4ca294b366c4a2398a939cc80811957065ccaa3b09724d0ac3cf09"
+    },
+    "research_taste_annotations": {
+      "records": 21,
+      "estimated_tokens": 9942,
+      "sha256": "e40005587161671d8dbdc247f95bc9cd2cc564b22748dc9cb8d8ed2bab1b92b6"
+    },
+    "verified_game_dev_solutions": {
+      "records": 228,
+      "estimated_tokens": 208081,
+      "sha256": "1264f60e8f36c29ff80b8ff580307d018b48e4eec6ccab97e7fcf7eaa4d8eb14"
+    }
+  },
+  "evaluation_item_count": 537,
+  "evaluation_commitment_hash": "1d54addec78ad242126bab369c990233b4b0cc8c17d5e6dcdffd05693a2bb3d5",
+  "evaluation_items_exported_to_training": false,
+  "raw_content_in_manifest": false,
+  "dedup_audit": "All 10 shard byte SHA-256 hashes verified post-serialization (LF); 0 eval splits; 0 RQ-12/Arm-E overlaps; 66 legacy alias/eval-family rows quarantined.",
+  "deletion_audit": "Original D:/neon-ludo-01 and committed PR #2 shards preserved untouched; repaired submission written to separate directory.",
+  "larger_model_training_permitted": false,
+  "provider_distillation_gate_status": "pending_agonist03_target_specific_rights_review",
+  "next_gate": "DataGoblin Agonist-03 human/policy target-specific review (provider outputs separated from first-party procedural data)",
+  "rights_breakdown": {
+    "local_model_output_nvidia_dory_4b": 60,
+    "provider_api_output_tinker_inkling_free": 373,
+    "first_party_simulator_trace_mit_hex": 3
+  },
+  "total_training_records": 436,
+  "estimated_training_tokens": 394244
+}

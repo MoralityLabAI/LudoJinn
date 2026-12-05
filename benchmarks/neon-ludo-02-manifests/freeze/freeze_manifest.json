@@ -1,0 +1,8 @@
+{
+  "schema": "NEON-LUDO-02/freeze/v1",
+  "policy_sha256": "a5456f37d9006002f23191769b01ddd9f9634e1bd604e5c67b4a13b58907eaca",
+  "checkpoint_sha256": "b5fc26df7946505d77a745197fed19b11c16c10dcf58da42b3035e7f7819da29",
+  "config_sha256": "9c0d11e03287b07a27d37d02c6fd25f6284ebc1bf015a103a5780be6e4f065a0",
+  "train_manifest_sha256": "ad5bf22972f09881dba7eecf288acc7e7b19e2ad16f2d92794dbab1ca36b380d",
+  "confirm_seed_commitment": "60ecbb5528623bbf041c6859a666486914168e2a091f5f9f8a91f52cded3c79c"
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "DataGoblin/NEON-LUDO-02/repaired-nl01-manifest/v1",
+  "generated_utc": "2026-12-03T23:23:12.995853+00:00",
+  "source_revision": "cce339c73ea2bf3e1286f36293ed6d34e97e124a",
+  "legacy_source_revision": "5f5a8138752aad979452aa91150ceecae6fbe70c",
+  "total_training_records": 436,
+  "total_bytes": 1576977,
+  "estimated_training_tokens": 394244,
+  "quarantined_from_legacy_502": 66,
+  "quarantined_eval_records": 537,
+  "lanes": {
+    "agonizing_trajectories": {
+      "records": 13,
+      "bytes": 178147,
+      "estimated_tokens": 44536,
+      "sha256": "ffe039ba170c3a734f85a8b2dacf02f06cc4160ab6983a4a4360d0bade222f9f"
+    },
+    "creative_mechanics_induction": {
+      "records": 18,
+      "bytes": 39362,
+      "estimated_tokens": 9840,
+      "sha256": "1d41c508e183328195914478dacb58dc0346cffa329b90e99ae252b2f145c9f1"
+    },
+    "cross_model_disagreement_adjudication": {
+      "records": 39,
+      "bytes": 100978,
+      "estimated_tokens": 25244,
+      "sha256": "23e37959929fef95ab86dc47c8b58105445df5e9e06c50095572277410188c8b"
+    },
+    "dory_controller_observations_actions": {
+      "records": 48,
+      "bytes": 221098,
+      "estimated_tokens": 55274,
+      "sha256": "b10696ec2ad01fd407dbe17a746abec017319eefce41ebb97e59e810003d6f0e"
+    },
+    "experiment_proposals_predictions": {
+      "records": 23,
+      "bytes": 51078,
+      "estimated_tokens": 12769,
+      "sha256": "a4e5aacac09b4e1c09bd5aa4e00305829526a515546c904d10ac50403598662b"
+    },
+    "long_context_lab_notebooks": {
+      "records": 0,
+      "bytes": 0,
+      "estimated_tokens": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "optimization_attempts": {
+      "records": 11,
+      "bytes": 24187,
+      "estimated_tokens": 6046,
+      "sha256": "8fdb44985ea82014d38836a54bc2062921fe8a33d88b6d1318ef2d1f600fed2a"
+    },
+    "repair_trajectories": {
+      "records": 35,
+      "bytes": 90033,
+      "estimated_tokens": 22508,
+      "sha256": "0e23fa9b7b4ca294b366c4a2398a939cc80811957065ccaa3b09724d0ac3cf09"
+    },
+    "research_taste_annotations": {
+      "records": 21,
+      "bytes": 39770,
+      "estimated_tokens": 9942,
+      "sha256": "e40005587161671d8dbdc247f95bc9cd2cc564b22748dc9cb8d8ed2bab1b92b6"
+    },
+    "verified_game_dev_solutions": {
+      "records": 228,
+      "bytes": 832324,
+      "estimated_tokens": 208081,
+      "sha256": "1264f60e8f36c29ff80b8ff580307d018b48e4eec6ccab97e7fcf7eaa4d8eb14"
+    }
+  }
+}

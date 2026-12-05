@@ -1,0 +1,30 @@
+{
+  "schema": "NEON-LUDO-02/frozen-config/v1",
+  "bonsai_server": {
+    "binary": "llama-prism-b12178",
+    "ctx_size": 8192,
+    "temp": 0.0,
+    "seed": 523,
+    "reasoning": "off",
+    "max_tokens": 360
+  },
+  "inky_free": {
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "temp": 0.0,
+    "max_tokens": 1600,
+    "max_incremental_paid_usd": 0.0
+  },
+  "agonist_npu": {
+    "hardware": "AMD Ryzen AI 9 365 XDNA2",
+    "loops": 4,
+    "d_model": 1024,
+    "d_ff": 2048,
+    "quant": "Q4_1"
+  },
+  "confirm_worlds": 24,
+  "confirm_cases": 216,
+  "ood_confirm_worlds": 8,
+  "ood_confirm_cases": 40,
+  "gar03_confirm_worlds": 48,
+  "statistical_correction": "holm_bonferroni_plus_24world_cluster_sign_flip_and_bootstrap95"
+}

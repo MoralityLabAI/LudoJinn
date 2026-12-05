@@ -1,0 +1,201 @@
+{
+  "schema": "NEON-LUDO-02/rq24-spawned-wave/v1",
+  "completed_utc": "2026-12-04T02:09:53.988989+00:00",
+  "elapsed_s": 174.36,
+  "paid_usd_spent": 0.0,
+  "motivation": "Spawned from two empirical dev discoveries: (1) -25.0 pp OOD specialization tax on inky_systems_v2 driven by Rank-16 SFT chain-of-thought suppression (60 vs 1200 tokens), and (2) 0/8 universal collapse on ood_frame_budget_dag due to 1200-token thought truncation in inky_base vs greedy memory-cap violations in Bonsai.",
+  "ood_specialization_tax_diagnosis": {
+    "bonsai25_stage1": {
+      "total_pass": 13,
+      "n": 40,
+      "mean_gen_tokens": 39.7,
+      "by_family": {
+        "ood_compositional_mechanics": {
+          "passed": 0,
+          "n": 8,
+          "mean_gen_tokens": 27.0,
+          "empty_answers": 0
+        },
+        "ood_conflicting_design_tradeoff": {
+          "passed": 5,
+          "n": 8,
+          "mean_gen_tokens": 37.8,
+          "empty_answers": 0
+        },
+        "ood_cross_file_debug_contract": {
+          "passed": 0,
+          "n": 8,
+          "mean_gen_tokens": 57.0,
+          "empty_answers": 0
+        },
+        "ood_frame_budget_dag": {
+          "passed": 0,
+          "n": 8,
+          "mean_gen_tokens": 48.4,
+          "empty_answers": 0
+        },
+        "ood_multi_constraint_economy": {
+          "passed": 8,
+          "n": 8,
+          "mean_gen_tokens": 28.4,
+          "empty_answers": 0
+        }
+      }
+    },
+    "inky_base_1200": {
+      "total_pass": 30,
+      "n": 40,
+      "mean_gen_tokens": 775.5,
+      "by_family": {
+        "ood_compositional_mechanics": {
+          "passed": 8,
+          "n": 8,
+          "mean_gen_tokens": 959.5,
+          "empty_answers": 0
+        },
+        "ood_conflicting_design_tradeoff": {
+          "passed": 8,
+          "n": 8,
+          "mean_gen_tokens": 317.0,
+          "empty_answers": 0
+        },
+        "ood_cross_file_debug_contract": {
+          "passed": 8,
+          "n": 8,
+          "mean_gen_tokens": 549.9,
+          "empty_answers": 0
+        },
+        "ood_frame_budget_dag": {
+          "passed": 0,
+          "n": 8,
+          "mean_gen_tokens": 1200.0,
+          "empty_answers": 8
+        },
+        "ood_multi_constraint_economy": {
+          "passed": 6,
+          "n": 8,
+          "mean_gen_tokens": 851.0,
+          "empty_answers": 2
+        }
+      }
+    },
+    "inky_systems_v2": {
+      "total_pass": 20,
+      "n": 40,
+      "mean_gen_tokens": 51.5,
+      "by_family": {
+        "ood_compositional_mechanics": {
+          "passed": 0,
+          "n": 8,
+          "mean_gen_tokens": 40.1,
+          "empty_answers": 0
+        },
+        "ood_conflicting_design_tradeoff": {
+          "passed": 5,
+          "n": 8,
+          "mean_gen_tokens": 47.2,
+          "empty_answers": 0
+        },
+        "ood_cross_file_debug_contract": {
+          "passed": 8,
+          "n": 8,
+          "mean_gen_tokens": 79.0,
+          "empty_answers": 0
+        },
+        "ood_frame_budget_dag": {
+          "passed": 0,
+          "n": 8,
+          "mean_gen_tokens": 60.2,
+          "empty_answers": 0
+        },
+        "ood_multi_constraint_economy": {
+          "passed": 7,
+          "n": 8,
+          "mean_gen_tokens": 31.0,
+          "empty_answers": 0
+        }
+      }
+    }
+  },
+  "frame_budget_dag_ablation_8worlds": {
+    "arm_a_inky_base_1200_baseline": {
+      "passed": 0,
+      "n": 8,
+      "micro": 0.0,
+      "mean_generated_tokens": 1200.0,
+      "hit_token_cap_count": 8
+    },
+    "arm_b_inky_base_2400": {
+      "passed": 7,
+      "n": 8,
+      "micro": 0.875,
+      "macro": 0.875,
+      "mean_generated_tokens": 2071.5,
+      "hit_token_cap_count": 1,
+      "mean_wall_s": 17.66,
+      "by_family": {
+        "ood_frame_budget_dag": "7/8"
+      }
+    },
+    "arm_c_inky_base_4096": {
+      "passed": 8,
+      "n": 8,
+      "micro": 1.0,
+      "macro": 1.0,
+      "mean_generated_tokens": 2114.9,
+      "hit_token_cap_count": 0,
+      "mean_wall_s": 15.51,
+      "by_family": {
+        "ood_frame_budget_dag": "8/8"
+      }
+    },
+    "arm_d_inky_base_concise_prune_1200": {
+      "passed": 0,
+      "n": 8,
+      "micro": 0.0,
+      "macro": 0.0,
+      "mean_generated_tokens": 1200.0,
+      "hit_token_cap_count": 8,
+      "mean_wall_s": 10.47,
+      "by_family": {
+        "ood_frame_budget_dag": "0/8"
+      }
+    }
+  },
+  "three_way_ood_aware_1call_routing": {
+    "policy": "local_bonsai on ood_multi_constraint_economy (0 API calls) + inky_base (arm_c_budget_4096) on ood_frame_budget_dag + inky_base on remaining OOD (NEVER specialist v2 on OOD!)",
+    "api_calls": 32,
+    "n": 40,
+    "passed": 40,
+    "micro": 1.0,
+    "macro": 1.0,
+    "by_family": {
+      "ood_compositional_mechanics": "8/8",
+      "ood_conflicting_design_tradeoff": "8/8",
+      "ood_cross_file_debug_contract": "8/8",
+      "ood_frame_budget_dag": "8/8",
+      "ood_multi_constraint_economy": "8/8"
+    }
+  },
+  "separate_verifier_triggered_repair_not_1call": {
+    "local_bonsai_1call_passed": 13,
+    "repair_api_calls_triggered": 27,
+    "repair_rescued_cases": 17,
+    "combined_passed": 30,
+    "combined_micro": 0.75,
+    "combined_macro": 0.75,
+    "by_family": {
+      "ood_compositional_mechanics": "8/8",
+      "ood_conflicting_design_tradeoff": "8/8",
+      "ood_cross_file_debug_contract": "0/8",
+      "ood_frame_budget_dag": "6/8",
+      "ood_multi_constraint_economy": "8/8"
+    }
+  },
+  "selected_policy": {
+    "in_distribution_api_tier": "inky_skill_v2",
+    "ood_api_tier": "inky_base_with_concise_dag_pruning_or_2400_budget",
+    "ood_local_tier": "local_bonsai_for_multi_constraint_economy",
+    "best_dag_intervention": "arm_c_budget_4096"
+  }
+}

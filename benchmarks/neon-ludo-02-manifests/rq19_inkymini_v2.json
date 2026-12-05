@@ -1,0 +1,720 @@
+{
+  "schema": "NEON-LUDO-02/rq19-inkymini-v2/v1",
+  "generated_utc": "2026-12-04T00:35:28.623917+00:00",
+  "base_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "v1_samplers": {
+    "systems": "tinker://1951928f-3e24-5641-bee9-9136d4b9b612:train:0/sampler_weights/neon-ludo-systems-free-r1",
+    "visual": "tinker://1951928f-3e24-5641-bee9-9136d4b9b612:train:1/sampler_weights/neon-ludo-visual-free-r1",
+    "narrative": "tinker://e264f1ee-4636-5cba-9512-c98df286432e:train:0/sampler_weights/neon-ludo-narrative-free-r1"
+  },
+  "v2_training": {
+    "systems": {
+      "base_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+      "sampling": "tinker://18d2228c-1ef0-5620-9d6a-8bf02f74dc85:train:0/sampler_weights/neon-ludo-02-systems-free-v2-clean",
+      "rank": 16,
+      "epochs": 2,
+      "examples": 192,
+      "wall_s": 594.58,
+      "final_loss": {
+        "epoch": 1,
+        "loss:sum": 0.15072295520076295,
+        "clock_cycle:unique": 4000918.0,
+        "e_frac_oversubscribed:mean": 0.3214518427848816,
+        "e_min_violation:mean": -0.9957202672958374,
+        "e_frac_with_tokens:mean": 0.9651693105697632,
+        "e_max_violation:mean": 7.652660369873047,
+        "e_max_violation:max": 15.0
+      },
+      "usd_cost": 0.0
+    },
+    "visual": {
+      "base_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+      "sampling": "tinker://9d7944a7-15d3-5bb2-b5ff-2c6cce1a8c3b:train:0/sampler_weights/neon-ludo-02-visual-free-v2-clean",
+      "rank": 16,
+      "epochs": 2,
+      "examples": 128,
+      "wall_s": 403.1,
+      "final_loss": {
+        "epoch": 1,
+        "loss:sum": 0.0001795383941498585,
+        "e_frac_with_tokens:mean": 0.9456380605697632,
+        "e_frac_oversubscribed:mean": 0.30029296875,
+        "e_min_violation:mean": -0.9972659945487976,
+        "e_max_violation:mean": 8.198738098144531,
+        "clock_cycle:unique": 1732713.0,
+        "e_max_violation:max": 15.0
+      },
+      "usd_cost": 0.0
+    },
+    "narrative": {
+      "base_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+      "sampling": "tinker://8229d323-abd9-5735-8130-88d6213f058b:train:0/sampler_weights/neon-ludo-02-narrative-free-v2-clean",
+      "rank": 16,
+      "epochs": 2,
+      "examples": 64,
+      "wall_s": 209.92,
+      "final_loss": {
+        "epoch": 1,
+        "loss:sum": 0.028653501300141215,
+        "e_frac_with_tokens:mean": 0.95751953125,
+        "e_min_violation:mean": -0.9974741339683533,
+        "e_frac_oversubscribed:mean": 0.3074544370174408,
+        "clock_cycle:unique": 4001034.0,
+        "e_max_violation:mean": 8.35676383972168,
+        "e_max_violation:max": 15.000000953674316
+      },
+      "usd_cost": 0.0
+    }
+  },
+  "train_fitted_skill_policy": {
+    "art_assets": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 0.71875,
+        "v1": 0.84375,
+        "v2": 1.0
+      }
+    },
+    "character_design": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 0.0,
+        "v1": 0.125,
+        "v2": 1.0
+      }
+    },
+    "debugging": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 0.96875,
+        "v1": 0.3125,
+        "v2": 1.0
+      }
+    },
+    "engine_architecture": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 0.765625,
+        "v1": 1.0,
+        "v2": 1.0
+      }
+    },
+    "game_design_humanities": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 0.0625,
+        "v1": 0.96875,
+        "v2": 0.96875
+      }
+    },
+    "game_design_math": {
+      "selected": "base",
+      "train_scores": {
+        "base": 1.0,
+        "v1": 0.21875,
+        "v2": 0.78125
+      }
+    },
+    "game_writing": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 1.0,
+        "v1": 0.90625,
+        "v2": 1.0
+      }
+    },
+    "performance": {
+      "selected": "base",
+      "train_scores": {
+        "base": 0.59375,
+        "v1": 0.03125,
+        "v2": 0.34375
+      }
+    }
+  },
+  "nl02_train_arms": {
+    "base": {
+      "split": "nl02_train",
+      "arm": "base",
+      "first_pass": {
+        "passed": 188,
+        "n": 288,
+        "micro": 0.6527777777777778,
+        "macro": 0.638671875,
+        "roots": 32,
+        "by_skill": {
+          "art_assets": {
+            "passed": 23,
+            "n": 32,
+            "accuracy": 0.71875
+          },
+          "character_design": {
+            "passed": 0,
+            "n": 32,
+            "accuracy": 0.0
+          },
+          "debugging": {
+            "passed": 31,
+            "n": 32,
+            "accuracy": 0.96875
+          },
+          "engine_architecture": {
+            "passed": 49,
+            "n": 64,
+            "accuracy": 0.765625
+          },
+          "game_design_humanities": {
+            "passed": 2,
+            "n": 32,
+            "accuracy": 0.0625
+          },
+          "game_design_math": {
+            "passed": 32,
+            "n": 32,
+            "accuracy": 1.0
+          },
+          "game_writing": {
+            "passed": 32,
+            "n": 32,
+            "accuracy": 1.0
+          },
+          "performance": {
+            "passed": 19,
+            "n": 32,
+            "accuracy": 0.59375
+          }
+        }
+      },
+      "generated_tokens": 169574,
+      "prompt_tokens": 94626,
+      "model_calls": 288,
+      "wall_s_sum": 2554.11,
+      "usd_cost": 0.0
+    },
+    "specialists_v1": {
+      "split": "nl02_train",
+      "arm": "specialists_v1",
+      "first_pass": {
+        "passed": 173,
+        "n": 288,
+        "micro": 0.6006944444444444,
+        "macro": 0.55078125,
+        "roots": 32,
+        "by_skill": {
+          "art_assets": {
+            "passed": 27,
+            "n": 32,
+            "accuracy": 0.84375
+          },
+          "character_design": {
+            "passed": 4,
+            "n": 32,
+            "accuracy": 0.125
+          },
+          "debugging": {
+            "passed": 10,
+            "n": 32,
+            "accuracy": 0.3125
+          },
+          "engine_architecture": {
+            "passed": 64,
+            "n": 64,
+            "accuracy": 1.0
+          },
+          "game_design_humanities": {
+            "passed": 31,
+            "n": 32,
+            "accuracy": 0.96875
+          },
+          "game_design_math": {
+            "passed": 7,
+            "n": 32,
+            "accuracy": 0.21875
+          },
+          "game_writing": {
+            "passed": 29,
+            "n": 32,
+            "accuracy": 0.90625
+          },
+          "performance": {
+            "passed": 1,
+            "n": 32,
+            "accuracy": 0.03125
+          }
+        }
+      },
+      "generated_tokens": 48961,
+      "prompt_tokens": 94626,
+      "model_calls": 288,
+      "wall_s_sum": 1624.94,
+      "usd_cost": 0.0
+    },
+    "specialists_v2": {
+      "split": "nl02_train",
+      "arm": "specialists_v2_clean",
+      "first_pass": {
+        "passed": 259,
+        "n": 288,
+        "micro": 0.8993055555555556,
+        "macro": 0.88671875,
+        "roots": 32,
+        "by_skill": {
+          "art_assets": {
+            "passed": 32,
+            "n": 32,
+            "accuracy": 1.0
+          },
+          "character_design": {
+            "passed": 32,
+            "n": 32,
+            "accuracy": 1.0
+          },
+          "debugging": {
+            "passed": 32,
+            "n": 32,
+            "accuracy": 1.0
+          },
+          "engine_architecture": {
+            "passed": 64,
+            "n": 64,
+            "accuracy": 1.0
+          },
+          "game_design_humanities": {
+            "passed": 31,
+            "n": 32,
+            "accuracy": 0.96875
+          },
+          "game_design_math": {
+            "passed": 25,
+            "n": 32,
+            "accuracy": 0.78125
+          },
+          "game_writing": {
+            "passed": 32,
+            "n": 32,
+            "accuracy": 1.0
+          },
+          "performance": {
+            "passed": 11,
+            "n": 32,
+            "accuracy": 0.34375
+          }
+        }
+      },
+      "generated_tokens": 28019,
+      "prompt_tokens": 94626,
+      "model_calls": 288,
+      "wall_s_sum": 1700.63,
+      "usd_cost": 0.0
+    }
+  },
+  "nl02_dev_first_pass_arms": {
+    "base": {
+      "split": "nl02_dev",
+      "arm": "base",
+      "first_pass": {
+        "passed": 70,
+        "n": 108,
+        "micro": 0.6481481481481481,
+        "macro": 0.6302083333333334,
+        "roots": 12,
+        "by_skill": {
+          "art_assets": {
+            "passed": 8,
+            "n": 12,
+            "accuracy": 0.6666666666666666
+          },
+          "character_design": {
+            "passed": 0,
+            "n": 12,
+            "accuracy": 0.0
+          },
+          "debugging": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "engine_architecture": {
+            "passed": 19,
+            "n": 24,
+            "accuracy": 0.7916666666666666
+          },
+          "game_design_humanities": {
+            "passed": 1,
+            "n": 12,
+            "accuracy": 0.08333333333333333
+          },
+          "game_design_math": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "game_writing": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "performance": {
+            "passed": 6,
+            "n": 12,
+            "accuracy": 0.5
+          }
+        }
+      },
+      "generated_tokens": 65162,
+      "prompt_tokens": 35498,
+      "model_calls": 108,
+      "wall_s_sum": 1072.54,
+      "usd_cost": 0.0
+    },
+    "specialists_v1": {
+      "split": "nl02_dev",
+      "arm": "specialists_v1",
+      "first_pass": {
+        "passed": 68,
+        "n": 108,
+        "micro": 0.6296296296296297,
+        "macro": 0.5833333333333334,
+        "roots": 12,
+        "by_skill": {
+          "art_assets": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "character_design": {
+            "passed": 4,
+            "n": 12,
+            "accuracy": 0.3333333333333333
+          },
+          "debugging": {
+            "passed": 1,
+            "n": 12,
+            "accuracy": 0.08333333333333333
+          },
+          "engine_architecture": {
+            "passed": 24,
+            "n": 24,
+            "accuracy": 1.0
+          },
+          "game_design_humanities": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "game_design_math": {
+            "passed": 3,
+            "n": 12,
+            "accuracy": 0.25
+          },
+          "game_writing": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "performance": {
+            "passed": 0,
+            "n": 12,
+            "accuracy": 0.0
+          }
+        }
+      },
+      "generated_tokens": 20010,
+      "prompt_tokens": 35498,
+      "model_calls": 108,
+      "wall_s_sum": 428.12,
+      "usd_cost": 0.0
+    },
+    "specialists_v2": {
+      "split": "nl02_dev",
+      "arm": "specialists_v2_clean",
+      "first_pass": {
+        "passed": 89,
+        "n": 108,
+        "micro": 0.8240740740740741,
+        "macro": 0.8020833333333334,
+        "roots": 12,
+        "by_skill": {
+          "art_assets": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "character_design": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "debugging": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "engine_architecture": {
+            "passed": 24,
+            "n": 24,
+            "accuracy": 1.0
+          },
+          "game_design_humanities": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "game_design_math": {
+            "passed": 5,
+            "n": 12,
+            "accuracy": 0.4166666666666667
+          },
+          "game_writing": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "performance": {
+            "passed": 0,
+            "n": 12,
+            "accuracy": 0.0
+          }
+        }
+      },
+      "generated_tokens": 10521,
+      "prompt_tokens": 35498,
+      "model_calls": 108,
+      "wall_s_sum": 478.16,
+      "usd_cost": 0.0
+    },
+    "adaptive_trm_v2": {
+      "split": "nl02_dev",
+      "arm": "adaptive_trm_v2_clean",
+      "first_pass": {
+        "passed": 102,
+        "n": 108,
+        "micro": 0.9444444444444444,
+        "macro": 0.9375,
+        "roots": 12,
+        "by_skill": {
+          "art_assets": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "character_design": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "debugging": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "engine_architecture": {
+            "passed": 24,
+            "n": 24,
+            "accuracy": 1.0
+          },
+          "game_design_humanities": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "game_design_math": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "game_writing": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "performance": {
+            "passed": 6,
+            "n": 12,
+            "accuracy": 0.5
+          }
+        }
+      },
+      "generated_tokens": 30661,
+      "prompt_tokens": 35498,
+      "model_calls": 108,
+      "wall_s_sum": 1.8,
+      "usd_cost": 0.0
+    },
+    "skill_conditioned_v2": {
+      "split": "nl02_dev",
+      "arm": "skill_conditioned_v2_clean",
+      "first_pass": {
+        "passed": 102,
+        "n": 108,
+        "micro": 0.9444444444444444,
+        "macro": 0.9375,
+        "roots": 12,
+        "by_skill": {
+          "art_assets": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "character_design": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "debugging": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "engine_architecture": {
+            "passed": 24,
+            "n": 24,
+            "accuracy": 1.0
+          },
+          "game_design_humanities": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "game_design_math": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "game_writing": {
+            "passed": 12,
+            "n": 12,
+            "accuracy": 1.0
+          },
+          "performance": {
+            "passed": 6,
+            "n": 12,
+            "accuracy": 0.5
+          }
+        }
+      },
+      "generated_tokens": 19579,
+      "prompt_tokens": 35498,
+      "model_calls": 108,
+      "wall_s_sum": 1.4,
+      "usd_cost": 0.0
+    }
+  },
+  "nl02_dev_separate_repair_arm": {
+    "split": "nl02_dev",
+    "arm": "skill_conditioned_v2_clean_verifier_repair",
+    "repair_pass": {
+      "passed": 105,
+      "n": 108,
+      "micro": 0.9722222222222222,
+      "macro": 0.96875,
+      "roots": 12,
+      "by_skill": {
+        "art_assets": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "character_design": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "debugging": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "engine_architecture": {
+          "passed": 24,
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "game_design_humanities": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "game_design_math": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "game_writing": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "performance": {
+          "passed": 9,
+          "n": 12,
+          "accuracy": 0.75
+        }
+      }
+    },
+    "repair_calls_triggered": 6,
+    "total_model_calls": 114,
+    "total_generated_tokens": 24817,
+    "usd_cost": 0.0
+  },
+  "paired_cluster_tests_nl02_dev": {
+    "v2_vs_base": {
+      "roots": 12,
+      "mean_root_effect": 0.17592592592592593,
+      "p": 0.0009765625,
+      "method": "exact",
+      "draws": 4096,
+      "case_count": 108
+    },
+    "v2_vs_v1": {
+      "roots": 12,
+      "mean_root_effect": 0.19444444444444445,
+      "p": 0.0009765625,
+      "method": "exact",
+      "draws": 4096,
+      "case_count": 108
+    },
+    "trm_v2_vs_base": {
+      "roots": 12,
+      "mean_root_effect": 0.2962962962962963,
+      "p": 0.00048828125,
+      "method": "exact",
+      "draws": 4096,
+      "case_count": 108
+    },
+    "skill_v2_vs_base": {
+      "roots": 12,
+      "mean_root_effect": 0.2962962962962963,
+      "p": 0.00048828125,
+      "method": "exact",
+      "draws": 4096,
+      "case_count": 108
+    },
+    "skill_v2_vs_v1": {
+      "roots": 12,
+      "mean_root_effect": 0.3148148148148148,
+      "p": 0.00048828125,
+      "method": "exact",
+      "draws": 4096,
+      "case_count": 108
+    },
+    "repair_vs_first_pass": {
+      "roots": 12,
+      "mean_root_effect": 0.027777777777777776,
+      "p": 0.25,
+      "method": "exact",
+      "draws": 4096,
+      "case_count": 108
+    }
+  },
+  "client_stats": {
+    "live_calls": 330,
+    "cache_hits": 216,
+    "retries": 0,
+    "prompt_tokens": 109071,
+    "completion_tokens": 100931,
+    "usd": 0.0
+  },
+  "target_0_85_macro_met_first_pass": true,
+  "target_0_85_macro_met_with_repair": true
+}

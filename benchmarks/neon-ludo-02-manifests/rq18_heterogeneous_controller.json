@@ -1,0 +1,1624 @@
+{
+  "schema": "NEON-LUDO-02/rq18-heterogeneous-controller/v1",
+  "completed_utc": "2026-12-05T13:02:09.476080+00:00",
+  "elapsed_s": 171.94,
+  "local_bonsai_arm": "arm_6_verifier_iterative",
+  "inky_api_arm": "inky_skill_v2",
+  "rights_review_receipt": "artifacts/neon-ludo-02/ledger\\rq18_derived_routing_rights_review.json",
+  "nl02_dev_reference": {
+    "local_bonsai_only": {
+      "passed": 96,
+      "n": 108,
+      "micro": 0.8888888888888888,
+      "macro": 0.8802083333333334,
+      "roots": 12,
+      "by_skill": {
+        "art_assets": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "character_design": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "debugging": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "engine_architecture": {
+          "passed": 23,
+          "n": 24,
+          "accuracy": 0.9583333333333334
+        },
+        "game_design_humanities": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "game_design_math": {
+          "passed": 5,
+          "n": 12,
+          "accuracy": 0.4166666666666667
+        },
+        "game_writing": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "performance": {
+          "passed": 8,
+          "n": 12,
+          "accuracy": 0.6666666666666666
+        }
+      }
+    },
+    "full_inky_api_only": {
+      "passed": 102,
+      "n": 108,
+      "micro": 0.9444444444444444,
+      "macro": 0.9375,
+      "roots": 12,
+      "by_skill": {
+        "art_assets": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "character_design": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "debugging": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "engine_architecture": {
+          "passed": 24,
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "game_design_humanities": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "game_design_math": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "game_writing": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "performance": {
+          "passed": 6,
+          "n": 12,
+          "accuracy": 0.5
+        }
+      }
+    },
+    "privileged_cross_model_union": {
+      "passed": 108,
+      "n": 108,
+      "micro": 1.0,
+      "macro": 1.0,
+      "roots": 12,
+      "by_skill": {
+        "art_assets": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "character_design": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "debugging": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "engine_architecture": {
+          "passed": 24,
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "game_design_humanities": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "game_design_math": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "game_writing": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        },
+        "performance": {
+          "passed": 12,
+          "n": 12,
+          "accuracy": 1.0
+        }
+      }
+    }
+  },
+  "controllers": {
+    "1_static_competency_router": {
+      "family": "static_competency_router",
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 100,
+          "n": 108,
+          "micro": 0.9259259259259259,
+          "macro": 0.921875
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 103,
+          "n": 108,
+          "micro": 0.9537037037037037,
+          "macro": 0.953125
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 101,
+          "n": 108,
+          "micro": 0.9351851851851852,
+          "macro": 0.9322916666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    },
+    "2_budgeted_categorical_router": {
+      "family": "budgeted_categorical_router",
+      "fitted_benefit": {
+        "art_assets": 0.0,
+        "character_design": 0.0,
+        "debugging": 0.0,
+        "engine_architecture": 0.0,
+        "game_design_humanities": -0.029411764705882353,
+        "game_design_math": 0.5588235294117647,
+        "game_writing": 0.0,
+        "performance": 0.11764705882352941
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 100,
+          "n": 108,
+          "micro": 0.9259259259259259,
+          "macro": 0.921875
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 103,
+          "n": 108,
+          "micro": 0.9537037037037037,
+          "macro": 0.953125
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 101,
+          "n": 108,
+          "micro": 0.9351851851851852,
+          "macro": 0.9322916666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    },
+    "3a_logistic_controller": {
+      "family": "logistic_linear",
+      "train": {
+        "params": 776,
+        "epochs": 120,
+        "train_s": 0.43,
+        "first_loss": 0.90376,
+        "last_loss": 0.32458
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 100,
+          "n": 108,
+          "micro": 0.9259259259259259,
+          "macro": 0.921875
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 103,
+          "n": 108,
+          "micro": 0.9537037037037037,
+          "macro": 0.953125
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 101,
+          "n": 108,
+          "micro": 0.9351851851851852,
+          "macro": 0.9322916666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    },
+    "3b_shallow_mlp_controller": {
+      "family": "shallow_mlp",
+      "train": {
+        "params": 29960,
+        "epochs": 100,
+        "train_s": 0.769,
+        "first_loss": 0.84216,
+        "last_loss": 0.30713
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 100,
+          "n": 108,
+          "micro": 0.9259259259259259,
+          "macro": 0.921875
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 103,
+          "n": 108,
+          "micro": 0.9537037037037037,
+          "macro": 0.953125
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 101,
+          "n": 108,
+          "micro": 0.9351851851851852,
+          "macro": 0.9322916666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    },
+    "4_compact_recurrent_controller": {
+      "family": "compact_recurrent_gru_4loop",
+      "train": {
+        "params": 112520,
+        "epochs": 100,
+        "train_s": 1.894,
+        "first_loss": 0.80541,
+        "last_loss": 0.30249
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 100,
+          "n": 108,
+          "micro": 0.9259259259259259,
+          "macro": 0.921875
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 103,
+          "n": 108,
+          "micro": 0.9537037037037037,
+          "macro": 0.953125
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 101,
+          "n": 108,
+          "micro": 0.9351851851851852,
+          "macro": 0.9322916666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    },
+    "5a_looped_agonist_100m_cpu": {
+      "family": "looped_agonist_100m_class",
+      "train": {
+        "params": 100769800,
+        "epochs": 18,
+        "train_s": 64.305,
+        "first_loss": 2.03723,
+        "last_loss": 0.71283
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 103,
+          "n": 108,
+          "micro": 0.9537037037037037,
+          "macro": 0.953125
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    },
+    "5b_looped_agonist_xdna2_npu": {
+      "family": "looped_agonist_xdna2_npu_q4_1",
+      "checkpoint": "artifacts/neon-ludo-02/checkpoints\\rq18_controllers\\looped_agonist_npu_v1.pt",
+      "checkpoint_sha256": "f77ec4b4a968b6aea1be2e532841e9f66d620dae2fd6b35dc00002dad6d0cf82",
+      "train": {
+        "params": 4300808,
+        "epochs": 60,
+        "train_s": 19.504,
+        "first_loss": 2.33561,
+        "last_loss": 0.38669
+      },
+      "npu_verification_loop4": {
+        "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+        "loops": 4,
+        "batch_states": 108,
+        "npu_total_ms": 49.069,
+        "npu_ms_per_decision": 0.4543,
+        "cpu_q4_total_ms": 16.332,
+        "mean_q4_rel_l2_err": 0.06813,
+        "cosine_logits_npu_vs_cpu_q4": 0.999998,
+        "cosine_logits_npu_vs_cpu_fp32": 0.999997,
+        "decision_agreement_vs_cpu_q4": 1.0,
+        "decision_agreement_vs_cpu_fp32": 1.0,
+        "npu_dispatches_delta": {
+          "dequant_calls": 8,
+          "mm_calls": 8,
+          "gemv_calls": 0
+        },
+        "gpu_vram_allocated_by_process_mib": 0
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 98,
+          "n": 108,
+          "micro": 0.9074074074074074,
+          "macro": 0.9010416666666666
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 103,
+          "n": 108,
+          "micro": 0.9537037037037037,
+          "macro": 0.953125
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 101,
+          "n": 108,
+          "micro": 0.9351851851851852,
+          "macro": 0.9322916666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    },
+    "6_dory4b_npu_zero_shot_loop1": {
+      "family": "dory_1_0_4b_xdna2_npu",
+      "npu_meta": {
+        "n_prompts": 108,
+        "loops": 1,
+        "wall_s": 334.334,
+        "ms_per_decision": 3095.68,
+        "npu_dispatches_delta": {
+          "dequant_calls": 5472,
+          "mm_calls": 5472,
+          "gemv_calls": 0
+        }
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 97,
+          "n": 108,
+          "micro": 0.8981481481481481,
+          "macro": 0.890625
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 98,
+          "n": 108,
+          "micro": 0.9074074074074074,
+          "macro": 0.9010416666666666
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 103,
+          "n": 108,
+          "micro": 0.9537037037037037,
+          "macro": 0.953125
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    },
+    "6_dory4b_npu_zero_shot_loop2": {
+      "family": "dory_1_0_4b_xdna2_npu",
+      "npu_meta": {
+        "n_prompts": 108,
+        "loops": 2,
+        "wall_s": 267.068,
+        "ms_per_decision": 2472.85,
+        "npu_dispatches_delta": {
+          "dequant_calls": 8352,
+          "mm_calls": 8352,
+          "gemv_calls": 0
+        }
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 97,
+          "n": 108,
+          "micro": 0.8981481481481481,
+          "macro": 0.890625
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 100,
+          "n": 108,
+          "micro": 0.9259259259259259,
+          "macro": 0.921875
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    },
+    "6_dory4b_npu_zero_shot_loop4": {
+      "family": "dory_1_0_4b_xdna2_npu",
+      "npu_meta": {
+        "n_prompts": 108,
+        "loops": 4,
+        "wall_s": 366.645,
+        "ms_per_decision": 3394.86,
+        "npu_dispatches_delta": {
+          "dequant_calls": 14112,
+          "mm_calls": 14112,
+          "gemv_calls": 0
+        }
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 97,
+          "n": 108,
+          "micro": 0.8981481481481481,
+          "macro": 0.890625
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 98,
+          "n": 108,
+          "micro": 0.9074074074074074,
+          "macro": 0.9010416666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    },
+    "6_dory4b_npu_calibrated_loop2": {
+      "family": "dory_1_0_4b_xdna2_npu",
+      "npu_meta": {
+        "n_prompts": 108,
+        "loops": 2,
+        "wall_s": 555.582,
+        "ms_per_decision": 5144.28,
+        "npu_dispatches_delta": {
+          "dequant_calls": 8352,
+          "mm_calls": 8352,
+          "gemv_calls": 0
+        }
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 96,
+          "n": 108,
+          "micro": 0.8888888888888888,
+          "macro": 0.8802083333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 5,
+          "passed": 98,
+          "n": 108,
+          "micro": 0.9074074074074074,
+          "macro": 0.9010416666666666
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 12,
+          "passed": 103,
+          "n": 108,
+          "micro": 0.9537037037037037,
+          "macro": 0.953125
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 27,
+          "passed": 101,
+          "n": 108,
+          "micro": 0.9351851851851852,
+          "macro": 0.9322916666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 108,
+          "passed": 102,
+          "n": 108,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        }
+      }
+    }
+  },
+  "multi_action_head_eval_nl02_dev": {
+    "u_route_bonsai": {
+      "pos_rate": 0.8889,
+      "acc": 0.8889,
+      "brier": 0.0644
+    },
+    "u_route_inky": {
+      "pos_rate": 0.9444,
+      "acc": 0.9444,
+      "brier": 0.0402
+    },
+    "u_invoke_specialist": {
+      "pos_rate": 0.9444,
+      "acc": 0.8333,
+      "brier": 0.1475
+    },
+    "u_increase_loops": {
+      "pos_rate": 0.1111,
+      "acc": 0.9074,
+      "brier": 0.0613
+    },
+    "u_retrieve_notebook": {
+      "pos_rate": 0.1019,
+      "acc": 0.9167,
+      "brier": 0.0534
+    },
+    "u_verifier_repair": {
+      "pos_rate": 0.1111,
+      "acc": 0.9074,
+      "brier": 0.0625
+    },
+    "u_next_experiment": {
+      "pos_rate": 0.1111,
+      "acc": 0.9074,
+      "brier": 0.0616
+    },
+    "u_terminate_early": {
+      "pos_rate": 0.8889,
+      "acc": 0.9074,
+      "brier": 0.0629
+    }
+  },
+  "ood_dev_heterogeneous_routing": {
+    "reference": {
+      "local_bonsai_only": {
+        "passed": 12,
+        "n": 40,
+        "micro": 0.3,
+        "macro": 0.3,
+        "roots": 8,
+        "by_skill": {
+          "ood_compositional_mechanics": {
+            "passed": 0,
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "ood_conflicting_design_tradeoff": {
+            "passed": 6,
+            "n": 8,
+            "accuracy": 0.75
+          },
+          "ood_cross_file_debug_contract": {
+            "passed": 0,
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "ood_frame_budget_dag": {
+            "passed": 0,
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "ood_multi_constraint_economy": {
+            "passed": 6,
+            "n": 8,
+            "accuracy": 0.75
+          }
+        }
+      },
+      "full_inky_base_only": {
+        "passed": 30,
+        "n": 40,
+        "micro": 0.75,
+        "macro": 0.75,
+        "roots": 8,
+        "by_skill": {
+          "ood_compositional_mechanics": {
+            "passed": 8,
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "ood_conflicting_design_tradeoff": {
+            "passed": 8,
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "ood_cross_file_debug_contract": {
+            "passed": 8,
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "ood_frame_budget_dag": {
+            "passed": 0,
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "ood_multi_constraint_economy": {
+            "passed": 6,
+            "n": 8,
+            "accuracy": 0.75
+          }
+        }
+      },
+      "privileged_union_bonsai_plus_inky_base": {
+        "passed": 31,
+        "n": 40,
+        "micro": 0.775,
+        "macro": 0.775,
+        "roots": 8,
+        "by_skill": {
+          "ood_compositional_mechanics": {
+            "passed": 8,
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "ood_conflicting_design_tradeoff": {
+            "passed": 8,
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "ood_cross_file_debug_contract": {
+            "passed": 8,
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "ood_frame_budget_dag": {
+            "passed": 0,
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "ood_multi_constraint_economy": {
+            "passed": 7,
+            "n": 8,
+            "accuracy": 0.875
+          }
+        }
+      },
+      "full_inky_systems_v2_only": {
+        "passed": 20,
+        "n": 40,
+        "micro": 0.5,
+        "macro": 0.5,
+        "roots": 8,
+        "by_skill": {
+          "ood_compositional_mechanics": {
+            "passed": 0,
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "ood_conflicting_design_tradeoff": {
+            "passed": 5,
+            "n": 8,
+            "accuracy": 0.625
+          },
+          "ood_cross_file_debug_contract": {
+            "passed": 8,
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "ood_frame_budget_dag": {
+            "passed": 0,
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "ood_multi_constraint_economy": {
+            "passed": 7,
+            "n": 8,
+            "accuracy": 0.875
+          }
+        }
+      }
+    },
+    "5b_looped_agonist_xdna2_npu_zeroshot": {
+      "npu_meta": {
+        "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+        "loops": 4,
+        "batch_states": 40,
+        "npu_total_ms": 43.509,
+        "npu_ms_per_decision": 1.0877,
+        "cpu_q4_total_ms": 7.923,
+        "mean_q4_rel_l2_err": 0.06813,
+        "cosine_logits_npu_vs_cpu_q4": 0.999995,
+        "cosine_logits_npu_vs_cpu_fp32": 0.999996,
+        "decision_agreement_vs_cpu_q4": 1.0,
+        "decision_agreement_vs_cpu_fp32": 1.0,
+        "npu_dispatches_delta": {
+          "dequant_calls": 8,
+          "mm_calls": 8,
+          "gemv_calls": 0
+        },
+        "gpu_vram_allocated_by_process_mib": 0
+      },
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 12,
+          "n": 40,
+          "micro": 0.3,
+          "macro": 0.3
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 10,
+          "passed": 13,
+          "n": 40,
+          "micro": 0.325,
+          "macro": 0.325
+        },
+        "50.0pct": {
+          "budget_frac": 0.5,
+          "api_calls": 20,
+          "passed": 18,
+          "n": 40,
+          "micro": 0.45,
+          "macro": 0.45
+        },
+        "75.0pct": {
+          "budget_frac": 0.75,
+          "api_calls": 30,
+          "passed": 21,
+          "n": 40,
+          "micro": 0.525,
+          "macro": 0.525
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 40,
+          "passed": 30,
+          "n": 40,
+          "micro": 0.75,
+          "macro": 0.75
+        }
+      }
+    },
+    "random_routing_50seed_mean": {
+      "0.0pct": {
+        "api_calls": 0,
+        "mean_passed": 12.0,
+        "mean_micro": 0.3
+      },
+      "25.0pct": {
+        "api_calls": 10,
+        "mean_passed": 16.62,
+        "mean_micro": 0.4155
+      },
+      "50.0pct": {
+        "api_calls": 20,
+        "mean_passed": 21.0,
+        "mean_micro": 0.525
+      },
+      "75.0pct": {
+        "api_calls": 30,
+        "mean_passed": 25.72,
+        "mean_micro": 0.643
+      },
+      "100.0pct": {
+        "api_calls": 40,
+        "mean_passed": 30.0,
+        "mean_micro": 0.75
+      }
+    },
+    "6_dory4b_npu_calibrated_loop2": {
+      "sweep": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 12,
+          "n": 40,
+          "micro": 0.3,
+          "macro": 0.3
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 10,
+          "passed": 12,
+          "n": 40,
+          "micro": 0.3,
+          "macro": 0.3
+        },
+        "50.0pct": {
+          "budget_frac": 0.5,
+          "api_calls": 20,
+          "passed": 16,
+          "n": 40,
+          "micro": 0.4,
+          "macro": 0.4
+        },
+        "75.0pct": {
+          "budget_frac": 0.75,
+          "api_calls": 30,
+          "passed": 22,
+          "n": 40,
+          "micro": 0.55,
+          "macro": 0.55
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 40,
+          "passed": 30,
+          "n": 40,
+          "micro": 0.75,
+          "macro": 0.75
+        }
+      }
+    }
+  },
+  "paired_cluster_tests_11_1pct": {
+    "1_static_competency_router": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.06481481481481481,
+        "p": 0.015625,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0648,
+        "ci95_low": 0.037,
+        "ci95_high": 0.0926
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": 0.0,
+        "p": 1.0,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      }
+    },
+    "2_budgeted_categorical_router": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.06481481481481481,
+        "p": 0.015625,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0648,
+        "ci95_low": 0.037,
+        "ci95_high": 0.0926
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": 0.0,
+        "p": 1.0,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      }
+    },
+    "3a_logistic_controller": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.06481481481481481,
+        "p": 0.015625,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0648,
+        "ci95_low": 0.037,
+        "ci95_high": 0.0926
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": 0.0,
+        "p": 1.0,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      }
+    },
+    "3b_shallow_mlp_controller": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.06481481481481481,
+        "p": 0.015625,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0648,
+        "ci95_low": 0.037,
+        "ci95_high": 0.0926
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": 0.0,
+        "p": 1.0,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      }
+    },
+    "4_compact_recurrent_controller": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.06481481481481481,
+        "p": 0.015625,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0648,
+        "ci95_low": 0.037,
+        "ci95_high": 0.0926
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": 0.0,
+        "p": 1.0,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      }
+    },
+    "5a_looped_agonist_100m_cpu": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.0,
+        "p": 1.0,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": -0.06481481481481481,
+        "p": 0.015625,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": -0.0648,
+        "ci95_low": -0.0926,
+        "ci95_high": -0.037
+      }
+    },
+    "5b_looped_agonist_xdna2_npu": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.06481481481481481,
+        "p": 0.015625,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0648,
+        "ci95_low": 0.037,
+        "ci95_high": 0.0926
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": 0.0,
+        "p": 1.0,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      }
+    },
+    "6_dory4b_npu_zero_shot_loop1": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.018518518518518517,
+        "p": 0.6875,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0185,
+        "ci95_low": -0.0278,
+        "ci95_high": 0.0556
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": -0.046296296296296294,
+        "p": 0.125,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": -0.0463,
+        "ci95_low": -0.0926,
+        "ci95_high": -0.0093
+      }
+    },
+    "6_dory4b_npu_zero_shot_loop2": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.009259259259259259,
+        "p": 1.0,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0093,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0278
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": -0.05555555555555555,
+        "p": 0.03125,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": -0.0556,
+        "ci95_low": -0.0833,
+        "ci95_high": -0.0278
+      }
+    },
+    "6_dory4b_npu_zero_shot_loop4": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.009259259259259259,
+        "p": 1.0,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0093,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0278
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": -0.05555555555555555,
+        "p": 0.03125,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": -0.0556,
+        "ci95_low": -0.0833,
+        "ci95_high": -0.0278
+      }
+    },
+    "6_dory4b_npu_calibrated_loop2": {
+      "vs_local_bonsai": {
+        "roots": 12,
+        "mean_root_effect": 0.06481481481481481,
+        "p": 0.015625,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0648,
+        "ci95_low": 0.037,
+        "ci95_high": 0.0926
+      },
+      "vs_h2_static": {
+        "roots": 12,
+        "mean_root_effect": 0.0,
+        "p": 1.0,
+        "method": "exact",
+        "draws": 4096,
+        "case_count": 108,
+        "mean_delta": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      }
+    }
+  },
+  "loop_depth_ablations_xdna2_npu": {
+    "loops_1": {
+      "npu_meta": {
+        "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+        "loops": 1,
+        "batch_states": 108,
+        "npu_total_ms": 13.586,
+        "npu_ms_per_decision": 0.1258,
+        "cpu_q4_total_ms": 4.598,
+        "mean_q4_rel_l2_err": 0.06813,
+        "cosine_logits_npu_vs_cpu_q4": 0.999943,
+        "cosine_logits_npu_vs_cpu_fp32": 0.999932,
+        "decision_agreement_vs_cpu_q4": 1.0,
+        "decision_agreement_vs_cpu_fp32": 1.0,
+        "npu_dispatches_delta": {
+          "dequant_calls": 2,
+          "mm_calls": 2,
+          "gemv_calls": 0
+        },
+        "gpu_vram_allocated_by_process_mib": 0
+      },
+      "budget_11_1pct": {
+        "budget_frac": 0.1111,
+        "api_calls": 12,
+        "passed": 96,
+        "n": 108,
+        "micro": 0.8888888888888888,
+        "macro": 0.8802083333333334
+      },
+      "budget_25_0pct": {
+        "budget_frac": 0.25,
+        "api_calls": 27,
+        "passed": 96,
+        "n": 108,
+        "micro": 0.8888888888888888,
+        "macro": 0.8802083333333334
+      }
+    },
+    "loops_2": {
+      "npu_meta": {
+        "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+        "loops": 2,
+        "batch_states": 108,
+        "npu_total_ms": 24.252,
+        "npu_ms_per_decision": 0.2246,
+        "cpu_q4_total_ms": 7.308,
+        "mean_q4_rel_l2_err": 0.06813,
+        "cosine_logits_npu_vs_cpu_q4": 0.999998,
+        "cosine_logits_npu_vs_cpu_fp32": 0.999997,
+        "decision_agreement_vs_cpu_q4": 1.0,
+        "decision_agreement_vs_cpu_fp32": 1.0,
+        "npu_dispatches_delta": {
+          "dequant_calls": 4,
+          "mm_calls": 4,
+          "gemv_calls": 0
+        },
+        "gpu_vram_allocated_by_process_mib": 0
+      },
+      "budget_11_1pct": {
+        "budget_frac": 0.1111,
+        "api_calls": 12,
+        "passed": 103,
+        "n": 108,
+        "micro": 0.9537037037037037,
+        "macro": 0.953125
+      },
+      "budget_25_0pct": {
+        "budget_frac": 0.25,
+        "api_calls": 27,
+        "passed": 101,
+        "n": 108,
+        "micro": 0.9351851851851852,
+        "macro": 0.9322916666666666
+      }
+    },
+    "loops_4": {
+      "npu_meta": {
+        "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+        "loops": 4,
+        "batch_states": 108,
+        "npu_total_ms": 49.069,
+        "npu_ms_per_decision": 0.4543,
+        "cpu_q4_total_ms": 16.332,
+        "mean_q4_rel_l2_err": 0.06813,
+        "cosine_logits_npu_vs_cpu_q4": 0.999998,
+        "cosine_logits_npu_vs_cpu_fp32": 0.999997,
+        "decision_agreement_vs_cpu_q4": 1.0,
+        "decision_agreement_vs_cpu_fp32": 1.0,
+        "npu_dispatches_delta": {
+          "dequant_calls": 8,
+          "mm_calls": 8,
+          "gemv_calls": 0
+        },
+        "gpu_vram_allocated_by_process_mib": 0
+      },
+      "budget_11_1pct": {
+        "budget_frac": 0.1111,
+        "api_calls": 12,
+        "passed": 103,
+        "n": 108,
+        "micro": 0.9537037037037037,
+        "macro": 0.953125
+      },
+      "budget_25_0pct": {
+        "budget_frac": 0.25,
+        "api_calls": 27,
+        "passed": 101,
+        "n": 108,
+        "micro": 0.9351851851851852,
+        "macro": 0.9322916666666666
+      }
+    },
+    "loops_8": {
+      "npu_meta": {
+        "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+        "loops": 8,
+        "batch_states": 108,
+        "npu_total_ms": 95.239,
+        "npu_ms_per_decision": 0.8818,
+        "cpu_q4_total_ms": 28.744,
+        "mean_q4_rel_l2_err": 0.06813,
+        "cosine_logits_npu_vs_cpu_q4": 0.999998,
+        "cosine_logits_npu_vs_cpu_fp32": 0.999996,
+        "decision_agreement_vs_cpu_q4": 1.0,
+        "decision_agreement_vs_cpu_fp32": 1.0,
+        "npu_dispatches_delta": {
+          "dequant_calls": 16,
+          "mm_calls": 16,
+          "gemv_calls": 0
+        },
+        "gpu_vram_allocated_by_process_mib": 0
+      },
+      "budget_11_1pct": {
+        "budget_frac": 0.1111,
+        "api_calls": 12,
+        "passed": 103,
+        "n": 108,
+        "micro": 0.9537037037037037,
+        "macro": 0.953125
+      },
+      "budget_25_0pct": {
+        "budget_frac": 0.25,
+        "api_calls": 27,
+        "passed": 101,
+        "n": 108,
+        "micro": 0.9351851851851852,
+        "macro": 0.9322916666666666
+      }
+    }
+  },
+  "feature_ablations": {
+    "no_competency_labels": {
+      "budget_11_1pct": {
+        "budget_frac": 0.1111,
+        "api_calls": 12,
+        "passed": 103,
+        "n": 108,
+        "micro": 0.9537037037037037,
+        "macro": 0.953125
+      },
+      "budget_25_0pct": {
+        "budget_frac": 0.25,
+        "api_calls": 27,
+        "passed": 101,
+        "n": 108,
+        "micro": 0.9351851851851852,
+        "macro": 0.9322916666666666
+      }
+    },
+    "no_uncertainty_receipts": {
+      "budget_11_1pct": {
+        "budget_frac": 0.1111,
+        "api_calls": 12,
+        "passed": 103,
+        "n": 108,
+        "micro": 0.9537037037037037,
+        "macro": 0.953125
+      },
+      "budget_25_0pct": {
+        "budget_frac": 0.25,
+        "api_calls": 27,
+        "passed": 101,
+        "n": 108,
+        "micro": 0.9351851851851852,
+        "macro": 0.9322916666666666
+      }
+    },
+    "no_action_cost_features": {
+      "budget_11_1pct": {
+        "budget_frac": 0.1111,
+        "api_calls": 12,
+        "passed": 103,
+        "n": 108,
+        "micro": 0.9537037037037037,
+        "macro": 0.953125
+      },
+      "budget_25_0pct": {
+        "budget_frac": 0.25,
+        "api_calls": 27,
+        "passed": 103,
+        "n": 108,
+        "micro": 0.9537037037037037,
+        "macro": 0.953125
+      }
+    },
+    "no_memory_features": {
+      "budget_11_1pct": {
+        "budget_frac": 0.1111,
+        "api_calls": 12,
+        "passed": 103,
+        "n": 108,
+        "micro": 0.9537037037037037,
+        "macro": 0.953125
+      },
+      "budget_25_0pct": {
+        "budget_frac": 0.25,
+        "api_calls": 27,
+        "passed": 101,
+        "n": 108,
+        "micro": 0.9351851851851852,
+        "macro": 0.9322916666666666
+      }
+    }
+  },
+  "cross_domain_transfers": {
+    "gar03_unseen_hard_families": {
+      "train_families": [
+        "combat_encounter_sim",
+        "multi_gate_dungeon",
+        "save_load_invariants",
+        "weighted_dynamic_nav"
+      ],
+      "heldout_unseen_hard_families": [
+        "physics_sat_sweep_prune",
+        "graph_hub_shortest_path"
+      ],
+      "heldout_roots": 16,
+      "smoke_only_greedy": {
+        "correct_rate": 0.5625,
+        "mean_gain": 0.6821
+      },
+      "agonist_frozen_latent_transfer": {
+        "correct_rate": 0.375,
+        "mean_gain": 0.3625
+      },
+      "oracle_mean_gain": 1.4634
+    },
+    "evalmath_gar01_pilot": {
+      "evalmath_repo_present": true,
+      "test_episodes": 24,
+      "fastest_smoke_baseline": {
+        "correct_rate": 0.0,
+        "mean_gain": 0.0
+      },
+      "agonist_frozen_latent_transfer": {
+        "correct_rate": 1.0,
+        "mean_gain": 0.667
+      },
+      "oracle_mean_gain": 0.9818
+    },
+    "datagoblin_compactification_research_env": {
+      "environment": "DataGoblin-Compactification-Research-Selection/v1",
+      "actions": [
+        "compactify_certificate",
+        "verifier_repair",
+        "escalate_specialist",
+        "expand_training_arm",
+        "terminate_and_pivot"
+      ],
+      "test_states": 80,
+      "random_mean_utility": 0.4076,
+      "round_robin_mean_utility": 0.4484,
+      "heuristic_mean_utility": 0.5527,
+      "agonist_frozen_latent_mean_utility": 0.8352,
+      "agonist_optimal_action_accuracy": 0.5625,
+      "oracle_mean_utility": 1.0737
+    }
+  }
+}

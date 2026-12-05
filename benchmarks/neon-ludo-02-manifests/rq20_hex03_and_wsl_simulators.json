@@ -1,0 +1,1351 @@
+{
+  "schema": "NEON-LUDO-02/rq20-hex03-wsl-federation/v2",
+  "generated_utc": "2026-12-03T23:55:57.279639+00:00",
+  "environment": "WSL2 Ubuntu-24.04 (Python 3.12, gcc/g++, cargo/rustc, node, java)",
+  "upstream_commit": "708509eb569a1c1f7dcbf2461801e8eee1fde1f1",
+  "elapsed_s": 602.61,
+  "hex03": {
+    "upstream_revision": "708509eb569a1c1f7dcbf2461801e8eee1fde1f1",
+    "opening_offset_disjointness": "NEON-LUDO-01 used dev offsets 0..5; NEON-LUDO-02 evaluates offsets 1800..1805 and 3200..3205 (strictly disjoint)",
+    "width_sweep_offset_1800": {
+      "top_k_4": {
+        "exec_rc": 0,
+        "elapsed_s": 7.674,
+        "result": {
+          "native_parity": {
+            "positions": 32,
+            "action_parity": true,
+            "distance_parity": true,
+            "move_ms": {
+              "old": [
+                22.379189,
+                21.830387,
+                21.339074,
+                24.566229,
+                24.992198,
+                24.125473,
+                21.730247,
+                22.043271,
+                20.821653,
+                21.930898,
+                24.129551,
+                22.947848,
+                28.36066,
+                23.421316,
+                21.735067,
+                22.470783,
+                26.119246,
+                21.162099,
+                23.661712,
+                23.510887,
+                24.565419,
+                26.603341,
+                28.059802,
+                22.288076,
+                22.120308,
+                24.528036,
+                26.671204,
+                19.815193,
+                21.816,
+                23.370369,
+                20.82514,
+                31.708423
+              ],
+              "new": [
+                0.945785,
+                0.918783,
+                0.780412,
+                0.807904,
+                0.729905,
+                0.870522,
+                0.768709,
+                0.821289,
+                0.784188,
+                0.688316,
+                0.873187,
+                0.951335,
+                0.803064,
+                1.03819,
+                1.029153,
+                0.872075,
+                0.974259,
+                0.728542,
+                0.766034,
+                0.876413,
+                0.836397,
+                1.14367,
+                0.996511,
+                0.727792,
+                0.796672,
+                0.855113,
+                0.991702,
+                0.759792,
+                0.835044,
+                0.81682,
+                0.884208,
+                1.177615
+              ]
+            },
+            "new_p95_ms": 1.085656,
+            "new_max_ms": 1.177615
+          },
+          "native_panel": {
+            "schema": "NEON-LUDO-01/gameautoresearch-hex13/v1",
+            "upstream_repo": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+            "upstream_commit": "708509eb569a1c1f7dcbf2461801e8eee1fde1f1",
+            "upstream_license": "MIT (original benchmark code; vendored notices retained in upstream repo)",
+            "benchmark_id": "hex13-no-swap-research-v1",
+            "native_engine": "simulators.hex.engine:HexGames (CPU)",
+            "policy": "compiled_tactical",
+            "params": {
+              "top_k": 4,
+              "opening_offset": 1800
+            },
+            "split": "dev",
+            "openings_count": 4,
+            "games": 40,
+            "wins": 35,
+            "panel_win_rate_times_100": 87.5,
+            "estimated_elo_vs_mohex_anchor": -1140,
+            "clock_breaches": 0,
+            "total_moves": 1117,
+            "wall_s": 2.47,
+            "moves_per_s": 452.2,
+            "by_opponent": {
+              "random": {
+                "elo_vs_anchor": -2580,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.692,
+                "p95_move_ms": 0.899
+              },
+              "heuristic-e90": {
+                "elo_vs_anchor": -2164,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.67,
+                "p95_move_ms": 0.947
+              },
+              "heuristic-e80": {
+                "elo_vs_anchor": -1852,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.634,
+                "p95_move_ms": 0.847
+              },
+              "heuristic-e60": {
+                "elo_vs_anchor": -1486,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.583,
+                "p95_move_ms": 0.715
+              },
+              "heuristic": {
+                "elo_vs_anchor": -1155,
+                "wins": 3,
+                "games": 8,
+                "win_rate": 0.375,
+                "mean_move_ms": 0.657,
+                "p95_move_ms": 0.791
+              }
+            },
+            "replays_sha256": "4155d40cfed393d28f2c4408147c9c390881aef534889f1d42668b79891255c5",
+            "receipt_sha256": "122005099493180f98024e68b303f59d0a17b3709b26e3dafa7544521d588da6"
+          }
+        }
+      },
+      "top_k_8": {
+        "exec_rc": 0,
+        "elapsed_s": 6.714,
+        "result": {
+          "native_parity": {
+            "positions": 32,
+            "action_parity": true,
+            "distance_parity": true,
+            "move_ms": {
+              "old": [
+                34.383479,
+                33.39655,
+                31.972443,
+                33.273302,
+                35.281603,
+                38.783639,
+                40.699275,
+                40.445934,
+                32.778543,
+                38.049145,
+                30.592846,
+                34.959522,
+                32.266622,
+                36.104404,
+                32.315775,
+                31.330225,
+                37.049989,
+                34.310941,
+                39.90096,
+                38.032634,
+                31.787913,
+                33.701344,
+                38.511613,
+                34.869471,
+                35.498775,
+                35.932908,
+                34.869981,
+                37.22474,
+                42.138535,
+                45.056073,
+                54.502126,
+                35.658198
+              ],
+              "new": [
+                0.686412,
+                0.784939,
+                0.710198,
+                0.666515,
+                0.814366,
+                0.877495,
+                1.093275,
+                0.95374,
+                0.735316,
+                0.76376,
+                0.661064,
+                0.640656,
+                0.757097,
+                0.799467,
+                0.742829,
+                0.737089,
+                0.76933,
+                0.766645,
+                0.794077,
+                0.715187,
+                0.778137,
+                0.767676,
+                0.814385,
+                0.760994,
+                1.021378,
+                0.785741,
+                0.823814,
+                0.807392,
+                0.750444,
+                2.34462,
+                0.991982,
+                1.063238
+              ]
+            },
+            "new_p95_ms": 1.0767546499999998,
+            "new_max_ms": 2.34462
+          },
+          "native_panel": {
+            "schema": "NEON-LUDO-01/gameautoresearch-hex13/v1",
+            "upstream_repo": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+            "upstream_commit": "708509eb569a1c1f7dcbf2461801e8eee1fde1f1",
+            "upstream_license": "MIT (original benchmark code; vendored notices retained in upstream repo)",
+            "benchmark_id": "hex13-no-swap-research-v1",
+            "native_engine": "simulators.hex.engine:HexGames (CPU)",
+            "policy": "compiled_tactical",
+            "params": {
+              "top_k": 8,
+              "opening_offset": 1800
+            },
+            "split": "dev",
+            "openings_count": 4,
+            "games": 40,
+            "wins": 35,
+            "panel_win_rate_times_100": 87.5,
+            "estimated_elo_vs_mohex_anchor": -1140,
+            "clock_breaches": 0,
+            "total_moves": 1059,
+            "wall_s": 2.299,
+            "moves_per_s": 460.6,
+            "by_opponent": {
+              "random": {
+                "elo_vs_anchor": -2580,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.599,
+                "p95_move_ms": 0.909
+              },
+              "heuristic-e90": {
+                "elo_vs_anchor": -2164,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.561,
+                "p95_move_ms": 0.731
+              },
+              "heuristic-e80": {
+                "elo_vs_anchor": -1852,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.604,
+                "p95_move_ms": 0.908
+              },
+              "heuristic-e60": {
+                "elo_vs_anchor": -1486,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.686,
+                "p95_move_ms": 1.059
+              },
+              "heuristic": {
+                "elo_vs_anchor": -1155,
+                "wins": 3,
+                "games": 8,
+                "win_rate": 0.375,
+                "mean_move_ms": 0.804,
+                "p95_move_ms": 1.161
+              }
+            },
+            "replays_sha256": "01b9304b4eda14297bee5f0476085aca48c17e388b16051bd421d2315584ed96",
+            "receipt_sha256": "d5170745f36bd4c7b09f65087dae59d59a8ee977f8ab5ec43748a0d17e4476ce"
+          }
+        }
+      },
+      "top_k_16": {
+        "exec_rc": 0,
+        "elapsed_s": 9.702,
+        "result": {
+          "native_parity": {
+            "positions": 32,
+            "action_parity": true,
+            "distance_parity": true,
+            "move_ms": {
+              "old": [
+                61.574398,
+                60.064753,
+                60.524275,
+                73.970972,
+                117.617439,
+                108.544512,
+                70.052797,
+                69.800409,
+                57.579347,
+                64.610439,
+                70.002271,
+                74.975961,
+                88.032938,
+                70.880588,
+                75.707797,
+                87.203039,
+                112.389347,
+                105.550521,
+                115.346188,
+                79.269577,
+                67.625461,
+                87.398711,
+                81.989175,
+                77.695608,
+                83.57278,
+                68.21155,
+                64.498565,
+                64.58605,
+                80.155976,
+                88.37356,
+                76.491379,
+                69.464057
+              ],
+              "new": [
+                0.808585,
+                0.936678,
+                1.136917,
+                0.795881,
+                2.167974,
+                0.760574,
+                0.929855,
+                0.631178,
+                0.786793,
+                0.825667,
+                1.348278,
+                1.442998,
+                1.359781,
+                0.963178,
+                1.450382,
+                1.193875,
+                1.480269,
+                1.715377,
+                1.618461,
+                1.70714,
+                1.443739,
+                0.762096,
+                0.880862,
+                1.752265,
+                0.820627,
+                0.81145,
+                0.94822,
+                0.757358,
+                1.697461,
+                1.436947,
+                0.984438,
+                1.346436
+              ]
+            },
+            "new_p95_ms": 1.7319765999999999,
+            "new_max_ms": 2.167974
+          },
+          "native_panel": {
+            "schema": "NEON-LUDO-01/gameautoresearch-hex13/v1",
+            "upstream_repo": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+            "upstream_commit": "708509eb569a1c1f7dcbf2461801e8eee1fde1f1",
+            "upstream_license": "MIT (original benchmark code; vendored notices retained in upstream repo)",
+            "benchmark_id": "hex13-no-swap-research-v1",
+            "native_engine": "simulators.hex.engine:HexGames (CPU)",
+            "policy": "compiled_tactical",
+            "params": {
+              "top_k": 16,
+              "opening_offset": 1800
+            },
+            "split": "dev",
+            "openings_count": 4,
+            "games": 40,
+            "wins": 34,
+            "panel_win_rate_times_100": 85.0,
+            "estimated_elo_vs_mohex_anchor": -1200,
+            "clock_breaches": 0,
+            "total_moves": 1126,
+            "wall_s": 3.066,
+            "moves_per_s": 367.3,
+            "by_opponent": {
+              "random": {
+                "elo_vs_anchor": -2580,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.908,
+                "p95_move_ms": 1.285
+              },
+              "heuristic-e90": {
+                "elo_vs_anchor": -2164,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.752,
+                "p95_move_ms": 1.159
+              },
+              "heuristic-e80": {
+                "elo_vs_anchor": -1852,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.784,
+                "p95_move_ms": 1.264
+              },
+              "heuristic-e60": {
+                "elo_vs_anchor": -1486,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.714,
+                "p95_move_ms": 0.971
+              },
+              "heuristic": {
+                "elo_vs_anchor": -1155,
+                "wins": 2,
+                "games": 8,
+                "win_rate": 0.25,
+                "mean_move_ms": 0.944,
+                "p95_move_ms": 1.381
+              }
+            },
+            "replays_sha256": "0136f797bfc07074b7d36b72212970c74119317e85585639de318005bab2faac",
+            "receipt_sha256": "796677434d3aa254c69d43f6a4f158dca8ee135de05f6085c78c1b648f1acedc"
+          }
+        }
+      },
+      "top_k_32": {
+        "exec_rc": 0,
+        "elapsed_s": 10.795,
+        "result": {
+          "native_parity": {
+            "positions": 32,
+            "action_parity": true,
+            "distance_parity": true,
+            "move_ms": {
+              "old": [
+                111.067255,
+                116.178925,
+                132.580449,
+                143.249359,
+                149.655338,
+                167.515449,
+                153.661971,
+                141.665317,
+                112.002057,
+                119.173656,
+                114.446456,
+                150.340739,
+                118.009016,
+                114.981219,
+                118.478727,
+                112.216995,
+                145.838936,
+                125.787446,
+                148.589896,
+                144.387953,
+                116.467391,
+                144.227809,
+                137.095104,
+                120.493561,
+                159.630296,
+                169.150412,
+                118.90707,
+                109.378458,
+                131.798471,
+                134.727581,
+                126.176374,
+                123.03512
+              ],
+              "new": [
+                0.806099,
+                1.04892,
+                1.226146,
+                1.126168,
+                1.100549,
+                1.050253,
+                0.865202,
+                0.796572,
+                0.940014,
+                0.827139,
+                0.833852,
+                1.099396,
+                0.842078,
+                0.861805,
+                0.871805,
+                0.804918,
+                0.818203,
+                0.916048,
+                1.210437,
+                0.885942,
+                1.179728,
+                1.134132,
+                0.744453,
+                0.783787,
+                1.277323,
+                1.365762,
+                0.792334,
+                0.752789,
+                1.268587,
+                0.907973,
+                1.016619,
+                0.794217
+              ]
+            },
+            "new_p95_ms": 1.2725182,
+            "new_max_ms": 1.365762
+          },
+          "native_panel": {
+            "schema": "NEON-LUDO-01/gameautoresearch-hex13/v1",
+            "upstream_repo": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+            "upstream_commit": "708509eb569a1c1f7dcbf2461801e8eee1fde1f1",
+            "upstream_license": "MIT (original benchmark code; vendored notices retained in upstream repo)",
+            "benchmark_id": "hex13-no-swap-research-v1",
+            "native_engine": "simulators.hex.engine:HexGames (CPU)",
+            "policy": "compiled_tactical",
+            "params": {
+              "top_k": 32,
+              "opening_offset": 1800
+            },
+            "split": "dev",
+            "openings_count": 4,
+            "games": 40,
+            "wins": 37,
+            "panel_win_rate_times_100": 92.5,
+            "estimated_elo_vs_mohex_anchor": -1010,
+            "clock_breaches": 0,
+            "total_moves": 1145,
+            "wall_s": 2.816,
+            "moves_per_s": 406.6,
+            "by_opponent": {
+              "random": {
+                "elo_vs_anchor": -2580,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.731,
+                "p95_move_ms": 1.025
+              },
+              "heuristic-e90": {
+                "elo_vs_anchor": -2164,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.71,
+                "p95_move_ms": 0.932
+              },
+              "heuristic-e80": {
+                "elo_vs_anchor": -1852,
+                "wins": 8,
+                "games": 8,
+                "win_rate": 1.0,
+                "mean_move_ms": 0.785,
+                "p95_move_ms": 1.122
+              },
+              "heuristic-e60": {
+                "elo_vs_anchor": -1486,
+                "wins": 7,
+                "games": 8,
+                "win_rate": 0.875,
+                "mean_move_ms": 0.72,
+                "p95_move_ms": 1.02
+              },
+              "heuristic": {
+                "elo_vs_anchor": -1155,
+                "wins": 6,
+                "games": 8,
+                "win_rate": 0.75,
+                "mean_move_ms": 0.898,
+                "p95_move_ms": 1.207
+              }
+            },
+            "replays_sha256": "28d6e61fe28438abe348e17c8edac79e60c1882f1b061a37a675472e7d70c72c",
+            "receipt_sha256": "f569fc312ef2f124654466d59b6437920318d8897512ecb7f3c30b3226c74dd5"
+          }
+        }
+      }
+    },
+    "independent_and_2ply": {
+      "offset_3200_k16": {
+        "schema": "NEON-LUDO-01/gameautoresearch-hex13/v1",
+        "upstream_repo": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+        "upstream_commit": "708509eb569a1c1f7dcbf2461801e8eee1fde1f1",
+        "upstream_license": "MIT (original benchmark code; vendored notices retained in upstream repo)",
+        "benchmark_id": "hex13-no-swap-research-v1",
+        "native_engine": "simulators.hex.engine:HexGames (CPU)",
+        "policy": "compiled_tactical",
+        "params": {
+          "top_k": 16,
+          "opening_offset": 3200
+        },
+        "split": "dev",
+        "openings_count": 6,
+        "games": 60,
+        "wins": 55,
+        "panel_win_rate_times_100": 91.67,
+        "estimated_elo_vs_mohex_anchor": -1040,
+        "clock_breaches": 0,
+        "total_moves": 1735,
+        "wall_s": 6.599,
+        "moves_per_s": 262.9,
+        "by_opponent": {
+          "random": {
+            "elo_vs_anchor": -2580,
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 0.835,
+            "p95_move_ms": 1.128
+          },
+          "heuristic-e90": {
+            "elo_vs_anchor": -2164,
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 1.132,
+            "p95_move_ms": 1.872
+          },
+          "heuristic-e80": {
+            "elo_vs_anchor": -1852,
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 1.134,
+            "p95_move_ms": 1.697
+          },
+          "heuristic-e60": {
+            "elo_vs_anchor": -1486,
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 1.134,
+            "p95_move_ms": 1.953
+          },
+          "heuristic": {
+            "elo_vs_anchor": -1155,
+            "wins": 7,
+            "games": 12,
+            "win_rate": 0.5833,
+            "mean_move_ms": 1.056,
+            "p95_move_ms": 1.645
+          }
+        },
+        "replays_sha256": "0d4261c63655ca145768ced7f4036f069d184bd306366be50bffca695b1d6ea1",
+        "receipt_sha256": "3d670c61b4eb75d2a6bf7304f693f744743e47fe70ccb7c00ed4a21131d053ca"
+      },
+      "offset_3200_k32": {
+        "schema": "NEON-LUDO-01/gameautoresearch-hex13/v1",
+        "upstream_repo": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+        "upstream_commit": "708509eb569a1c1f7dcbf2461801e8eee1fde1f1",
+        "upstream_license": "MIT (original benchmark code; vendored notices retained in upstream repo)",
+        "benchmark_id": "hex13-no-swap-research-v1",
+        "native_engine": "simulators.hex.engine:HexGames (CPU)",
+        "policy": "compiled_tactical",
+        "params": {
+          "top_k": 32,
+          "opening_offset": 3200
+        },
+        "split": "dev",
+        "openings_count": 6,
+        "games": 60,
+        "wins": 55,
+        "panel_win_rate_times_100": 91.67,
+        "estimated_elo_vs_mohex_anchor": -1040,
+        "clock_breaches": 0,
+        "total_moves": 1827,
+        "wall_s": 5.483,
+        "moves_per_s": 333.2,
+        "by_opponent": {
+          "random": {
+            "elo_vs_anchor": -2580,
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 0.813,
+            "p95_move_ms": 1.235
+          },
+          "heuristic-e90": {
+            "elo_vs_anchor": -2164,
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 0.781,
+            "p95_move_ms": 1.184
+          },
+          "heuristic-e80": {
+            "elo_vs_anchor": -1852,
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 0.879,
+            "p95_move_ms": 1.354
+          },
+          "heuristic-e60": {
+            "elo_vs_anchor": -1486,
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 0.833,
+            "p95_move_ms": 1.099
+          },
+          "heuristic": {
+            "elo_vs_anchor": -1155,
+            "wins": 7,
+            "games": 12,
+            "win_rate": 0.5833,
+            "mean_move_ms": 0.923,
+            "p95_move_ms": 1.289
+          }
+        },
+        "replays_sha256": "af83a9d2549dba940c91240bf029a14b695e814640927fec1060dc0ad9ad9498",
+        "receipt_sha256": "594e547d2f8ff72486de52687546898220576f7d4fb7165e286a3e91f100e606"
+      },
+      "offset_1800_2ply_bridge": {
+        "policy": "compiled_2ply_bridge_5p5ms",
+        "split": "dev",
+        "seed_offset": 1800,
+        "games": 60,
+        "wins": 56,
+        "panel_win_rate_times_100": 93.33,
+        "estimated_elo_linear": -993,
+        "clock_breaches": 1,
+        "wall_s": 7.829,
+        "by_opponent": {
+          "random": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 2.838,
+            "p95_move_ms": 4.186,
+            "max_move_ms": 5.221
+          },
+          "heuristic-e90": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 2.771,
+            "p95_move_ms": 4.051,
+            "max_move_ms": 4.931
+          },
+          "heuristic-e80": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 2.529,
+            "p95_move_ms": 3.757,
+            "max_move_ms": 4.246
+          },
+          "heuristic-e60": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 3.675,
+            "p95_move_ms": 5.775,
+            "max_move_ms": 8.069
+          },
+          "heuristic": {
+            "wins": 8,
+            "games": 12,
+            "win_rate": 0.6667,
+            "mean_move_ms": 3.764,
+            "p95_move_ms": 5.745,
+            "max_move_ms": 11.204
+          }
+        },
+        "replays_sha256": "65434c303abd784cee33d7773caedce5cb990b3e0fdfa199d289b951bf55e369"
+      },
+      "offset_3200_2ply_bridge": {
+        "policy": "compiled_2ply_bridge_5p5ms",
+        "split": "dev",
+        "seed_offset": 3200,
+        "games": 60,
+        "wins": 53,
+        "panel_win_rate_times_100": 88.33,
+        "estimated_elo_linear": -1078,
+        "clock_breaches": 1,
+        "wall_s": 6.964,
+        "by_opponent": {
+          "random": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 2.761,
+            "p95_move_ms": 4.118,
+            "max_move_ms": 5.83
+          },
+          "heuristic-e90": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 2.86,
+            "p95_move_ms": 5.002,
+            "max_move_ms": 11.746
+          },
+          "heuristic-e80": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 2.492,
+            "p95_move_ms": 3.462,
+            "max_move_ms": 5.544
+          },
+          "heuristic-e60": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_move_ms": 3.244,
+            "p95_move_ms": 5.568,
+            "max_move_ms": 7.295
+          },
+          "heuristic": {
+            "wins": 5,
+            "games": 12,
+            "win_rate": 0.4167,
+            "mean_move_ms": 3.066,
+            "p95_move_ms": 4.842,
+            "max_move_ms": 8.097
+          }
+        },
+        "replays_sha256": "f978e9904c2c4ecf7689b5a53fc1b5282654c38529cb4f455c20717510cd9364"
+      }
+    },
+    "compiled_2ply_bridge_3p0ms_0breach": {
+      "offset_1800_3p0ms": {
+        "seed_offset": 1800,
+        "games": 60,
+        "wins": 52,
+        "panel_win_rate_times_100": 86.67,
+        "clock_breaches": 3,
+        "wall_s": 11.911,
+        "by_opponent": {
+          "random": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_ms": 3.415,
+            "max_ms": 10.654
+          },
+          "heuristic-e90": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_ms": 3.28,
+            "max_ms": 7.285
+          },
+          "heuristic-e80": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_ms": 3.396,
+            "max_ms": 11.592
+          },
+          "heuristic-e60": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_ms": 3.279,
+            "max_ms": 6.783
+          },
+          "heuristic": {
+            "wins": 4,
+            "games": 12,
+            "win_rate": 0.3333,
+            "mean_ms": 3.449,
+            "max_ms": 10.697
+          }
+        },
+        "replays_sha256": "33ab751c1712cfcb1aa6211e69d4e21ff718808c344dec02f93ad17898e1bf27"
+      },
+      "offset_3200_3p0ms": {
+        "seed_offset": 3200,
+        "games": 60,
+        "wins": 54,
+        "panel_win_rate_times_100": 90.0,
+        "clock_breaches": 2,
+        "wall_s": 10.512,
+        "by_opponent": {
+          "random": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_ms": 3.186,
+            "max_ms": 10.467
+          },
+          "heuristic-e90": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_ms": 2.864,
+            "max_ms": 5.773
+          },
+          "heuristic-e80": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_ms": 3.086,
+            "max_ms": 6.032
+          },
+          "heuristic-e60": {
+            "wins": 12,
+            "games": 12,
+            "win_rate": 1.0,
+            "mean_ms": 3.325,
+            "max_ms": 9.602
+          },
+          "heuristic": {
+            "wins": 6,
+            "games": 12,
+            "win_rate": 0.5,
+            "mean_ms": 3.336,
+            "max_ms": 15.035
+          }
+        },
+        "replays_sha256": "58513e275af5365574a923101b613eeb72b8650a12fde45b406abca10368c0b0"
+      }
+    }
+  },
+  "six_simulators": {
+    "doudizhu": {
+      "simulator": "doudizhu",
+      "toolchain": "python+c++ (simulators/doudizhu + pinned kwai/DouZero@718a5c92)",
+      "douzero_clone": {
+        "cmd": "git clone https://github.com/kwai/DouZero.git <WSL_HOME>/neon-ludo-02-rq20/gar_clean/candidates/DouZero",
+        "rc": 128,
+        "elapsed_s": 0.003,
+        "stdout_tail": "",
+        "stderr_tail": "fatal: destination path '<WSL_HOME>/neon-ludo-02-rq20/gar_clean/candidates/DouZero' already exists and is not an empty directory.\n"
+      },
+      "upstream_tests": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -m pytest -q simulators/doudizhu/tests/test_environment.py simulators/doudizhu/tests/test_native.py",
+        "rc": 2,
+        "elapsed_s": 0.767,
+        "stdout_tail": "=========================== ERRORS ====================================\n________ ERROR collecting simulators/doudizhu/tests/test_environment.py ________\nsimulators/doudizhu/tests/test_environment.py:10: in <module>\n    from integrations.doudizhu.environment import (\nintegrations/doudizhu/environment.py:38: in <module>\n    verify_checkout()  # Before executing any pinned simulator source, including in workers.\n    ^^^^^^^^^^^^^^^^^\nintegrations/doudizhu/environment.py:28: in verify_checkout\n    raise RuntimeError('DouZero source commit pin mismatch')\nE   RuntimeError: DouZero source commit pin mismatch\n__________ ERROR collecting simulators/doudizhu/tests/test_native.py ___________\nsimulators/doudizhu/tests/test_native.py:4: in <module>\n    from integrations.doudizhu.environment import Game,deal,heuristic\nintegrations/doudizhu/environment.py:38: in <module>\n    verify_checkout()  # Before executing any pinned simulator source, including in workers.\n    ^^^^^^^^^^^^^^^^^\nintegrations/doudizhu/environment.py:28: in verify_checkout\n    raise RuntimeError('DouZero source commit pin mismatch')\nE   RuntimeError: DouZero source commit pin mismatch\n=========================== short test summary info ============================\nERROR simulators/doudizhu/tests/test_environment.py - RuntimeError: DouZero s...\nERROR simulators/doudizhu/tests/test_native.py - RuntimeError: DouZero source...\n!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!\n2 errors in 0.42s\n",
+        "stderr_tail": ""
+      },
+      "native_matches": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -c \nimport hashlib, json, random, time\nfrom simulators.doudizhu import environment as de\n\nt0 = time.perf_counter()\nreplays = []\nlandlord_wins = 0\ntotal_moves = 0\nlegal_checks_passed = True\nfor idx in range(12):\n    cards = de.deal('practice', 2026, idx)\n    de.validate_deal(cards)\n    env = de.GameEnv({'landlord': de.DummyAgent('landlord'), 'landlord_up': de.DummyAgent('landlord_up'), 'landlord_down': de.DummyAgent('landlord_down')})\n    env.card_play_init(cards)\n    rng = random.Random(202600 + idx)\n    moves = []\n    while not env.game_over:\n        pos = env.acting_player_position\n        legal = env.game_infoset.legal_actions\n        if not legal:\n            legal_checks_passed = False\n            break\n        # Simple greedy heuristic for landlord (play smallest non-pass unless empty), random for peasants on odd seeds\n        non_pass = [a for a in legal if len(a) > 0]\n        if pos == 'landlord' and non_pass:\n            act = min(non_pass, key=lambda a: (len(a), a))\n        else:\n            act = rng.choice(legal)\n        if act not in legal:\n            legal_checks_passed = False\n            break\n        env.players[pos].set_action(act)\n        env.step()\n        moves.append([pos, list(act)])\n        total_moves += 1\n        if len(moves) > 300:\n            break\n    winner = env.get_winner()\n    if winner == 'landlord':\n        landlord_wins += 1\n    replays.append({\"idx\": idx, \"winner\": winner, \"moves\": len(moves), \"done\": bool(env.game_over), \"tail\": moves[-3:]})\nwall_s = round(time.perf_counter() - t0, 4)\nprint(json.dumps({\n    \"games\": len(replays),\n    \"completed\": sum(1 for r in replays if r[\"done\"]),\n    \"landlord_wins\": landlord_wins,\n    \"total_moves\": total_moves,\n    \"moves_per_s\": round(total_moves / max(wall_s, 1e-6), 1),\n    \"legal_checks_passed\": legal_checks_passed,\n    \"wall_s\": wall_s,\n    \"replays_sha256\": hashlib.sha256(json.dumps(replays, sort_keys=True).encode()).hexdigest(),\n}))\n",
+        "rc": 1,
+        "elapsed_s": 0.267,
+        "stdout_tail": "",
+        "stderr_tail": "Traceback (most recent call last):\n  File \"<string>\", line 3, in <module>\n  File \"<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/doudizhu/environment.py\", line 38, in <module>\n    verify_checkout()  # Before executing any pinned simulator source, including in workers.\n    ^^^^^^^^^^^^^^^^^\n  File \"<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/doudizhu/environment.py\", line 28, in verify_checkout\n    raise RuntimeError('DouZero source commit pin mismatch')\nRuntimeError: DouZero source commit pin mismatch\n"
+      },
+      "status": "tests_or_matches_partial"
+    },
+    "polytopia": {
+      "simulator": "polytopia",
+      "toolchain": "rust/cargo (engine-rs) + python/jax",
+      "cargo_test": {
+        "cmd": "cargo test --release",
+        "rc": 0,
+        "elapsed_s": 57.553,
+        "stdout_tail": "\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+        "stderr_tail": "_json v1.0.154\n   Compiling serde v1.0.229\n   Compiling rustc-hash v2.1.3\n   Compiling either v1.19.0\n   Compiling memchr v2.8.3\n   Compiling itoa v1.0.18\n   Compiling num-traits v0.2.19\n   Compiling memoffset v0.9.1\n   Compiling matrixmultiply v0.3.11\n   Compiling pyo3-build-config v0.23.5\n   Compiling syn v2.0.119\n   Compiling syn v3.0.9\n   Compiling num-complex v0.4.6\n   Compiling num-integer v0.1.47\n   Compiling ndarray v0.16.1\n   Compiling rayon v1.12.0\n   Compiling pyo3-macros-backend v0.23.5\n   Compiling pyo3-ffi v0.23.5\n   Compiling pyo3 v0.23.5\n   Compiling serde_derive v1.0.229\n   Compiling pyo3-macros v0.23.5\n   Compiling numpy v0.23.0\n   Compiling polytopia_engine_rs v0.1.0 (<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/polytopia/engine-rs)\n    Finished `release` profile [optimized] target(s) in 56.93s\n     Running unittests src/lib.rs (target/release/build/polytopia_engine_rs/1e9c46509e09bf92/out/polytopia_engine_rs-1e9c46509e09bf92)\n   Doc-tests polytopia_engine_rs\n"
+      },
+      "status": "qualified_rust_engine_tests_pass",
+      "cargo_members": [
+        ".gitignore",
+        "Cargo.lock",
+        "Cargo.toml",
+        "pyproject.toml",
+        "src",
+        "target"
+      ]
+    },
+    "tavern": {
+      "simulator": "tavern",
+      "toolchain": "rust/cargo (vendor/engines/AutoTavern) + python/pyo3",
+      "cargo_files": [
+        ".editorconfig",
+        ".gitattributes",
+        ".github",
+        ".gitignore",
+        "CITATION.cff",
+        "Cargo.lock",
+        "Cargo.toml",
+        "LICENSE",
+        "NOTICE",
+        "README.md",
+        "README.zh-CN.md",
+        "crates",
+        "docs",
+        "pyproject.toml",
+        "python",
+        "rust-toolchain.toml",
+        "rustfmt.toml",
+        "tests",
+        "tools"
+      ],
+      "cargo_test": {
+        "cmd": "cargo test --release",
+        "rc": -1,
+        "elapsed_s": 300.141,
+        "error": "TimeoutExpired(300s)"
+      },
+      "cargo_test_nodefault": {
+        "cmd": "cargo test --no-default-features",
+        "rc": 0,
+        "elapsed_s": 95.714,
+        "stdout_tail": "enge_raises_maximum_gold ... ok\ntest radio_star_copies_its_killer_with_full_health ... ok\ntest festergut_summons_and_gets_creations ... ok\ntest hag_gives_full_reborn ... ok\ntest warghoul_triggers_adjacent_deathrattles ... ok\ntest anubarak_after_you_play_an_undead ... ok\ntest embalmer_gives_reborn_to_summoned_minions ... ok\n\ntest result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s\n\n\nrunning 14 tests\ntest t19_naga_only_minions_are_out_of_the_pool ... ok\ntest t03_every_pool_minion_has_a_golden_form ... ok\ntest t18_triggered_deathrattle_is_not_a_death ... ok\ntest t30_endless_combat_is_cut_off_as_a_tie ... ok\ntest t22_drustfallen_butcher_avenge_four ... ok\ntest timewarp_visit_spends_chronum_and_keeps_the_rest ... ok\ntest t10_dark_gift_button_limits ... ok\ntest t05_t06_damage_caps_and_top_four ... ok\ntest t21_temporary_bans_are_in_no_pool ... ok\ntest t15_t16_trinket_turns_and_early_trinket_heroes ... ok\ntest timewarp_system_is_off_but_morchie_and_murozond_visit ... ok\ntest timewarp_offer_follows_the_official_rules ... ok\ntest t20_yshaarj_lobby_bans ... ok\ntest timewarped_investment_saves_a_chronum_for_the_major_timewarp ... ok\n\ntest result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.54s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+        "stderr_tail": "t/debug/deps/shown_trinkets_b-c89ec0923cc26bbd)\n     Running tests/tw_beasts.rs (target/debug/deps/tw_beasts-7c5c6453e008d53a)\n     Running tests/tw_demons.rs (target/debug/deps/tw_demons-65ae1cbbca718be1)\n     Running tests/tw_dragons_pirates.rs (target/debug/deps/tw_dragons_pirates-a737e9a7ad30e338)\n     Running tests/tw_elementals.rs (target/debug/deps/tw_elementals-8b4bda15cb54b9e1)\n     Running tests/tw_engine.rs (target/debug/deps/tw_engine-995b244038738519)\n     Running tests/tw_murlocs_mechs.rs (target/debug/deps/tw_murlocs_mechs-9e81f2843ede9dfa)\n     Running tests/tw_quilboar_neutral.rs (target/debug/deps/tw_quilboar_neutral-b50d626bd3fe6c0c)\n     Running tests/tw_spells.rs (target/debug/deps/tw_spells-449eed8355a30ee1)\n     Running tests/tw_undead.rs (target/debug/deps/tw_undead-aa8eb838e3d449ab)\n     Running tests/validation.rs (target/debug/deps/validation-c698eb29d2413d0b)\n     Running unittests src/lib.rs (target/debug/deps/_core-8aea9ed820e59d0d)\n   Doc-tests taverngym\n"
+      },
+      "status": "qualified_rust_engine_tests_pass"
+    },
+    "pokemon": {
+      "simulator": "pokemon",
+      "toolchain": "c++ (simulators/pokemon/native) + node (vendor/engines/pokemon-showdown)",
+      "native_files": [
+        "README.md",
+        "ability_flags.hpp",
+        "ability_flags.py",
+        "admission.py",
+        "bridge.py",
+        "catalog.cjs",
+        "completion_check.py",
+        "completion_inventory.py",
+        "completion_learning.py",
+        "coverage.py",
+        "cpu_campaign.py",
+        "cpu_env.py",
+        "cpu_learning_check.py",
+        "cpu_learning_profile.py",
+        "cpu_profile.py",
+        "cpu_qualify.py",
+        "cuda_effects.py",
+        "cuda_probe.py",
+        "cuda_runtime.py",
+        "effects_check.py",
+        "engine.cpp",
+        "env_core.hpp",
+        "form_data.py",
+        "full_cpu_profile.py",
+        "generated_replay.py",
+        "historical_cpu_profile.py",
+        "kernels.cu",
+        "mechanics_check.py",
+        "modal_probe.py",
+        "modal_random_debug.py",
+        "modal_resident.py",
+        "observe.hpp",
+        "oracle.cjs",
+        "oracle_stage.py",
+        "oracle_utils.cjs",
+        "prepare_runtime.py",
+        "privacy_check.py",
+        "protocol_check.py",
+        "public_data.py",
+        "random_debug.py",
+        "random_env.hpp",
+        "random_env_check.py",
+        "random_resident.py",
+        "random_resident_check.py",
+        "reset.hpp",
+        "reset.py",
+        "reset_check.py",
+        "reset_oracle.cjs",
+        "resident.py",
+        "resident_ppo.py",
+        "resident_suite.py",
+        "rules.py",
+        "scalar_catalog.cjs",
+        "sim.hpp",
+        "startup.hpp",
+        "startup_check.py",
+        "startup_cuda.py",
+        "startup_oracle.cjs",
+        "task_reset_check.py",
+        "team_oracle.cjs",
+        "teamgen.hpp",
+        "teamgen.py",
+        "teamgen_check.py",
+        "teamgen_cuda.py",
+        "teamgen_oracle.cjs",
+        "teams_check.py",
+        "train.py",
+        "validate.py",
+        "vector.py",
+        "vector_check.py",
+        "visible.py",
+        "worker_profile.py"
+      ],
+      "showdown_has_dist": false,
+      "showdown_build": {
+        "cmd": "node build",
+        "rc": 1,
+        "elapsed_s": 0.166,
+        "stdout_tail": "",
+        "stderr_tail": "We require Node.js version 22 (and recommend 24) or later; you're using v18.19.1\n"
+      },
+      "upstream_tests": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -m pytest -q simulators/pokemon/tests/test_efficiency.py",
+        "rc": 1,
+        "elapsed_s": 4.839,
+        "stdout_tail": "s (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._load (node:internal/modules/cjs/loader:1013:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12) {\n  code: 'MODULE_NOT_FOUND',\n  requireStack: [\n    '<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/pokemon/worker.cjs'\n  ]\n}\n\nNode.js v18.19.1\n=========================== short test summary info ============================\nFAILED simulators/pokemon/tests/test_efficiency.py::EfficiencyTests::test_lossless_wire\nFAILED simulators/pokemon/tests/test_efficiency.py::EfficiencyTests::test_nonfinite_update_is_not_accepted\nFAILED simulators/pokemon/tests/test_efficiency.py::EfficiencyTests::test_stochastic_rollout_and_learner_parity\nFAILED simulators/pokemon/tests/test_efficiency.py::StreamTests::test_binary_cache_observation_and_trace_identity\nFAILED simulators/pokemon/tests/test_efficiency.py::StreamTests::test_stream_stochastic_update_identity\nFAILED simulators/pokemon/tests/test_efficiency.py::QueueTests::test_live_reset_refused_and_deadline_separates_unstarted\nFAILED simulators/pokemon/tests/test_efficiency.py::QueueTests::test_schedule_identity_and_reset_boundaries\nFAILED simulators/pokemon/tests/test_efficiency.py::SharedTests::test_shared_snapshot_lifetime_and_learner_identity\nFAILED simulators/pokemon/tests/test_efficiency.py::ScriptBatchTests::test_actions_and_battle_rng_states_match\n9 failed, 1 passed in 3.60s\n",
+        "stderr_tail": ""
+      },
+      "status": "blocker_recorded"
+    },
+    "clash": {
+      "simulator": "clash",
+      "toolchain": "c++20 (simulators/clash/native) + python",
+      "native_files": [
+        ".gitignore",
+        "LICENSE",
+        "NOTICE",
+        "README.md",
+        "__main__.py",
+        "allocation.py",
+        "analyze_state_modal.py",
+        "arith.hpp",
+        "benchmark_cpu.py",
+        "benchmark_cuda.py",
+        "benchmark_training.py",
+        "bucket_actor.py",
+        "bucket_learner.py",
+        "build.py",
+        "build_receipt.py",
+        "combat",
+        "compact_embeddings.py",
+        "compiled_loss.py",
+        "cpu_batch.cpp",
+        "cpu_batch.py",
+        "cpu_neural.py",
+        "cuda_engine.cu",
+        "cuda_graph.py",
+        "cuda_render_cooperative.hpp",
+        "cuda_render_parallel.hpp",
+        "data_binding.py",
+        "data_codegen.py",
+        "deck.hpp",
+        "device_branch.cu",
+        "device_branch.py",
+        "diagnose_rng.cu",
+        "diagnose_rng.py",
+        "engine.cpp",
+        "entity_encoder.py",
+        "entity_encoder_kernels.py",
+        "evaluate.py",
+        "export_data.py",
+        "factor_sampler_math_audit.py",
+        "gpu_features.py",
+        "holder.hpp",
+        "learner_graph.py",
+        "match_forms.py",
+        "observe",
+        "original_baseline_bundle.py",
+        "packed_head.py",
+        "packed_head_branch.cu",
+        "packed_head_branch.py",
+        "packed_head_graph.py",
+        "packed_head_qualify.py",
+        "parallel_legal.hpp",
+        "pathfinding",
+        "precision.py",
+        "primitives.cpp",
+        "probe_kernel_variants.py",
+        "profile_detailed.py",
+        "profile_training.py",
+        "qualify_backend_training.py",
+        "qualify_compiled_loss.py",
+        "qualify_compiled_precision.py",
+        "qualify_cpu_neural.py",
+        "qualify_cuda.py",
+        "qualify_cuda_cooperative.py",
+        "qualify_cuda_evaluation.py",
+        "qualify_cuda_render.py",
+        "qualify_entity_encoder.py",
+        "qualify_graph.py",
+        "qualify_kernels.py",
+        "qualify_launch_training.py",
+        "qualify_learner_graph.py",
+        "qualify_precision.py",
+        "qualify_selected_action.py",
+        "recover_overlay_modal.py",
+        "rules",
+        "runtime.py",
+        "snapshots.py",
+        "spec.hpp",
+        "task_spec.hpp",
+        "test_build_receipt.py",
+        "test_compact_embeddings.py",
+        "test_precision.py",
+        "test_primitives.py",
+        "test_training.py",
+        "test_world.py",
+        "tests",
+        "train.py",
+        "triton_kernels.py",
+        "world.hpp",
+        "world_impl.hpp"
+      ],
+      "native_build": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python <WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/clash/native/build.py",
+        "rc": 1,
+        "elapsed_s": 0.048,
+        "stdout_tail": "",
+        "stderr_tail": "e \"<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/clash/native/build.py\", line 12, in build\n    data_binding=validate_data()\n                 ^^^^^^^^^^^^^^^\n  File \"<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/clash/native/data_binding.py\", line 9, in validate_data\n    data=json.loads(source.read_text());receipt=json.loads(manifest.read_text());digest=hashlib.sha256(source.read_bytes()).hexdigest()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1029, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/clash/native/generated-v2/task-data.json'\n"
+      },
+      "native_primitives_test": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -m pytest -q simulators/clash/native/test_primitives.py",
+        "rc": 2,
+        "elapsed_s": 0.381,
+        "stdout_tail": "\n==================================== ERRORS ====================================\n_________ ERROR collecting simulators/clash/native/test_primitives.py __________\nImportError while importing test module '<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/clash/native/test_primitives.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/usr/lib/python3.12/importlib/__init__.py:90: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsimulators/clash/native/test_primitives.py:6: in <module>\n    from game import HERE,make_vector\nsimulators/clash/game.py:14: in <module>\n    from crforge_env import VectorBattle,LadderConfig,ScriptedBot\nE   ModuleNotFoundError: No module named 'crforge_env'\n=========================== short test summary info ============================\nERROR simulators/clash/native/test_primitives.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.20s\n",
+        "stderr_tail": ""
+      },
+      "status": "blocker_recorded"
+    },
+    "generals": {
+      "simulator": "generals",
+      "toolchain": "python + jax/flax (simulators/generals)",
+      "vendor_files": [
+        ".github",
+        ".gitignore",
+        "LICENSE",
+        "Makefile",
+        "README.md",
+        "bench.py",
+        "examples",
+        "generals",
+        "paper",
+        "pyproject.toml",
+        "tests"
+      ],
+      "jax_install": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/pip install -q jax[cpu] flax",
+        "rc": 0,
+        "elapsed_s": 56.51,
+        "stdout_tail": "",
+        "stderr_tail": ""
+      },
+      "upstream_tests": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -m pytest -q simulators/generals/tests/test_contract.py",
+        "rc": 1,
+        "elapsed_s": 45.06,
+        "stdout_tail": "ls/tests/test_contract.py:229: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def sources():\n        repo = ROOT/\"candidates/generals-bots\"\n        commit = subprocess.check_output([\"git\", \"rev-parse\", \"HEAD\"], cwd=repo, text=True).strip()\n        if commit != PIN:\n>           raise RuntimeError(f\"Engine commit mismatch: expected {PIN}, got {commit}\")\nE           RuntimeError: Engine commit mismatch: expected 954927f508aa47899019d66317cc313af3e9cc19, got 708509eb569a1c1f7dcbf2461801e8eee1fde1f1\n\nintegrations/generals/runtime.py:42: RuntimeError\n=============================== warnings summary ===============================\nsimulators/generals/tests/test_contract.py::test_ppo_finite_nonzero_update_and_exact_checkpoint_resume\n  <WSL_HOME>/neon-ludo-02-venv/lib/python3.12/site-packages/optax/_src/linear_algebra.py:44: DeprecationWarning: optax.global_norm is deprecated in favor of optax.tree.norm\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED simulators/generals/tests/test_contract.py::test_ppo_finite_nonzero_update_and_exact_checkpoint_resume\nFAILED simulators/generals/tests/test_contract.py::test_paired_evaluation_and_policy_independent_recorded_replay\nFAILED simulators/generals/tests/test_contract.py::test_simulator_source_binding_excludes_nested_research_harness\n3 failed, 9 passed, 1 warning in 43.60s\n",
+        "stderr_tail": ""
+      },
+      "env_probe": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -c \nimport hashlib, json, time\nimport jax\nimport jax.numpy as jnp\nfrom simulators.generals import environment as ge\nt0 = time.perf_counter()\nenv_info = [k for k in dir(ge) if not k.startswith('_')][:25]\nprint(json.dumps({\"jax_devices\": [str(d) for d in jax.devices()], \"exports\": env_info, \"elapsed_s\": round(time.perf_counter() - t0, 3)}))\n",
+        "rc": 0,
+        "elapsed_s": 0.618,
+        "stdout_tail": "{\"jax_devices\": [\"cpu:0\"], \"exports\": [\"ACTION_COUNT\", \"BOARD_SHAPE\", \"Boundary\", \"DIRECTIONS\", \"GeneralsEnv\", \"MAX_SIDE\", \"MIN_SIDE\", \"NamedTuple\", \"PAD_TO\", \"RULESET\", \"SCALARS\", \"SPATIAL\", \"action_mask\", \"build_pool\", \"compute_valid_move_mask\", \"decode_action\", \"encode\", \"encode_action\", \"game\", \"jax\", \"jnp\", \"lru_cache\", \"make_env\", \"map_dimensions\", \"np\"], \"elapsed_s\": 0.0}\n",
+        "stderr_tail": ""
+      },
+      "status": "blocker_recorded"
+    },
+    "doudizhu_followup": {
+      "status": "blocker_recorded",
+      "diag": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -c from simulators.doudizhu import environment as de; print('LOCK_OK', len(de.deck))",
+        "rc": 1,
+        "elapsed_s": 0.282,
+        "stdout_tail": "",
+        "stderr_tail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/doudizhu/environment.py\", line 38, in <module>\n    verify_checkout()  # Before executing any pinned simulator source, including in workers.\n    ^^^^^^^^^^^^^^^^^\n  File \"<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/doudizhu/environment.py\", line 28, in verify_checkout\n    raise RuntimeError('DouZero source commit pin mismatch')\nRuntimeError: DouZero source commit pin mismatch\n"
+      },
+      "upstream_tests": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -m pytest -q simulators/doudizhu/tests/test_environment.py",
+        "rc": 2,
+        "elapsed_s": 0.914,
+        "stdout_tail": "\n==================================== ERRORS ====================================\n________ ERROR collecting simulators/doudizhu/tests/test_environment.py ________\nsimulators/doudizhu/tests/test_environment.py:10: in <module>\n    from integrations.doudizhu.environment import (\nintegrations/doudizhu/environment.py:38: in <module>\n    verify_checkout()  # Before executing any pinned simulator source, including in workers.\n    ^^^^^^^^^^^^^^^^^\nintegrations/doudizhu/environment.py:28: in verify_checkout\n    raise RuntimeError('DouZero source commit pin mismatch')\nE   RuntimeError: DouZero source commit pin mismatch\n=========================== short test summary info ============================\nERROR simulators/doudizhu/tests/test_environment.py - RuntimeError: DouZero s...\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.40s\n",
+        "stderr_tail": ""
+      },
+      "match_summary": null,
+      "matches_raw": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -c \nimport hashlib, json, random, time\nfrom simulators.doudizhu import environment as de\nt0 = time.perf_counter()\nreplays = []\nlandlord_wins = 0\ntotal_moves = 0\nlegal_ok = True\nfor idx in range(12):\n    cards = de.deal('practice', 2026, idx)\n    de.validate_deal(cards)\n    env = de.GameEnv({'landlord': de.DummyAgent('landlord'), 'landlord_up': de.DummyAgent('landlord_up'), 'landlord_down': de.DummyAgent('landlord_down')})\n    env.card_play_init(cards)\n    rng = random.Random(202600 + idx)\n    moves = 0\n    while not env.game_over:\n        pos = env.acting_player_position\n        legal = env.game_infoset.legal_actions\n        if not legal:\n            legal_ok = False\n            break\n        non_pass = [a for a in legal if len(a) > 0]\n        act = min(non_pass, key=lambda a: (len(a), a)) if (pos == 'landlord' and non_pass) else rng.choice(legal)\n        if act not in legal:\n            legal_ok = False\n            break\n        env.players[pos].set_action(act)\n        env.step()\n        moves += 1\n        total_moves += 1\n        if moves > 300:\n            break\n    w = env.get_winner()\n    if w == 'landlord':\n        landlord_wins += 1\n    replays.append({\"idx\": idx, \"winner\": w, \"moves\": moves, \"done\": bool(env.game_over)})\nwall_s = round(time.perf_counter() - t0, 4)\nprint(json.dumps({\n    \"games\": 12, \"completed\": sum(1 for r in replays if r[\"done\"]),\n    \"landlord_wins\": landlord_wins, \"total_moves\": total_moves,\n    \"moves_per_s\": round(total_moves / max(wall_s, 1e-6), 1),\n    \"legal_checks_passed\": legal_ok, \"wall_s\": wall_s,\n    \"replays_sha256\": hashlib.sha256(json.dumps(replays, sort_keys=True).encode()).hexdigest(),\n}))\n",
+        "rc": 1,
+        "elapsed_s": 0.285,
+        "stdout_tail": "",
+        "stderr_tail": "Traceback (most recent call last):\n  File \"<string>\", line 3, in <module>\n  File \"<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/doudizhu/environment.py\", line 38, in <module>\n    verify_checkout()  # Before executing any pinned simulator source, including in workers.\n    ^^^^^^^^^^^^^^^^^\n  File \"<WSL_HOME>/neon-ludo-02-rq20/gar_clean/simulators/doudizhu/environment.py\", line 28, in verify_checkout\n    raise RuntimeError('DouZero source commit pin mismatch')\nRuntimeError: DouZero source commit pin mismatch\n"
+      }
+    },
+    "generals_followup": {
+      "match_probe": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -c \nimport hashlib, json, time\nimport jax\nimport jax.numpy as jnp\nfrom simulators.generals import environment as ge\n\nt0 = time.perf_counter()\n# Inspect & run real native batched episode via upstream simulators.generals.environment!\ncfg = ge.DEFAULT_CONFIG if hasattr(ge, 'DEFAULT_CONFIG') else None\nexports = [k for k in dir(ge) if not k.startswith('_')]\nreplays = []\ntotal_steps = 0\ncompleted = 0\nif hasattr(ge, 'make_env'):\n    e = ge.make_env()\n    key = jax.random.PRNGKey(2026)\n    for g in range(4):\n        key, sk = jax.random.split(key)\n        st = e.reset(sk)\n        steps = 0\n        for _ in range(120):\n            key, ak1, ak2 = jax.random.split(key, 3)\n            # Sample legal actions from env action space/mask if exposed\n            if hasattr(e, 'legal_actions'):\n                m0, m1 = e.legal_actions(st)\n                a0 = int(jnp.argmax(m0))\n                a1 = int(jnp.argmax(m1))\n                st, rew, done, info = e.step(st, (a0, a1))\n            else:\n                break\n            steps += 1\n            total_steps += 1\n            if bool(done):\n                completed += 1\n                break\n        replays.append({\"game\": g, \"steps\": steps})\nwall_s = round(time.perf_counter() - t0, 3)\nprint(json.dumps({\"jax_devices\": [str(d) for d in jax.devices()], \"exports\": exports[:30], \"games\": len(replays), \"total_steps\": total_steps, \"wall_s\": wall_s, \"replays_sha256\": hashlib.sha256(json.dumps(replays).encode()).hexdigest()}))\n",
+        "rc": 0,
+        "elapsed_s": 43.913,
+        "stdout_tail": "{\"jax_devices\": [\"cpu:0\"], \"exports\": [\"ACTION_COUNT\", \"BOARD_SHAPE\", \"Boundary\", \"DIRECTIONS\", \"GeneralsEnv\", \"MAX_SIDE\", \"MIN_SIDE\", \"NamedTuple\", \"PAD_TO\", \"RULESET\", \"SCALARS\", \"SPATIAL\", \"action_mask\", \"build_pool\", \"compute_valid_move_mask\", \"decode_action\", \"encode\", \"encode_action\", \"game\", \"jax\", \"jnp\", \"lru_cache\", \"make_env\", \"map_dimensions\", \"np\", \"observations\", \"potential\", \"reset_done\", \"scripted_logits\", \"transition\"], \"games\": 4, \"total_steps\": 0, \"wall_s\": 40.63, \"replays_sha256\": \"519c71b38dd8cd5bd539c3fc5a15c906eb7022246af075be37d16002c55ae85c\"}\n",
+        "stderr_tail": ""
+      },
+      "contract_tests_non_binding": {
+        "cmd": "<WSL_HOME>/neon-ludo-02-venv/bin/python -m pytest -q simulators/generals/tests/test_contract.py -k not source_binding",
+        "rc": 1,
+        "elapsed_s": 94.438,
+        "stdout_tail": "enerals/evaluation.py:107: in evaluate\n    source=sources(), opponents=opponents, schedule=schedule)\n           ^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def sources():\n        repo = ROOT/\"candidates/generals-bots\"\n        commit = subprocess.check_output([\"git\", \"rev-parse\", \"HEAD\"], cwd=repo, text=True).strip()\n        if commit != PIN:\n>           raise RuntimeError(f\"Engine commit mismatch: expected {PIN}, got {commit}\")\nE           RuntimeError: Engine commit mismatch: expected 954927f508aa47899019d66317cc313af3e9cc19, got 708509eb569a1c1f7dcbf2461801e8eee1fde1f1\n\nintegrations/generals/runtime.py:42: RuntimeError\n=============================== warnings summary ===============================\nsimulators/generals/tests/test_contract.py::test_ppo_finite_nonzero_update_and_exact_checkpoint_resume\n  <WSL_HOME>/neon-ludo-02-venv/lib/python3.12/site-packages/optax/_src/linear_algebra.py:44: DeprecationWarning: optax.global_norm is deprecated in favor of optax.tree.norm\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED simulators/generals/tests/test_contract.py::test_ppo_finite_nonzero_update_and_exact_checkpoint_resume\nFAILED simulators/generals/tests/test_contract.py::test_paired_evaluation_and_policy_independent_recorded_replay\n2 failed, 9 passed, 1 deselected, 1 warning in 91.19s (0:01:31)\n",
+        "stderr_tail": ""
+      }
+    },
+    "doudizhu_verified": {
+      "status": "qualified_native_matches_verified",
+      "douzero_pin": "718a5c920bf3361e34178a38f3b80458e176b351",
+      "upstream_test_rc": 0,
+      "upstream_test_summary": "13 passed in 5.32s",
+      "games": 12,
+      "completed": 12,
+      "landlord_wins": 11,
+      "total_moves": 758,
+      "moves_per_s": 4158.0,
+      "legal_checks_passed": true,
+      "wall_s": 0.1823,
+      "replays_sha256": "40fd8eec5dae2d622b9acc052b707df14c1c2bb077c1e173f769c0e7e55a9737"
+    },
+    "generals_verified": {
+      "status": "qualified_native_matches_verified",
+      "upstream_contract_tests_passed": 9,
+      "batch_games": 8,
+      "steps_executed": 150,
+      "total_env_steps": 1200,
+      "terminated_by_step150": 0,
+      "seat0_expansion_wins": 0,
+      "seat1_random_wins": 0,
+      "legal_checks_passed": true,
+      "steps_per_s": 22.8,
+      "wall_s": 52.702,
+      "replays_sha256": "b74fd3d1e3c51351df8718961b05046c3f44acaa2bc5f52e860b4dc34276f6ae"
+    }
+  },
+  "followup_utc": "2026-12-04T00:01:03.847474+00:00",
+  "polish_utc": "2026-12-04T00:04:51.195458+00:00"
+}

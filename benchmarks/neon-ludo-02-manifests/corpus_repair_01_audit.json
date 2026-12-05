@@ -1,0 +1,399 @@
+{
+  "schema": "NEON-LUDO-02/corpus-repair-01-audit/v1",
+  "generated_utc": "2026-12-03T23:23:13.098049+00:00",
+  "baseline_ci_audit_summary": {
+    "source_rows": 502,
+    "problems_count": 86,
+    "split_counts": {
+      "train": 436,
+      "train_notebook_synth": 65,
+      "train_benchmark_receipt": 1
+    },
+    "rq12_overlaps": 8,
+    "integrity": {
+      "record_digest_mismatches": 0,
+      "content_digest_mismatches": 0
+    }
+  },
+  "transformation_ledger": {
+    "agonizing_trajectories": {
+      "original_bytes": 159428,
+      "original_sha256": "95ceecb483c194b2f2b65e40781dbae18bcc5e0ed27a3d8688f9228564a5c9a8",
+      "manifest_recorded_sha256": "95ceecb483c194b2f2b65e40781dbae18bcc5e0ed27a3d8688f9228564a5c9a8",
+      "manifest_matches_original_exactly": true,
+      "committed_repo_bytes": 172903,
+      "committed_repo_sha256": "3b57befe0eba3c98292f4c995e9d7a6e3960ab7f87637653191209a19464afc4",
+      "reproduced_lf_sha256": "fe78a119636a6e6fd793c9b65d910ebb67ced907d6aae91bc659e1ece197b5ba",
+      "reproduced_crlf_sha256": "3b57befe0eba3c98292f4c995e9d7a6e3960ab7f87637653191209a19464afc4",
+      "exact_reproduction_matched": true,
+      "substantive_content_diffs": 0,
+      "serialization_only_diffs": 13,
+      "root_causes": [
+        "manifest_records_pre_scrub_original_bytes",
+        "exact_repro_via_json_dumps_ensure_ascii_false_plus_git_CRLF",
+        "json_reserialization_spacing_escape_rows=13"
+      ]
+    },
+    "creative_mechanics_induction": {
+      "original_bytes": 29714,
+      "original_sha256": "bbc18525109d2e0011a8ea549676fd1807cff622d642a31bf2ad0617a39c0f34",
+      "manifest_recorded_sha256": "bbc18525109d2e0011a8ea549676fd1807cff622d642a31bf2ad0617a39c0f34",
+      "manifest_matches_original_exactly": true,
+      "committed_repo_bytes": 31154,
+      "committed_repo_sha256": "365e33fac8447682a78bfc80d9eb8ed8a32a5347d72b1ce5f861a51cd77f5e43",
+      "reproduced_lf_sha256": "8a2ad26083362401de1e5725eeb64e677af094ff2053fdc8ddbc976c59699237",
+      "reproduced_crlf_sha256": "365e33fac8447682a78bfc80d9eb8ed8a32a5347d72b1ce5f861a51cd77f5e43",
+      "exact_reproduction_matched": true,
+      "substantive_content_diffs": 0,
+      "serialization_only_diffs": 18,
+      "root_causes": [
+        "manifest_records_pre_scrub_original_bytes",
+        "exact_repro_via_json_dumps_ensure_ascii_false_plus_git_CRLF",
+        "json_reserialization_spacing_escape_rows=18"
+      ]
+    },
+    "cross_model_disagreement_adjudication": {
+      "original_bytes": 79167,
+      "original_sha256": "1f9dca2e99c4eae13ccced734d64e0ecd3cc441a0a656bcb21036c5c62272695",
+      "manifest_recorded_sha256": "1f9dca2e99c4eae13ccced734d64e0ecd3cc441a0a656bcb21036c5c62272695",
+      "manifest_matches_original_exactly": true,
+      "committed_repo_bytes": 83194,
+      "committed_repo_sha256": "ebf2b1185e2e23911bc00e262bae8ad8e2ff4bd93ac0b87486146d398a4b5273",
+      "reproduced_lf_sha256": "42588d164943a36d3f5263eb3a2964b8591b1c24ab15916de411d5984ba50e98",
+      "reproduced_crlf_sha256": "ebf2b1185e2e23911bc00e262bae8ad8e2ff4bd93ac0b87486146d398a4b5273",
+      "exact_reproduction_matched": true,
+      "substantive_content_diffs": 0,
+      "serialization_only_diffs": 39,
+      "root_causes": [
+        "manifest_records_pre_scrub_original_bytes",
+        "exact_repro_via_json_dumps_ensure_ascii_false_plus_git_CRLF",
+        "json_reserialization_spacing_escape_rows=39"
+      ]
+    },
+    "dory_controller_observations_actions": {
+      "original_bytes": 187234,
+      "original_sha256": "3a8d9a005d98b12af4efa059cbfc1dd6a322bdfdcdde54032d5d4d5906e1566c",
+      "manifest_recorded_sha256": "3a8d9a005d98b12af4efa059cbfc1dd6a322bdfdcdde54032d5d4d5906e1566c",
+      "manifest_matches_original_exactly": true,
+      "committed_repo_bytes": 201946,
+      "committed_repo_sha256": "7106476a9cf85e57f2f99ec7410bfc15e2aa7cfb2ac00b4e64e1371d59ab0dde",
+      "reproduced_lf_sha256": "0b14b25b935aa74475bbe9af959da54e91db828557a0f0b66b87a8deac086b8b",
+      "reproduced_crlf_sha256": "7106476a9cf85e57f2f99ec7410bfc15e2aa7cfb2ac00b4e64e1371d59ab0dde",
+      "exact_reproduction_matched": true,
+      "substantive_content_diffs": 0,
+      "serialization_only_diffs": 48,
+      "root_causes": [
+        "manifest_records_pre_scrub_original_bytes",
+        "exact_repro_via_json_dumps_ensure_ascii_false_plus_git_CRLF",
+        "json_reserialization_spacing_escape_rows=48"
+      ]
+    },
+    "experiment_proposals_predictions": {
+      "original_bytes": 38288,
+      "original_sha256": "e94549ea2f26998968ca3b738b243268fc758877db175deff5386280ac7f8c0d",
+      "manifest_recorded_sha256": "e94549ea2f26998968ca3b738b243268fc758877db175deff5386280ac7f8c0d",
+      "manifest_matches_original_exactly": true,
+      "committed_repo_bytes": 40590,
+      "committed_repo_sha256": "8351ced7a853ac10a061eb82b6fe3295f755bd9d97eb6ddc1d2224d2e34d15f8",
+      "reproduced_lf_sha256": "d1d136251b3ef18cdf0831614cd498446911142f8b5527b296c4592ed17c2372",
+      "reproduced_crlf_sha256": "8351ced7a853ac10a061eb82b6fe3295f755bd9d97eb6ddc1d2224d2e34d15f8",
+      "exact_reproduction_matched": true,
+      "substantive_content_diffs": 0,
+      "serialization_only_diffs": 23,
+      "root_causes": [
+        "manifest_records_pre_scrub_original_bytes",
+        "exact_repro_via_json_dumps_ensure_ascii_false_plus_git_CRLF",
+        "json_reserialization_spacing_escape_rows=23"
+      ]
+    },
+    "long_context_lab_notebooks": {
+      "original_bytes": 71580,
+      "original_sha256": "1364da47db792d644a0fcc7363439178e30806725870b5a6529941b1dfd874fd",
+      "manifest_recorded_sha256": "1364da47db792d644a0fcc7363439178e30806725870b5a6529941b1dfd874fd",
+      "manifest_matches_original_exactly": true,
+      "committed_repo_bytes": 75176,
+      "committed_repo_sha256": "ef2b78dc806403c75099333456ece84770ef1a85cbf14bca6bb4d4d9627995a0",
+      "reproduced_lf_sha256": "03ba6d59580c53eb31967a9f19923b27e7a546689a81336a86df4d938ca892e7",
+      "reproduced_crlf_sha256": "ef2b78dc806403c75099333456ece84770ef1a85cbf14bca6bb4d4d9627995a0",
+      "exact_reproduction_matched": true,
+      "substantive_content_diffs": 0,
+      "serialization_only_diffs": 65,
+      "root_causes": [
+        "manifest_records_pre_scrub_original_bytes",
+        "exact_repro_via_json_dumps_ensure_ascii_false_plus_git_CRLF",
+        "json_reserialization_spacing_escape_rows=65"
+      ]
+    },
+    "optimization_attempts": {
+      "original_bytes": 19748,
+      "original_sha256": "6c5bd260e2004d21c06156eb958312ad8692a90aedb366baeb983ca45472cf84",
+      "manifest_recorded_sha256": "6c5bd260e2004d21c06156eb958312ad8692a90aedb366baeb983ca45472cf84",
+      "manifest_matches_original_exactly": true,
+      "committed_repo_bytes": 21054,
+      "committed_repo_sha256": "4c6a33745b2aa0d3b7b9ab3882938a20fb92f4d591966567755610087b33277e",
+      "reproduced_lf_sha256": "e5f9fe5877552e73b2243ef1180896ff4279643e952513885a8da020ee086df5",
+      "reproduced_crlf_sha256": "4c6a33745b2aa0d3b7b9ab3882938a20fb92f4d591966567755610087b33277e",
+      "exact_reproduction_matched": true,
+      "substantive_content_diffs": 0,
+      "serialization_only_diffs": 12,
+      "root_causes": [
+        "manifest_records_pre_scrub_original_bytes",
+        "exact_repro_via_json_dumps_ensure_ascii_false_plus_git_CRLF",
+        "json_reserialization_spacing_escape_rows=12"
+      ]
+    },
+    "repair_trajectories": {
+      "original_bytes": 70538,
+      "original_sha256": "2e86c674237c01ff1869a9ca410f2e2d16d8858f5b30a947062430366d073677",
+      "manifest_recorded_sha256": "2e86c674237c01ff1869a9ca410f2e2d16d8858f5b30a947062430366d073677",
+      "manifest_matches_original_exactly": true,
+      "committed_repo_bytes": 74073,
+      "committed_repo_sha256": "63003214b66c1f9d0d0f8889d1c36f682f38bea79917c9e559a08a56440d5bd6",
+      "reproduced_lf_sha256": "dc7efa81fcc5579605da789012eb8bc7904f3849cb39908192cc819fa90766d6",
+      "reproduced_crlf_sha256": "63003214b66c1f9d0d0f8889d1c36f682f38bea79917c9e559a08a56440d5bd6",
+      "exact_reproduction_matched": true,
+      "substantive_content_diffs": 0,
+      "serialization_only_diffs": 35,
+      "root_causes": [
+        "manifest_records_pre_scrub_original_bytes",
+        "exact_repro_via_json_dumps_ensure_ascii_false_plus_git_CRLF",
+        "json_reserialization_spacing_escape_rows=35"
+      ]
+    },
+    "research_taste_annotations": {
+      "original_bytes": 28760,
+      "original_sha256": "45eaabcf89060f904e8dcc7b4a4aa6db9fe8c5c608fecc9679263e53c491446c",
+      "manifest_recorded_sha256": "45eaabcf89060f904e8dcc7b4a4aa6db9fe8c5c608fecc9679263e53c491446c",
+      "manifest_matches_original_exactly": true,
+      "committed_repo_bytes": 30194,
+      "committed_repo_sha256": "b79158daab75f3377f8f432626e569002e5acdeeb5e350ab4a60c98d418ebe44",
+      "reproduced_lf_sha256": "b808700ec351aed4b665ba57a56f28d26926cc597d31acf5bbcf47842fa823e7",
+      "reproduced_crlf_sha256": "b79158daab75f3377f8f432626e569002e5acdeeb5e350ab4a60c98d418ebe44",
+      "exact_reproduction_matched": true,
+      "substantive_content_diffs": 0,
+      "serialization_only_diffs": 21,
+      "root_causes": [
+        "manifest_records_pre_scrub_original_bytes",
+        "exact_repro_via_json_dumps_ensure_ascii_false_plus_git_CRLF",
+        "json_reserialization_spacing_escape_rows=21"
+      ]
+    },
+    "verified_game_dev_solutions": {
+      "original_bytes": 708215,
+      "original_sha256": "b7d66cf2dc741b5abb431a74440f4fcbbf77cb148b57dd809c9d0c771ed197f0",
+      "manifest_recorded_sha256": "b7d66cf2dc741b5abb431a74440f4fcbbf77cb148b57dd809c9d0c771ed197f0",
+      "manifest_matches_original_exactly": true,
+      "committed_repo_bytes": 728356,
+      "committed_repo_sha256": "e69d358be6ebd4913d2899d40f37921827685f8d8cd49542322fcc3266009b7e",
+      "reproduced_lf_sha256": "d7e6a6dc12b0634e75475a682178b25a8279b97e66783021f78ab75e40c216cd",
+      "reproduced_crlf_sha256": "e69d358be6ebd4913d2899d40f37921827685f8d8cd49542322fcc3266009b7e",
+      "exact_reproduction_matched": true,
+      "substantive_content_diffs": 0,
+      "serialization_only_diffs": 228,
+      "root_causes": [
+        "manifest_records_pre_scrub_original_bytes",
+        "exact_repro_via_json_dumps_ensure_ascii_false_plus_git_CRLF",
+        "json_reserialization_spacing_escape_rows=228"
+      ]
+    }
+  },
+  "quarantine_discrepancy_443_vs_471": {
+    "report_prose_count": 443,
+    "comparative_scorecard_snapshot_count": 443,
+    "handoff_and_manifest_count": 471,
+    "actual_disk_eval_quarantine_count": 471,
+    "delta": 28,
+    "by_quarantine_file": {
+      "cross_model_disagreement_adjudication.jsonl": 58,
+      "dory_controller_observations_actions.jsonl": 32,
+      "long_context_lab_notebooks.jsonl": 3,
+      "repair_trajectories.jsonl": 33,
+      "verified_game_dev_solutions.jsonl": 345
+    },
+    "by_lane_and_split": {
+      "cross_model_disagreement_adjudication::dev": 30,
+      "cross_model_disagreement_adjudication::neon_confirm": 16,
+      "cross_model_disagreement_adjudication::neon_dev": 12,
+      "dory_controller_observations_actions::neon_confirm": 16,
+      "dory_controller_observations_actions::neon_dev": 16,
+      "long_context_lab_notebooks::dev": 3,
+      "repair_trajectories::dev": 7,
+      "repair_trajectories::neon_confirm": 9,
+      "repair_trajectories::neon_dev": 17,
+      "verified_game_dev_solutions::dev": 65,
+      "verified_game_dev_solutions::neon_confirm": 123,
+      "verified_game_dev_solutions::neon_dev": 157
+    },
+    "root_cause": "In NEON-LUDO-01, `run_comparative_arms_and_confirm.py` wrote `comparative_scorecard.json` (with 443 quarantined rows) BEFORE `finalize_cross_model_and_sweepweave.py` appended 28 cross-family Bonsai-vs-InkyMini eval disagreement rows (12 on neon_dev + 16 on neon_confirm = 28 -> 443 + 28 = 471) into `eval_quarantine/` and refreshed `manifest.json` & `data_corpus_handoff.json`. `generate_final_report.py` then read `quarantined_eval_records` from the stale scorecard (443) while copying the updated `manifest.json`/`data_corpus_handoff.json` (471)."
+  },
+  "contamination_forensics": {
+    "bonsai_stage1_original": {
+      "total_rows": 216,
+      "ludojinn_eval_world_overlap_count": 0,
+      "notebook_or_lcworld_rows_count": 0,
+      "notebook_rows_sample": []
+    },
+    "bonsai_stage2_orig_plus_inky": {
+      "total_rows": 395,
+      "ludojinn_eval_world_overlap_count": 0,
+      "notebook_or_lcworld_rows_count": 0,
+      "notebook_rows_sample": []
+    },
+    "bonsai_stage3_with_notebooks": {
+      "total_rows": 403,
+      "ludojinn_eval_world_overlap_count": 0,
+      "notebook_or_lcworld_rows_count": 8,
+      "notebook_rows_sample": [
+        {
+          "row_index": 395,
+          "id": "notebook-ashbrook-2-dungeon",
+          "preview": "{\"id\": \"notebook-ashbrook-2-dungeon\", \"root\": \"Ashbrook\", \"competency\": \"engine_architecture\", \"messages\": [{\"role\": \"system\", \"content\": \"You are GameJinn, working on an original "
+        },
+        {
+          "row_index": 396,
+          "id": "notebook-brinewick-2-dungeon",
+          "preview": "{\"id\": \"notebook-brinewick-2-dungeon\", \"root\": \"Brinewick\", \"competency\": \"engine_architecture\", \"messages\": [{\"role\": \"system\", \"content\": \"You are GameJinn, working on an origina"
+        },
+        {
+          "row_index": 397,
+          "id": "notebook-glassmere-2-dungeon",
+          "preview": "{\"id\": \"notebook-glassmere-2-dungeon\", \"root\": \"Glassmere\", \"competency\": \"engine_architecture\", \"messages\": [{\"role\": \"system\", \"content\": \"You are GameJinn, working on an origina"
+        },
+        {
+          "row_index": 398,
+          "id": "notebook-hushfen-2-dungeon",
+          "preview": "{\"id\": \"notebook-hushfen-2-dungeon\", \"root\": \"Hushfen\", \"competency\": \"engine_architecture\", \"messages\": [{\"role\": \"system\", \"content\": \"You are GameJinn, working on an original NE"
+        },
+        {
+          "row_index": 399,
+          "id": "notebook-mothbank-2-dungeon",
+          "preview": "{\"id\": \"notebook-mothbank-2-dungeon\", \"root\": \"Mothbank\", \"competency\": \"engine_architecture\", \"messages\": [{\"role\": \"system\", \"content\": \"You are GameJinn, working on an original "
+        },
+        {
+          "row_index": 400,
+          "id": "notebook-pinefold-2-dungeon",
+          "preview": "{\"id\": \"notebook-pinefold-2-dungeon\", \"root\": \"Pinefold\", \"competency\": \"engine_architecture\", \"messages\": [{\"role\": \"system\", \"content\": \"You are GameJinn, working on an original "
+        },
+        {
+          "row_index": 401,
+          "id": "notebook-rillwake-2-dungeon",
+          "preview": "{\"id\": \"notebook-rillwake-2-dungeon\", \"root\": \"Rillwake\", \"competency\": \"engine_architecture\", \"messages\": [{\"role\": \"system\", \"content\": \"You are GameJinn, working on an original "
+        },
+        {
+          "row_index": 402,
+          "id": "notebook-saltstep-2-dungeon",
+          "preview": "{\"id\": \"notebook-saltstep-2-dungeon\", \"root\": \"Saltstep\", \"competency\": \"engine_architecture\", \"messages\": [{\"role\": \"system\", \"content\": \"You are GameJinn, working on an original "
+        }
+      ]
+    }
+  },
+  "contamination_classification": {
+    "bonsai_stage1_original_adapter": {
+      "training_file": "stage1_original_train.jsonl (216 rows)",
+      "ludojinn_eval_contamination": "NONE_CONFIRMED (0 eval worlds)",
+      "notebook_eval_contamination": "NONE_CONFIRMED (0 notebook rows)",
+      "used_for": [
+        "dev",
+        "arm_e_long_context_study",
+        "neon_confirm"
+      ]
+    },
+    "bonsai_stage2_orig_plus_inky_nb_adapter": {
+      "training_file": "stage3_with_notebooks.jsonl (403 rows)",
+      "ludojinn_eval_contamination": "NONE_CONFIRMED (0 LudoJinn eval worlds)",
+      "notebook_eval_contamination": "CONFIRMED_NOTEBOOK_EXPOSURE (8 LCWorld notebook rows in stage3 training mix; note stage2 adapter was NOT used for Arm E \u2014 stage1 was selected \u2014 and stage2 also included 179 Tinker Inkling-2-Mini free-tier outputs whose target-specific distillation rights remain under review)",
+      "used_for": [
+        "dev",
+        "neon_dev"
+      ]
+    },
+    "inkymini_free_specialists_v1": {
+      "training_source": "48 original procedural LudoJinn train examples per track (systems/visual/narrative)",
+      "ludojinn_eval_contamination": "NONE_CONFIRMED",
+      "notebook_eval_contamination": "NONE_CONFIRMED"
+    },
+    "eval_exposure_historical": [
+      "All NEON-LUDO-01 splits (`dev`, `test`, `routing_test`, `neon_dev`, `neon_confirm`, `LUDO-GAR-02 confirm`, `RQ-11`/`RQ-12` LCWorld notebooks) are permanently classified as EXPOSED historical evaluation."
+    ]
+  },
+  "repaired_corpus_summary": {
+    "retained_rows": 436,
+    "quarantined_from_legacy_502": 66,
+    "combined_quarantine_total": 537,
+    "rights_breakdown": {
+      "local_model_output_nvidia_dory_4b": 60,
+      "provider_api_output_tinker_inkling_free": 373,
+      "first_party_simulator_trace_mit_hex": 3
+    },
+    "lanes": {
+      "agonizing_trajectories": {
+        "records": 13,
+        "bytes": 178147,
+        "estimated_tokens": 44536,
+        "sha256": "ffe039ba170c3a734f85a8b2dacf02f06cc4160ab6983a4a4360d0bade222f9f"
+      },
+      "creative_mechanics_induction": {
+        "records": 18,
+        "bytes": 39362,
+        "estimated_tokens": 9840,
+        "sha256": "1d41c508e183328195914478dacb58dc0346cffa329b90e99ae252b2f145c9f1"
+      },
+      "cross_model_disagreement_adjudication": {
+        "records": 39,
+        "bytes": 100978,
+        "estimated_tokens": 25244,
+        "sha256": "23e37959929fef95ab86dc47c8b58105445df5e9e06c50095572277410188c8b"
+      },
+      "dory_controller_observations_actions": {
+        "records": 48,
+        "bytes": 221098,
+        "estimated_tokens": 55274,
+        "sha256": "b10696ec2ad01fd407dbe17a746abec017319eefce41ebb97e59e810003d6f0e"
+      },
+      "experiment_proposals_predictions": {
+        "records": 23,
+        "bytes": 51078,
+        "estimated_tokens": 12769,
+        "sha256": "a4e5aacac09b4e1c09bd5aa4e00305829526a515546c904d10ac50403598662b"
+      },
+      "long_context_lab_notebooks": {
+        "records": 0,
+        "bytes": 0,
+        "estimated_tokens": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "optimization_attempts": {
+        "records": 11,
+        "bytes": 24187,
+        "estimated_tokens": 6046,
+        "sha256": "8fdb44985ea82014d38836a54bc2062921fe8a33d88b6d1318ef2d1f600fed2a"
+      },
+      "repair_trajectories": {
+        "records": 35,
+        "bytes": 90033,
+        "estimated_tokens": 22508,
+        "sha256": "0e23fa9b7b4ca294b366c4a2398a939cc80811957065ccaa3b09724d0ac3cf09"
+      },
+      "research_taste_annotations": {
+        "records": 21,
+        "bytes": 39770,
+        "estimated_tokens": 9942,
+        "sha256": "e40005587161671d8dbdc247f95bc9cd2cc564b22748dc9cb8d8ed2bab1b92b6"
+      },
+      "verified_game_dev_solutions": {
+        "records": 228,
+        "bytes": 832324,
+        "estimated_tokens": 208081,
+        "sha256": "1264f60e8f36c29ff80b8ff580307d018b48e4eec6ccab97e7fcf7eaa4d8eb14"
+      }
+    },
+    "independent_verification_checks": {
+      "all_10_shards_exact_byte_hash_match": true,
+      "all_records_strict_split_train": true,
+      "zero_rq12_or_arm_e_overlaps": true,
+      "all_record_and_content_digests_valid": true,
+      "quarantine_counts_reconciled": true
+    }
+  },
+  "agonist03_submission_status": "submitted_repaired_package_awaiting_human_target_rights_gate"
+}

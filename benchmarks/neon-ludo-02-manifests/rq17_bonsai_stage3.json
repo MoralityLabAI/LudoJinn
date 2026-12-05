@@ -1,0 +1,1077 @@
+{
+  "schema": "NEON-LUDO-02/rq17-bonsai-stage3/v1",
+  "started_utc": "2026-12-05T12:16:14.346960+00:00",
+  "data_provenance": "strictly_first_party_procedural_references_zero_eval_exposure_zero_third_party_distillation",
+  "baselines": {
+    "bonsai25_base": {
+      "nl02_dev": {
+        "n": 108,
+        "strict_passes": 38,
+        "micro_pass": 0.3519,
+        "macro_pass": 0.276,
+        "math_pass": 0.0,
+        "performance_pass": 0.0833,
+        "other6_macro_pass": 0.3542,
+        "by_competency_rate": {
+          "art_assets": 0.0833,
+          "character_design": 0.0,
+          "debugging": 0.0833,
+          "engine_architecture": 0.9583,
+          "game_design_humanities": 0.0,
+          "game_design_math": 0.0,
+          "game_writing": 1.0,
+          "performance": 0.0833
+        },
+        "by_competency_counts": {
+          "art_assets": "1/12",
+          "character_design": "0/12",
+          "debugging": "1/12",
+          "engine_architecture": "23/24",
+          "game_design_humanities": "0/12",
+          "game_design_math": "0/12",
+          "game_writing": "12/12",
+          "performance": "1/12"
+        },
+        "mean_wall_s": 6.019
+      },
+      "ood_dev": {
+        "n": 40,
+        "strict_passes": 12,
+        "micro_pass": 0.3,
+        "macro_pass": 0.3,
+        "math_pass": 0.0,
+        "performance_pass": 0.0,
+        "other6_macro_pass": 0.3,
+        "by_competency_rate": {
+          "ood_compositional_mechanics": 0.0,
+          "ood_conflicting_design_tradeoff": 0.625,
+          "ood_cross_file_debug_contract": 0.0,
+          "ood_frame_budget_dag": 0.0,
+          "ood_multi_constraint_economy": 0.875
+        },
+        "by_competency_counts": {
+          "ood_compositional_mechanics": "0/8",
+          "ood_conflicting_design_tradeoff": "5/8",
+          "ood_cross_file_debug_contract": "0/8",
+          "ood_frame_budget_dag": "0/8",
+          "ood_multi_constraint_economy": "7/8"
+        },
+        "mean_wall_s": 18.236
+      }
+    },
+    "bonsai25_stage1_original": {
+      "nl02_dev": {
+        "n": 108,
+        "strict_passes": 90,
+        "micro_pass": 0.8333,
+        "macro_pass": 0.8125,
+        "math_pass": 0.3333,
+        "performance_pass": 0.1667,
+        "other6_macro_pass": 1.0,
+        "by_competency_rate": {
+          "art_assets": 1.0,
+          "character_design": 1.0,
+          "debugging": 1.0,
+          "engine_architecture": 1.0,
+          "game_design_humanities": 1.0,
+          "game_design_math": 0.3333,
+          "game_writing": 1.0,
+          "performance": 0.1667
+        },
+        "by_competency_counts": {
+          "art_assets": "12/12",
+          "character_design": "12/12",
+          "debugging": "12/12",
+          "engine_architecture": "24/24",
+          "game_design_humanities": "12/12",
+          "game_design_math": "4/12",
+          "game_writing": "12/12",
+          "performance": "2/12"
+        },
+        "mean_wall_s": 3.812
+      },
+      "ood_dev": {
+        "n": 40,
+        "strict_passes": 13,
+        "micro_pass": 0.325,
+        "macro_pass": 0.325,
+        "math_pass": 0.0,
+        "performance_pass": 0.0,
+        "other6_macro_pass": 0.325,
+        "by_competency_rate": {
+          "ood_compositional_mechanics": 0.0,
+          "ood_conflicting_design_tradeoff": 0.625,
+          "ood_cross_file_debug_contract": 0.0,
+          "ood_frame_budget_dag": 0.0,
+          "ood_multi_constraint_economy": 1.0
+        },
+        "by_competency_counts": {
+          "ood_compositional_mechanics": "0/8",
+          "ood_conflicting_design_tradeoff": "5/8",
+          "ood_cross_file_debug_contract": "0/8",
+          "ood_frame_budget_dag": "0/8",
+          "ood_multi_constraint_economy": "8/8"
+        },
+        "mean_wall_s": 7.1
+      }
+    },
+    "bonsai25_stage2_orig_plus_inky_nb": {
+      "nl02_dev": {
+        "n": 108,
+        "strict_passes": 87,
+        "micro_pass": 0.8056,
+        "macro_pass": 0.7865,
+        "math_pass": 0.25,
+        "performance_pass": 0.1667,
+        "other6_macro_pass": 0.9792,
+        "by_competency_rate": {
+          "art_assets": 1.0,
+          "character_design": 0.9167,
+          "debugging": 1.0,
+          "engine_architecture": 0.9583,
+          "game_design_humanities": 1.0,
+          "game_design_math": 0.25,
+          "game_writing": 1.0,
+          "performance": 0.1667
+        },
+        "by_competency_counts": {
+          "art_assets": "12/12",
+          "character_design": "11/12",
+          "debugging": "12/12",
+          "engine_architecture": "23/24",
+          "game_design_humanities": "12/12",
+          "game_design_math": "3/12",
+          "game_writing": "12/12",
+          "performance": "2/12"
+        },
+        "mean_wall_s": 2.408
+      },
+      "ood_dev": {
+        "n": 40,
+        "strict_passes": 14,
+        "micro_pass": 0.35,
+        "macro_pass": 0.35,
+        "math_pass": 0.0,
+        "performance_pass": 0.0,
+        "other6_macro_pass": 0.35,
+        "by_competency_rate": {
+          "ood_compositional_mechanics": 0.0,
+          "ood_conflicting_design_tradeoff": 0.75,
+          "ood_cross_file_debug_contract": 0.0,
+          "ood_frame_budget_dag": 0.0,
+          "ood_multi_constraint_economy": 1.0
+        },
+        "by_competency_counts": {
+          "ood_compositional_mechanics": "0/8",
+          "ood_conflicting_design_tradeoff": "6/8",
+          "ood_cross_file_debug_contract": "0/8",
+          "ood_frame_budget_dag": "0/8",
+          "ood_multi_constraint_economy": "8/8"
+        },
+        "mean_wall_s": 2.568
+      }
+    }
+  },
+  "incumbent_selection": {
+    "stage1_nl02_dev_macro": 0.8125,
+    "stage2_nl02_dev_macro": 0.7865,
+    "selected_clean_first_party_warmstart": "bonsai25_stage1_original",
+    "rationale": "CORPUS-REPAIR-01 proved stage1_original has zero eval/notebook/third-party exposure; both stage1 and stage2 baselines are reported transparently on nl02_dev and ood_dev."
+  },
+  "stage3_arms": {
+    "arm_1_balanced_replay": {
+      "train": {
+        "completed_steps": 24,
+        "effective_examples": 192,
+        "train_wall_s": 1283.93,
+        "paused_power_cap_s": 0.0,
+        "init_eval": {
+          "loss": 0.19385260148677375,
+          "token_acc": 0.9759488913942127,
+          "tf_greedy_em": 0.0,
+          "tokens": 2661,
+          "items": 36
+        },
+        "final_eval": {
+          "loss": 0.016660364521810855,
+          "token_acc": 0.9951146185644495,
+          "tf_greedy_em": 0.8333333333333334,
+          "tokens": 2661,
+          "items": 36
+        },
+        "reload": {
+          "modules_loaded": 400,
+          "zeroed_eval_8": {
+            "loss": 1.162804226377117,
+            "token_acc": 0.7611940298507462,
+            "tf_greedy_em": 0.0,
+            "tokens": 536,
+            "items": 8
+          },
+          "reloaded_eval": {
+            "loss": 0.016660364521810855,
+            "token_acc": 0.9951146185644495,
+            "tf_greedy_em": 0.8333333333333334,
+            "tokens": 2661,
+            "items": 36
+          },
+          "matches_final_loss": true,
+          "matches_final_em": true
+        },
+        "adapter_safetensors": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_1_balanced_replay\\adapter.safetensors",
+          "bytes": 217660288,
+          "tensors": 800,
+          "params": 54394880,
+          "sha256": "02bcfdb6899b8919f2450a6de25287267f02c65a8d41e7a12b47fcc9da2f6b62"
+        },
+        "adapter_gguf": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_1_balanced_replay\\adapter.gguf",
+          "bytes": 217634432,
+          "tensors": 800,
+          "alpha": 16,
+          "sha256": "aa3967dc5f1c5d1d4ab64e3c266d301576e30582cd2ebce2c72dc8316108bb66"
+        }
+      },
+      "eval": {
+        "nl02_dev": {
+          "n": 108,
+          "strict_passes": 89,
+          "micro_pass": 0.8241,
+          "macro_pass": 0.8021,
+          "math_pass": 0.0,
+          "performance_pass": 0.4167,
+          "other6_macro_pass": 1.0,
+          "by_competency_rate": {
+            "art_assets": 1.0,
+            "character_design": 1.0,
+            "debugging": 1.0,
+            "engine_architecture": 1.0,
+            "game_design_humanities": 1.0,
+            "game_design_math": 0.0,
+            "game_writing": 1.0,
+            "performance": 0.4167
+          },
+          "by_competency_counts": {
+            "art_assets": "12/12",
+            "character_design": "12/12",
+            "debugging": "12/12",
+            "engine_architecture": "24/24",
+            "game_design_humanities": "12/12",
+            "game_design_math": "0/12",
+            "game_writing": "12/12",
+            "performance": "5/12"
+          },
+          "mean_wall_s": 7.68
+        },
+        "ood_dev": {
+          "n": 40,
+          "strict_passes": 7,
+          "micro_pass": 0.175,
+          "macro_pass": 0.175,
+          "math_pass": 0.0,
+          "performance_pass": 0.0,
+          "other6_macro_pass": 0.175,
+          "by_competency_rate": {
+            "ood_compositional_mechanics": 0.0,
+            "ood_conflicting_design_tradeoff": 0.0,
+            "ood_cross_file_debug_contract": 0.0,
+            "ood_frame_budget_dag": 0.0,
+            "ood_multi_constraint_economy": 0.875
+          },
+          "by_competency_counts": {
+            "ood_compositional_mechanics": "0/8",
+            "ood_conflicting_design_tradeoff": "0/8",
+            "ood_cross_file_debug_contract": "0/8",
+            "ood_frame_budget_dag": "0/8",
+            "ood_multi_constraint_economy": "7/8"
+          },
+          "mean_wall_s": 2.189
+        }
+      },
+      "delta_vs_stage1": {
+        "macro_pass": -0.0104,
+        "math_pass": -0.3333,
+        "performance_pass": 0.25,
+        "other6_macro_pass": 0.0,
+        "retention_gate_passed": true,
+        "ood_dev_macro": -0.15
+      }
+    },
+    "arm_2_math_perf_2x": {
+      "train": {
+        "completed_steps": 24,
+        "effective_examples": 192,
+        "train_wall_s": 2131.77,
+        "paused_power_cap_s": 575.7,
+        "init_eval": {
+          "loss": 0.19385260148677375,
+          "token_acc": 0.9759488913942127,
+          "tf_greedy_em": 0.0,
+          "tokens": 2661,
+          "items": 36
+        },
+        "final_eval": {
+          "loss": 0.015015266552897873,
+          "token_acc": 0.9939872228485531,
+          "tf_greedy_em": 0.7222222222222222,
+          "tokens": 2661,
+          "items": 36
+        },
+        "reload": {
+          "modules_loaded": 400,
+          "zeroed_eval_8": {
+            "loss": 1.162804226377117,
+            "token_acc": 0.7611940298507462,
+            "tf_greedy_em": 0.0,
+            "tokens": 536,
+            "items": 8
+          },
+          "reloaded_eval": {
+            "loss": 0.015015266552897873,
+            "token_acc": 0.9939872228485531,
+            "tf_greedy_em": 0.7222222222222222,
+            "tokens": 2661,
+            "items": 36
+          },
+          "matches_final_loss": true,
+          "matches_final_em": true
+        },
+        "adapter_safetensors": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_2_math_perf_2x\\adapter.safetensors",
+          "bytes": 217660288,
+          "tensors": 800,
+          "params": 54394880,
+          "sha256": "8099d5b7c7490eaf9c9c5ba63eb24bbf7249aa62bedc99de87ba42aba2f6d222"
+        },
+        "adapter_gguf": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_2_math_perf_2x\\adapter.gguf",
+          "bytes": 217634432,
+          "tensors": 800,
+          "alpha": 16,
+          "sha256": "9fd456840a7079ca2bf026db9b4be114eaa6332a20dd9aa8d5873ac46793a23e"
+        }
+      },
+      "eval": {
+        "nl02_dev": {
+          "n": 108,
+          "strict_passes": 88,
+          "micro_pass": 0.8148,
+          "macro_pass": 0.7917,
+          "math_pass": 0.0,
+          "performance_pass": 0.3333,
+          "other6_macro_pass": 1.0,
+          "by_competency_rate": {
+            "art_assets": 1.0,
+            "character_design": 1.0,
+            "debugging": 1.0,
+            "engine_architecture": 1.0,
+            "game_design_humanities": 1.0,
+            "game_design_math": 0.0,
+            "game_writing": 1.0,
+            "performance": 0.3333
+          },
+          "by_competency_counts": {
+            "art_assets": "12/12",
+            "character_design": "12/12",
+            "debugging": "12/12",
+            "engine_architecture": "24/24",
+            "game_design_humanities": "12/12",
+            "game_design_math": "0/12",
+            "game_writing": "12/12",
+            "performance": "4/12"
+          },
+          "mean_wall_s": 5.336
+        },
+        "ood_dev": {
+          "n": 40,
+          "strict_passes": 5,
+          "micro_pass": 0.125,
+          "macro_pass": 0.125,
+          "math_pass": 0.0,
+          "performance_pass": 0.0,
+          "other6_macro_pass": 0.125,
+          "by_competency_rate": {
+            "ood_compositional_mechanics": 0.0,
+            "ood_conflicting_design_tradeoff": 0.0,
+            "ood_cross_file_debug_contract": 0.0,
+            "ood_frame_budget_dag": 0.0,
+            "ood_multi_constraint_economy": 0.625
+          },
+          "by_competency_counts": {
+            "ood_compositional_mechanics": "0/8",
+            "ood_conflicting_design_tradeoff": "0/8",
+            "ood_cross_file_debug_contract": "0/8",
+            "ood_frame_budget_dag": "0/8",
+            "ood_multi_constraint_economy": "5/8"
+          },
+          "mean_wall_s": 7.647
+        }
+      },
+      "delta_vs_stage1": {
+        "macro_pass": -0.0208,
+        "math_pass": -0.3333,
+        "performance_pass": 0.1666,
+        "other6_macro_pass": 0.0,
+        "retention_gate_passed": true,
+        "ood_dev_macro": -0.2
+      }
+    },
+    "arm_3_math_perf_4x": {
+      "train": {
+        "completed_steps": 24,
+        "effective_examples": 192,
+        "train_wall_s": 3229.35,
+        "paused_power_cap_s": 1180.1,
+        "init_eval": {
+          "loss": 0.19385260148677375,
+          "token_acc": 0.9759488913942127,
+          "tf_greedy_em": 0.0,
+          "tokens": 2661,
+          "items": 36
+        },
+        "final_eval": {
+          "loss": 0.015403359644016974,
+          "token_acc": 0.9943630214205186,
+          "tf_greedy_em": 0.8055555555555556,
+          "tokens": 2661,
+          "items": 36
+        },
+        "reload": {
+          "modules_loaded": 400,
+          "zeroed_eval_8": {
+            "loss": 1.162804226377117,
+            "token_acc": 0.7611940298507462,
+            "tf_greedy_em": 0.0,
+            "tokens": 536,
+            "items": 8
+          },
+          "reloaded_eval": {
+            "loss": 0.015403359644016974,
+            "token_acc": 0.9943630214205186,
+            "tf_greedy_em": 0.8055555555555556,
+            "tokens": 2661,
+            "items": 36
+          },
+          "matches_final_loss": true,
+          "matches_final_em": true
+        },
+        "adapter_safetensors": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_3_math_perf_4x\\adapter.safetensors",
+          "bytes": 217660288,
+          "tensors": 800,
+          "params": 54394880,
+          "sha256": "007d781b8cb6ac0dff6136022a94b05598bb11599f8760a09e58195aae40b189"
+        },
+        "adapter_gguf": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_3_math_perf_4x\\adapter.gguf",
+          "bytes": 217634432,
+          "tensors": 800,
+          "alpha": 16,
+          "sha256": "32614ba5f94c0c9d2ee0c5eb4cfbddc1c6cb71079b2c05032037563bc54c1d55"
+        }
+      },
+      "eval": {
+        "nl02_dev": {
+          "n": 108,
+          "strict_passes": 89,
+          "micro_pass": 0.8241,
+          "macro_pass": 0.8021,
+          "math_pass": 0.0,
+          "performance_pass": 0.4167,
+          "other6_macro_pass": 1.0,
+          "by_competency_rate": {
+            "art_assets": 1.0,
+            "character_design": 1.0,
+            "debugging": 1.0,
+            "engine_architecture": 1.0,
+            "game_design_humanities": 1.0,
+            "game_design_math": 0.0,
+            "game_writing": 1.0,
+            "performance": 0.4167
+          },
+          "by_competency_counts": {
+            "art_assets": "12/12",
+            "character_design": "12/12",
+            "debugging": "12/12",
+            "engine_architecture": "24/24",
+            "game_design_humanities": "12/12",
+            "game_design_math": "0/12",
+            "game_writing": "12/12",
+            "performance": "5/12"
+          },
+          "mean_wall_s": 9.438
+        },
+        "ood_dev": {
+          "n": 40,
+          "strict_passes": 7,
+          "micro_pass": 0.175,
+          "macro_pass": 0.175,
+          "math_pass": 0.0,
+          "performance_pass": 0.0,
+          "other6_macro_pass": 0.175,
+          "by_competency_rate": {
+            "ood_compositional_mechanics": 0.0,
+            "ood_conflicting_design_tradeoff": 0.25,
+            "ood_cross_file_debug_contract": 0.0,
+            "ood_frame_budget_dag": 0.0,
+            "ood_multi_constraint_economy": 0.625
+          },
+          "by_competency_counts": {
+            "ood_compositional_mechanics": "0/8",
+            "ood_conflicting_design_tradeoff": "2/8",
+            "ood_cross_file_debug_contract": "0/8",
+            "ood_frame_budget_dag": "0/8",
+            "ood_multi_constraint_economy": "5/8"
+          },
+          "mean_wall_s": 1.778
+        }
+      },
+      "delta_vs_stage1": {
+        "macro_pass": -0.0104,
+        "math_pass": -0.3333,
+        "performance_pass": 0.25,
+        "other6_macro_pass": 0.0,
+        "retention_gate_passed": true,
+        "ood_dev_macro": -0.15
+      }
+    },
+    "arm_2b_math_perf_2x_causal": {
+      "train": {
+        "completed_steps": 24,
+        "effective_examples": 192,
+        "train_wall_s": 4841.21,
+        "paused_power_cap_s": 606.4,
+        "init_eval": {
+          "loss": 0.01347060904833595,
+          "token_acc": 0.994738819992484,
+          "tf_greedy_em": 0.7222222222222222,
+          "tokens": 2661,
+          "items": 36
+        },
+        "final_eval": {
+          "loss": 0.011010597649316329,
+          "token_acc": 0.9966178128523112,
+          "tf_greedy_em": 0.8611111111111112,
+          "tokens": 2661,
+          "items": 36
+        },
+        "reload": {
+          "modules_loaded": 400,
+          "zeroed_eval_8": {
+            "loss": 0.9878265444792849,
+            "token_acc": 0.7914338919925512,
+            "tf_greedy_em": 0.0,
+            "tokens": 537,
+            "items": 8
+          },
+          "reloaded_eval": {
+            "loss": 0.011010597649316329,
+            "token_acc": 0.9966178128523112,
+            "tf_greedy_em": 0.8611111111111112,
+            "tokens": 2661,
+            "items": 36
+          },
+          "matches_final_loss": true,
+          "matches_final_em": true
+        },
+        "adapter_safetensors": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_2b_math_perf_2x_causal\\adapter.safetensors",
+          "bytes": 217660296,
+          "tensors": 800,
+          "params": 54394880,
+          "sha256": "cce56486055bb85ea7180ecfb821ca0853640dd6ec4adf2ad891d510c2e6d2af"
+        },
+        "adapter_gguf": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_2b_math_perf_2x_causal\\adapter.gguf",
+          "bytes": 217634432,
+          "tensors": 800,
+          "alpha": 16,
+          "sha256": "2b74c4d123d781a23dcd7536c53ce8ac891ca1c41a538ce5152e47261824e61d"
+        }
+      },
+      "eval": {
+        "nl02_dev": {
+          "n": 108,
+          "strict_passes": 90,
+          "micro_pass": 0.8333,
+          "macro_pass": 0.8177,
+          "math_pass": 0.3333,
+          "performance_pass": 0.25,
+          "other6_macro_pass": 0.9931,
+          "by_competency_rate": {
+            "art_assets": 1.0,
+            "character_design": 1.0,
+            "debugging": 1.0,
+            "engine_architecture": 0.9583,
+            "game_design_humanities": 1.0,
+            "game_design_math": 0.3333,
+            "game_writing": 1.0,
+            "performance": 0.25
+          },
+          "by_competency_counts": {
+            "art_assets": "12/12",
+            "character_design": "12/12",
+            "debugging": "12/12",
+            "engine_architecture": "23/24",
+            "game_design_humanities": "12/12",
+            "game_design_math": "4/12",
+            "game_writing": "12/12",
+            "performance": "3/12"
+          },
+          "mean_wall_s": 11.086
+        },
+        "ood_dev": {
+          "n": 40,
+          "strict_passes": 14,
+          "micro_pass": 0.35,
+          "macro_pass": 0.35,
+          "math_pass": 0.0,
+          "performance_pass": 0.0,
+          "other6_macro_pass": 0.35,
+          "by_competency_rate": {
+            "ood_compositional_mechanics": 0.0,
+            "ood_conflicting_design_tradeoff": 0.75,
+            "ood_cross_file_debug_contract": 0.0,
+            "ood_frame_budget_dag": 0.0,
+            "ood_multi_constraint_economy": 1.0
+          },
+          "by_competency_counts": {
+            "ood_compositional_mechanics": "0/8",
+            "ood_conflicting_design_tradeoff": "6/8",
+            "ood_cross_file_debug_contract": "0/8",
+            "ood_frame_budget_dag": "0/8",
+            "ood_multi_constraint_economy": "8/8"
+          },
+          "mean_wall_s": 2.252
+        }
+      },
+      "delta_vs_stage1": {
+        "macro_pass": 0.0052,
+        "math_pass": 0.0,
+        "performance_pass": 0.0833,
+        "other6_macro_pass": -0.0069,
+        "retention_gate_passed": true,
+        "ood_dev_macro": 0.025
+      }
+    },
+    "arm_4_counterexample_repair": {
+      "train": {
+        "completed_steps": 24,
+        "effective_examples": 192,
+        "train_wall_s": 3266.39,
+        "paused_power_cap_s": 318.3,
+        "init_eval": {
+          "loss": 0.01347060904833595,
+          "token_acc": 0.994738819992484,
+          "tf_greedy_em": 0.7222222222222222,
+          "tokens": 2661,
+          "items": 36
+        },
+        "final_eval": {
+          "loss": 0.009398823415693239,
+          "token_acc": 0.9966178128523112,
+          "tf_greedy_em": 0.8055555555555556,
+          "tokens": 2661,
+          "items": 36
+        },
+        "reload": {
+          "modules_loaded": 400,
+          "zeroed_eval_8": {
+            "loss": 0.9878265444792849,
+            "token_acc": 0.7914338919925512,
+            "tf_greedy_em": 0.0,
+            "tokens": 537,
+            "items": 8
+          },
+          "reloaded_eval": {
+            "loss": 0.009398823415693239,
+            "token_acc": 0.9966178128523112,
+            "tf_greedy_em": 0.8055555555555556,
+            "tokens": 2661,
+            "items": 36
+          },
+          "matches_final_loss": true,
+          "matches_final_em": true
+        },
+        "adapter_safetensors": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_4_counterexample_repair\\adapter.safetensors",
+          "bytes": 217660296,
+          "tensors": 800,
+          "params": 54394880,
+          "sha256": "a88405b584fea37b3e7806a3d891850e07da3c4af3cd7e2b69c00bbfc5fbdbd0"
+        },
+        "adapter_gguf": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_4_counterexample_repair\\adapter.gguf",
+          "bytes": 217634432,
+          "tensors": 800,
+          "alpha": 16,
+          "sha256": "7ed5f36802ebb66d83bc94cc9177668199c2f57d7ad0474924f95c2fd2506b3f"
+        }
+      },
+      "eval": {
+        "nl02_dev": {
+          "n": 108,
+          "strict_passes": 93,
+          "micro_pass": 0.8611,
+          "macro_pass": 0.8489,
+          "math_pass": 0.3333,
+          "performance_pass": 0.5,
+          "other6_macro_pass": 0.9931,
+          "by_competency_rate": {
+            "art_assets": 1.0,
+            "character_design": 1.0,
+            "debugging": 1.0,
+            "engine_architecture": 0.9583,
+            "game_design_humanities": 1.0,
+            "game_design_math": 0.3333,
+            "game_writing": 1.0,
+            "performance": 0.5
+          },
+          "by_competency_counts": {
+            "art_assets": "12/12",
+            "character_design": "12/12",
+            "debugging": "12/12",
+            "engine_architecture": "23/24",
+            "game_design_humanities": "12/12",
+            "game_design_math": "4/12",
+            "game_writing": "12/12",
+            "performance": "6/12"
+          },
+          "mean_wall_s": 3.48
+        },
+        "ood_dev": {
+          "n": 40,
+          "strict_passes": 13,
+          "micro_pass": 0.325,
+          "macro_pass": 0.325,
+          "math_pass": 0.0,
+          "performance_pass": 0.0,
+          "other6_macro_pass": 0.325,
+          "by_competency_rate": {
+            "ood_compositional_mechanics": 0.0,
+            "ood_conflicting_design_tradeoff": 0.75,
+            "ood_cross_file_debug_contract": 0.0,
+            "ood_frame_budget_dag": 0.0,
+            "ood_multi_constraint_economy": 0.875
+          },
+          "by_competency_counts": {
+            "ood_compositional_mechanics": "0/8",
+            "ood_conflicting_design_tradeoff": "6/8",
+            "ood_cross_file_debug_contract": "0/8",
+            "ood_frame_budget_dag": "0/8",
+            "ood_multi_constraint_economy": "7/8"
+          },
+          "mean_wall_s": 1.49
+        }
+      },
+      "delta_vs_stage1": {
+        "macro_pass": 0.0364,
+        "math_pass": 0.0,
+        "performance_pass": 0.3333,
+        "other6_macro_pass": -0.0069,
+        "retention_gate_passed": true,
+        "ood_dev_macro": 0.0
+      }
+    },
+    "arm_5_curriculum_ood": {
+      "train": {
+        "completed_steps": 24,
+        "effective_examples": 192,
+        "train_wall_s": 1361.26,
+        "paused_power_cap_s": 15.0,
+        "init_eval": {
+          "loss": 0.01347060904833595,
+          "token_acc": 0.994738819992484,
+          "tf_greedy_em": 0.7222222222222222,
+          "tokens": 2661,
+          "items": 36
+        },
+        "final_eval": {
+          "loss": 0.006915048667357808,
+          "token_acc": 0.997369409996242,
+          "tf_greedy_em": 0.8333333333333334,
+          "tokens": 2661,
+          "items": 36
+        },
+        "reload": {
+          "modules_loaded": 400,
+          "zeroed_eval_8": {
+            "loss": 0.9878265444792849,
+            "token_acc": 0.7914338919925512,
+            "tf_greedy_em": 0.0,
+            "tokens": 537,
+            "items": 8
+          },
+          "reloaded_eval": {
+            "loss": 0.006915048667357808,
+            "token_acc": 0.997369409996242,
+            "tf_greedy_em": 0.8333333333333334,
+            "tokens": 2661,
+            "items": 36
+          },
+          "matches_final_loss": true,
+          "matches_final_em": true
+        },
+        "adapter_safetensors": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_5_curriculum_ood\\adapter.safetensors",
+          "bytes": 217660288,
+          "tensors": 800,
+          "params": 54394880,
+          "sha256": "7b7be441c889a22a3f32fe5bfb742c8056424d1468e230e7739a790460847664"
+        },
+        "adapter_gguf": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_5_curriculum_ood\\adapter.gguf",
+          "bytes": 217634432,
+          "tensors": 800,
+          "alpha": 16,
+          "sha256": "cdbd49b78e2b4898a11d2bb00b4e97617e48ace3e86a24029e0c5f6c2f1a618c"
+        }
+      },
+      "eval": {
+        "nl02_dev": {
+          "n": 108,
+          "strict_passes": 95,
+          "micro_pass": 0.8796,
+          "macro_pass": 0.8646,
+          "math_pass": 0.4167,
+          "performance_pass": 0.5,
+          "other6_macro_pass": 1.0,
+          "by_competency_rate": {
+            "art_assets": 1.0,
+            "character_design": 1.0,
+            "debugging": 1.0,
+            "engine_architecture": 1.0,
+            "game_design_humanities": 1.0,
+            "game_design_math": 0.4167,
+            "game_writing": 1.0,
+            "performance": 0.5
+          },
+          "by_competency_counts": {
+            "art_assets": "12/12",
+            "character_design": "12/12",
+            "debugging": "12/12",
+            "engine_architecture": "24/24",
+            "game_design_humanities": "12/12",
+            "game_design_math": "5/12",
+            "game_writing": "12/12",
+            "performance": "6/12"
+          },
+          "mean_wall_s": 7.395
+        },
+        "ood_dev": {
+          "n": 40,
+          "strict_passes": 12,
+          "micro_pass": 0.3,
+          "macro_pass": 0.3,
+          "math_pass": 0.0,
+          "performance_pass": 0.0,
+          "other6_macro_pass": 0.3,
+          "by_competency_rate": {
+            "ood_compositional_mechanics": 0.0,
+            "ood_conflicting_design_tradeoff": 0.75,
+            "ood_cross_file_debug_contract": 0.0,
+            "ood_frame_budget_dag": 0.0,
+            "ood_multi_constraint_economy": 0.75
+          },
+          "by_competency_counts": {
+            "ood_compositional_mechanics": "0/8",
+            "ood_conflicting_design_tradeoff": "6/8",
+            "ood_cross_file_debug_contract": "0/8",
+            "ood_frame_budget_dag": "0/8",
+            "ood_multi_constraint_economy": "6/8"
+          },
+          "mean_wall_s": 1.877
+        }
+      },
+      "delta_vs_stage1": {
+        "macro_pass": 0.0521,
+        "math_pass": 0.0834,
+        "performance_pass": 0.3333,
+        "other6_macro_pass": 0.0,
+        "retention_gate_passed": true,
+        "ood_dev_macro": -0.025
+      }
+    },
+    "arm_6_verifier_iterative": {
+      "round1_mined_train_mp_failures": 42,
+      "train": {
+        "total_completed_steps": 24,
+        "round1_wall_s": 500.03,
+        "round2_wall_s": 537.8,
+        "final_eval": {
+          "loss": 0.00617276995601353,
+          "token_acc": 0.9981210071401728,
+          "tf_greedy_em": 0.8888888888888888,
+          "tokens": 2661,
+          "items": 36
+        },
+        "reload": {
+          "modules_loaded": 400,
+          "zeroed_eval_8": {
+            "loss": 0.9878265444792849,
+            "token_acc": 0.7914338919925512,
+            "tf_greedy_em": 0.0,
+            "tokens": 537,
+            "items": 8
+          },
+          "reloaded_eval": {
+            "loss": 0.00617276995601353,
+            "token_acc": 0.9981210071401728,
+            "tf_greedy_em": 0.8888888888888888,
+            "tokens": 2661,
+            "items": 36
+          },
+          "matches_final_loss": true,
+          "matches_final_em": true
+        },
+        "adapter_safetensors": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_6_verifier_iterative\\adapter.safetensors",
+          "bytes": 217660288,
+          "tensors": 800,
+          "params": 54394880,
+          "sha256": "efe3bfdeda0b749fa8a30cfbd1759df5ec5d255bf9224b0e411289a58a960f8e"
+        },
+        "adapter_gguf": {
+          "path": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_6_verifier_iterative\\adapter.gguf",
+          "bytes": 217634432,
+          "tensors": 800,
+          "alpha": 16,
+          "sha256": "fad51bd8e9c0e3e1f3d087fba297b026262f40b6918b7bac9297feb9b1c0eafb"
+        }
+      },
+      "eval": {
+        "nl02_dev": {
+          "n": 108,
+          "strict_passes": 96,
+          "micro_pass": 0.8889,
+          "macro_pass": 0.8802,
+          "math_pass": 0.4167,
+          "performance_pass": 0.6667,
+          "other6_macro_pass": 0.9931,
+          "by_competency_rate": {
+            "art_assets": 1.0,
+            "character_design": 1.0,
+            "debugging": 1.0,
+            "engine_architecture": 0.9583,
+            "game_design_humanities": 1.0,
+            "game_design_math": 0.4167,
+            "game_writing": 1.0,
+            "performance": 0.6667
+          },
+          "by_competency_counts": {
+            "art_assets": "12/12",
+            "character_design": "12/12",
+            "debugging": "12/12",
+            "engine_architecture": "23/24",
+            "game_design_humanities": "12/12",
+            "game_design_math": "5/12",
+            "game_writing": "12/12",
+            "performance": "8/12"
+          },
+          "mean_wall_s": 2.159
+        },
+        "ood_dev": {
+          "n": 40,
+          "strict_passes": 12,
+          "micro_pass": 0.3,
+          "macro_pass": 0.3,
+          "math_pass": 0.0,
+          "performance_pass": 0.0,
+          "other6_macro_pass": 0.3,
+          "by_competency_rate": {
+            "ood_compositional_mechanics": 0.0,
+            "ood_conflicting_design_tradeoff": 0.75,
+            "ood_cross_file_debug_contract": 0.0,
+            "ood_frame_budget_dag": 0.0,
+            "ood_multi_constraint_economy": 0.75
+          },
+          "by_competency_counts": {
+            "ood_compositional_mechanics": "0/8",
+            "ood_conflicting_design_tradeoff": "6/8",
+            "ood_cross_file_debug_contract": "0/8",
+            "ood_frame_budget_dag": "0/8",
+            "ood_multi_constraint_economy": "6/8"
+          },
+          "mean_wall_s": 1.686
+        }
+      },
+      "delta_vs_stage1": {
+        "macro_pass": 0.0677,
+        "math_pass": 0.0834,
+        "performance_pass": 0.5,
+        "other6_macro_pass": -0.0069,
+        "retention_gate_passed": true,
+        "ood_dev_macro": -0.025
+      }
+    }
+  },
+  "incumbent_nl02_train": {
+    "n": 288,
+    "strict_passes": 238,
+    "micro_pass": 0.8264,
+    "macro_pass": 0.8047,
+    "math_pass": 0.125,
+    "performance_pass": 0.3125,
+    "other6_macro_pass": 1.0,
+    "by_competency_rate": {
+      "art_assets": 1.0,
+      "character_design": 1.0,
+      "debugging": 1.0,
+      "engine_architecture": 1.0,
+      "game_design_humanities": 1.0,
+      "game_design_math": 0.125,
+      "game_writing": 1.0,
+      "performance": 0.3125
+    },
+    "by_competency_counts": {
+      "art_assets": "32/32",
+      "character_design": "32/32",
+      "debugging": "32/32",
+      "engine_architecture": "64/64",
+      "game_design_humanities": "32/32",
+      "game_design_math": "4/32",
+      "game_writing": "32/32",
+      "performance": "10/32"
+    },
+    "mean_wall_s": 2.747
+  },
+  "selected_stage3_best": {
+    "best_stage3_arm": "arm_6_verifier_iterative",
+    "best_stage3_nl02_dev_macro": 0.8802,
+    "overall_local_bonsai_winner": "arm_6_verifier_iterative",
+    "overall_local_bonsai_gguf": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_6_verifier_iterative\\adapter.gguf",
+    "nl02_train_eval": {
+      "n": 288,
+      "strict_passes": 252,
+      "micro_pass": 0.875,
+      "macro_pass": 0.8594,
+      "math_pass": 0.4062,
+      "performance_pass": 0.4688,
+      "other6_macro_pass": 1.0,
+      "by_competency_rate": {
+        "art_assets": 1.0,
+        "character_design": 1.0,
+        "debugging": 1.0,
+        "engine_architecture": 1.0,
+        "game_design_humanities": 1.0,
+        "game_design_math": 0.4062,
+        "game_writing": 1.0,
+        "performance": 0.4688
+      },
+      "by_competency_counts": {
+        "art_assets": "32/32",
+        "character_design": "32/32",
+        "debugging": "32/32",
+        "engine_architecture": "64/64",
+        "game_design_humanities": "32/32",
+        "game_design_math": "13/32",
+        "game_writing": "32/32",
+        "performance": "15/32"
+      },
+      "mean_wall_s": 2.301
+    }
+  },
+  "completed_utc": "2026-12-05T12:58:50.650693+00:00",
+  "elapsed_s": 2556.3
+}

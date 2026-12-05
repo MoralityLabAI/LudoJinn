@@ -1,0 +1,1104 @@
+{
+  "schema": "NEON-LUDO-02/rq23-memory-compactification/v1",
+  "theoretical_connection": {
+    "compactification_theory": "The exact symbolic dependency certificate is the minimal policy-relative state quotient preserving exact query-answer invariance across causal DAG histories: equivalent prefix histories differing only in unreferenced distractors, lower-authority conflicting receipts, or unpinned overrides collapse to the same minimal sufficient certificate fiber.",
+    "looped_transformers": "A fixed-width recurrent/looped latent state suffers finite-capacity interference under arbitrary-depth DAG distractors and superseded-but-pinned ancestors; coupling looped computation with an explicit dependency-preserving external certificate (or learned causal sentence extractor) restores exact invariance with >85% token reduction."
+  },
+  "symbolic_and_extractor": {
+    "symbolic_dag_64": {
+      "schema": "NEON-LUDO-02/rq23-symbolic-dag-benchmark/v1",
+      "kind": "symbolic_dag_verification_distinct_from_llm_eval",
+      "count": 64,
+      "full_pass": 64,
+      "certificate_pass": 64,
+      "latest_only_pass": 0,
+      "byte_reduction_pct": 88.76,
+      "mean_full_events": 78.8,
+      "mean_certificate_events": 7.0,
+      "rows": [
+        {
+          "seed": 0,
+          "full_pass": true,
+          "certificate_pass": true,
+          "latest_only_pass": false,
+          "full_events": 51,
+          "certificate_events": 7,
+          "full_bytes": 5623,
+          "certificate_bytes": 960
+        },
+        {
+          "seed": 1,
+          "full_pass": true,
+          "certificate_pass": true,
+          "latest_only_pass": false,
+          "full_events": 52,
+          "certificate_events": 7,
+          "full_bytes": 5721,
+          "certificate_bytes": 959
+        },
+        {
+          "seed": 2,
+          "full_pass": true,
+          "certificate_pass": true,
+          "latest_only_pass": false,
+          "full_events": 53,
+          "certificate_events": 7,
+          "full_bytes": 5833,
+          "certificate_bytes": 961
+        },
+        {
+          "seed": 3,
+          "full_pass": true,
+          "certificate_pass": true,
+          "latest_only_pass": false,
+          "full_events": 54,
+          "certificate_events": 7,
+          "full_bytes": 5935,
+          "certificate_bytes": 959
+        },
+        {
+          "seed": 4,
+          "full_pass": true,
+          "certificate_pass": true,
+          "latest_only_pass": false,
+          "full_events": 55,
+          "certificate_events": 7,
+          "full_bytes": 6042,
+          "certificate_bytes": 959
+        },
+        {
+          "seed": 5,
+          "full_pass": true,
+          "certificate_pass": true,
+          "latest_only_pass": false,
+          "full_events": 56,
+          "certificate_events": 7,
+          "full_bytes": 6143,
+          "certificate_bytes": 958
+        },
+        {
+          "seed": 6,
+          "full_pass": true,
+          "certificate_pass": true,
+          "latest_only_pass": false,
+          "full_events": 57,
+          "certificate_events": 7,
+          "full_bytes": 6253,
+          "certificate_bytes": 959
+        },
+        {
+          "seed": 7,
+          "full_pass": true,
+          "certificate_pass": true,
+          "latest_only_pass": false,
+          "full_events": 58,
+          "certificate_events": 7,
+          "full_bytes": 6355,
+          "certificate_bytes": 959
+        }
+      ]
+    },
+    "learned_ml_prose_extractor_32": {
+      "train_worlds": 32,
+      "dev_worlds": 32,
+      "certificate_line_recall": 1.0,
+      "full_certificate_sufficiency_rate": 1.0,
+      "mean_selected_lines": 9.0,
+      "mean_total_lines": 143.0,
+      "line_reduction_pct": 93.71
+    }
+  },
+  "updated_utc": "2026-12-05T13:10:44.519161+00:00",
+  "llm_inkymini_free": {
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "overall_by_strategy": {
+      "full_context": {
+        "n": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "mean_prompt_tokens": 26067.6,
+        "mean_wall_s": 5.949
+      },
+      "keyword_retrieval": {
+        "n": 8,
+        "passes": 8,
+        "pass_rate": 1.0,
+        "mean_prompt_tokens": 455.0,
+        "mean_wall_s": 7.274
+      },
+      "latest_only": {
+        "n": 8,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "mean_prompt_tokens": 755.1,
+        "mean_wall_s": 22.014
+      },
+      "learned_ml_extractor": {
+        "n": 20,
+        "passes": 20,
+        "pass_rate": 1.0,
+        "mean_prompt_tokens": 513.0,
+        "mean_wall_s": 5.333
+      },
+      "learned_untagged_extractor": {
+        "n": 8,
+        "passes": 8,
+        "pass_rate": 1.0,
+        "mean_prompt_tokens": 578.0,
+        "mean_wall_s": 7.447
+      },
+      "ordinary_summary": {
+        "n": 8,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "mean_prompt_tokens": 518.1,
+        "mean_wall_s": 5.653
+      },
+      "symbolic_certificate": {
+        "n": 20,
+        "passes": 20,
+        "pass_rate": 1.0,
+        "mean_prompt_tokens": 449.0,
+        "mean_wall_s": 6.728
+      }
+    },
+    "by_ctx_and_strategy": {
+      "4096_full_context": {
+        "ctx": 4096,
+        "strategy": "full_context",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 4688.5,
+        "mean_wall_s": 8.537
+      },
+      "4096_keyword_retrieval": {
+        "ctx": 4096,
+        "strategy": "keyword_retrieval",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 455.0,
+        "mean_wall_s": 9.381
+      },
+      "4096_latest_only": {
+        "ctx": 4096,
+        "strategy": "latest_only",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 754.8,
+        "mean_wall_s": 33.1
+      },
+      "4096_learned_ml_extractor": {
+        "ctx": 4096,
+        "strategy": "learned_ml_extractor",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 513.0,
+        "mean_wall_s": 5.829
+      },
+      "4096_learned_untagged_extractor": {
+        "ctx": 4096,
+        "strategy": "learned_untagged_extractor",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 578.0,
+        "mean_wall_s": 8.206
+      },
+      "4096_ordinary_summary": {
+        "ctx": 4096,
+        "strategy": "ordinary_summary",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 517.8,
+        "mean_wall_s": 6.101
+      },
+      "4096_symbolic_certificate": {
+        "ctx": 4096,
+        "strategy": "symbolic_certificate",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 449.0,
+        "mean_wall_s": 4.917
+      },
+      "8192_full_context": {
+        "ctx": 8192,
+        "strategy": "full_context",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 8798.8,
+        "mean_wall_s": 6.119
+      },
+      "8192_learned_ml_extractor": {
+        "ctx": 8192,
+        "strategy": "learned_ml_extractor",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 513.0,
+        "mean_wall_s": 5.475
+      },
+      "8192_symbolic_certificate": {
+        "ctx": 8192,
+        "strategy": "symbolic_certificate",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 449.0,
+        "mean_wall_s": 12.775
+      },
+      "16384_full_context": {
+        "ctx": 16384,
+        "strategy": "full_context",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 17023.5,
+        "mean_wall_s": 7.788
+      },
+      "16384_learned_ml_extractor": {
+        "ctx": 16384,
+        "strategy": "learned_ml_extractor",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 513.0,
+        "mean_wall_s": 5.251
+      },
+      "16384_symbolic_certificate": {
+        "ctx": 16384,
+        "strategy": "symbolic_certificate",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 449.0,
+        "mean_wall_s": 6.467
+      },
+      "32768_full_context": {
+        "ctx": 32768,
+        "strategy": "full_context",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 33451.8,
+        "mean_wall_s": 7.304
+      },
+      "32768_keyword_retrieval": {
+        "ctx": 32768,
+        "strategy": "keyword_retrieval",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 455.0,
+        "mean_wall_s": 5.167
+      },
+      "32768_latest_only": {
+        "ctx": 32768,
+        "strategy": "latest_only",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 755.5,
+        "mean_wall_s": 10.928
+      },
+      "32768_learned_ml_extractor": {
+        "ctx": 32768,
+        "strategy": "learned_ml_extractor",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 513.0,
+        "mean_wall_s": 5.34
+      },
+      "32768_learned_untagged_extractor": {
+        "ctx": 32768,
+        "strategy": "learned_untagged_extractor",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 578.0,
+        "mean_wall_s": 6.689
+      },
+      "32768_ordinary_summary": {
+        "ctx": 32768,
+        "strategy": "ordinary_summary",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 518.5,
+        "mean_wall_s": 5.205
+      },
+      "32768_symbolic_certificate": {
+        "ctx": 32768,
+        "strategy": "symbolic_certificate",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 449.0,
+        "mean_wall_s": 4.785
+      },
+      "65536_full_context": {
+        "ctx": 65536,
+        "strategy": "full_context",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 66375.5,
+        "mean_wall_s": 0.0
+      },
+      "65536_learned_ml_extractor": {
+        "ctx": 65536,
+        "strategy": "learned_ml_extractor",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 513.0,
+        "mean_wall_s": 4.771
+      },
+      "65536_symbolic_certificate": {
+        "ctx": 65536,
+        "strategy": "symbolic_certificate",
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "relaxed_int_rate": 1.0,
+        "mean_prompt_tokens": 449.0,
+        "mean_wall_s": 4.695
+      }
+    },
+    "sample_rows": [
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "full_context",
+        "expected": 524,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 4683,
+        "completion_tokens": 849,
+        "wall_s": 8.812,
+        "answer_excerpt": "{\"final_budget\":524}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "keyword_retrieval",
+        "expected": 524,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 455,
+        "completion_tokens": 474,
+        "wall_s": 5.916,
+        "answer_excerpt": "{\"final_budget\":524}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "latest_only",
+        "expected": 524,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 755,
+        "completion_tokens": 1400,
+        "wall_s": 13.324,
+        "answer_excerpt": ""
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "learned_ml_extractor",
+        "expected": 524,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 513,
+        "completion_tokens": 557,
+        "wall_s": 5.033,
+        "answer_excerpt": "{\"final_budget\":524}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "learned_untagged_extractor",
+        "expected": 524,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 578,
+        "completion_tokens": 640,
+        "wall_s": 6.258,
+        "answer_excerpt": "{\"final_budget\":524}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "ordinary_summary",
+        "expected": 524,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 518,
+        "completion_tokens": 558,
+        "wall_s": 7.552,
+        "answer_excerpt": "{\"final_budget\":64204}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "symbolic_certificate",
+        "expected": 524,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 449,
+        "completion_tokens": 509,
+        "wall_s": 6.029,
+        "answer_excerpt": "{\"final_budget\":524}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "full_context",
+        "expected": 326,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 4689,
+        "completion_tokens": 847,
+        "wall_s": 7.32,
+        "answer_excerpt": "{\"final_budget\":326}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "keyword_retrieval",
+        "expected": 326,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 455,
+        "completion_tokens": 672,
+        "wall_s": 6.87,
+        "answer_excerpt": "{\"final_budget\":326}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "latest_only",
+        "expected": 326,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 755,
+        "completion_tokens": 1400,
+        "wall_s": 12.599,
+        "answer_excerpt": ""
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "learned_ml_extractor",
+        "expected": 326,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 513,
+        "completion_tokens": 539,
+        "wall_s": 5.587,
+        "answer_excerpt": "{\"final_budget\":326}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "learned_untagged_extractor",
+        "expected": 326,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 578,
+        "completion_tokens": 464,
+        "wall_s": 13.777,
+        "answer_excerpt": "{\"final_budget\":326}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "ordinary_summary",
+        "expected": 326,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 518,
+        "completion_tokens": 418,
+        "wall_s": 5.714,
+        "answer_excerpt": "{\"final_budget\":40295}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "symbolic_certificate",
+        "expected": 326,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 449,
+        "completion_tokens": 471,
+        "wall_s": 4.653,
+        "answer_excerpt": "{\"final_budget\":326}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9099,
+        "strategy": "full_context",
+        "expected": 214,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 4691,
+        "completion_tokens": 670,
+        "wall_s": 12.118,
+        "answer_excerpt": "{\"final_budget\":214}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9099,
+        "strategy": "keyword_retrieval",
+        "expected": 214,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 455,
+        "completion_tokens": 792,
+        "wall_s": 7.87,
+        "answer_excerpt": "{\"final_budget\":214}"
+      }
+    ]
+  },
+  "llm_bonsai_25_27b": {
+    "model": "Ternary-Bonsai-2.5-27B-PTQ1_0 (adapter.gguf)",
+    "overall_by_strategy": {
+      "full_context": {
+        "n": 18,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "mean_prompt_tokens": 15966.7,
+        "mean_wall_s": 22.466
+      },
+      "keyword_retrieval": {
+        "n": 8,
+        "passes": 4,
+        "pass_rate": 0.5,
+        "mean_prompt_tokens": 406.9,
+        "mean_wall_s": 1.69
+      },
+      "latest_only": {
+        "n": 8,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "mean_prompt_tokens": 747.4,
+        "mean_wall_s": 1.79
+      },
+      "learned_ml_extractor": {
+        "n": 20,
+        "passes": 1,
+        "pass_rate": 0.05,
+        "mean_prompt_tokens": 456.1,
+        "mean_wall_s": 1.361
+      },
+      "learned_untagged_extractor": {
+        "n": 8,
+        "passes": 1,
+        "pass_rate": 0.125,
+        "mean_prompt_tokens": 513.9,
+        "mean_wall_s": 1.388
+      },
+      "ordinary_summary": {
+        "n": 8,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "mean_prompt_tokens": 541.1,
+        "mean_wall_s": 1.671
+      },
+      "symbolic_certificate": {
+        "n": 20,
+        "passes": 11,
+        "pass_rate": 0.55,
+        "mean_prompt_tokens": 395.1,
+        "mean_wall_s": 1.24
+      }
+    },
+    "by_ctx_and_strategy": {
+      "4096_full_context": {
+        "ctx": 4096,
+        "strategy": "full_context",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 5167.8,
+        "mean_wall_s": 5.829
+      },
+      "4096_keyword_retrieval": {
+        "ctx": 4096,
+        "strategy": "keyword_retrieval",
+        "n": 4,
+        "passes": 2,
+        "pass_rate": 0.5,
+        "relaxed_int_rate": 0.5,
+        "mean_prompt_tokens": 406.8,
+        "mean_wall_s": 1.856
+      },
+      "4096_latest_only": {
+        "ctx": 4096,
+        "strategy": "latest_only",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 747.0,
+        "mean_wall_s": 1.808
+      },
+      "4096_learned_ml_extractor": {
+        "ctx": 4096,
+        "strategy": "learned_ml_extractor",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 455.8,
+        "mean_wall_s": 1.645
+      },
+      "4096_learned_untagged_extractor": {
+        "ctx": 4096,
+        "strategy": "learned_untagged_extractor",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 513.8,
+        "mean_wall_s": 1.535
+      },
+      "4096_ordinary_summary": {
+        "ctx": 4096,
+        "strategy": "ordinary_summary",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 540.8,
+        "mean_wall_s": 1.831
+      },
+      "4096_symbolic_certificate": {
+        "ctx": 4096,
+        "strategy": "symbolic_certificate",
+        "n": 4,
+        "passes": 2,
+        "pass_rate": 0.5,
+        "relaxed_int_rate": 0.5,
+        "mean_prompt_tokens": 394.8,
+        "mean_wall_s": 1.355
+      },
+      "8192_full_context": {
+        "ctx": 8192,
+        "strategy": "full_context",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 9820.5,
+        "mean_wall_s": 11.433
+      },
+      "8192_learned_ml_extractor": {
+        "ctx": 8192,
+        "strategy": "learned_ml_extractor",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 456.5,
+        "mean_wall_s": 1.127
+      },
+      "8192_symbolic_certificate": {
+        "ctx": 8192,
+        "strategy": "symbolic_certificate",
+        "n": 4,
+        "passes": 3,
+        "pass_rate": 0.75,
+        "relaxed_int_rate": 0.75,
+        "mean_prompt_tokens": 395.5,
+        "mean_wall_s": 1.154
+      },
+      "16384_full_context": {
+        "ctx": 16384,
+        "strategy": "full_context",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 19131.8,
+        "mean_wall_s": 25.788
+      },
+      "16384_learned_ml_extractor": {
+        "ctx": 16384,
+        "strategy": "learned_ml_extractor",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 455.8,
+        "mean_wall_s": 1.238
+      },
+      "16384_symbolic_certificate": {
+        "ctx": 16384,
+        "strategy": "symbolic_certificate",
+        "n": 4,
+        "passes": 1,
+        "pass_rate": 0.25,
+        "relaxed_int_rate": 0.25,
+        "mean_prompt_tokens": 394.8,
+        "mean_wall_s": 1.177
+      },
+      "32768_full_context": {
+        "ctx": 32768,
+        "strategy": "full_context",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 37730.2,
+        "mean_wall_s": 58.049
+      },
+      "32768_keyword_retrieval": {
+        "ctx": 32768,
+        "strategy": "keyword_retrieval",
+        "n": 4,
+        "passes": 2,
+        "pass_rate": 0.5,
+        "relaxed_int_rate": 0.5,
+        "mean_prompt_tokens": 407.0,
+        "mean_wall_s": 1.524
+      },
+      "32768_latest_only": {
+        "ctx": 32768,
+        "strategy": "latest_only",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 747.8,
+        "mean_wall_s": 1.773
+      },
+      "32768_learned_ml_extractor": {
+        "ctx": 32768,
+        "strategy": "learned_ml_extractor",
+        "n": 4,
+        "passes": 1,
+        "pass_rate": 0.25,
+        "relaxed_int_rate": 0.25,
+        "mean_prompt_tokens": 456.0,
+        "mean_wall_s": 1.509
+      },
+      "32768_learned_untagged_extractor": {
+        "ctx": 32768,
+        "strategy": "learned_untagged_extractor",
+        "n": 4,
+        "passes": 1,
+        "pass_rate": 0.25,
+        "relaxed_int_rate": 0.25,
+        "mean_prompt_tokens": 514.0,
+        "mean_wall_s": 1.24
+      },
+      "32768_ordinary_summary": {
+        "ctx": 32768,
+        "strategy": "ordinary_summary",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 541.5,
+        "mean_wall_s": 1.511
+      },
+      "32768_symbolic_certificate": {
+        "ctx": 32768,
+        "strategy": "symbolic_certificate",
+        "n": 4,
+        "passes": 3,
+        "pass_rate": 0.75,
+        "relaxed_int_rate": 0.75,
+        "mean_prompt_tokens": 395.0,
+        "mean_wall_s": 1.284
+      },
+      "65536_full_context": {
+        "ctx": 65536,
+        "strategy": "full_context",
+        "n": 2,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 0.0,
+        "mean_wall_s": 0.0
+      },
+      "65536_learned_ml_extractor": {
+        "ctx": 65536,
+        "strategy": "learned_ml_extractor",
+        "n": 4,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "relaxed_int_rate": 0.0,
+        "mean_prompt_tokens": 456.2,
+        "mean_wall_s": 1.289
+      },
+      "65536_symbolic_certificate": {
+        "ctx": 65536,
+        "strategy": "symbolic_certificate",
+        "n": 4,
+        "passes": 2,
+        "pass_rate": 0.5,
+        "relaxed_int_rate": 0.5,
+        "mean_prompt_tokens": 395.2,
+        "mean_wall_s": 1.232
+      }
+    },
+    "sample_rows": [
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "latest_only",
+        "expected": 524,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 748,
+        "completion_tokens": 11,
+        "wall_s": 2.06,
+        "prefill_tok_s": 447.0,
+        "decode_tok_s": 26.91,
+        "answer_excerpt": "{\"final_budget\": 1024}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "ordinary_summary",
+        "expected": 524,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 541,
+        "completion_tokens": 11,
+        "wall_s": 1.779,
+        "prefill_tok_s": 381.34,
+        "decode_tok_s": 47.15,
+        "answer_excerpt": "{\"final_budget\": 1517}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "keyword_retrieval",
+        "expected": 524,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 408,
+        "completion_tokens": 10,
+        "wall_s": 1.426,
+        "prefill_tok_s": 348.17,
+        "decode_tok_s": 30.07,
+        "answer_excerpt": "{\"final_budget\": 486}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "symbolic_certificate",
+        "expected": 524,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 396,
+        "completion_tokens": 10,
+        "wall_s": 1.475,
+        "prefill_tok_s": 383.16,
+        "decode_tok_s": 38.48,
+        "answer_excerpt": "{\"final_budget\": 480}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "learned_untagged_extractor",
+        "expected": 524,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 515,
+        "completion_tokens": 10,
+        "wall_s": 1.364,
+        "prefill_tok_s": 314.38,
+        "decode_tok_s": 29.98,
+        "answer_excerpt": "{\"final_budget\": 480}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9097,
+        "strategy": "learned_ml_extractor",
+        "expected": 524,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 457,
+        "completion_tokens": 10,
+        "wall_s": 1.559,
+        "prefill_tok_s": 377.44,
+        "decode_tok_s": 33.3,
+        "answer_excerpt": "{\"final_budget\": 486}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "latest_only",
+        "expected": 326,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 747,
+        "completion_tokens": 11,
+        "wall_s": 1.757,
+        "prefill_tok_s": 471.04,
+        "decode_tok_s": 30.01,
+        "answer_excerpt": "{\"final_budget\": 1018}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "ordinary_summary",
+        "expected": 326,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 541,
+        "completion_tokens": 11,
+        "wall_s": 1.804,
+        "prefill_tok_s": 405.64,
+        "decode_tok_s": 47.15,
+        "answer_excerpt": "{\"final_budget\": 4132}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "keyword_retrieval",
+        "expected": 326,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 406,
+        "completion_tokens": 10,
+        "wall_s": 1.987,
+        "prefill_tok_s": 293.25,
+        "decode_tok_s": 17.69,
+        "answer_excerpt": "{\"final_budget\": 326}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "symbolic_certificate",
+        "expected": 326,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 394,
+        "completion_tokens": 10,
+        "wall_s": 1.409,
+        "prefill_tok_s": 310.74,
+        "decode_tok_s": 49.48,
+        "answer_excerpt": "{\"final_budget\": 326}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "learned_untagged_extractor",
+        "expected": 326,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 513,
+        "completion_tokens": 11,
+        "wall_s": 1.834,
+        "prefill_tok_s": 317.27,
+        "decode_tok_s": 21.69,
+        "answer_excerpt": "{\"final_budget\": 1026}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9098,
+        "strategy": "learned_ml_extractor",
+        "expected": 326,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 455,
+        "completion_tokens": 11,
+        "wall_s": 1.717,
+        "prefill_tok_s": 352.15,
+        "decode_tok_s": 31.53,
+        "answer_excerpt": "{\"final_budget\": 1026}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9099,
+        "strategy": "latest_only",
+        "expected": 214,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 747,
+        "completion_tokens": 10,
+        "wall_s": 1.604,
+        "prefill_tok_s": 529.83,
+        "decode_tok_s": 27.34,
+        "answer_excerpt": "{\"final_budget\": 863}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9099,
+        "strategy": "ordinary_summary",
+        "expected": 214,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 541,
+        "completion_tokens": 12,
+        "wall_s": 1.813,
+        "prefill_tok_s": 409.43,
+        "decode_tok_s": 47.35,
+        "answer_excerpt": "{\"final_budget\": 66901}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9099,
+        "strategy": "keyword_retrieval",
+        "expected": 214,
+        "pass": false,
+        "relaxed_int_match": false,
+        "prompt_tokens": 406,
+        "completion_tokens": 10,
+        "wall_s": 1.884,
+        "prefill_tok_s": 319.98,
+        "decode_tok_s": 20.59,
+        "answer_excerpt": "{\"final_budget\": 154}"
+      },
+      {
+        "ctx": 4096,
+        "seed": 9099,
+        "strategy": "symbolic_certificate",
+        "expected": 214,
+        "pass": true,
+        "relaxed_int_match": true,
+        "prompt_tokens": 394,
+        "completion_tokens": 10,
+        "wall_s": 1.433,
+        "prefill_tok_s": 307.71,
+        "decode_tok_s": 49.57,
+        "answer_excerpt": "{\"final_budget\": 214}"
+      }
+    ]
+  }
+}

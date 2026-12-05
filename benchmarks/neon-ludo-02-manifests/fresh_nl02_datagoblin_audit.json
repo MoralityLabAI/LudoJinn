@@ -1,0 +1,22 @@
+{
+  "schema": "NEON-LUDO-02/fresh-datagoblin-audit/v1",
+  "audited_utc": "2026-12-05T13:03:40.892641+00:00",
+  "total_records": 1148,
+  "lanes": 6,
+  "problems": [],
+  "passed": true,
+  "record_digest_mismatches": 0,
+  "content_digest_mismatches": 0,
+  "forbidden_eval_root_overlaps": [],
+  "split_counts": {
+    "train": 1148
+  },
+  "provenance_counts": {
+    "first_party_symbolic_dag_compactification": 64,
+    "first_party_gar03_real_runtime_measurement": 384,
+    "first_party_verifier_routing_outcome_labels_no_model_text": 288,
+    "first_party_procedural_math_perf_drill": 64,
+    "first_party_ood_procedural_oracle": 60,
+    "first_party_procedural_reference": 288
+  }
+}

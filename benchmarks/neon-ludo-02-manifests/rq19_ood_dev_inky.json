@@ -1,0 +1,26 @@
+{
+  "ood_dev_inky_base": {
+    "passed": 30,
+    "n": 40,
+    "micro": 0.75,
+    "by_family": {
+      "ood_compositional_mechanics": "8/8",
+      "ood_conflicting_design_tradeoff": "8/8",
+      "ood_cross_file_debug_contract": "8/8",
+      "ood_frame_budget_dag": "0/8",
+      "ood_multi_constraint_economy": "6/8"
+    }
+  },
+  "ood_dev_inky_systems_v2": {
+    "passed": 20,
+    "n": 40,
+    "micro": 0.5,
+    "by_family": {
+      "ood_compositional_mechanics": "0/8",
+      "ood_conflicting_design_tradeoff": "5/8",
+      "ood_cross_file_debug_contract": "8/8",
+      "ood_frame_budget_dag": "0/8",
+      "ood_multi_constraint_economy": "7/8"
+    }
+  }
+}
