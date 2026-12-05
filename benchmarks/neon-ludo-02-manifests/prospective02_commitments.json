@@ -1,0 +1,56 @@
+{
+  "schema": "NEON-LUDO-02/prospective-seed-commitments/v1",
+  "committed_utc": "2026-12-03T23:23:13.272327+00:00",
+  "sealing_mechanism": {
+    "custody_tier": "same_host_off_repo_file_with_sha256_precommitment",
+    "honest_strength_assessment": "Seeds are 256-bit OS CSPRNG hex stored outside the git repository in an isolated custody directory. SHA-256 commitments are recorded prior to any NEON-LUDO-02 model training, routing fit, or evaluation. Because the autonomous agent operates on the same host (no external third-party HSM/evaluator custodian was available), procedural separation is enforced via `gamejinn.neon02_handoff freeze/release/score` gates and ledger timestamps; this is explicitly weaker than independent third-party custody and is reported transparently per preregistration.",
+    "confirm_cases_generated_yet": false
+  },
+  "splits": {
+    "nl02_train": {
+      "worlds": 32,
+      "cases": 288,
+      "seed_commitment": "3f866c6e592917e0d385d051a9133c6920d9364c36b81faa456b9bc5932d7d7f",
+      "manifest_sha256": "69344d827f832e9403e00e80bf0adfc989a4900d427f57c1f692d3c9e2b96a7c"
+    },
+    "nl02_dev": {
+      "worlds": 12,
+      "cases": 108,
+      "seed_commitment": "cc66b5817e9bd5ae2c7cb10fd5cc4f4c7fc7e3603f1e1fd3d1d3a6540edd0c88",
+      "manifest_sha256": "e94aa5419274200827838441d3e4ecc71acaebe865cbad0fdd841f0d6d79f977"
+    },
+    "nl02_confirm": {
+      "worlds": 24,
+      "cases": 216,
+      "seed_commitment": "60ecbb5528623bbf041c6859a666486914168e2a091f5f9f8a91f52cded3c79c",
+      "status": "sealed_pre_freeze"
+    }
+  },
+  "gar03_splits": {
+    "train_seed_commitment": "78fabcd50fb4a69d658f9529478429bb0b9d77a66bee3d742b9a0c9148992e80",
+    "dev_seed_commitment": "f86457b5e67fc80e37f8d5c36fb1c2910c15db5c6ed9740fbb952c15cf78dbc2",
+    "confirm_seed_commitment": "b6285d7a2681bd0438fdffcd578a1ea4e6c8bdf4006dafdaffc919fab7acaf84"
+  },
+  "handoff_files": {
+    "native_train": {
+      "name": "native_train.jsonl",
+      "records": 288,
+      "sha256": "f1cb056492fe1e2f8f573442c941bf331cbebf5fe94318b43fb891043ca2eda4"
+    },
+    "rq17_math_performance": {
+      "name": "rq17_math_performance.jsonl",
+      "records": 64,
+      "sha256": "97f917d63de72dd6820367f3891017d52d418387cd357e329f7cdb5797d02e06"
+    },
+    "rq19_visual_character": {
+      "name": "rq19_visual_character.jsonl",
+      "records": 64,
+      "sha256": "5a55e6509c3a80ed2d798fd66437635da1ac19887fca4445bfe86a960d558ae3"
+    },
+    "dev_visible": {
+      "name": "dev_visible.jsonl",
+      "records": 108,
+      "sha256": "108d77ebab83b1f43493f2dcd8a74448e1154f30b7f4737cabfe59e2b092949d"
+    }
+  }
+}

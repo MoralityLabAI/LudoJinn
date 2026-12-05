@@ -1,0 +1,41 @@
+{
+  "schema": "NEON-LUDO-02/hf-adapters-manifest/v1",
+  "uploaded_utc": "2026-12-05T13:06:26.672165+00:00",
+  "repo_id": "AlephFunk/neon-ludo-02-bonsai-2.5-27b-lora",
+  "repo_uri": "https://huggingface.co/AlephFunk/neon-ludo-02-bonsai-2.5-27b-lora",
+  "base_model": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+  "files": [
+    {
+      "stage": "arm_6_verifier_iterative",
+      "file": "arm_6_verifier_iterative/adapter.gguf",
+      "bytes": 217634432,
+      "sha256": "fad51bd8e9c0e3e1f3d087fba297b026262f40b6918b7bac9297feb9b1c0eafb",
+      "blob_uri": "https://huggingface.co/AlephFunk/neon-ludo-02-bonsai-2.5-27b-lora/blob/main/arm_6_verifier_iterative/adapter.gguf",
+      "resolve_uri": "https://huggingface.co/AlephFunk/neon-ludo-02-bonsai-2.5-27b-lora/resolve/main/arm_6_verifier_iterative/adapter.gguf"
+    },
+    {
+      "stage": "arm_6_verifier_iterative",
+      "file": "arm_6_verifier_iterative/adapter.safetensors",
+      "bytes": 217660288,
+      "sha256": "efe3bfdeda0b749fa8a30cfbd1759df5ec5d255bf9224b0e411289a58a960f8e",
+      "blob_uri": "https://huggingface.co/AlephFunk/neon-ludo-02-bonsai-2.5-27b-lora/blob/main/arm_6_verifier_iterative/adapter.safetensors",
+      "resolve_uri": "https://huggingface.co/AlephFunk/neon-ludo-02-bonsai-2.5-27b-lora/resolve/main/arm_6_verifier_iterative/adapter.safetensors"
+    },
+    {
+      "stage": "arm_6_verifier_iterative",
+      "file": "arm_6_verifier_iterative/result.json",
+      "bytes": 3897,
+      "sha256": "0ff59f01c322c97058d5ef3bef29c8fcd25e3bf0437dc7fdad0f7dcb5c83bf76",
+      "blob_uri": "https://huggingface.co/AlephFunk/neon-ludo-02-bonsai-2.5-27b-lora/blob/main/arm_6_verifier_iterative/result.json",
+      "resolve_uri": "https://huggingface.co/AlephFunk/neon-ludo-02-bonsai-2.5-27b-lora/resolve/main/arm_6_verifier_iterative/result.json"
+    },
+    {
+      "stage": "rq18_controller",
+      "file": "rq18_controllers/looped_agonist_npu_v1.pt",
+      "bytes": 17206259,
+      "sha256": "f77ec4b4a968b6aea1be2e532841e9f66d620dae2fd6b35dc00002dad6d0cf82",
+      "blob_uri": "https://huggingface.co/AlephFunk/neon-ludo-02-bonsai-2.5-27b-lora/blob/main/rq18_controllers/looped_agonist_npu_v1.pt",
+      "resolve_uri": "https://huggingface.co/AlephFunk/neon-ludo-02-bonsai-2.5-27b-lora/resolve/main/rq18_controllers/looped_agonist_npu_v1.pt"
+    }
+  ]
+}

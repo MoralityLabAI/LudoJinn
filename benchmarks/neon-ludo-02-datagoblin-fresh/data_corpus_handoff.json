@@ -1,0 +1,62 @@
+{
+  "schema": "NEON-LUDO-02/fresh-datagoblin-handoff/v1",
+  "generated_utc": "2026-12-05T13:03:40.790369+00:00",
+  "campaign": "NEON-LUDO-02",
+  "training_source": "strictly_first_party_procedural_references_and_verified_runtime_telemetry",
+  "legacy_nl01_export_used": false,
+  "evaluation_items_exported_to_training": false,
+  "evaluation_item_count": 0,
+  "third_party_model_text_included": false,
+  "total_training_records": 1148,
+  "released_lanes": {
+    "verified_game_dev_solutions": {
+      "lane": "verified_game_dev_solutions",
+      "file": "verified_game_dev_solutions.jsonl",
+      "records": 288,
+      "bytes": 459717,
+      "sha256": "5cab6f9de62a65c4cef0b76eb56eb80b812f07df3e0517aa5e6879416b1c016f"
+    },
+    "ood_compositional_solutions": {
+      "lane": "ood_compositional_solutions",
+      "file": "ood_compositional_solutions.jsonl",
+      "records": 60,
+      "bytes": 125726,
+      "sha256": "8d2e322888934ff5574c8f4d70b61144844f7da834237539be5611b3461d5800"
+    },
+    "math_perf_counterexample_drills": {
+      "lane": "math_perf_counterexample_drills",
+      "file": "math_perf_counterexample_drills.jsonl",
+      "records": 64,
+      "bytes": 85507,
+      "sha256": "165884f6b693fccfdcb04ebdd3b743b384fe1ee287ebb7374a55f2559ab0cf30"
+    },
+    "gar03_real_runtime_traces": {
+      "lane": "gar03_real_runtime_traces",
+      "file": "gar03_real_runtime_traces.jsonl",
+      "records": 384,
+      "bytes": 352671,
+      "sha256": "b1167cf20b9f4ede9c200909b7ac6f3749f4caa1d9d5b499f509666887ea28d8"
+    },
+    "dependency_certificate_notebooks": {
+      "lane": "dependency_certificate_notebooks",
+      "file": "dependency_certificate_notebooks.jsonl",
+      "records": 64,
+      "bytes": 182178,
+      "sha256": "ab50982e5e34877a5a0e82a4943352980389a702d9cb6b41878878d96bfaf93e"
+    },
+    "heterogeneous_controller_trajectories": {
+      "lane": "heterogeneous_controller_trajectories",
+      "file": "heterogeneous_controller_trajectories.jsonl",
+      "records": 288,
+      "bytes": 273659,
+      "sha256": "6f8a81d204663c0f2c5710db92bd4341dee0f07e4d458526c5c2e70d9da43cdd"
+    }
+  },
+  "admission_recommendation": "eligible_first_party_training_corpus_pending_maintainer_acceptance",
+  "target_permissions": {
+    "local_bonsai_lora_training": "permitted_first_party_only",
+    "agonist_controller_routing_training": "permitted_binary_verifier_outcomes_only",
+    "larger_model_training_permitted": false,
+    "note": "Autonomous agent never upgrades external Agonist/larger-model admission gate without maintainer sign-off."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "NEON-LUDO-02/frozen-policy/v1",
+  "frozen_utc": "2026-12-05T13:05:20.399865+00:00",
+  "primary_local_model": "arm_6_verifier_iterative",
+  "primary_api_model": "inky_skill_v2",
+  "inky_train_fitted_skill_policy": {
+    "art_assets": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 0.71875,
+        "v1": 0.84375,
+        "v2": 1.0
+      }
+    },
+    "character_design": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 0.0,
+        "v1": 0.125,
+        "v2": 1.0
+      }
+    },
+    "debugging": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 0.96875,
+        "v1": 0.3125,
+        "v2": 1.0
+      }
+    },
+    "engine_architecture": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 0.765625,
+        "v1": 1.0,
+        "v2": 1.0
+      }
+    },
+    "game_design_humanities": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 0.0625,
+        "v1": 0.96875,
+        "v2": 0.96875
+      }
+    },
+    "game_design_math": {
+      "selected": "base",
+      "train_scores": {
+        "base": 1.0,
+        "v1": 0.21875,
+        "v2": 0.78125
+      }
+    },
+    "game_writing": {
+      "selected": "v2",
+      "train_scores": {
+        "base": 1.0,
+        "v1": 0.90625,
+        "v2": 1.0
+      }
+    },
+    "performance": {
+      "selected": "base",
+      "train_scores": {
+        "base": 0.59375,
+        "v1": 0.03125,
+        "v2": 0.34375
+      }
+    }
+  },
+  "primary_ood_api_model": "inky_base",
+  "primary_heterogeneous_controller": "5b_looped_agonist_xdna2_npu",
+  "primary_api_budget_frac": 0.1111,
+  "primary_api_budget_calls_216": 24,
+  "secondary_controllers": [
+    "1_static_competency_router",
+    "2_budgeted_categorical_router",
+    "3b_shallow_mlp_controller",
+    "4_compact_recurrent_controller"
+  ],
+  "fitted_categorical_router": {
+    "api_penalty": 0.0,
+    "benefit": {
+      "art_assets": 0.0,
+      "character_design": 0.0,
+      "debugging": 0.0,
+      "engine_architecture": 0.0,
+      "game_design_humanities": -0.029411764705882353,
+      "game_design_math": 0.5588235294117647,
+      "game_writing": 0.0,
+      "performance": 0.11764705882352941
+    }
+  },
+  "repair_policy": "strictly_separate_verifier_triggered_repair_never_mixed_into_1call_primary",
+  "rq24_spawned_wave_summary": {
+    "in_distribution_api_tier": "inky_skill_v2",
+    "ood_api_tier": "inky_base_with_concise_dag_pruning_or_2400_budget",
+    "ood_local_tier": "local_bonsai_for_multi_constraint_economy",
+    "best_dag_intervention": "arm_c_budget_4096"
+  }
+}

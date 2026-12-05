@@ -1,0 +1,17 @@
+{
+  "schema": "NEON-LUDO-02/frozen-checkpoints/v1",
+  "bonsai_winner_arm": "arm_6_verifier_iterative",
+  "bonsai_winner_gguf": "artifacts/neon-ludo-02/checkpoints\\bonsai_stage3\\arm_6_verifier_iterative\\adapter.gguf",
+  "bonsai_winner_gguf_sha256": "fad51bd8e9c0e3e1f3d087fba297b026262f40b6918b7bac9297feb9b1c0eafb",
+  "bonsai_stage1_gguf_sha256": "6b22ae99a6d1f93193866e07e66673e78c93cc5745f582542a3361900b47ca7d",
+  "agonist_npu_pt": "artifacts/neon-ludo-02/checkpoints\\rq18_controllers\\looped_agonist_npu_v1.pt",
+  "agonist_npu_pt_sha256": "f77ec4b4a968b6aea1be2e532841e9f66d620dae2fd6b35dc00002dad6d0cf82",
+  "mlp_pt_sha256": "58946c3d56b32897260ed4e20ed928b3fa3e98f53dac1018b60b715107ea3bc4",
+  "recurrent_pt_sha256": "c8402f037f0f61afbbaca12ed112757fe42cacfd3cfd22d778323464107d5a3d",
+  "inkymini_free_specialists_v2": {
+    "systems": "tinker://18d2228c-1ef0-5620-9d6a-8bf02f74dc85:train:0/sampler_weights/neon-ludo-02-systems-free-v2-clean",
+    "visual": "tinker://9d7944a7-15d3-5bb2-b5ff-2c6cce1a8c3b:train:0/sampler_weights/neon-ludo-02-visual-free-v2-clean",
+    "narrative": "tinker://8229d323-abd9-5735-8130-88d6213f058b:train:0/sampler_weights/neon-ludo-02-narrative-free-v2-clean"
+  },
+  "inkymini_free_base": "thinkingmachines/Inkling-2-Mini:peft:65536:free"
+}

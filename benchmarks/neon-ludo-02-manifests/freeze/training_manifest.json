@@ -1,0 +1,12 @@
+{
+  "schema": "NEON-LUDO-02/frozen-training-manifest/v1",
+  "train_seed_commitment": "3f866c6e592917e0d385d051a9133c6920d9364c36b81faa456b9bc5932d7d7f",
+  "dev_seed_commitment": "cc66b5817e9bd5ae2c7cb10fd5cc4f4c7fc7e3603f1e1fd3d1d3a6540edd0c88",
+  "gar03_train_seed_commitment": "78fabcd50fb4a69d658f9529478429bb0b9d77a66bee3d742b9a0c9148992e80",
+  "gar03_confirm_seed_commitment": "b6285d7a2681bd0438fdffcd578a1ea4e6c8bdf4006dafdaffc919fab7acaf84",
+  "legacy_nl01_data_used_for_stage3_or_v2": false,
+  "third_party_text_distillation_used": false,
+  "rq17_ledger_sha256": "88eb1182f703a15ab4cb0b124e63e6f059e91c8fc667082176157bf94d47ee75",
+  "rq18_ledger_sha256": "c4123910f872b7459d5997fbd891a8b4c582857b9b0f3f48759e62dab070d23f",
+  "rq19_ledger_sha256": "1a30e0c7ab0e1bba7604220b1df402980aa1119e6ba47c462d6f6ad916f31536"
+}

@@ -1,0 +1,1016 @@
+{
+  "handoff_audit": {
+    "lanes": [
+      {
+        "lane": "agonizing_trajectories",
+        "records": 13,
+        "bytes": 172903,
+        "sha256": "3b57befe0eba3c98292f4c995e9d7a6e3960ab7f87637653191209a19464afc4"
+      },
+      {
+        "lane": "creative_mechanics_induction",
+        "records": 18,
+        "bytes": 31154,
+        "sha256": "365e33fac8447682a78bfc80d9eb8ed8a32a5347d72b1ce5f861a51cd77f5e43"
+      },
+      {
+        "lane": "cross_model_disagreement_adjudication",
+        "records": 39,
+        "bytes": 83194,
+        "sha256": "ebf2b1185e2e23911bc00e262bae8ad8e2ff4bd93ac0b87486146d398a4b5273"
+      },
+      {
+        "lane": "dory_controller_observations_actions",
+        "records": 48,
+        "bytes": 201946,
+        "sha256": "7106476a9cf85e57f2f99ec7410bfc15e2aa7cfb2ac00b4e64e1371d59ab0dde"
+      },
+      {
+        "lane": "experiment_proposals_predictions",
+        "records": 23,
+        "bytes": 40590,
+        "sha256": "8351ced7a853ac10a061eb82b6fe3295f755bd9d97eb6ddc1d2224d2e34d15f8"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "records": 65,
+        "bytes": 75176,
+        "sha256": "ef2b78dc806403c75099333456ece84770ef1a85cbf14bca6bb4d4d9627995a0"
+      },
+      {
+        "lane": "optimization_attempts",
+        "records": 12,
+        "bytes": 21054,
+        "sha256": "4c6a33745b2aa0d3b7b9ab3882938a20fb92f4d591966567755610087b33277e"
+      },
+      {
+        "lane": "repair_trajectories",
+        "records": 35,
+        "bytes": 74073,
+        "sha256": "63003214b66c1f9d0d0f8889d1c36f682f38bea79917c9e559a08a56440d5bd6"
+      },
+      {
+        "lane": "research_taste_annotations",
+        "records": 21,
+        "bytes": 30194,
+        "sha256": "b79158daab75f3377f8f432626e569002e5acdeeb5e350ab4a60c98d418ebe44"
+      },
+      {
+        "lane": "verified_game_dev_solutions",
+        "records": 228,
+        "bytes": 728356,
+        "sha256": "e69d358be6ebd4913d2899d40f37921827685f8d8cd49542322fcc3266009b7e"
+      }
+    ],
+    "records": 502,
+    "problems": [
+      "agonizing_trajectories: file hash disagreement",
+      "agonizing_trajectories: byte count disagreement",
+      "creative_mechanics_induction: file hash disagreement",
+      "creative_mechanics_induction: byte count disagreement",
+      "cross_model_disagreement_adjudication: file hash disagreement",
+      "cross_model_disagreement_adjudication: byte count disagreement",
+      "dory_controller_observations_actions: file hash disagreement",
+      "dory_controller_observations_actions: byte count disagreement",
+      "experiment_proposals_predictions: file hash disagreement",
+      "experiment_proposals_predictions: byte count disagreement",
+      "long_context_lab_notebooks: file hash disagreement",
+      "long_context_lab_notebooks: byte count disagreement",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "long_context_lab_notebooks: ineligible training row",
+      "optimization_attempts: file hash disagreement",
+      "optimization_attempts: byte count disagreement",
+      "optimization_attempts: ineligible training row",
+      "repair_trajectories: file hash disagreement",
+      "repair_trajectories: byte count disagreement",
+      "research_taste_annotations: file hash disagreement",
+      "research_taste_annotations: byte count disagreement",
+      "verified_game_dev_solutions: file hash disagreement",
+      "verified_game_dev_solutions: byte count disagreement"
+    ],
+    "quarantined_eval_records": 471,
+    "published_report_quarantine_count": 443,
+    "larger_model_training_permitted": false,
+    "requires_independent_rights_review": true,
+    "admission_status": "blocked_pending_reconstruction_and_rights_review",
+    "split_counts": {
+      "train": 436,
+      "train_notebook_synth": 65,
+      "train_benchmark_receipt": 1
+    },
+    "integrity": {
+      "record_digest_mismatches": 0,
+      "content_digest_mismatches": 0
+    },
+    "unapproved_split_quarantine": [
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "2a6e676b53afbaaa41c6cf3daf2fa8679a0178e27d2267e9d9eb94c6ce470270",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine-4096",
+        "task_id": "lc-multifile-contract"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "1307fa0dceb7f7e6a2491ff9799ab226801f613fd94c2f34618db1cd6996b651",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep-4096",
+        "task_id": "lc-early-decision-retention"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "e0f4e003e23733132de824d5873d710bc7c086e1b3a70ae42d84ebd476410445",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault-4096",
+        "task_id": "lc-playtest-log-diagnosis"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "5a17ef926a14ac2937741f44f31f0ef32befafd4b0d23445f5f3238e21d9eeb7",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine-8192",
+        "task_id": "lc-multifile-contract"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "6705980705057c5dbb4a34093a4a739f9e063742bcdef7fd8be76f1fe3c4353d",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep-8192",
+        "task_id": "lc-early-decision-retention"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "7695e7c8628b5b760e16c905136045b8452f1cd6c423040f6fc7016fe41edd78",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault-8192",
+        "task_id": "lc-playtest-log-diagnosis"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "5f949ec906af773e50d230a19bb32d4b1134240641800bd4f8b9868f9f3d68e2",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine-16384",
+        "task_id": "lc-multifile-contract"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "75da2f85d077206c13a8064a725ee61b60e389c20aa85179d820324a355a0ab1",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep-16384",
+        "task_id": "lc-early-decision-retention"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "7af1abbe92762a8a64bab4243054eb38500526bf6faaf8cc8dea229f4240078f",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault-16384",
+        "task_id": "lc-playtest-log-diagnosis"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "9ef4523612f44b3147351526561b545ca34c2c96bb5348dc80e851ab76539471",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine-32768",
+        "task_id": "lc-multifile-contract"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "5f59c6523b6156f3429c9da2fa07545f14ee9f20a6ced24c797d57c30403241d",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep-32768",
+        "task_id": "lc-early-decision-retention"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "af9faddb6d8f65640de9f6c833e2fe47ca9373e910b2dfbf05fc4873fb4dea53",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault-32768",
+        "task_id": "lc-playtest-log-diagnosis"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "601e18abf329dc5524f24677acddd3600e49445e0c7b2af9f30a9703980ddfae",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine-full_context",
+        "task_id": "lc-multifile-contract"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "078c5b3189a02269ac737da2b2e79a5e29a3f0249e2dee5fb39f2d6e9944fa8a",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep-full_context",
+        "task_id": "lc-early-decision-retention"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "f7d5cbdf79f70585d0b26c6e9f9e83a41ab37d59dbde421860317047d1793616",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault-full_context",
+        "task_id": "lc-playtest-log-diagnosis"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "4bf5388cd6b1c3dab1bdc265be5ef02d2f90653461712d13fed5b8a35ba4a515",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_TideLocks-full_context",
+        "task_id": "lc-reuse-failed-experiments"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "b7890db406ed12369e502793654dc6667f26f46e4492c7a92407d2342d3a7962",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_IronWeir-full_context",
+        "task_id": "lc-successive-revisions"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "71780e2a542d14332a0261b95bf76ddd2dfe1e8d72786c826e91dd5b39b40524",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_SaltSpire-full_context",
+        "task_id": "lc-notebook-research-decision"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "9774144ec3e0e8f30651a910f68e24ea013397f6a7f5a4e359d372224c2d5a9a",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine-selective_retrieval",
+        "task_id": "lc-multifile-contract"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "8e13b0156f3def8dbb1a8e5fcc5abafb240b557679d4be040bd2f3ea674a3288",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep-selective_retrieval",
+        "task_id": "lc-early-decision-retention"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "10558a98ccda109279c0abe9227f5ecb5bce2a9a03ca3f8dcf727470db1232a2",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault-selective_retrieval",
+        "task_id": "lc-playtest-log-diagnosis"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "83494b48d52b53f3311b261a01231976cc2acce507a702013a399e0e262ab1cc",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_TideLocks-selective_retrieval",
+        "task_id": "lc-reuse-failed-experiments"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "4ced4851fe4e9ef871e62e94d91787162da6fbd1e5ed9e524ac417a3f7eb6c03",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_IronWeir-selective_retrieval",
+        "task_id": "lc-successive-revisions"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "c845acf82405f8c7260f6dd476c0a622946b3ad6b5930946709a9e810076b2fb",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_SaltSpire-selective_retrieval",
+        "task_id": "lc-notebook-research-decision"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "077de924f570f450e2c90a6fa693b11f7963af9ab8d72f205f637a2cbb733a4a",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine-compacted_history",
+        "task_id": "lc-multifile-contract"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "cbec41983ac5d44a61056ece63f8054cde15584b47a5ae5271be4c683a78b5aa",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep-compacted_history",
+        "task_id": "lc-early-decision-retention"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "f9c7d6e85f2f8ec68fae04730c523189a9d454c5b8079b487fbd8c68409d591a",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault-compacted_history",
+        "task_id": "lc-playtest-log-diagnosis"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "db7666d63e68b826df1e1f6cafd89ea997b6f4122f5c39a585874e025bbb507a",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_TideLocks-compacted_history",
+        "task_id": "lc-reuse-failed-experiments"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "bf896d48a5efd71d7b80099cfc1e4b9dc65d07c3d976e9437882245d42fb94da",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_IronWeir-compacted_history",
+        "task_id": "lc-successive-revisions"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "ee82af8d81b390a1b6799413ea47058b7f8650f6636cb16471ca4dd3e3c8b337",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_SaltSpire-compacted_history",
+        "task_id": "lc-notebook-research-decision"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "390419c99343c762b5bfb89dddd6983baf49b1ac8afda30f7285ff81444c9e20",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine-periodic_summary",
+        "task_id": "lc-multifile-contract"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "47debd7efdcde9c3bd4d18d162538ec09e18290c8a422b8fd0795e1c053c922f",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep-periodic_summary",
+        "task_id": "lc-early-decision-retention"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "1d8625e5f3ba13f2fe942f89f426efade6984a89cbbfd4fe82e327307b7505d5",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault-periodic_summary",
+        "task_id": "lc-playtest-log-diagnosis"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "196b20b7994a9068e77dda85c52a5c02002bab0c8dff75a5493541c81bbf2e1c",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_TideLocks-periodic_summary",
+        "task_id": "lc-reuse-failed-experiments"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "b7c3dc7f594bca2aed203fa2789c6b5f411c50651ac3a0997e1308170a7fd62f",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_IronWeir-periodic_summary",
+        "task_id": "lc-successive-revisions"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "b7065ab30e73344e0363d878eed3184a88a793abe7f12e7a5dcd6b153d2cf0f3",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_SaltSpire-periodic_summary",
+        "task_id": "lc-notebook-research-decision"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "9878981052db770acf519c03801184bc2c82f94607c51f2b78b22889295bb1f0",
+        "split": "train_notebook_synth",
+        "root": "HardLC_SluiceRevisions-4096",
+        "task_id": "hard-lc-override-chain"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "4bb89d8ff04a2ee7ea5b7200e4f669eece46cf56b6664eb1517047a2212dd07c",
+        "split": "train_notebook_synth",
+        "root": "HardLC_CombatTrace-4096",
+        "task_id": "hard-lc-distributed-damage"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "88a19f161f0d90cf85c09b29cb9ccb0d46ca33f8008c0cde6e1adb0c7ec01950",
+        "split": "train_notebook_synth",
+        "root": "HardLC_SluiceRevisions-16384",
+        "task_id": "hard-lc-override-chain"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "1a8570240421b961c96e1451692ef8c810e38facd8a094224a7a2edd3f38d127",
+        "split": "train_notebook_synth",
+        "root": "HardLC_CombatTrace-16384",
+        "task_id": "hard-lc-distributed-damage"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "2e92565859e01d18bf644470c177d8ba92e4d91d9b49ba2a6628002aaad70188",
+        "split": "train_notebook_synth",
+        "root": "HardLC_SluiceRevisions-32768",
+        "task_id": "hard-lc-override-chain"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "c42d1061978e175ce10d2c76b8f9f3a9cc4247895fe1d5a1d084aaab27844ba4",
+        "split": "train_notebook_synth",
+        "root": "HardLC_CombatTrace-32768",
+        "task_id": "hard-lc-distributed-damage"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "837b0623b7b0003676184705963dc7ccfc45b61495c0228b328dcb13526a925d",
+        "split": "train_notebook_synth",
+        "root": "HardLC_SluiceRevisions-56000",
+        "task_id": "hard-lc-override-chain"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "a45e2bd912d8d9fc4e8cd52382331f27432339a4be1c36447a4c5f6b5f2dd009",
+        "split": "train_notebook_synth",
+        "root": "HardLC_CombatTrace-56000",
+        "task_id": "hard-lc-distributed-damage"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "7feed75853abc55b1d6521b39570f3b571b378b67f86680e35fa5c7146a191a8",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "916eae73c55a6665b3c5ae49976c2d6088f955d5a5caca639ccbea2997ad8213",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "019446be4a126aa27bb6ab1d965bf51cd33a9b1df5f1df10db24aebe3668cbce",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "1b76e19749fc18faa2b74b83e6c6ae9b8dbb0f8aa9c039a60b2cfb3214d42021",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_TideLocks",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "8c00a2ca13fa874385e409a2f6af4dc1a59db691299211b65b153167bd5be0d2",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_IronWeir",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "b71734a8442ec457fe9a287c08d876ec2d4e08b8f26a461359565524ad7f1f66",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_SaltSpire",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "273fbfaeb2bc6674f105139743f268f34932a20bb77093e744c9e68a9c71ba91",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "633f0ded7dd2df445587588dab4aca8ccf8d8d7f1cc4d28ba37bc74b84d6b4b3",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "a887d5b9bbbbc658c1f1bff6f41274cbd1c66f52e54ed940279e29739aea6318",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "7912d44d167d14166351f2e6305b06db88c5bea45df5b434f76c0fc990ced38f",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_IronWeir",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "af6e6540a905014718862dce737117f50c3c3b8b00ad8d8309e315e0e1c81fd5",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_SaltSpire",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "f7984c204895e3ca28958e1fa78287fd27b7248511da523f61a93eca136a5833",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "61d8c7a7b0212d8d411396bebdcf1e7414e278e9be066590e362dbb830d827d9",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "17962bc56f9fa7a1076c523d4059873d5e670e1c20cc74fd5d2b7838c53bb7a0",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "67cac1f3058aeba84df4f24dae62b08af47f667ce4c4ef428ff0fba1372fc59f",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_IronWeir",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "45250db65568dd3d9a2badace2deab56aed16f2b8737340abe013151bb9ab2c7",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_SaltSpire",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "64d983c3e8f3c465da53d428db19f01b8a3c51881e5fc5692a4c1583a90d2cb7",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_HarborEngine",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "866fdbe2b6c8eee4f7e73fb244b446552a9788a8b004327b988e4821385d0c63",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_LanternKeep",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "8c48a2a15c8dc54e5004fe3e15794b275b4c848e877676c8c7bb7ef3b6765c7a",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_ClockworkVault",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "9c228908adde432a53e7183cc2918f09b8935c7e66671a87ad6b98f71d0b5c25",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_IronWeir",
+        "task_id": null
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "5f47845011ebed18919645364a3c4e75f37cd80ffbe043de20b2fd1e0135ee95",
+        "split": "train_notebook_synth",
+        "root": "LCWorld_SaltSpire",
+        "task_id": null
+      },
+      {
+        "lane": "optimization_attempts",
+        "record_sha256": "07ec7f68607a42f371704cc7597f81cd6f22b5efdbd134c84e0952c7c0ecbb33",
+        "split": "train_benchmark_receipt",
+        "root": "hex13-rq09-rl-vs-lookahead",
+        "task_id": null
+      }
+    ],
+    "rq12_eval_task_id_overlaps": [
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "9878981052db770acf519c03801184bc2c82f94607c51f2b78b22889295bb1f0",
+        "split": "train_notebook_synth",
+        "root": "HardLC_SluiceRevisions-4096",
+        "task_id": "hard-lc-override-chain"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "4bb89d8ff04a2ee7ea5b7200e4f669eece46cf56b6664eb1517047a2212dd07c",
+        "split": "train_notebook_synth",
+        "root": "HardLC_CombatTrace-4096",
+        "task_id": "hard-lc-distributed-damage"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "88a19f161f0d90cf85c09b29cb9ccb0d46ca33f8008c0cde6e1adb0c7ec01950",
+        "split": "train_notebook_synth",
+        "root": "HardLC_SluiceRevisions-16384",
+        "task_id": "hard-lc-override-chain"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "1a8570240421b961c96e1451692ef8c810e38facd8a094224a7a2edd3f38d127",
+        "split": "train_notebook_synth",
+        "root": "HardLC_CombatTrace-16384",
+        "task_id": "hard-lc-distributed-damage"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "2e92565859e01d18bf644470c177d8ba92e4d91d9b49ba2a6628002aaad70188",
+        "split": "train_notebook_synth",
+        "root": "HardLC_SluiceRevisions-32768",
+        "task_id": "hard-lc-override-chain"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "c42d1061978e175ce10d2c76b8f9f3a9cc4247895fe1d5a1d084aaab27844ba4",
+        "split": "train_notebook_synth",
+        "root": "HardLC_CombatTrace-32768",
+        "task_id": "hard-lc-distributed-damage"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "837b0623b7b0003676184705963dc7ccfc45b61495c0228b328dcb13526a925d",
+        "split": "train_notebook_synth",
+        "root": "HardLC_SluiceRevisions-56000",
+        "task_id": "hard-lc-override-chain"
+      },
+      {
+        "lane": "long_context_lab_notebooks",
+        "record_sha256": "a45e2bd912d8d9fc4e8cd52382331f27432339a4be1c36447a4c5f6b5f2dd009",
+        "split": "train_notebook_synth",
+        "root": "HardLC_CombatTrace-56000",
+        "task_id": "hard-lc-distributed-damage"
+      }
+    ]
+  },
+  "notebook_pilot": {
+    "kind": "symbolic_cpu_pilot_not_llm_evaluation",
+    "rows": [
+      {
+        "seed": 0,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 23,
+        "certificate_events": 2,
+        "full_bytes": 918,
+        "certificate_bytes": 85
+      },
+      {
+        "seed": 1,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 25,
+        "certificate_events": 3,
+        "full_bytes": 1005,
+        "certificate_bytes": 135
+      },
+      {
+        "seed": 2,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 27,
+        "certificate_events": 4,
+        "full_bytes": 1098,
+        "certificate_bytes": 185
+      },
+      {
+        "seed": 3,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 29,
+        "certificate_events": 5,
+        "full_bytes": 1182,
+        "certificate_bytes": 230
+      },
+      {
+        "seed": 4,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 31,
+        "certificate_events": 6,
+        "full_bytes": 1268,
+        "certificate_bytes": 279
+      },
+      {
+        "seed": 5,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 33,
+        "certificate_events": 7,
+        "full_bytes": 1357,
+        "certificate_bytes": 325
+      },
+      {
+        "seed": 6,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 35,
+        "certificate_events": 8,
+        "full_bytes": 1450,
+        "certificate_bytes": 378
+      },
+      {
+        "seed": 7,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 37,
+        "certificate_events": 9,
+        "full_bytes": 1531,
+        "certificate_bytes": 424
+      },
+      {
+        "seed": 8,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 31,
+        "certificate_events": 2,
+        "full_bytes": 1235,
+        "certificate_bytes": 85
+      },
+      {
+        "seed": 9,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 33,
+        "certificate_events": 3,
+        "full_bytes": 1323,
+        "certificate_bytes": 133
+      },
+      {
+        "seed": 10,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 35,
+        "certificate_events": 4,
+        "full_bytes": 1412,
+        "certificate_bytes": 182
+      },
+      {
+        "seed": 11,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 37,
+        "certificate_events": 5,
+        "full_bytes": 1499,
+        "certificate_bytes": 228
+      },
+      {
+        "seed": 12,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 39,
+        "certificate_events": 6,
+        "full_bytes": 1586,
+        "certificate_bytes": 277
+      },
+      {
+        "seed": 13,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 41,
+        "certificate_events": 7,
+        "full_bytes": 1677,
+        "certificate_bytes": 327
+      },
+      {
+        "seed": 14,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 43,
+        "certificate_events": 8,
+        "full_bytes": 1767,
+        "certificate_bytes": 375
+      },
+      {
+        "seed": 15,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 45,
+        "certificate_events": 9,
+        "full_bytes": 1861,
+        "certificate_bytes": 427
+      },
+      {
+        "seed": 16,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 39,
+        "certificate_events": 2,
+        "full_bytes": 1555,
+        "certificate_bytes": 86
+      },
+      {
+        "seed": 17,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 41,
+        "certificate_events": 3,
+        "full_bytes": 1645,
+        "certificate_bytes": 133
+      },
+      {
+        "seed": 18,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 43,
+        "certificate_events": 4,
+        "full_bytes": 1735,
+        "certificate_bytes": 181
+      },
+      {
+        "seed": 19,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 45,
+        "certificate_events": 5,
+        "full_bytes": 1823,
+        "certificate_bytes": 232
+      },
+      {
+        "seed": 20,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 47,
+        "certificate_events": 6,
+        "full_bytes": 1906,
+        "certificate_bytes": 279
+      },
+      {
+        "seed": 21,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 49,
+        "certificate_events": 7,
+        "full_bytes": 1992,
+        "certificate_bytes": 324
+      },
+      {
+        "seed": 22,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 51,
+        "certificate_events": 8,
+        "full_bytes": 2086,
+        "certificate_bytes": 376
+      },
+      {
+        "seed": 23,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 53,
+        "certificate_events": 9,
+        "full_bytes": 2170,
+        "certificate_bytes": 422
+      },
+      {
+        "seed": 24,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 47,
+        "certificate_events": 2,
+        "full_bytes": 1875,
+        "certificate_bytes": 85
+      },
+      {
+        "seed": 25,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 49,
+        "certificate_events": 3,
+        "full_bytes": 1966,
+        "certificate_bytes": 135
+      },
+      {
+        "seed": 26,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 51,
+        "certificate_events": 4,
+        "full_bytes": 2051,
+        "certificate_bytes": 181
+      },
+      {
+        "seed": 27,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 53,
+        "certificate_events": 5,
+        "full_bytes": 2138,
+        "certificate_bytes": 230
+      },
+      {
+        "seed": 28,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 55,
+        "certificate_events": 6,
+        "full_bytes": 2229,
+        "certificate_bytes": 279
+      },
+      {
+        "seed": 29,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 57,
+        "certificate_events": 7,
+        "full_bytes": 2318,
+        "certificate_bytes": 327
+      },
+      {
+        "seed": 30,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 59,
+        "certificate_events": 8,
+        "full_bytes": 2402,
+        "certificate_bytes": 376
+      },
+      {
+        "seed": 31,
+        "full_pass": true,
+        "certificate_pass": true,
+        "latest_only_pass": false,
+        "full_events": 61,
+        "certificate_events": 9,
+        "full_bytes": 2493,
+        "certificate_bytes": 425
+      }
+    ]
+  }
+}

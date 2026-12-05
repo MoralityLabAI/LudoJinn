@@ -1,0 +1,78 @@
+{
+  "schema": "NEON-LUDO-02/rq18-npu-agonist-kernel-verify/v1",
+  "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+  "dims": {
+    "d_model": 1024,
+    "d_ff": 2048,
+    "batch_states": 64
+  },
+  "q4_1_rel_l2_err": {
+    "w_up": 0.07816,
+    "w_down": 0.07828
+  },
+  "gpu_vram_before_mib": 14802,
+  "gpu_vram_after_mib": 14802,
+  "gpu_vram_note": "Note: RTX 5080 may be concurrently running RQ-22; CUDA_VISIBLE_DEVICES='' guarantees 0 MiB allocated by this NPU process.",
+  "loop_benchmarks": [
+    {
+      "loops": 1,
+      "batch_states": 64,
+      "npu_batch_ms": 57.089,
+      "npu_per_decision_ms": 0.892,
+      "cpu_batch_ms": 66.43,
+      "cosine_npu_vs_cpu_q4": 0.999927,
+      "cosine_npu_vs_cpu_fp32": 0.998264,
+      "max_abs_diff_vs_cpu_q4": 0.05877,
+      "npu_dispatches_delta": {
+        "dequant_calls": 2,
+        "mm_calls": 2,
+        "gemv_calls": 0
+      }
+    },
+    {
+      "loops": 2,
+      "batch_states": 64,
+      "npu_batch_ms": 91.13,
+      "npu_per_decision_ms": 1.4239,
+      "cpu_batch_ms": 38.525,
+      "cosine_npu_vs_cpu_q4": 0.999861,
+      "cosine_npu_vs_cpu_fp32": 0.995749,
+      "max_abs_diff_vs_cpu_q4": 0.07692,
+      "npu_dispatches_delta": {
+        "dequant_calls": 4,
+        "mm_calls": 4,
+        "gemv_calls": 0
+      }
+    },
+    {
+      "loops": 4,
+      "batch_states": 64,
+      "npu_batch_ms": 148.041,
+      "npu_per_decision_ms": 2.3131,
+      "cpu_batch_ms": 43.447,
+      "cosine_npu_vs_cpu_q4": 0.999732,
+      "cosine_npu_vs_cpu_fp32": 0.990977,
+      "max_abs_diff_vs_cpu_q4": 0.09448,
+      "npu_dispatches_delta": {
+        "dequant_calls": 8,
+        "mm_calls": 8,
+        "gemv_calls": 0
+      }
+    },
+    {
+      "loops": 8,
+      "batch_states": 64,
+      "npu_batch_ms": 235.046,
+      "npu_per_decision_ms": 3.6726,
+      "cpu_batch_ms": 75.524,
+      "cosine_npu_vs_cpu_q4": 0.999477,
+      "cosine_npu_vs_cpu_fp32": 0.981317,
+      "max_abs_diff_vs_cpu_q4": 0.15686,
+      "npu_dispatches_delta": {
+        "dequant_calls": 16,
+        "mm_calls": 16,
+        "gemv_calls": 0
+      }
+    }
+  ]
+}

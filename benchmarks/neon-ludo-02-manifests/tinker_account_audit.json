@@ -1,0 +1,74 @@
+{
+  "schema": "NEON-LUDO-02/tinker-account-audit/v1",
+  "audited_utc": "2026-12-05T13:35:49.364857+00:00",
+  "org_urn": "tml:organization:1ae565a5-9f6b-4984-813c-353899b59f9a",
+  "storage_summary": {
+    "checkpoint_count": 100,
+    "size_gb": 90.087,
+    "estimated_monthly_cost_usd": 0.0
+  },
+  "inkling_supported_models": [
+    "thinkingmachines/Inkling",
+    "thinkingmachines/Inkling-2-Mini",
+    "thinkingmachines/Inkling-2-Mini:peft:262144",
+    "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "thinkingmachines/Inkling-2-Small",
+    "thinkingmachines/Inkling-2-Small:peft:262144",
+    "thinkingmachines/Inkling-Small",
+    "thinkingmachines/Inkling-Small:peft:262144",
+    "thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4",
+    "thinkingmachines/Inkling:peft:262144",
+    "thinkingmachines/Inkling:peft:262144:sampling-nvfp4"
+  ],
+  "billing_by_model": {
+    "storage": {
+      "usd": 0.0,
+      "tokens": 0,
+      "rates_usd_per_mtok": [],
+      "event_types": [
+        "storage"
+      ],
+      "buckets": 248
+    },
+    "thinkingmachines/Inkling-2-Mini": {
+      "usd": 4.617496,
+      "tokens": 7957224,
+      "rates_usd_per_mtok": [
+        0.015,
+        0.15,
+        0.5,
+        0.75
+      ],
+      "event_types": [
+        "checkpoint",
+        "sampling_prefill",
+        "sampling_sample",
+        "training"
+      ],
+      "buckets": 34
+    },
+    "thinkingmachines/Inkling-2-Mini:peft:65536:free": {
+      "usd": 0.0,
+      "tokens": 105687371,
+      "rates_usd_per_mtok": [
+        0.0
+      ],
+      "event_types": [
+        "checkpoint",
+        "sampling_prefill",
+        "sampling_sample",
+        "training"
+      ],
+      "buckets": 1369
+    }
+  },
+  "zero_spend_verification": {
+    "paid_baseline_usd": 4.6175,
+    "paid_baseline_tokens": 7957224,
+    "paid_current_usd": 4.617496,
+    "paid_current_tokens": 7957224,
+    "incremental_paid_usd": 0.0,
+    "incremental_paid_tokens": 0,
+    "zero_incremental_paid_spend_confirmed": true
+  }
+}

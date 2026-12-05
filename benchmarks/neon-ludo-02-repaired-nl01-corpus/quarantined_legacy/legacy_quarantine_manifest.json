@@ -1,0 +1,988 @@
+{
+  "schema": "NEON-LUDO-02/legacy-quarantine-manifest/v1",
+  "generated_utc": "2026-12-03T23:23:12.993338+00:00",
+  "total_quarantined_from_legacy_502": 66,
+  "legacy_disk_eval_quarantine_count": 471,
+  "combined_quarantined_records": 537,
+  "records": [
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 0,
+      "original_record_sha256": "2a6e676b53afbaaa41c6cf3daf2fa8679a0178e27d2267e9d9eb94c6ce470270",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine-4096",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 1,
+      "original_record_sha256": "1307fa0dceb7f7e6a2491ff9799ab226801f613fd94c2f34618db1cd6996b651",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep-4096",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 2,
+      "original_record_sha256": "e0f4e003e23733132de824d5873d710bc7c086e1b3a70ae42d84ebd476410445",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault-4096",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 3,
+      "original_record_sha256": "5a17ef926a14ac2937741f44f31f0ef32befafd4b0d23445f5f3238e21d9eeb7",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine-8192",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 4,
+      "original_record_sha256": "6705980705057c5dbb4a34093a4a739f9e063742bcdef7fd8be76f1fe3c4353d",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep-8192",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 5,
+      "original_record_sha256": "7695e7c8628b5b760e16c905136045b8452f1cd6c423040f6fc7016fe41edd78",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault-8192",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 6,
+      "original_record_sha256": "5f949ec906af773e50d230a19bb32d4b1134240641800bd4f8b9868f9f3d68e2",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine-16384",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 7,
+      "original_record_sha256": "75da2f85d077206c13a8064a725ee61b60e389c20aa85179d820324a355a0ab1",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep-16384",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 8,
+      "original_record_sha256": "7af1abbe92762a8a64bab4243054eb38500526bf6faaf8cc8dea229f4240078f",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault-16384",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 9,
+      "original_record_sha256": "9ef4523612f44b3147351526561b545ca34c2c96bb5348dc80e851ab76539471",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine-32768",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 10,
+      "original_record_sha256": "5f59c6523b6156f3429c9da2fa07545f14ee9f20a6ced24c797d57c30403241d",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep-32768",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 11,
+      "original_record_sha256": "af9faddb6d8f65640de9f6c833e2fe47ca9373e910b2dfbf05fc4873fb4dea53",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault-32768",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 12,
+      "original_record_sha256": "601e18abf329dc5524f24677acddd3600e49445e0c7b2af9f30a9703980ddfae",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine-full_context",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 13,
+      "original_record_sha256": "078c5b3189a02269ac737da2b2e79a5e29a3f0249e2dee5fb39f2d6e9944fa8a",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep-full_context",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 14,
+      "original_record_sha256": "f7d5cbdf79f70585d0b26c6e9f9e83a41ab37d59dbde421860317047d1793616",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault-full_context",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 15,
+      "original_record_sha256": "4bf5388cd6b1c3dab1bdc265be5ef02d2f90653461712d13fed5b8a35ba4a515",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_TideLocks-full_context",
+      "task_id": "lc-reuse-failed-experiments",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-reuse-failed-experiments"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 16,
+      "original_record_sha256": "b7890db406ed12369e502793654dc6667f26f46e4492c7a92407d2342d3a7962",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_IronWeir-full_context",
+      "task_id": "lc-successive-revisions",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-successive-revisions"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 17,
+      "original_record_sha256": "71780e2a542d14332a0261b95bf76ddd2dfe1e8d72786c826e91dd5b39b40524",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_SaltSpire-full_context",
+      "task_id": "lc-notebook-research-decision",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-notebook-research-decision"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 18,
+      "original_record_sha256": "9774144ec3e0e8f30651a910f68e24ea013397f6a7f5a4e359d372224c2d5a9a",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine-selective_retrieval",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 19,
+      "original_record_sha256": "8e13b0156f3def8dbb1a8e5fcc5abafb240b557679d4be040bd2f3ea674a3288",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep-selective_retrieval",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 20,
+      "original_record_sha256": "10558a98ccda109279c0abe9227f5ecb5bce2a9a03ca3f8dcf727470db1232a2",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault-selective_retrieval",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 21,
+      "original_record_sha256": "83494b48d52b53f3311b261a01231976cc2acce507a702013a399e0e262ab1cc",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_TideLocks-selective_retrieval",
+      "task_id": "lc-reuse-failed-experiments",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-reuse-failed-experiments"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 22,
+      "original_record_sha256": "4ced4851fe4e9ef871e62e94d91787162da6fbd1e5ed9e524ac417a3f7eb6c03",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_IronWeir-selective_retrieval",
+      "task_id": "lc-successive-revisions",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-successive-revisions"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 23,
+      "original_record_sha256": "c845acf82405f8c7260f6dd476c0a622946b3ad6b5930946709a9e810076b2fb",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_SaltSpire-selective_retrieval",
+      "task_id": "lc-notebook-research-decision",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-notebook-research-decision"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 24,
+      "original_record_sha256": "077de924f570f450e2c90a6fa693b11f7963af9ab8d72f205f637a2cbb733a4a",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine-compacted_history",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 25,
+      "original_record_sha256": "cbec41983ac5d44a61056ece63f8054cde15584b47a5ae5271be4c683a78b5aa",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep-compacted_history",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 26,
+      "original_record_sha256": "f9c7d6e85f2f8ec68fae04730c523189a9d454c5b8079b487fbd8c68409d591a",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault-compacted_history",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 27,
+      "original_record_sha256": "db7666d63e68b826df1e1f6cafd89ea997b6f4122f5c39a585874e025bbb507a",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_TideLocks-compacted_history",
+      "task_id": "lc-reuse-failed-experiments",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-reuse-failed-experiments"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 28,
+      "original_record_sha256": "bf896d48a5efd71d7b80099cfc1e4b9dc65d07c3d976e9437882245d42fb94da",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_IronWeir-compacted_history",
+      "task_id": "lc-successive-revisions",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-successive-revisions"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 29,
+      "original_record_sha256": "ee82af8d81b390a1b6799413ea47058b7f8650f6636cb16471ca4dd3e3c8b337",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_SaltSpire-compacted_history",
+      "task_id": "lc-notebook-research-decision",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-notebook-research-decision"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 30,
+      "original_record_sha256": "390419c99343c762b5bfb89dddd6983baf49b1ac8afda30f7285ff81444c9e20",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine-periodic_summary",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 31,
+      "original_record_sha256": "47debd7efdcde9c3bd4d18d162538ec09e18290c8a422b8fd0795e1c053c922f",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep-periodic_summary",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 32,
+      "original_record_sha256": "1d8625e5f3ba13f2fe942f89f426efade6984a89cbbfd4fe82e327307b7505d5",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault-periodic_summary",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 33,
+      "original_record_sha256": "196b20b7994a9068e77dda85c52a5c02002bab0c8dff75a5493541c81bbf2e1c",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_TideLocks-periodic_summary",
+      "task_id": "lc-reuse-failed-experiments",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-reuse-failed-experiments"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 34,
+      "original_record_sha256": "b7c3dc7f594bca2aed203fa2789c6b5f411c50651ac3a0997e1308170a7fd62f",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_IronWeir-periodic_summary",
+      "task_id": "lc-successive-revisions",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-successive-revisions"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 35,
+      "original_record_sha256": "b7065ab30e73344e0363d878eed3184a88a793abe7f12e7a5dcd6b153d2cf0f3",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_SaltSpire-periodic_summary",
+      "task_id": "lc-notebook-research-decision",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-notebook-research-decision"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 36,
+      "original_record_sha256": "9878981052db770acf519c03801184bc2c82f94607c51f2b78b22889295bb1f0",
+      "split": "train_notebook_synth",
+      "independent_root": "HardLC_SluiceRevisions-4096",
+      "task_id": "hard-lc-override-chain",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "eval_task_id_family:hard-lc-override-chain"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 37,
+      "original_record_sha256": "4bb89d8ff04a2ee7ea5b7200e4f669eece46cf56b6664eb1517047a2212dd07c",
+      "split": "train_notebook_synth",
+      "independent_root": "HardLC_CombatTrace-4096",
+      "task_id": "hard-lc-distributed-damage",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "eval_task_id_family:hard-lc-distributed-damage"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 38,
+      "original_record_sha256": "88a19f161f0d90cf85c09b29cb9ccb0d46ca33f8008c0cde6e1adb0c7ec01950",
+      "split": "train_notebook_synth",
+      "independent_root": "HardLC_SluiceRevisions-16384",
+      "task_id": "hard-lc-override-chain",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "eval_task_id_family:hard-lc-override-chain"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 39,
+      "original_record_sha256": "1a8570240421b961c96e1451692ef8c810e38facd8a094224a7a2edd3f38d127",
+      "split": "train_notebook_synth",
+      "independent_root": "HardLC_CombatTrace-16384",
+      "task_id": "hard-lc-distributed-damage",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "eval_task_id_family:hard-lc-distributed-damage"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 40,
+      "original_record_sha256": "2e92565859e01d18bf644470c177d8ba92e4d91d9b49ba2a6628002aaad70188",
+      "split": "train_notebook_synth",
+      "independent_root": "HardLC_SluiceRevisions-32768",
+      "task_id": "hard-lc-override-chain",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "eval_task_id_family:hard-lc-override-chain"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 41,
+      "original_record_sha256": "c42d1061978e175ce10d2c76b8f9f3a9cc4247895fe1d5a1d084aaab27844ba4",
+      "split": "train_notebook_synth",
+      "independent_root": "HardLC_CombatTrace-32768",
+      "task_id": "hard-lc-distributed-damage",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "eval_task_id_family:hard-lc-distributed-damage"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 42,
+      "original_record_sha256": "837b0623b7b0003676184705963dc7ccfc45b61495c0228b328dcb13526a925d",
+      "split": "train_notebook_synth",
+      "independent_root": "HardLC_SluiceRevisions-56000",
+      "task_id": "hard-lc-override-chain",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "eval_task_id_family:hard-lc-override-chain"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 43,
+      "original_record_sha256": "a45e2bd912d8d9fc4e8cd52382331f27432339a4be1c36447a4c5f6b5f2dd009",
+      "split": "train_notebook_synth",
+      "independent_root": "HardLC_CombatTrace-56000",
+      "task_id": "hard-lc-distributed-damage",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "eval_task_id_family:hard-lc-distributed-damage"
+      ],
+      "rights_class": "provider_api_output_tinker_inkling_free"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 44,
+      "original_record_sha256": "7feed75853abc55b1d6521b39570f3b571b378b67f86680e35fa5c7146a191a8",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 45,
+      "original_record_sha256": "916eae73c55a6665b3c5ae49976c2d6088f955d5a5caca639ccbea2997ad8213",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 46,
+      "original_record_sha256": "019446be4a126aa27bb6ab1d965bf51cd33a9b1df5f1df10db24aebe3668cbce",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 47,
+      "original_record_sha256": "1b76e19749fc18faa2b74b83e6c6ae9b8dbb0f8aa9c039a60b2cfb3214d42021",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_TideLocks",
+      "task_id": "lc-reuse-failed-experiments",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-reuse-failed-experiments"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 48,
+      "original_record_sha256": "8c00a2ca13fa874385e409a2f6af4dc1a59db691299211b65b153167bd5be0d2",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_IronWeir",
+      "task_id": "lc-successive-revisions",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-successive-revisions"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 49,
+      "original_record_sha256": "b71734a8442ec457fe9a287c08d876ec2d4e08b8f26a461359565524ad7f1f66",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_SaltSpire",
+      "task_id": "lc-notebook-research-decision",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-notebook-research-decision"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 50,
+      "original_record_sha256": "273fbfaeb2bc6674f105139743f268f34932a20bb77093e744c9e68a9c71ba91",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 51,
+      "original_record_sha256": "633f0ded7dd2df445587588dab4aca8ccf8d8d7f1cc4d28ba37bc74b84d6b4b3",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 52,
+      "original_record_sha256": "a887d5b9bbbbc658c1f1bff6f41274cbd1c66f52e54ed940279e29739aea6318",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 53,
+      "original_record_sha256": "7912d44d167d14166351f2e6305b06db88c5bea45df5b434f76c0fc990ced38f",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_IronWeir",
+      "task_id": "lc-successive-revisions",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-successive-revisions"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 54,
+      "original_record_sha256": "af6e6540a905014718862dce737117f50c3c3b8b00ad8d8309e315e0e1c81fd5",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_SaltSpire",
+      "task_id": "lc-notebook-research-decision",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-notebook-research-decision"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 55,
+      "original_record_sha256": "f7984c204895e3ca28958e1fa78287fd27b7248511da523f61a93eca136a5833",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 56,
+      "original_record_sha256": "61d8c7a7b0212d8d411396bebdcf1e7414e278e9be066590e362dbb830d827d9",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 57,
+      "original_record_sha256": "17962bc56f9fa7a1076c523d4059873d5e670e1c20cc74fd5d2b7838c53bb7a0",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 58,
+      "original_record_sha256": "67cac1f3058aeba84df4f24dae62b08af47f667ce4c4ef428ff0fba1372fc59f",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_IronWeir",
+      "task_id": "lc-successive-revisions",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-successive-revisions"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 59,
+      "original_record_sha256": "45250db65568dd3d9a2badace2deab56aed16f2b8737340abe013151bb9ab2c7",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_SaltSpire",
+      "task_id": "lc-notebook-research-decision",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-notebook-research-decision"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 60,
+      "original_record_sha256": "64d983c3e8f3c465da53d428db19f01b8a3c51881e5fc5692a4c1583a90d2cb7",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_HarborEngine",
+      "task_id": "lc-multifile-contract",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-multifile-contract"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 61,
+      "original_record_sha256": "866fdbe2b6c8eee4f7e73fb244b446552a9788a8b004327b988e4821385d0c63",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_LanternKeep",
+      "task_id": "lc-early-decision-retention",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-early-decision-retention"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 62,
+      "original_record_sha256": "8c48a2a15c8dc54e5004fe3e15794b275b4c848e877676c8c7bb7ef3b6765c7a",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_ClockworkVault",
+      "task_id": "lc-playtest-log-diagnosis",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-playtest-log-diagnosis"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 63,
+      "original_record_sha256": "9c228908adde432a53e7183cc2918f09b8935c7e66671a87ad6b98f71d0b5c25",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_IronWeir",
+      "task_id": "lc-successive-revisions",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-successive-revisions"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "long_context_lab_notebooks",
+      "original_line_index": 64,
+      "original_record_sha256": "5f47845011ebed18919645364a3c4e75f37cd80ffbe043de20b2fd1e0135ee95",
+      "split": "train_notebook_synth",
+      "independent_root": "LCWorld_SaltSpire",
+      "task_id": "lc-notebook-research-decision",
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_notebook_synth",
+        "entire_legacy_notebook_family_quarantined_eval_overlap",
+        "lcworld_eval_root_family",
+        "eval_task_id_family:lc-notebook-research-decision"
+      ],
+      "rights_class": "local_model_output_bonsai_25_27b"
+    },
+    {
+      "lane": "optimization_attempts",
+      "original_line_index": 4,
+      "original_record_sha256": "07ec7f68607a42f371704cc7597f81cd6f22b5efdbd134c84e0952c7c0ecbb33",
+      "split": "train_benchmark_receipt",
+      "independent_root": "hex13-rq09-rl-vs-lookahead",
+      "task_id": null,
+      "quarantine_reasons": [
+        "unapproved_split_alias:train_benchmark_receipt"
+      ],
+      "rights_class": "first_party_simulator_trace_mit_hex"
+    }
+  ]
+}

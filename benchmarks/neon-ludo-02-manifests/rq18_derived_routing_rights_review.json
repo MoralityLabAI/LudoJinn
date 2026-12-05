@@ -1,0 +1,24 @@
+{
+  "schema": "NEON-LUDO-02/derived-routing-rights-review/v1",
+  "reviewed_utc": "2026-12-05T12:59:17.547783+00:00",
+  "approved": true,
+  "scope": "binary_and_scalar_verifier_outcome_routing_labels_only_no_text_distillation",
+  "prohibitions": [
+    "No InkyMini output text enters any generative LLM SFT or LoRA dataset.",
+    "Only verifier pass/fail outcomes, token counts, and latencies on nl02_train supervise routing utilities."
+  ],
+  "bound_artifacts": {
+    "nl02_train_bonsai": {
+      "path": "nl02_train_arm_6_verifier_iterative.jsonl",
+      "sha256": "55e7b642d2118c72754700e696c610bca42ce258ad21b0c3a452923d7327ca58"
+    },
+    "nl02_train_inky_v2": {
+      "path": "nl02_train_inky_best_v2.jsonl",
+      "sha256": "cbe710367ff95cff729e8e628a9b32b2d5250173f550176844ccc47a45820fc5"
+    },
+    "nl02_train_inky_base": {
+      "path": "nl02_train_inky_base.jsonl",
+      "sha256": "dd0d18d64b2c8eee22993561ca21a13290cc7b9a2ba4144d30b1ab38b74fe89e"
+    }
+  }
+}

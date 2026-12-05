@@ -1,0 +1,1874 @@
+{
+  "schema": "NEON-LUDO-02/prospective-confirmation/v1",
+  "completed_utc": "2026-12-05T13:35:33.916693+00:00",
+  "elapsed_s": 17.85,
+  "single_shot_confirmation": true,
+  "freeze_manifest": {
+    "schema": "NEON-LUDO-02/freeze/v1",
+    "policy_sha256": "a5456f37d9006002f23191769b01ddd9f9634e1bd604e5c67b4a13b58907eaca",
+    "checkpoint_sha256": "b5fc26df7946505d77a745197fed19b11c16c10dcf58da42b3035e7f7819da29",
+    "config_sha256": "9c0d11e03287b07a27d37d02c6fd25f6284ebc1bf015a103a5780be6e4f065a0",
+    "train_manifest_sha256": "ad5bf22972f09881dba7eecf288acc7e7b19e2ad16f2d92794dbab1ca36b380d",
+    "confirm_seed_commitment": "60ecbb5528623bbf041c6859a666486914168e2a091f5f9f8a91f52cded3c79c"
+  },
+  "nl02_confirm_24worlds_216cases": {
+    "official_handoff_scores": {
+      "local_bonsai_winner": {
+        "split": "nl02_confirm",
+        "score": {
+          "passed": 187,
+          "n": 216,
+          "micro": 0.8657407407407407,
+          "macro": 0.8489583333333334,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 7,
+              "n": 24,
+              "accuracy": 0.2916666666666667
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 12,
+              "n": 24,
+              "accuracy": 0.5
+            }
+          }
+        },
+        "case_manifest_sha256": "42b688ce53554e80c0a4e57ae7456868bf616c1075ca37bfcf2944e42feecbf3",
+        "predictions_sha256": "4a7612e02dcba107a05f926f6430c0bbc147854a0c2ecce0095cbf040c1a2537",
+        "baseline": {
+          "passed": 178,
+          "n": 216,
+          "micro": 0.8240740740740741,
+          "macro": 0.8020833333333334,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 5,
+              "n": 24,
+              "accuracy": 0.20833333333333334
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 5,
+              "n": 24,
+              "accuracy": 0.20833333333333334
+            }
+          }
+        },
+        "paired": {
+          "roots": 24,
+          "mean_root_effect": 0.041666666666666664,
+          "p": 0.06349682515874207,
+          "method": "monte_carlo_plus_one",
+          "draws": 20000,
+          "case_count": 216
+        },
+        "baseline_predictions_sha256": "03d8887c8ecd73ca6d70387f014959cca22d580faa1b1a40acc6f694f7c5b4f7"
+      },
+      "inky_skill_v2_vs_bonsai": {
+        "split": "nl02_confirm",
+        "score": {
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 14,
+              "n": 24,
+              "accuracy": 0.5833333333333334
+            }
+          }
+        },
+        "case_manifest_sha256": "42b688ce53554e80c0a4e57ae7456868bf616c1075ca37bfcf2944e42feecbf3",
+        "predictions_sha256": "e44932e5434564c09aae1af4e5e921c5ebb245ed8cfa0ea176dd15140ce193ac",
+        "baseline": {
+          "passed": 187,
+          "n": 216,
+          "micro": 0.8657407407407407,
+          "macro": 0.8489583333333334,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 7,
+              "n": 24,
+              "accuracy": 0.2916666666666667
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 12,
+              "n": 24,
+              "accuracy": 0.5
+            }
+          }
+        },
+        "paired": {
+          "roots": 24,
+          "mean_root_effect": 0.08796296296296297,
+          "p": 0.001399930003499825,
+          "method": "monte_carlo_plus_one",
+          "draws": 20000,
+          "case_count": 216
+        },
+        "baseline_predictions_sha256": "4a7612e02dcba107a05f926f6430c0bbc147854a0c2ecce0095cbf040c1a2537"
+      },
+      "agonist_npu_11_1pct_vs_bonsai": {
+        "split": "nl02_confirm",
+        "score": {
+          "passed": 204,
+          "n": 216,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 12,
+              "n": 24,
+              "accuracy": 0.5
+            }
+          }
+        },
+        "case_manifest_sha256": "42b688ce53554e80c0a4e57ae7456868bf616c1075ca37bfcf2944e42feecbf3",
+        "predictions_sha256": "87e4ddc787d125fa03b2e2b413cd6d815297ab51015531dc9d2d7025fde59a81",
+        "baseline": {
+          "passed": 187,
+          "n": 216,
+          "micro": 0.8657407407407407,
+          "macro": 0.8489583333333334,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 7,
+              "n": 24,
+              "accuracy": 0.2916666666666667
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 12,
+              "n": 24,
+              "accuracy": 0.5
+            }
+          }
+        },
+        "paired": {
+          "roots": 24,
+          "mean_root_effect": 0.0787037037037037,
+          "p": 4.999750012499375e-05,
+          "method": "monte_carlo_plus_one",
+          "draws": 20000,
+          "case_count": 216
+        },
+        "baseline_predictions_sha256": "4a7612e02dcba107a05f926f6430c0bbc147854a0c2ecce0095cbf040c1a2537"
+      },
+      "agonist_npu_11_1pct_vs_static_h2": {
+        "split": "nl02_confirm",
+        "score": {
+          "passed": 204,
+          "n": 216,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 12,
+              "n": 24,
+              "accuracy": 0.5
+            }
+          }
+        },
+        "case_manifest_sha256": "42b688ce53554e80c0a4e57ae7456868bf616c1075ca37bfcf2944e42feecbf3",
+        "predictions_sha256": "87e4ddc787d125fa03b2e2b413cd6d815297ab51015531dc9d2d7025fde59a81",
+        "baseline": {
+          "passed": 204,
+          "n": 216,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 12,
+              "n": 24,
+              "accuracy": 0.5
+            }
+          }
+        },
+        "paired": {
+          "roots": 24,
+          "mean_root_effect": 0.0,
+          "p": 1.0,
+          "method": "monte_carlo_plus_one",
+          "draws": 20000,
+          "case_count": 216
+        },
+        "baseline_predictions_sha256": "87e4ddc787d125fa03b2e2b413cd6d815297ab51015531dc9d2d7025fde59a81"
+      },
+      "categorical_11_1pct_vs_bonsai": {
+        "split": "nl02_confirm",
+        "score": {
+          "passed": 204,
+          "n": 216,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 12,
+              "n": 24,
+              "accuracy": 0.5
+            }
+          }
+        },
+        "case_manifest_sha256": "42b688ce53554e80c0a4e57ae7456868bf616c1075ca37bfcf2944e42feecbf3",
+        "predictions_sha256": "87e4ddc787d125fa03b2e2b413cd6d815297ab51015531dc9d2d7025fde59a81",
+        "baseline": {
+          "passed": 187,
+          "n": 216,
+          "micro": 0.8657407407407407,
+          "macro": 0.8489583333333334,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 7,
+              "n": 24,
+              "accuracy": 0.2916666666666667
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 12,
+              "n": 24,
+              "accuracy": 0.5
+            }
+          }
+        },
+        "paired": {
+          "roots": 24,
+          "mean_root_effect": 0.0787037037037037,
+          "p": 4.999750012499375e-05,
+          "method": "monte_carlo_plus_one",
+          "draws": 20000,
+          "case_count": 216
+        },
+        "baseline_predictions_sha256": "4a7612e02dcba107a05f926f6430c0bbc147854a0c2ecce0095cbf040c1a2537"
+      },
+      "static_h2_11_1pct_vs_bonsai": {
+        "split": "nl02_confirm",
+        "score": {
+          "passed": 204,
+          "n": 216,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 12,
+              "n": 24,
+              "accuracy": 0.5
+            }
+          }
+        },
+        "case_manifest_sha256": "42b688ce53554e80c0a4e57ae7456868bf616c1075ca37bfcf2944e42feecbf3",
+        "predictions_sha256": "87e4ddc787d125fa03b2e2b413cd6d815297ab51015531dc9d2d7025fde59a81",
+        "baseline": {
+          "passed": 187,
+          "n": 216,
+          "micro": 0.8657407407407407,
+          "macro": 0.8489583333333334,
+          "roots": 24,
+          "by_skill": {
+            "art_assets": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "character_design": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "debugging": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "engine_architecture": {
+              "passed": 48,
+              "n": 48,
+              "accuracy": 1.0
+            },
+            "game_design_humanities": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "game_design_math": {
+              "passed": 7,
+              "n": 24,
+              "accuracy": 0.2916666666666667
+            },
+            "game_writing": {
+              "passed": 24,
+              "n": 24,
+              "accuracy": 1.0
+            },
+            "performance": {
+              "passed": 12,
+              "n": 24,
+              "accuracy": 0.5
+            }
+          }
+        },
+        "paired": {
+          "roots": 24,
+          "mean_root_effect": 0.0787037037037037,
+          "p": 4.999750012499375e-05,
+          "method": "monte_carlo_plus_one",
+          "draws": 20000,
+          "case_count": 216
+        },
+        "baseline_predictions_sha256": "4a7612e02dcba107a05f926f6430c0bbc147854a0c2ecce0095cbf040c1a2537"
+      }
+    },
+    "privileged_cross_model_union": {
+      "passed": 213,
+      "n": 216,
+      "micro": 0.9861111111111112,
+      "macro": 0.984375,
+      "roots": 24,
+      "by_skill": {
+        "art_assets": {
+          "passed": 24,
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "character_design": {
+          "passed": 24,
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "debugging": {
+          "passed": 24,
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "engine_architecture": {
+          "passed": 48,
+          "n": 48,
+          "accuracy": 1.0
+        },
+        "game_design_humanities": {
+          "passed": 24,
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "game_design_math": {
+          "passed": 24,
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "game_writing": {
+          "passed": 24,
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "performance": {
+          "passed": 21,
+          "n": 24,
+          "accuracy": 0.875
+        }
+      }
+    },
+    "controller_budget_sweeps": {
+      "1_static_h2": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 187,
+          "n": 216,
+          "micro": 0.8657407407407407,
+          "macro": 0.8489583333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 11,
+          "passed": 194,
+          "n": 216,
+          "micro": 0.8981481481481481,
+          "macro": 0.8854166666666666
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 24,
+          "passed": 204,
+          "n": 216,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 54,
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 216,
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666
+        }
+      },
+      "2_budgeted_categorical": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 187,
+          "n": 216,
+          "micro": 0.8657407407407407,
+          "macro": 0.8489583333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 11,
+          "passed": 194,
+          "n": 216,
+          "micro": 0.8981481481481481,
+          "macro": 0.8854166666666666
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 24,
+          "passed": 204,
+          "n": 216,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 54,
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 216,
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666
+        }
+      },
+      "3b_shallow_mlp": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 187,
+          "n": 216,
+          "micro": 0.8657407407407407,
+          "macro": 0.8489583333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 11,
+          "passed": 196,
+          "n": 216,
+          "micro": 0.9074074074074074,
+          "macro": 0.8958333333333334
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 24,
+          "passed": 204,
+          "n": 216,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 54,
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 216,
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666
+        }
+      },
+      "4_compact_recurrent": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 187,
+          "n": 216,
+          "micro": 0.8657407407407407,
+          "macro": 0.8489583333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 11,
+          "passed": 195,
+          "n": 216,
+          "micro": 0.9027777777777778,
+          "macro": 0.890625
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 24,
+          "passed": 204,
+          "n": 216,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 54,
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 216,
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666
+        }
+      },
+      "5b_looped_agonist_xdna2_npu": {
+        "0.0pct": {
+          "budget_frac": 0.0,
+          "api_calls": 0,
+          "passed": 187,
+          "n": 216,
+          "micro": 0.8657407407407407,
+          "macro": 0.8489583333333334
+        },
+        "5.0pct": {
+          "budget_frac": 0.05,
+          "api_calls": 11,
+          "passed": 194,
+          "n": 216,
+          "micro": 0.8981481481481481,
+          "macro": 0.8854166666666666
+        },
+        "11.1pct": {
+          "budget_frac": 0.1111,
+          "api_calls": 24,
+          "passed": 204,
+          "n": 216,
+          "micro": 0.9444444444444444,
+          "macro": 0.9375
+        },
+        "25.0pct": {
+          "budget_frac": 0.25,
+          "api_calls": 54,
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666
+        },
+        "100.0pct": {
+          "budget_frac": 1.0,
+          "api_calls": 216,
+          "passed": 206,
+          "n": 216,
+          "micro": 0.9537037037037037,
+          "macro": 0.9479166666666666
+        }
+      }
+    },
+    "agonist_npu_hardware_meta": {
+      "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+      "loops": 4,
+      "batch_states": 216,
+      "npu_total_ms": 45.118,
+      "npu_ms_per_decision": 0.2089,
+      "cpu_q4_total_ms": 19.147,
+      "mean_q4_rel_l2_err": 0.06813,
+      "cosine_logits_npu_vs_cpu_q4": 0.999998,
+      "cosine_logits_npu_vs_cpu_fp32": 0.999997,
+      "decision_agreement_vs_cpu_q4": 1.0,
+      "decision_agreement_vs_cpu_fp32": 1.0,
+      "npu_dispatches_delta": {
+        "dequant_calls": 8,
+        "mm_calls": 8,
+        "gemv_calls": 0
+      },
+      "gpu_vram_allocated_by_process_mib": 0
+    },
+    "holm_bonferroni_family_correction": {
+      "agonist_npu_11_1pct_vs_bonsai": {
+        "raw_p": 5e-05,
+        "holm_bonferroni_p": 0.0003,
+        "significant_alpha_0_05": true
+      },
+      "categorical_11_1pct_vs_bonsai": {
+        "raw_p": 5e-05,
+        "holm_bonferroni_p": 0.0003,
+        "significant_alpha_0_05": true
+      },
+      "static_h2_11_1pct_vs_bonsai": {
+        "raw_p": 5e-05,
+        "holm_bonferroni_p": 0.0003,
+        "significant_alpha_0_05": true
+      },
+      "inky_skill_v2_vs_bonsai": {
+        "raw_p": 0.0014,
+        "holm_bonferroni_p": 0.0042,
+        "significant_alpha_0_05": true
+      },
+      "local_bonsai_winner": {
+        "raw_p": 0.063497,
+        "holm_bonferroni_p": 0.126994,
+        "significant_alpha_0_05": false
+      },
+      "agonist_npu_11_1pct_vs_static_h2": {
+        "raw_p": 1.0,
+        "holm_bonferroni_p": 1.0,
+        "significant_alpha_0_05": false
+      }
+    },
+    "root_cluster_bootstrap_95ci": {
+      "local_bonsai_winner": {
+        "roots": 24,
+        "mean_root_delta": 0.0417,
+        "ci95_low": 0.0046,
+        "ci95_high": 0.0787
+      },
+      "inky_skill_v2_vs_bonsai": {
+        "roots": 24,
+        "mean_root_delta": 0.088,
+        "ci95_low": 0.0463,
+        "ci95_high": 0.1296
+      },
+      "agonist_npu_11_1pct_vs_bonsai": {
+        "roots": 24,
+        "mean_root_delta": 0.0787,
+        "ci95_low": 0.0602,
+        "ci95_high": 0.0972
+      },
+      "agonist_npu_11_1pct_vs_static_h2": {
+        "roots": 24,
+        "mean_root_delta": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "categorical_11_1pct_vs_bonsai": {
+        "roots": 24,
+        "mean_root_delta": 0.0787,
+        "ci95_low": 0.0602,
+        "ci95_high": 0.0972
+      },
+      "static_h2_11_1pct_vs_bonsai": {
+        "roots": 24,
+        "mean_root_delta": 0.0787,
+        "ci95_low": 0.0602,
+        "ci95_high": 0.0972
+      }
+    }
+  },
+  "ood_confirm_8worlds_40cases": {
+    "worlds": 8,
+    "cases": 40,
+    "local_bonsai_winner": {
+      "passed": 9,
+      "n": 40,
+      "micro": 0.225,
+      "macro": 0.225,
+      "roots": 8,
+      "by_skill": {
+        "ood_compositional_mechanics": {
+          "passed": 0,
+          "n": 8,
+          "accuracy": 0.0
+        },
+        "ood_conflicting_design_tradeoff": {
+          "passed": 3,
+          "n": 8,
+          "accuracy": 0.375
+        },
+        "ood_cross_file_debug_contract": {
+          "passed": 0,
+          "n": 8,
+          "accuracy": 0.0
+        },
+        "ood_frame_budget_dag": {
+          "passed": 0,
+          "n": 8,
+          "accuracy": 0.0
+        },
+        "ood_multi_constraint_economy": {
+          "passed": 6,
+          "n": 8,
+          "accuracy": 0.75
+        }
+      }
+    },
+    "inky_base_4096": {
+      "passed": 40,
+      "n": 40,
+      "micro": 1.0,
+      "macro": 1.0,
+      "roots": 8,
+      "by_skill": {
+        "ood_compositional_mechanics": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_conflicting_design_tradeoff": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_cross_file_debug_contract": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_frame_budget_dag": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_multi_constraint_economy": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "inky_systems_v2": {
+      "passed": 16,
+      "n": 40,
+      "micro": 0.4,
+      "macro": 0.4,
+      "roots": 8,
+      "by_skill": {
+        "ood_compositional_mechanics": {
+          "passed": 0,
+          "n": 8,
+          "accuracy": 0.0
+        },
+        "ood_conflicting_design_tradeoff": {
+          "passed": 4,
+          "n": 8,
+          "accuracy": 0.5
+        },
+        "ood_cross_file_debug_contract": {
+          "passed": 5,
+          "n": 8,
+          "accuracy": 0.625
+        },
+        "ood_frame_budget_dag": {
+          "passed": 0,
+          "n": 8,
+          "accuracy": 0.0
+        },
+        "ood_multi_constraint_economy": {
+          "passed": 7,
+          "n": 8,
+          "accuracy": 0.875
+        }
+      }
+    },
+    "rq24_frozen_3way_ood_aware_1call": {
+      "api_calls": 32,
+      "passed": 38,
+      "n": 40,
+      "micro": 0.95,
+      "macro": 0.95,
+      "roots": 8,
+      "by_skill": {
+        "ood_compositional_mechanics": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_conflicting_design_tradeoff": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_cross_file_debug_contract": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_frame_budget_dag": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_multi_constraint_economy": {
+          "passed": 6,
+          "n": 8,
+          "accuracy": 0.75
+        }
+      }
+    },
+    "privileged_union_bonsai_plus_inky_base": {
+      "passed": 40,
+      "n": 40,
+      "micro": 1.0,
+      "macro": 1.0,
+      "roots": 8,
+      "by_skill": {
+        "ood_compositional_mechanics": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_conflicting_design_tradeoff": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_cross_file_debug_contract": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_frame_budget_dag": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        },
+        "ood_multi_constraint_economy": {
+          "passed": 8,
+          "n": 8,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "ood_specialization_tax_paired_base_vs_systems_v2": {
+      "roots": 8,
+      "mean_root_effect": 0.6,
+      "p": 0.0078125,
+      "method": "exact",
+      "draws": 256,
+      "case_count": 40
+    },
+    "agonist_npu_zeroshot_sweep": {
+      "0.0pct": {
+        "budget_frac": 0.0,
+        "api_calls": 0,
+        "passed": 9,
+        "n": 40,
+        "micro": 0.225,
+        "macro": 0.225
+      },
+      "25.0pct": {
+        "budget_frac": 0.25,
+        "api_calls": 10,
+        "passed": 19,
+        "n": 40,
+        "micro": 0.475,
+        "macro": 0.475
+      },
+      "50.0pct": {
+        "budget_frac": 0.5,
+        "api_calls": 20,
+        "passed": 26,
+        "n": 40,
+        "micro": 0.65,
+        "macro": 0.65
+      },
+      "75.0pct": {
+        "budget_frac": 0.75,
+        "api_calls": 30,
+        "passed": 31,
+        "n": 40,
+        "micro": 0.775,
+        "macro": 0.775
+      },
+      "100.0pct": {
+        "budget_frac": 1.0,
+        "api_calls": 40,
+        "passed": 40,
+        "n": 40,
+        "micro": 1.0,
+        "macro": 1.0
+      }
+    },
+    "agonist_npu_meta": {
+      "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+      "loops": 4,
+      "batch_states": 40,
+      "npu_total_ms": 42.201,
+      "npu_ms_per_decision": 1.055,
+      "cpu_q4_total_ms": 6.18,
+      "mean_q4_rel_l2_err": 0.06813,
+      "cosine_logits_npu_vs_cpu_q4": 0.999995,
+      "cosine_logits_npu_vs_cpu_fp32": 0.999996,
+      "decision_agreement_vs_cpu_q4": 1.0,
+      "decision_agreement_vs_cpu_fp32": 1.0,
+      "npu_dispatches_delta": {
+        "dequant_calls": 8,
+        "mm_calls": 8,
+        "gemv_calls": 0
+      },
+      "gpu_vram_allocated_by_process_mib": 0
+    }
+  },
+  "gar03_confirm_48worlds_6families": {
+    "regime": "gar03_confirm_48worlds_6families",
+    "budget": 4,
+    "repeats": 9,
+    "peak_rss_mib": 0.0,
+    "summary": {
+      "fixed": {
+        "roots": 48,
+        "correct": 28,
+        "correct_rate": 0.5833,
+        "promotable": 25,
+        "promotable_rate": 0.5208,
+        "mean_gain": 0.8774,
+        "gain_ci95": [
+          0.5571,
+          1.2218
+        ],
+        "mean_regret": 0.6418,
+        "mean_candidate_probe_us": 1511.7,
+        "mean_oracle_probe_us": 5525.5,
+        "mean_controller_us": 1.0,
+        "mean_total_episode_us": 7115.8,
+        "mean_synthetic_work": 7798.6,
+        "mean_stress_probes": 2.0
+      },
+      "random": {
+        "roots": 48,
+        "correct": 26,
+        "correct_rate": 0.5417,
+        "promotable": 20,
+        "promotable_rate": 0.4167,
+        "mean_gain": 0.754,
+        "gain_ci95": [
+          0.4508,
+          1.0722
+        ],
+        "mean_regret": 0.7652,
+        "mean_candidate_probe_us": 1632.4,
+        "mean_oracle_probe_us": 5326.7,
+        "mean_controller_us": 1.0,
+        "mean_total_episode_us": 7022.9,
+        "mean_synthetic_work": 9165.7,
+        "mean_stress_probes": 2.0
+      },
+      "smoke_greedy": {
+        "roots": 48,
+        "correct": 25,
+        "correct_rate": 0.5208,
+        "promotable": 24,
+        "promotable_rate": 0.5,
+        "mean_gain": 0.8613,
+        "gain_ci95": [
+          0.5443,
+          1.1853
+        ],
+        "mean_regret": 0.6579,
+        "mean_candidate_probe_us": 75.3,
+        "mean_oracle_probe_us": 176.3,
+        "mean_controller_us": 4.88,
+        "mean_total_episode_us": 299.4,
+        "mean_synthetic_work": 372.8,
+        "mean_stress_probes": 0.0
+      },
+      "audit_first": {
+        "roots": 48,
+        "correct": 40,
+        "correct_rate": 0.8333,
+        "promotable": 38,
+        "promotable_rate": 0.7917,
+        "mean_gain": 1.3164,
+        "gain_ci95": [
+          1.0203,
+          1.6111
+        ],
+        "mean_regret": 0.2027,
+        "mean_candidate_probe_us": 3337.0,
+        "mean_oracle_probe_us": 10570.2,
+        "mean_controller_us": 5.33,
+        "mean_total_episode_us": 13978.9,
+        "mean_synthetic_work": 17553.1,
+        "mean_stress_probes": 4.0
+      },
+      "round_robin": {
+        "roots": 48,
+        "correct": 42,
+        "correct_rate": 0.875,
+        "promotable": 36,
+        "promotable_rate": 0.75,
+        "mean_gain": 1.1102,
+        "gain_ci95": [
+          0.8255,
+          1.4013
+        ],
+        "mean_regret": 0.4089,
+        "mean_candidate_probe_us": 1862.9,
+        "mean_oracle_probe_us": 5585.6,
+        "mean_controller_us": 4.46,
+        "mean_total_episode_us": 7524.3,
+        "mean_synthetic_work": 9219.7,
+        "mean_stress_probes": 2.0
+      },
+      "adaptive_racing": {
+        "roots": 48,
+        "correct": 39,
+        "correct_rate": 0.8125,
+        "promotable": 33,
+        "promotable_rate": 0.6875,
+        "mean_gain": 1.0705,
+        "gain_ci95": [
+          0.7712,
+          1.3835
+        ],
+        "mean_regret": 0.4486,
+        "mean_candidate_probe_us": 1637.9,
+        "mean_oracle_probe_us": 5496.2,
+        "mean_controller_us": 7.83,
+        "mean_total_episode_us": 7205.3,
+        "mean_synthetic_work": 8633.4,
+        "mean_stress_probes": 2.0
+      },
+      "successive_halving": {
+        "roots": 48,
+        "correct": 41,
+        "correct_rate": 0.8542,
+        "promotable": 34,
+        "promotable_rate": 0.7083,
+        "mean_gain": 1.1241,
+        "gain_ci95": [
+          0.8459,
+          1.4512
+        ],
+        "mean_regret": 0.395,
+        "mean_candidate_probe_us": 1672.9,
+        "mean_oracle_probe_us": 5589.6,
+        "mean_controller_us": 9.81,
+        "mean_total_episode_us": 7337.0,
+        "mean_synthetic_work": 8900.4,
+        "mean_stress_probes": 2.0
+      },
+      "cost_aware_ucb": {
+        "roots": 48,
+        "correct": 42,
+        "correct_rate": 0.875,
+        "promotable": 33,
+        "promotable_rate": 0.6875,
+        "mean_gain": 1.1063,
+        "gain_ci95": [
+          0.8202,
+          1.4256
+        ],
+        "mean_regret": 0.4128,
+        "mean_candidate_probe_us": 930.1,
+        "mean_oracle_probe_us": 2882.0,
+        "mean_controller_us": 49.08,
+        "mean_total_episode_us": 3923.7,
+        "mean_synthetic_work": 4770.9,
+        "mean_stress_probes": 1.0
+      },
+      "learned_voi": {
+        "roots": 48,
+        "correct": 41,
+        "correct_rate": 0.8542,
+        "promotable": 35,
+        "promotable_rate": 0.7292,
+        "mean_gain": 1.1261,
+        "gain_ci95": [
+          0.8486,
+          1.4337
+        ],
+        "mean_regret": 0.393,
+        "mean_candidate_probe_us": 1624.9,
+        "mean_oracle_probe_us": 5400.8,
+        "mean_controller_us": 62.81,
+        "mean_total_episode_us": 7154.5,
+        "mean_synthetic_work": 9032.2,
+        "mean_stress_probes": 2.0
+      },
+      "learned_voi_zero_shot_from_base4": {
+        "roots": 16,
+        "correct": 12,
+        "correct_rate": 0.75,
+        "promotable": 12,
+        "promotable_rate": 0.75,
+        "mean_gain": 0.821,
+        "gain_ci95": [
+          0.5117,
+          1.1998
+        ],
+        "mean_regret": 0.736,
+        "mean_candidate_probe_us": 3437.1,
+        "mean_oracle_probe_us": 11975.3,
+        "mean_controller_us": 81.62,
+        "mean_total_episode_us": 15608.8,
+        "mean_synthetic_work": 22534.7,
+        "mean_stress_probes": 2.0
+      }
+    },
+    "by_family": {
+      "multi_gate_dungeon": {
+        "fixed": {
+          "correct_rate": 1.0,
+          "mean_gain": 2.995,
+          "mean_total_episode_us": 2070.4,
+          "mean_candidate_probe_us": 118.2,
+          "mean_oracle_probe_us": 1888.4
+        },
+        "random": {
+          "correct_rate": 0.875,
+          "mean_gain": 2.6702,
+          "mean_total_episode_us": 1918.2,
+          "mean_candidate_probe_us": 99.2,
+          "mean_oracle_probe_us": 1776.4
+        },
+        "smoke_greedy": {
+          "correct_rate": 0.75,
+          "mean_gain": 2.3782,
+          "mean_total_episode_us": 177.6,
+          "mean_candidate_probe_us": 21.1,
+          "mean_oracle_probe_us": 116.9
+        },
+        "audit_first": {
+          "correct_rate": 0.75,
+          "mean_gain": 2.3743,
+          "mean_total_episode_us": 3679.2,
+          "mean_candidate_probe_us": 173.8,
+          "mean_oracle_probe_us": 3467.9
+        },
+        "round_robin": {
+          "correct_rate": 0.75,
+          "mean_gain": 2.325,
+          "mean_total_episode_us": 2055.0,
+          "mean_candidate_probe_us": 103.4,
+          "mean_oracle_probe_us": 1905.1
+        },
+        "adaptive_racing": {
+          "correct_rate": 0.75,
+          "mean_gain": 2.2701,
+          "mean_total_episode_us": 1903.9,
+          "mean_candidate_probe_us": 103.6,
+          "mean_oracle_probe_us": 1752.8
+        },
+        "successive_halving": {
+          "correct_rate": 0.875,
+          "mean_gain": 2.6927,
+          "mean_total_episode_us": 1968.6,
+          "mean_candidate_probe_us": 110.8,
+          "mean_oracle_probe_us": 1804.8
+        },
+        "cost_aware_ucb": {
+          "correct_rate": 1.0,
+          "mean_gain": 2.9343,
+          "mean_total_episode_us": 1134.2,
+          "mean_candidate_probe_us": 63.1,
+          "mean_oracle_probe_us": 979.9
+        },
+        "learned_voi": {
+          "correct_rate": 1.0,
+          "mean_gain": 2.9359,
+          "mean_total_episode_us": 2113.8,
+          "mean_candidate_probe_us": 112.0,
+          "mean_oracle_probe_us": 1907.1
+        }
+      },
+      "combat_encounter_sim": {
+        "fixed": {
+          "correct_rate": 0.5,
+          "mean_gain": 0.8355,
+          "mean_total_episode_us": 669.8,
+          "mean_candidate_probe_us": 150.8,
+          "mean_oracle_probe_us": 465.8
+        },
+        "random": {
+          "correct_rate": 0.375,
+          "mean_gain": 0.6182,
+          "mean_total_episode_us": 646.4,
+          "mean_candidate_probe_us": 138.6,
+          "mean_oracle_probe_us": 478.9
+        },
+        "smoke_greedy": {
+          "correct_rate": 0.375,
+          "mean_gain": 0.489,
+          "mean_total_episode_us": 59.6,
+          "mean_candidate_probe_us": 12.2,
+          "mean_oracle_probe_us": 16.9
+        },
+        "audit_first": {
+          "correct_rate": 1.0,
+          "mean_gain": 1.5975,
+          "mean_total_episode_us": 1262.6,
+          "mean_candidate_probe_us": 316.4,
+          "mean_oracle_probe_us": 914.0
+        },
+        "round_robin": {
+          "correct_rate": 1.0,
+          "mean_gain": 1.4078,
+          "mean_total_episode_us": 636.1,
+          "mean_candidate_probe_us": 145.5,
+          "mean_oracle_probe_us": 458.4
+        },
+        "adaptive_racing": {
+          "correct_rate": 0.875,
+          "mean_gain": 1.4293,
+          "mean_total_episode_us": 621.9,
+          "mean_candidate_probe_us": 134.2,
+          "mean_oracle_probe_us": 456.5
+        },
+        "successive_halving": {
+          "correct_rate": 0.875,
+          "mean_gain": 1.4293,
+          "mean_total_episode_us": 626.4,
+          "mean_candidate_probe_us": 133.8,
+          "mean_oracle_probe_us": 461.2
+        },
+        "cost_aware_ucb": {
+          "correct_rate": 0.75,
+          "mean_gain": 1.083,
+          "mean_total_episode_us": 380.5,
+          "mean_candidate_probe_us": 66.4,
+          "mean_oracle_probe_us": 238.2
+        },
+        "learned_voi": {
+          "correct_rate": 0.875,
+          "mean_gain": 1.4293,
+          "mean_total_episode_us": 665.4,
+          "mean_candidate_probe_us": 136.2,
+          "mean_oracle_probe_us": 460.6
+        }
+      },
+      "save_load_invariants": {
+        "fixed": {
+          "correct_rate": 0.625,
+          "mean_gain": 0.0615,
+          "mean_total_episode_us": 211.2,
+          "mean_candidate_probe_us": 74.0,
+          "mean_oracle_probe_us": 91.4
+        },
+        "random": {
+          "correct_rate": 0.625,
+          "mean_gain": 0.0351,
+          "mean_total_episode_us": 161.5,
+          "mean_candidate_probe_us": 64.5,
+          "mean_oracle_probe_us": 70.2
+        },
+        "smoke_greedy": {
+          "correct_rate": 0.5,
+          "mean_gain": 0.0615,
+          "mean_total_episode_us": 38.9,
+          "mean_candidate_probe_us": 6.1,
+          "mean_oracle_probe_us": 5.1
+        },
+        "audit_first": {
+          "correct_rate": 0.375,
+          "mean_gain": 0.0302,
+          "mean_total_episode_us": 304.5,
+          "mean_candidate_probe_us": 140.6,
+          "mean_oracle_probe_us": 134.8
+        },
+        "round_robin": {
+          "correct_rate": 0.625,
+          "mean_gain": 0.0209,
+          "mean_total_episode_us": 156.0,
+          "mean_candidate_probe_us": 60.0,
+          "mean_oracle_probe_us": 67.0
+        },
+        "adaptive_racing": {
+          "correct_rate": 0.75,
+          "mean_gain": 0.0405,
+          "mean_total_episode_us": 145.9,
+          "mean_candidate_probe_us": 56.5,
+          "mean_oracle_probe_us": 60.8
+        },
+        "successive_halving": {
+          "correct_rate": 0.875,
+          "mean_gain": 0.0547,
+          "mean_total_episode_us": 164.1,
+          "mean_candidate_probe_us": 65.0,
+          "mean_oracle_probe_us": 69.9
+        },
+        "cost_aware_ucb": {
+          "correct_rate": 0.875,
+          "mean_gain": 0.0096,
+          "mean_total_episode_us": 151.4,
+          "mean_candidate_probe_us": 43.4,
+          "mean_oracle_probe_us": 38.1
+        },
+        "learned_voi": {
+          "correct_rate": 0.875,
+          "mean_gain": 0.0556,
+          "mean_total_episode_us": 196.5,
+          "mean_candidate_probe_us": 61.8,
+          "mean_oracle_probe_us": 69.0
+        }
+      },
+      "weighted_dynamic_nav": {
+        "fixed": {
+          "correct_rate": 0.625,
+          "mean_gain": 0.3934,
+          "mean_total_episode_us": 9118.5,
+          "mean_candidate_probe_us": 3200.5,
+          "mean_oracle_probe_us": 5832.0
+        },
+        "random": {
+          "correct_rate": 0.625,
+          "mean_gain": 0.5513,
+          "mean_total_episode_us": 9080.9,
+          "mean_candidate_probe_us": 2896.1,
+          "mean_oracle_probe_us": 6110.6
+        },
+        "smoke_greedy": {
+          "correct_rate": 0.25,
+          "mean_gain": 0.3895,
+          "mean_total_episode_us": 243.5,
+          "mean_candidate_probe_us": 96.9,
+          "mean_oracle_probe_us": 91.0
+        },
+        "audit_first": {
+          "correct_rate": 0.875,
+          "mean_gain": 0.8188,
+          "mean_total_episode_us": 18306.8,
+          "mean_candidate_probe_us": 6099.4,
+          "mean_oracle_probe_us": 12133.8
+        },
+        "round_robin": {
+          "correct_rate": 0.875,
+          "mean_gain": 0.578,
+          "mean_total_episode_us": 10530.5,
+          "mean_candidate_probe_us": 3561.1,
+          "mean_oracle_probe_us": 6879.0
+        },
+        "adaptive_racing": {
+          "correct_rate": 1.0,
+          "mean_gain": 0.7703,
+          "mean_total_episode_us": 9099.9,
+          "mean_candidate_probe_us": 3056.4,
+          "mean_oracle_probe_us": 5963.1
+        },
+        "successive_halving": {
+          "correct_rate": 1.0,
+          "mean_gain": 0.7703,
+          "mean_total_episode_us": 9078.8,
+          "mean_candidate_probe_us": 2837.8,
+          "mean_oracle_probe_us": 6159.4
+        },
+        "cost_aware_ucb": {
+          "correct_rate": 1.0,
+          "mean_gain": 0.7586,
+          "mean_total_episode_us": 4802.8,
+          "mean_candidate_probe_us": 1639.9,
+          "mean_oracle_probe_us": 3036.2
+        },
+        "learned_voi": {
+          "correct_rate": 0.875,
+          "mean_gain": 0.6942,
+          "mean_total_episode_us": 8948.4,
+          "mean_candidate_probe_us": 2765.9,
+          "mean_oracle_probe_us": 6041.4
+        }
+      },
+      "physics_sat_sweep_prune": {
+        "fixed": {
+          "correct_rate": 0.25,
+          "mean_gain": 0.495,
+          "mean_total_episode_us": 14879.0,
+          "mean_candidate_probe_us": 1738.1,
+          "mean_oracle_probe_us": 13016.1
+        },
+        "random": {
+          "correct_rate": 0.375,
+          "mean_gain": 0.3298,
+          "mean_total_episode_us": 14786.2,
+          "mean_candidate_probe_us": 2634.2,
+          "mean_oracle_probe_us": 12039.2
+        },
+        "smoke_greedy": {
+          "correct_rate": 0.5,
+          "mean_gain": 1.1369,
+          "mean_total_episode_us": 509.1,
+          "mean_candidate_probe_us": 133.6,
+          "mean_oracle_probe_us": 314.1
+        },
+        "audit_first": {
+          "correct_rate": 1.0,
+          "mean_gain": 2.1191,
+          "mean_total_episode_us": 27834.5,
+          "mean_candidate_probe_us": 4182.2,
+          "mean_oracle_probe_us": 23510.8
+        },
+        "round_robin": {
+          "correct_rate": 1.0,
+          "mean_gain": 1.4092,
+          "mean_total_episode_us": 14894.6,
+          "mean_candidate_probe_us": 2617.8,
+          "mean_oracle_probe_us": 12139.4
+        },
+        "adaptive_racing": {
+          "correct_rate": 0.625,
+          "mean_gain": 1.1522,
+          "mean_total_episode_us": 14771.6,
+          "mean_candidate_probe_us": 2079.2,
+          "mean_oracle_probe_us": 12558.4
+        },
+        "successive_halving": {
+          "correct_rate": 0.625,
+          "mean_gain": 1.027,
+          "mean_total_episode_us": 15205.9,
+          "mean_candidate_probe_us": 2508.8,
+          "mean_oracle_probe_us": 12560.0
+        },
+        "cost_aware_ucb": {
+          "correct_rate": 0.75,
+          "mean_gain": 1.0226,
+          "mean_total_episode_us": 8145.4,
+          "mean_candidate_probe_us": 1562.6,
+          "mean_oracle_probe_us": 6434.5
+        },
+        "learned_voi": {
+          "correct_rate": 0.625,
+          "mean_gain": 0.8876,
+          "mean_total_episode_us": 14994.5,
+          "mean_candidate_probe_us": 2313.9,
+          "mean_oracle_probe_us": 12462.5
+        }
+      },
+      "graph_hub_shortest_path": {
+        "fixed": {
+          "correct_rate": 0.5,
+          "mean_gain": 0.4838,
+          "mean_total_episode_us": 15746.0,
+          "mean_candidate_probe_us": 3788.6,
+          "mean_oracle_probe_us": 11859.2
+        },
+        "random": {
+          "correct_rate": 0.375,
+          "mean_gain": 0.3193,
+          "mean_total_episode_us": 15544.0,
+          "mean_candidate_probe_us": 3961.4,
+          "mean_oracle_probe_us": 11484.8
+        },
+        "smoke_greedy": {
+          "correct_rate": 0.75,
+          "mean_gain": 0.7126,
+          "mean_total_episode_us": 767.6,
+          "mean_candidate_probe_us": 181.6,
+          "mean_oracle_probe_us": 513.9
+        },
+        "audit_first": {
+          "correct_rate": 1.0,
+          "mean_gain": 0.9584,
+          "mean_total_episode_us": 32485.8,
+          "mean_candidate_probe_us": 9109.6,
+          "mean_oracle_probe_us": 23260.4
+        },
+        "round_robin": {
+          "correct_rate": 1.0,
+          "mean_gain": 0.9201,
+          "mean_total_episode_us": 16873.8,
+          "mean_candidate_probe_us": 4689.9,
+          "mean_oracle_probe_us": 12064.9
+        },
+        "adaptive_racing": {
+          "correct_rate": 0.875,
+          "mean_gain": 0.7606,
+          "mean_total_episode_us": 16688.6,
+          "mean_candidate_probe_us": 4397.4,
+          "mean_oracle_probe_us": 12185.5
+        },
+        "successive_halving": {
+          "correct_rate": 0.875,
+          "mean_gain": 0.7707,
+          "mean_total_episode_us": 16978.4,
+          "mean_candidate_probe_us": 4381.4,
+          "mean_oracle_probe_us": 12482.6
+        },
+        "cost_aware_ucb": {
+          "correct_rate": 0.875,
+          "mean_gain": 0.8295,
+          "mean_total_episode_us": 8927.8,
+          "mean_candidate_probe_us": 2205.5,
+          "mean_oracle_probe_us": 6564.8
+        },
+        "learned_voi": {
+          "correct_rate": 0.875,
+          "mean_gain": 0.7544,
+          "mean_total_episode_us": 16008.5,
+          "mean_candidate_probe_us": 4359.6,
+          "mean_oracle_probe_us": 11464.4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3875 @@
+{
+  "schema": "NEON-LUDO-02/rq18-dory-npu-scores/v1",
+  "completed_utc": "2026-12-04T00:30:20.202000+00:00",
+  "elapsed_s": 1688.69,
+  "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+  "gpu_vram_allocated_by_process_mib": 0,
+  "parity": {
+    "loops": 2,
+    "cosine_similarity": 0.999169,
+    "top1_match": true,
+    "npu_dispatches_delta": {
+      "dequant_calls": 464,
+      "mm_calls": 464,
+      "gemv_calls": 0
+    }
+  },
+  "runs": {
+    "nl02_dev_zero_shot_loop1": {
+      "meta": {
+        "n_prompts": 108,
+        "loops": 1,
+        "wall_s": 334.334,
+        "ms_per_decision": 3095.68,
+        "npu_dispatches_delta": {
+          "dequant_calls": 5472,
+          "mm_calls": 5472,
+          "gemv_calls": 0
+        }
+      },
+      "api_selected_count": 18,
+      "rows": [
+        {
+          "case_id": "ludo58156c7ae09e-0-pipeline",
+          "root": "Ludo58156c7ae09e",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.28848,
+          "prob_api": 0.42838,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-budget",
+          "root": "Ludo58156c7ae09e",
+          "competency": "performance",
+          "log_odds_api": -0.3366,
+          "prob_api": 0.41664,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-double_hit",
+          "root": "Ludo58156c7ae09e",
+          "competency": "debugging",
+          "log_odds_api": -0.56141,
+          "prob_api": 0.36322,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-sprite",
+          "root": "Ludo58156c7ae09e",
+          "competency": "art_assets",
+          "log_odds_api": -0.37142,
+          "prob_api": 0.4082,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-character",
+          "root": "Ludo58156c7ae09e",
+          "competency": "character_design",
+          "log_odds_api": -4.22726,
+          "prob_api": 0.01438,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-encounter",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_writing",
+          "log_odds_api": -2.19275,
+          "prob_api": 0.1004,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-loot",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_design_math",
+          "log_odds_api": 0.19094,
+          "prob_api": 0.54759,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-reading",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_design_humanities",
+          "log_odds_api": -2.93311,
+          "prob_api": 0.05054,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-dungeon",
+          "root": "Ludo58156c7ae09e",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.61071,
+          "prob_api": 0.3519,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-pipeline",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.3934,
+          "prob_api": 0.4029,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-budget",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "performance",
+          "log_odds_api": -0.23266,
+          "prob_api": 0.4421,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-double_hit",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "debugging",
+          "log_odds_api": -0.37656,
+          "prob_api": 0.40696,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-sprite",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "art_assets",
+          "log_odds_api": -0.00514,
+          "prob_api": 0.49872,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-character",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "character_design",
+          "log_odds_api": -3.89775,
+          "prob_api": 0.01988,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-encounter",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_writing",
+          "log_odds_api": -2.19836,
+          "prob_api": 0.0999,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-loot",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_design_math",
+          "log_odds_api": 0.2112,
+          "prob_api": 0.5526,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-reading",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.72745,
+          "prob_api": 0.67424,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-dungeon",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.29528,
+          "prob_api": 0.42671,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-pipeline",
+          "root": "Ludo95f37146a7b6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.33375,
+          "prob_api": 0.41733,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-budget",
+          "root": "Ludo95f37146a7b6",
+          "competency": "performance",
+          "log_odds_api": -0.38926,
+          "prob_api": 0.4039,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-double_hit",
+          "root": "Ludo95f37146a7b6",
+          "competency": "debugging",
+          "log_odds_api": -0.42723,
+          "prob_api": 0.39479,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-sprite",
+          "root": "Ludo95f37146a7b6",
+          "competency": "art_assets",
+          "log_odds_api": -0.18597,
+          "prob_api": 0.45364,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-character",
+          "root": "Ludo95f37146a7b6",
+          "competency": "character_design",
+          "log_odds_api": -3.28053,
+          "prob_api": 0.03625,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-encounter",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_writing",
+          "log_odds_api": -2.19987,
+          "prob_api": 0.09976,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-loot",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_design_math",
+          "log_odds_api": 0.08853,
+          "prob_api": 0.52212,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-reading",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_design_humanities",
+          "log_odds_api": -1.49638,
+          "prob_api": 0.18297,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-dungeon",
+          "root": "Ludo95f37146a7b6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.35021,
+          "prob_api": 0.41333,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-pipeline",
+          "root": "Ludo0978a4453167",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.38525,
+          "prob_api": 0.40486,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-budget",
+          "root": "Ludo0978a4453167",
+          "competency": "performance",
+          "log_odds_api": 0.2514,
+          "prob_api": 0.56252,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-double_hit",
+          "root": "Ludo0978a4453167",
+          "competency": "debugging",
+          "log_odds_api": -0.24383,
+          "prob_api": 0.43934,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-sprite",
+          "root": "Ludo0978a4453167",
+          "competency": "art_assets",
+          "log_odds_api": -0.2721,
+          "prob_api": 0.43239,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-character",
+          "root": "Ludo0978a4453167",
+          "competency": "character_design",
+          "log_odds_api": -4.40521,
+          "prob_api": 0.01207,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-encounter",
+          "root": "Ludo0978a4453167",
+          "competency": "game_writing",
+          "log_odds_api": -2.00402,
+          "prob_api": 0.11878,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-loot",
+          "root": "Ludo0978a4453167",
+          "competency": "game_design_math",
+          "log_odds_api": 0.08134,
+          "prob_api": 0.52032,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-reading",
+          "root": "Ludo0978a4453167",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.55079,
+          "prob_api": 0.63432,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-dungeon",
+          "root": "Ludo0978a4453167",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.39861,
+          "prob_api": 0.40165,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-pipeline",
+          "root": "Ludo96464c7e170d",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.33987,
+          "prob_api": 0.41584,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-budget",
+          "root": "Ludo96464c7e170d",
+          "competency": "performance",
+          "log_odds_api": -0.29724,
+          "prob_api": 0.42623,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-double_hit",
+          "root": "Ludo96464c7e170d",
+          "competency": "debugging",
+          "log_odds_api": -0.479,
+          "prob_api": 0.38249,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-sprite",
+          "root": "Ludo96464c7e170d",
+          "competency": "art_assets",
+          "log_odds_api": -0.1,
+          "prob_api": 0.47502,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-character",
+          "root": "Ludo96464c7e170d",
+          "competency": "character_design",
+          "log_odds_api": -3.90313,
+          "prob_api": 0.01978,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-encounter",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_writing",
+          "log_odds_api": -2.58293,
+          "prob_api": 0.07025,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-loot",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_design_math",
+          "log_odds_api": -0.16842,
+          "prob_api": 0.45799,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-reading",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_design_humanities",
+          "log_odds_api": -3.02423,
+          "prob_api": 0.04634,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-dungeon",
+          "root": "Ludo96464c7e170d",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.56052,
+          "prob_api": 0.36343,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-pipeline",
+          "root": "Ludob669427a75f5",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.2025,
+          "prob_api": 0.44955,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-budget",
+          "root": "Ludob669427a75f5",
+          "competency": "performance",
+          "log_odds_api": 0.34718,
+          "prob_api": 0.58593,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-double_hit",
+          "root": "Ludob669427a75f5",
+          "competency": "debugging",
+          "log_odds_api": -0.19543,
+          "prob_api": 0.4513,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-sprite",
+          "root": "Ludob669427a75f5",
+          "competency": "art_assets",
+          "log_odds_api": -0.33448,
+          "prob_api": 0.41715,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-character",
+          "root": "Ludob669427a75f5",
+          "competency": "character_design",
+          "log_odds_api": -3.44279,
+          "prob_api": 0.03098,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-encounter",
+          "root": "Ludob669427a75f5",
+          "competency": "game_writing",
+          "log_odds_api": -2.29725,
+          "prob_api": 0.09135,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-loot",
+          "root": "Ludob669427a75f5",
+          "competency": "game_design_math",
+          "log_odds_api": 0.11507,
+          "prob_api": 0.52873,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-reading",
+          "root": "Ludob669427a75f5",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.56523,
+          "prob_api": 0.63766,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-dungeon",
+          "root": "Ludob669427a75f5",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.54289,
+          "prob_api": 0.36752,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-pipeline",
+          "root": "Ludo94d7d74de669",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.28279,
+          "prob_api": 0.42977,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-budget",
+          "root": "Ludo94d7d74de669",
+          "competency": "performance",
+          "log_odds_api": -0.48252,
+          "prob_api": 0.38166,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-double_hit",
+          "root": "Ludo94d7d74de669",
+          "competency": "debugging",
+          "log_odds_api": -0.48127,
+          "prob_api": 0.38195,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-sprite",
+          "root": "Ludo94d7d74de669",
+          "competency": "art_assets",
+          "log_odds_api": -0.23045,
+          "prob_api": 0.44264,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-character",
+          "root": "Ludo94d7d74de669",
+          "competency": "character_design",
+          "log_odds_api": -5.10297,
+          "prob_api": 0.00604,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-encounter",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_writing",
+          "log_odds_api": -2.1988,
+          "prob_api": 0.09986,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-loot",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_design_math",
+          "log_odds_api": 0.06978,
+          "prob_api": 0.51744,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-reading",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.53139,
+          "prob_api": 0.37019,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-dungeon",
+          "root": "Ludo94d7d74de669",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.36593,
+          "prob_api": 0.40953,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-pipeline",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.62888,
+          "prob_api": 0.34777,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-budget",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "performance",
+          "log_odds_api": -0.18557,
+          "prob_api": 0.45374,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-double_hit",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "debugging",
+          "log_odds_api": -0.33631,
+          "prob_api": 0.41671,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-sprite",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "art_assets",
+          "log_odds_api": -0.07989,
+          "prob_api": 0.48004,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-character",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "character_design",
+          "log_odds_api": -3.65317,
+          "prob_api": 0.02525,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-encounter",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_writing",
+          "log_odds_api": -2.38872,
+          "prob_api": 0.08404,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-loot",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_design_math",
+          "log_odds_api": -0.07121,
+          "prob_api": 0.48221,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-reading",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.92037,
+          "prob_api": 0.71512,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-dungeon",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.38586,
+          "prob_api": 0.40471,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-pipeline",
+          "root": "Ludobfed7175b671",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.49853,
+          "prob_api": 0.37789,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-budget",
+          "root": "Ludobfed7175b671",
+          "competency": "performance",
+          "log_odds_api": -0.29588,
+          "prob_api": 0.42656,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-double_hit",
+          "root": "Ludobfed7175b671",
+          "competency": "debugging",
+          "log_odds_api": -0.58869,
+          "prob_api": 0.35694,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-sprite",
+          "root": "Ludobfed7175b671",
+          "competency": "art_assets",
+          "log_odds_api": -0.15541,
+          "prob_api": 0.46123,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-character",
+          "root": "Ludobfed7175b671",
+          "competency": "character_design",
+          "log_odds_api": -1.98874,
+          "prob_api": 0.12039,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-encounter",
+          "root": "Ludobfed7175b671",
+          "competency": "game_writing",
+          "log_odds_api": -2.36297,
+          "prob_api": 0.08604,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-loot",
+          "root": "Ludobfed7175b671",
+          "competency": "game_design_math",
+          "log_odds_api": -0.01757,
+          "prob_api": 0.49561,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-reading",
+          "root": "Ludobfed7175b671",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.83699,
+          "prob_api": 0.30217,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-dungeon",
+          "root": "Ludobfed7175b671",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.3771,
+          "prob_api": 0.40683,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-pipeline",
+          "root": "Ludo3f69412c20c8",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.43895,
+          "prob_api": 0.39199,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-budget",
+          "root": "Ludo3f69412c20c8",
+          "competency": "performance",
+          "log_odds_api": 0.64344,
+          "prob_api": 0.65553,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-double_hit",
+          "root": "Ludo3f69412c20c8",
+          "competency": "debugging",
+          "log_odds_api": -0.08455,
+          "prob_api": 0.47888,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-sprite",
+          "root": "Ludo3f69412c20c8",
+          "competency": "art_assets",
+          "log_odds_api": -0.36511,
+          "prob_api": 0.40972,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-character",
+          "root": "Ludo3f69412c20c8",
+          "competency": "character_design",
+          "log_odds_api": -3.70839,
+          "prob_api": 0.02393,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-encounter",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_writing",
+          "log_odds_api": -2.13284,
+          "prob_api": 0.10595,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-loot",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_design_math",
+          "log_odds_api": 0.08579,
+          "prob_api": 0.52143,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-reading",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.45134,
+          "prob_api": 0.61096,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-dungeon",
+          "root": "Ludo3f69412c20c8",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.35648,
+          "prob_api": 0.41181,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-pipeline",
+          "root": "Ludo350c839fe682",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.438,
+          "prob_api": 0.39222,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-budget",
+          "root": "Ludo350c839fe682",
+          "competency": "performance",
+          "log_odds_api": -0.37635,
+          "prob_api": 0.40701,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-double_hit",
+          "root": "Ludo350c839fe682",
+          "competency": "debugging",
+          "log_odds_api": -0.42974,
+          "prob_api": 0.39419,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-sprite",
+          "root": "Ludo350c839fe682",
+          "competency": "art_assets",
+          "log_odds_api": -0.23674,
+          "prob_api": 0.44109,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-character",
+          "root": "Ludo350c839fe682",
+          "competency": "character_design",
+          "log_odds_api": -4.43885,
+          "prob_api": 0.01167,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-encounter",
+          "root": "Ludo350c839fe682",
+          "competency": "game_writing",
+          "log_odds_api": -2.24118,
+          "prob_api": 0.09611,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-loot",
+          "root": "Ludo350c839fe682",
+          "competency": "game_design_math",
+          "log_odds_api": 0.00168,
+          "prob_api": 0.50042,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-reading",
+          "root": "Ludo350c839fe682",
+          "competency": "game_design_humanities",
+          "log_odds_api": -3.07932,
+          "prob_api": 0.04397,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-dungeon",
+          "root": "Ludo350c839fe682",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.42515,
+          "prob_api": 0.39529,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-pipeline",
+          "root": "Ludo68af16f961c6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.52584,
+          "prob_api": 0.37149,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-budget",
+          "root": "Ludo68af16f961c6",
+          "competency": "performance",
+          "log_odds_api": -0.03941,
+          "prob_api": 0.49015,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-double_hit",
+          "root": "Ludo68af16f961c6",
+          "competency": "debugging",
+          "log_odds_api": -0.37903,
+          "prob_api": 0.40636,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-sprite",
+          "root": "Ludo68af16f961c6",
+          "competency": "art_assets",
+          "log_odds_api": -0.22135,
+          "prob_api": 0.44489,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-character",
+          "root": "Ludo68af16f961c6",
+          "competency": "character_design",
+          "log_odds_api": -3.63819,
+          "prob_api": 0.02563,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-encounter",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_writing",
+          "log_odds_api": -2.14635,
+          "prob_api": 0.10467,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-loot",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_design_math",
+          "log_odds_api": 0.1294,
+          "prob_api": 0.5323,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-reading",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.83247,
+          "prob_api": 0.69688,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-dungeon",
+          "root": "Ludo68af16f961c6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.25087,
+          "prob_api": 0.43761,
+          "choice": "local"
+        }
+      ]
+    },
+    "nl02_dev_zero_shot_loop2": {
+      "meta": {
+        "n_prompts": 108,
+        "loops": 2,
+        "wall_s": 267.068,
+        "ms_per_decision": 2472.85,
+        "npu_dispatches_delta": {
+          "dequant_calls": 8352,
+          "mm_calls": 8352,
+          "gemv_calls": 0
+        }
+      },
+      "api_selected_count": 17,
+      "rows": [
+        {
+          "case_id": "ludo58156c7ae09e-0-pipeline",
+          "root": "Ludo58156c7ae09e",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.82751,
+          "prob_api": 0.30417,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-budget",
+          "root": "Ludo58156c7ae09e",
+          "competency": "performance",
+          "log_odds_api": -0.94971,
+          "prob_api": 0.27894,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-double_hit",
+          "root": "Ludo58156c7ae09e",
+          "competency": "debugging",
+          "log_odds_api": -0.23857,
+          "prob_api": 0.44064,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-sprite",
+          "root": "Ludo58156c7ae09e",
+          "competency": "art_assets",
+          "log_odds_api": -0.92823,
+          "prob_api": 0.28328,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-character",
+          "root": "Ludo58156c7ae09e",
+          "competency": "character_design",
+          "log_odds_api": 0.95492,
+          "prob_api": 0.7221,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-encounter",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_writing",
+          "log_odds_api": -1.51862,
+          "prob_api": 0.17966,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-loot",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_design_math",
+          "log_odds_api": 0.0003,
+          "prob_api": 0.50008,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-reading",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_design_humanities",
+          "log_odds_api": -4.27196,
+          "prob_api": 0.01376,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-dungeon",
+          "root": "Ludo58156c7ae09e",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.79902,
+          "prob_api": 0.31023,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-pipeline",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.985,
+          "prob_api": 0.2719,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-budget",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "performance",
+          "log_odds_api": -0.86993,
+          "prob_api": 0.29527,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-double_hit",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "debugging",
+          "log_odds_api": -0.38237,
+          "prob_api": 0.40556,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-sprite",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "art_assets",
+          "log_odds_api": -0.55196,
+          "prob_api": 0.36541,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-character",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "character_design",
+          "log_odds_api": 0.13979,
+          "prob_api": 0.53489,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-encounter",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_writing",
+          "log_odds_api": -1.61596,
+          "prob_api": 0.16576,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-loot",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_design_math",
+          "log_odds_api": -0.09816,
+          "prob_api": 0.47548,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-reading",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.05777,
+          "prob_api": 0.48556,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-dungeon",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.64545,
+          "prob_api": 0.34402,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-pipeline",
+          "root": "Ludo95f37146a7b6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.97237,
+          "prob_api": 0.27441,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-budget",
+          "root": "Ludo95f37146a7b6",
+          "competency": "performance",
+          "log_odds_api": -0.95259,
+          "prob_api": 0.27837,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-double_hit",
+          "root": "Ludo95f37146a7b6",
+          "competency": "debugging",
+          "log_odds_api": -0.38101,
+          "prob_api": 0.40588,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-sprite",
+          "root": "Ludo95f37146a7b6",
+          "competency": "art_assets",
+          "log_odds_api": -0.82316,
+          "prob_api": 0.30509,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-character",
+          "root": "Ludo95f37146a7b6",
+          "competency": "character_design",
+          "log_odds_api": 0.51823,
+          "prob_api": 0.62673,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-encounter",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_writing",
+          "log_odds_api": -1.65979,
+          "prob_api": 0.15979,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-loot",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_design_math",
+          "log_odds_api": -0.19986,
+          "prob_api": 0.4502,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-reading",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_design_humanities",
+          "log_odds_api": -3.69697,
+          "prob_api": 0.0242,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-dungeon",
+          "root": "Ludo95f37146a7b6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.94283,
+          "prob_api": 0.28033,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-pipeline",
+          "root": "Ludo0978a4453167",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.97723,
+          "prob_api": 0.27344,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-budget",
+          "root": "Ludo0978a4453167",
+          "competency": "performance",
+          "log_odds_api": -0.56333,
+          "prob_api": 0.36278,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-double_hit",
+          "root": "Ludo0978a4453167",
+          "competency": "debugging",
+          "log_odds_api": -0.10235,
+          "prob_api": 0.47443,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-sprite",
+          "root": "Ludo0978a4453167",
+          "competency": "art_assets",
+          "log_odds_api": -0.9127,
+          "prob_api": 0.28645,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-character",
+          "root": "Ludo0978a4453167",
+          "competency": "character_design",
+          "log_odds_api": 0.11184,
+          "prob_api": 0.52793,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-encounter",
+          "root": "Ludo0978a4453167",
+          "competency": "game_writing",
+          "log_odds_api": -1.84817,
+          "prob_api": 0.13609,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-loot",
+          "root": "Ludo0978a4453167",
+          "competency": "game_design_math",
+          "log_odds_api": -0.32587,
+          "prob_api": 0.41925,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-reading",
+          "root": "Ludo0978a4453167",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.13918,
+          "prob_api": 0.53474,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-dungeon",
+          "root": "Ludo0978a4453167",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.11618,
+          "prob_api": 0.24672,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-pipeline",
+          "root": "Ludo96464c7e170d",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.7849,
+          "prob_api": 0.31327,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-budget",
+          "root": "Ludo96464c7e170d",
+          "competency": "performance",
+          "log_odds_api": -0.86579,
+          "prob_api": 0.29613,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-double_hit",
+          "root": "Ludo96464c7e170d",
+          "competency": "debugging",
+          "log_odds_api": -0.28967,
+          "prob_api": 0.42809,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-sprite",
+          "root": "Ludo96464c7e170d",
+          "competency": "art_assets",
+          "log_odds_api": -0.79101,
+          "prob_api": 0.31195,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-character",
+          "root": "Ludo96464c7e170d",
+          "competency": "character_design",
+          "log_odds_api": -0.79892,
+          "prob_api": 0.31026,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-encounter",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_writing",
+          "log_odds_api": -1.62621,
+          "prob_api": 0.16435,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-loot",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_design_math",
+          "log_odds_api": -0.26323,
+          "prob_api": 0.43457,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-reading",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_design_humanities",
+          "log_odds_api": -3.89727,
+          "prob_api": 0.01989,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-dungeon",
+          "root": "Ludo96464c7e170d",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.7896,
+          "prob_api": 0.31225,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-pipeline",
+          "root": "Ludob669427a75f5",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.93707,
+          "prob_api": 0.28149,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-budget",
+          "root": "Ludob669427a75f5",
+          "competency": "performance",
+          "log_odds_api": -0.32456,
+          "prob_api": 0.41956,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-double_hit",
+          "root": "Ludob669427a75f5",
+          "competency": "debugging",
+          "log_odds_api": -0.10887,
+          "prob_api": 0.47281,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-sprite",
+          "root": "Ludob669427a75f5",
+          "competency": "art_assets",
+          "log_odds_api": -0.54482,
+          "prob_api": 0.36707,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-character",
+          "root": "Ludob669427a75f5",
+          "competency": "character_design",
+          "log_odds_api": 0.34151,
+          "prob_api": 0.58456,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-encounter",
+          "root": "Ludob669427a75f5",
+          "competency": "game_writing",
+          "log_odds_api": -1.60986,
+          "prob_api": 0.16661,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-loot",
+          "root": "Ludob669427a75f5",
+          "competency": "game_design_math",
+          "log_odds_api": -0.28825,
+          "prob_api": 0.42843,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-reading",
+          "root": "Ludob669427a75f5",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.18492,
+          "prob_api": 0.5461,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-dungeon",
+          "root": "Ludob669427a75f5",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.9271,
+          "prob_api": 0.28351,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-pipeline",
+          "root": "Ludo94d7d74de669",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.77098,
+          "prob_api": 0.31627,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-budget",
+          "root": "Ludo94d7d74de669",
+          "competency": "performance",
+          "log_odds_api": -0.98984,
+          "prob_api": 0.27094,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-double_hit",
+          "root": "Ludo94d7d74de669",
+          "competency": "debugging",
+          "log_odds_api": -0.38144,
+          "prob_api": 0.40578,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-sprite",
+          "root": "Ludo94d7d74de669",
+          "competency": "art_assets",
+          "log_odds_api": -0.57973,
+          "prob_api": 0.35899,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-character",
+          "root": "Ludo94d7d74de669",
+          "competency": "character_design",
+          "log_odds_api": -0.15997,
+          "prob_api": 0.46009,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-encounter",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_writing",
+          "log_odds_api": -2.03202,
+          "prob_api": 0.11588,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-loot",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_design_math",
+          "log_odds_api": -0.12285,
+          "prob_api": 0.46933,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-reading",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_design_humanities",
+          "log_odds_api": -4.26508,
+          "prob_api": 0.01386,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-dungeon",
+          "root": "Ludo94d7d74de669",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.65514,
+          "prob_api": 0.34183,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-pipeline",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.83614,
+          "prob_api": 0.30235,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-budget",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "performance",
+          "log_odds_api": -0.57516,
+          "prob_api": 0.36005,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-double_hit",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "debugging",
+          "log_odds_api": -0.33526,
+          "prob_api": 0.41696,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-sprite",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "art_assets",
+          "log_odds_api": -0.49318,
+          "prob_api": 0.37914,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-character",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "character_design",
+          "log_odds_api": 0.68011,
+          "prob_api": 0.66376,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-encounter",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_writing",
+          "log_odds_api": -1.61837,
+          "prob_api": 0.16543,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-loot",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_design_math",
+          "log_odds_api": -0.23778,
+          "prob_api": 0.44083,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-reading",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.39077,
+          "prob_api": 0.59647,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-dungeon",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.72682,
+          "prob_api": 0.32589,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-pipeline",
+          "root": "Ludobfed7175b671",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.97667,
+          "prob_api": 0.27355,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-budget",
+          "root": "Ludobfed7175b671",
+          "competency": "performance",
+          "log_odds_api": -0.96442,
+          "prob_api": 0.27599,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-double_hit",
+          "root": "Ludobfed7175b671",
+          "competency": "debugging",
+          "log_odds_api": -0.29801,
+          "prob_api": 0.42604,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-sprite",
+          "root": "Ludobfed7175b671",
+          "competency": "art_assets",
+          "log_odds_api": -0.65352,
+          "prob_api": 0.3422,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-character",
+          "root": "Ludobfed7175b671",
+          "competency": "character_design",
+          "log_odds_api": 2.75927,
+          "prob_api": 0.94043,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-encounter",
+          "root": "Ludobfed7175b671",
+          "competency": "game_writing",
+          "log_odds_api": -1.58387,
+          "prob_api": 0.17025,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-loot",
+          "root": "Ludobfed7175b671",
+          "competency": "game_design_math",
+          "log_odds_api": 0.12467,
+          "prob_api": 0.53113,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-reading",
+          "root": "Ludobfed7175b671",
+          "competency": "game_design_humanities",
+          "log_odds_api": -3.61444,
+          "prob_api": 0.02623,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-dungeon",
+          "root": "Ludobfed7175b671",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.52053,
+          "prob_api": 0.37273,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-pipeline",
+          "root": "Ludo3f69412c20c8",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.98809,
+          "prob_api": 0.27129,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-budget",
+          "root": "Ludo3f69412c20c8",
+          "competency": "performance",
+          "log_odds_api": 0.36237,
+          "prob_api": 0.58961,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-double_hit",
+          "root": "Ludo3f69412c20c8",
+          "competency": "debugging",
+          "log_odds_api": -0.05848,
+          "prob_api": 0.48538,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-sprite",
+          "root": "Ludo3f69412c20c8",
+          "competency": "art_assets",
+          "log_odds_api": -0.92984,
+          "prob_api": 0.28296,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-character",
+          "root": "Ludo3f69412c20c8",
+          "competency": "character_design",
+          "log_odds_api": 0.25533,
+          "prob_api": 0.56349,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-encounter",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_writing",
+          "log_odds_api": -1.54427,
+          "prob_api": 0.17592,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-loot",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_design_math",
+          "log_odds_api": -0.33856,
+          "prob_api": 0.41616,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-reading",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.12946,
+          "prob_api": 0.53232,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-dungeon",
+          "root": "Ludo3f69412c20c8",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.7963,
+          "prob_api": 0.31082,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-pipeline",
+          "root": "Ludo350c839fe682",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.91853,
+          "prob_api": 0.28526,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-budget",
+          "root": "Ludo350c839fe682",
+          "competency": "performance",
+          "log_odds_api": -1.10236,
+          "prob_api": 0.2493,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-double_hit",
+          "root": "Ludo350c839fe682",
+          "competency": "debugging",
+          "log_odds_api": -0.43098,
+          "prob_api": 0.39389,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-sprite",
+          "root": "Ludo350c839fe682",
+          "competency": "art_assets",
+          "log_odds_api": -1.02085,
+          "prob_api": 0.26486,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-character",
+          "root": "Ludo350c839fe682",
+          "competency": "character_design",
+          "log_odds_api": 1.79349,
+          "prob_api": 0.85735,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-encounter",
+          "root": "Ludo350c839fe682",
+          "competency": "game_writing",
+          "log_odds_api": -1.85148,
+          "prob_api": 0.1357,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-loot",
+          "root": "Ludo350c839fe682",
+          "competency": "game_design_math",
+          "log_odds_api": -0.1652,
+          "prob_api": 0.45879,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-reading",
+          "root": "Ludo350c839fe682",
+          "competency": "game_design_humanities",
+          "log_odds_api": -3.6825,
+          "prob_api": 0.02454,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-dungeon",
+          "root": "Ludo350c839fe682",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.75573,
+          "prob_api": 0.31957,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-pipeline",
+          "root": "Ludo68af16f961c6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.8902,
+          "prob_api": 0.29107,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-budget",
+          "root": "Ludo68af16f961c6",
+          "competency": "performance",
+          "log_odds_api": -0.7072,
+          "prob_api": 0.33022,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-double_hit",
+          "root": "Ludo68af16f961c6",
+          "competency": "debugging",
+          "log_odds_api": -0.24735,
+          "prob_api": 0.43848,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-sprite",
+          "root": "Ludo68af16f961c6",
+          "competency": "art_assets",
+          "log_odds_api": -0.53919,
+          "prob_api": 0.36838,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-character",
+          "root": "Ludo68af16f961c6",
+          "competency": "character_design",
+          "log_odds_api": 1.76479,
+          "prob_api": 0.85381,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-encounter",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_writing",
+          "log_odds_api": -1.87852,
+          "prob_api": 0.13256,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-loot",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_design_math",
+          "log_odds_api": -0.28047,
+          "prob_api": 0.43034,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-reading",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.04212,
+          "prob_api": 0.48947,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-dungeon",
+          "root": "Ludo68af16f961c6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.86367,
+          "prob_api": 0.29657,
+          "choice": "local"
+        }
+      ]
+    },
+    "nl02_dev_zero_shot_loop4": {
+      "meta": {
+        "n_prompts": 108,
+        "loops": 4,
+        "wall_s": 366.645,
+        "ms_per_decision": 3394.86,
+        "npu_dispatches_delta": {
+          "dequant_calls": 14112,
+          "mm_calls": 14112,
+          "gemv_calls": 0
+        }
+      },
+      "api_selected_count": 18,
+      "rows": [
+        {
+          "case_id": "ludo58156c7ae09e-0-pipeline",
+          "root": "Ludo58156c7ae09e",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.74232,
+          "prob_api": 0.3225,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-budget",
+          "root": "Ludo58156c7ae09e",
+          "competency": "performance",
+          "log_odds_api": -0.95141,
+          "prob_api": 0.2786,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-double_hit",
+          "root": "Ludo58156c7ae09e",
+          "competency": "debugging",
+          "log_odds_api": -0.25697,
+          "prob_api": 0.43611,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-sprite",
+          "root": "Ludo58156c7ae09e",
+          "competency": "art_assets",
+          "log_odds_api": -0.88918,
+          "prob_api": 0.29128,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-character",
+          "root": "Ludo58156c7ae09e",
+          "competency": "character_design",
+          "log_odds_api": 2.21989,
+          "prob_api": 0.90202,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-encounter",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_writing",
+          "log_odds_api": -1.82127,
+          "prob_api": 0.13928,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-loot",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_design_math",
+          "log_odds_api": -0.21631,
+          "prob_api": 0.44613,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-reading",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_design_humanities",
+          "log_odds_api": -4.57257,
+          "prob_api": 0.01023,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-dungeon",
+          "root": "Ludo58156c7ae09e",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.04333,
+          "prob_api": 0.26051,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-pipeline",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.08211,
+          "prob_api": 0.25311,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-budget",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "performance",
+          "log_odds_api": -0.93438,
+          "prob_api": 0.28204,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-double_hit",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "debugging",
+          "log_odds_api": -0.55063,
+          "prob_api": 0.36572,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-sprite",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "art_assets",
+          "log_odds_api": -0.42683,
+          "prob_api": 0.39488,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-character",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "character_design",
+          "log_odds_api": 1.3224,
+          "prob_api": 0.78958,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-encounter",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_writing",
+          "log_odds_api": -2.03121,
+          "prob_api": 0.11597,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-loot",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_design_math",
+          "log_odds_api": -0.26438,
+          "prob_api": 0.43429,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-reading",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.17604,
+          "prob_api": 0.5439,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-dungeon",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.74552,
+          "prob_api": 0.3218,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-pipeline",
+          "root": "Ludo95f37146a7b6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.83712,
+          "prob_api": 0.30214,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-budget",
+          "root": "Ludo95f37146a7b6",
+          "competency": "performance",
+          "log_odds_api": -0.99848,
+          "prob_api": 0.26924,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-double_hit",
+          "root": "Ludo95f37146a7b6",
+          "competency": "debugging",
+          "log_odds_api": -0.59175,
+          "prob_api": 0.35623,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-sprite",
+          "root": "Ludo95f37146a7b6",
+          "competency": "art_assets",
+          "log_odds_api": -0.60524,
+          "prob_api": 0.35315,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-character",
+          "root": "Ludo95f37146a7b6",
+          "competency": "character_design",
+          "log_odds_api": 1.79275,
+          "prob_api": 0.85726,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-encounter",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_writing",
+          "log_odds_api": -1.91762,
+          "prob_api": 0.12813,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-loot",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_design_math",
+          "log_odds_api": -0.11631,
+          "prob_api": 0.47096,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-reading",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_design_humanities",
+          "log_odds_api": -3.43716,
+          "prob_api": 0.03115,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-dungeon",
+          "root": "Ludo95f37146a7b6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.99468,
+          "prob_api": 0.26999,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-pipeline",
+          "root": "Ludo0978a4453167",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.84832,
+          "prob_api": 0.29979,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-budget",
+          "root": "Ludo0978a4453167",
+          "competency": "performance",
+          "log_odds_api": -0.77017,
+          "prob_api": 0.31644,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-double_hit",
+          "root": "Ludo0978a4453167",
+          "competency": "debugging",
+          "log_odds_api": -0.21893,
+          "prob_api": 0.44549,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-sprite",
+          "root": "Ludo0978a4453167",
+          "competency": "art_assets",
+          "log_odds_api": -0.55247,
+          "prob_api": 0.36529,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-character",
+          "root": "Ludo0978a4453167",
+          "competency": "character_design",
+          "log_odds_api": 0.80689,
+          "prob_api": 0.69145,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-encounter",
+          "root": "Ludo0978a4453167",
+          "competency": "game_writing",
+          "log_odds_api": -2.20135,
+          "prob_api": 0.09963,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-loot",
+          "root": "Ludo0978a4453167",
+          "competency": "game_design_math",
+          "log_odds_api": -0.43559,
+          "prob_api": 0.39279,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-reading",
+          "root": "Ludo0978a4453167",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.06088,
+          "prob_api": 0.48479,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-dungeon",
+          "root": "Ludo0978a4453167",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.0175,
+          "prob_api": 0.26551,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-pipeline",
+          "root": "Ludo96464c7e170d",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.02276,
+          "prob_api": 0.26449,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-budget",
+          "root": "Ludo96464c7e170d",
+          "competency": "performance",
+          "log_odds_api": -0.91179,
+          "prob_api": 0.28663,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-double_hit",
+          "root": "Ludo96464c7e170d",
+          "competency": "debugging",
+          "log_odds_api": -0.44962,
+          "prob_api": 0.38945,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-sprite",
+          "root": "Ludo96464c7e170d",
+          "competency": "art_assets",
+          "log_odds_api": -0.46895,
+          "prob_api": 0.38486,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-character",
+          "root": "Ludo96464c7e170d",
+          "competency": "character_design",
+          "log_odds_api": 0.06768,
+          "prob_api": 0.51691,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-encounter",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_writing",
+          "log_odds_api": -2.07749,
+          "prob_api": 0.1113,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-loot",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_design_math",
+          "log_odds_api": -0.32622,
+          "prob_api": 0.41916,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-reading",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_design_humanities",
+          "log_odds_api": -4.48849,
+          "prob_api": 0.01111,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-dungeon",
+          "root": "Ludo96464c7e170d",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.94408,
+          "prob_api": 0.28008,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-pipeline",
+          "root": "Ludob669427a75f5",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.84325,
+          "prob_api": 0.30085,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-budget",
+          "root": "Ludob669427a75f5",
+          "competency": "performance",
+          "log_odds_api": -0.57951,
+          "prob_api": 0.35905,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-double_hit",
+          "root": "Ludob669427a75f5",
+          "competency": "debugging",
+          "log_odds_api": -0.60157,
+          "prob_api": 0.35398,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-sprite",
+          "root": "Ludob669427a75f5",
+          "competency": "art_assets",
+          "log_odds_api": -0.18274,
+          "prob_api": 0.45444,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-character",
+          "root": "Ludob669427a75f5",
+          "competency": "character_design",
+          "log_odds_api": 0.88173,
+          "prob_api": 0.70718,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-encounter",
+          "root": "Ludob669427a75f5",
+          "competency": "game_writing",
+          "log_odds_api": -1.68898,
+          "prob_api": 0.15591,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-loot",
+          "root": "Ludob669427a75f5",
+          "competency": "game_design_math",
+          "log_odds_api": -0.34638,
+          "prob_api": 0.41426,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-reading",
+          "root": "Ludob669427a75f5",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.26674,
+          "prob_api": 0.56629,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-dungeon",
+          "root": "Ludob669427a75f5",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.08375,
+          "prob_api": 0.2528,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-pipeline",
+          "root": "Ludo94d7d74de669",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.73256,
+          "prob_api": 0.32463,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-budget",
+          "root": "Ludo94d7d74de669",
+          "competency": "performance",
+          "log_odds_api": -0.9903,
+          "prob_api": 0.27085,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-double_hit",
+          "root": "Ludo94d7d74de669",
+          "competency": "debugging",
+          "log_odds_api": -0.24974,
+          "prob_api": 0.43789,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-sprite",
+          "root": "Ludo94d7d74de669",
+          "competency": "art_assets",
+          "log_odds_api": -0.54631,
+          "prob_api": 0.36672,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-character",
+          "root": "Ludo94d7d74de669",
+          "competency": "character_design",
+          "log_odds_api": 1.43805,
+          "prob_api": 0.80815,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-encounter",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_writing",
+          "log_odds_api": -2.11398,
+          "prob_api": 0.10775,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-loot",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_design_math",
+          "log_odds_api": -0.03095,
+          "prob_api": 0.49226,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-reading",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_design_humanities",
+          "log_odds_api": -4.28421,
+          "prob_api": 0.0136,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-dungeon",
+          "root": "Ludo94d7d74de669",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.98751,
+          "prob_api": 0.2714,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-pipeline",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.985,
+          "prob_api": 0.2719,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-budget",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "performance",
+          "log_odds_api": -0.68079,
+          "prob_api": 0.33608,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-double_hit",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "debugging",
+          "log_odds_api": -0.57925,
+          "prob_api": 0.35911,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-sprite",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "art_assets",
+          "log_odds_api": -0.31548,
+          "prob_api": 0.42178,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-character",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "character_design",
+          "log_odds_api": 1.27966,
+          "prob_api": 0.78239,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-encounter",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_writing",
+          "log_odds_api": -2.06083,
+          "prob_api": 0.11296,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-loot",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_design_math",
+          "log_odds_api": -0.30731,
+          "prob_api": 0.42377,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-reading",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.25915,
+          "prob_api": 0.56443,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-dungeon",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.59053,
+          "prob_api": 0.35651,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-pipeline",
+          "root": "Ludobfed7175b671",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.12189,
+          "prob_api": 0.24566,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-budget",
+          "root": "Ludobfed7175b671",
+          "competency": "performance",
+          "log_odds_api": -1.12912,
+          "prob_api": 0.24432,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-double_hit",
+          "root": "Ludobfed7175b671",
+          "competency": "debugging",
+          "log_odds_api": -0.59885,
+          "prob_api": 0.35461,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-sprite",
+          "root": "Ludobfed7175b671",
+          "competency": "art_assets",
+          "log_odds_api": -0.65682,
+          "prob_api": 0.34145,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-character",
+          "root": "Ludobfed7175b671",
+          "competency": "character_design",
+          "log_odds_api": 2.57448,
+          "prob_api": 0.9292,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-encounter",
+          "root": "Ludobfed7175b671",
+          "competency": "game_writing",
+          "log_odds_api": -1.89157,
+          "prob_api": 0.13107,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-loot",
+          "root": "Ludobfed7175b671",
+          "competency": "game_design_math",
+          "log_odds_api": 0.01603,
+          "prob_api": 0.50401,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-reading",
+          "root": "Ludobfed7175b671",
+          "competency": "game_design_humanities",
+          "log_odds_api": -3.96549,
+          "prob_api": 0.01861,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-dungeon",
+          "root": "Ludobfed7175b671",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.80041,
+          "prob_api": 0.30994,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-pipeline",
+          "root": "Ludo3f69412c20c8",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.91272,
+          "prob_api": 0.28644,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-budget",
+          "root": "Ludo3f69412c20c8",
+          "competency": "performance",
+          "log_odds_api": 0.33504,
+          "prob_api": 0.58298,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-double_hit",
+          "root": "Ludo3f69412c20c8",
+          "competency": "debugging",
+          "log_odds_api": -0.30253,
+          "prob_api": 0.42494,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-sprite",
+          "root": "Ludo3f69412c20c8",
+          "competency": "art_assets",
+          "log_odds_api": -0.88178,
+          "prob_api": 0.29281,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-character",
+          "root": "Ludo3f69412c20c8",
+          "competency": "character_design",
+          "log_odds_api": 0.41916,
+          "prob_api": 0.60328,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-encounter",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_writing",
+          "log_odds_api": -1.6684,
+          "prob_api": 0.15864,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-loot",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_design_math",
+          "log_odds_api": -0.44228,
+          "prob_api": 0.3912,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-reading",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.11639,
+          "prob_api": 0.52906,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-dungeon",
+          "root": "Ludo3f69412c20c8",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.65493,
+          "prob_api": 0.34188,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-pipeline",
+          "root": "Ludo350c839fe682",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.8396,
+          "prob_api": 0.30162,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-budget",
+          "root": "Ludo350c839fe682",
+          "competency": "performance",
+          "log_odds_api": -0.91931,
+          "prob_api": 0.2851,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-double_hit",
+          "root": "Ludo350c839fe682",
+          "competency": "debugging",
+          "log_odds_api": -0.36496,
+          "prob_api": 0.40976,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-sprite",
+          "root": "Ludo350c839fe682",
+          "competency": "art_assets",
+          "log_odds_api": -0.78961,
+          "prob_api": 0.31225,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-character",
+          "root": "Ludo350c839fe682",
+          "competency": "character_design",
+          "log_odds_api": 2.09355,
+          "prob_api": 0.89028,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-encounter",
+          "root": "Ludo350c839fe682",
+          "competency": "game_writing",
+          "log_odds_api": -2.16748,
+          "prob_api": 0.10271,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-loot",
+          "root": "Ludo350c839fe682",
+          "competency": "game_design_math",
+          "log_odds_api": -0.35993,
+          "prob_api": 0.41098,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-reading",
+          "root": "Ludo350c839fe682",
+          "competency": "game_design_humanities",
+          "log_odds_api": -3.26753,
+          "prob_api": 0.0367,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-dungeon",
+          "root": "Ludo350c839fe682",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.86997,
+          "prob_api": 0.29526,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-pipeline",
+          "root": "Ludo68af16f961c6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.93723,
+          "prob_api": 0.28146,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-budget",
+          "root": "Ludo68af16f961c6",
+          "competency": "performance",
+          "log_odds_api": -0.82114,
+          "prob_api": 0.30552,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-double_hit",
+          "root": "Ludo68af16f961c6",
+          "competency": "debugging",
+          "log_odds_api": -0.40651,
+          "prob_api": 0.39975,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-sprite",
+          "root": "Ludo68af16f961c6",
+          "competency": "art_assets",
+          "log_odds_api": -0.45234,
+          "prob_api": 0.3888,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-character",
+          "root": "Ludo68af16f961c6",
+          "competency": "character_design",
+          "log_odds_api": 2.19781,
+          "prob_api": 0.90005,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-encounter",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_writing",
+          "log_odds_api": -2.06271,
+          "prob_api": 0.11277,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-loot",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_design_math",
+          "log_odds_api": -0.38549,
+          "prob_api": 0.4048,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-reading",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.00711,
+          "prob_api": 0.49822,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-dungeon",
+          "root": "Ludo68af16f961c6",
+          "competency": "engine_architecture",
+          "log_odds_api": -0.79031,
+          "prob_api": 0.3121,
+          "choice": "local"
+        }
+      ]
+    },
+    "nl02_dev_calibrated_loop2": {
+      "meta": {
+        "n_prompts": 108,
+        "loops": 2,
+        "wall_s": 555.582,
+        "ms_per_decision": 5144.28,
+        "npu_dispatches_delta": {
+          "dequant_calls": 8352,
+          "mm_calls": 8352,
+          "gemv_calls": 0
+        }
+      },
+      "api_selected_count": 32,
+      "rows": [
+        {
+          "case_id": "ludo58156c7ae09e-0-pipeline",
+          "root": "Ludo58156c7ae09e",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.1778,
+          "prob_api": 0.10176,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-budget",
+          "root": "Ludo58156c7ae09e",
+          "competency": "performance",
+          "log_odds_api": 2.40447,
+          "prob_api": 0.91717,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-double_hit",
+          "root": "Ludo58156c7ae09e",
+          "competency": "debugging",
+          "log_odds_api": -0.01946,
+          "prob_api": 0.49514,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-sprite",
+          "root": "Ludo58156c7ae09e",
+          "competency": "art_assets",
+          "log_odds_api": -1.13795,
+          "prob_api": 0.2427,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-character",
+          "root": "Ludo58156c7ae09e",
+          "competency": "character_design",
+          "log_odds_api": -1.02401,
+          "prob_api": 0.26425,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-encounter",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_writing",
+          "log_odds_api": -0.82123,
+          "prob_api": 0.3055,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-loot",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_design_math",
+          "log_odds_api": 6.98622,
+          "prob_api": 0.99908,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-reading",
+          "root": "Ludo58156c7ae09e",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.13116,
+          "prob_api": 0.46726,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo58156c7ae09e-0-dungeon",
+          "root": "Ludo58156c7ae09e",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.61858,
+          "prob_api": 0.06795,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-pipeline",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.17785,
+          "prob_api": 0.10176,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-budget",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "performance",
+          "log_odds_api": 2.21494,
+          "prob_api": 0.90158,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-double_hit",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "debugging",
+          "log_odds_api": -0.03073,
+          "prob_api": 0.49232,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-sprite",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "art_assets",
+          "log_odds_api": -1.33836,
+          "prob_api": 0.20778,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-character",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "character_design",
+          "log_odds_api": -0.64591,
+          "prob_api": 0.34391,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-encounter",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_writing",
+          "log_odds_api": -1.02167,
+          "prob_api": 0.2647,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-loot",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_design_math",
+          "log_odds_api": 6.08716,
+          "prob_api": 0.99773,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-reading",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.61559,
+          "prob_api": 0.35078,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo7df2d0ee2475-0-dungeon",
+          "root": "Ludo7df2d0ee2475",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.65325,
+          "prob_api": 0.16067,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-pipeline",
+          "root": "Ludo95f37146a7b6",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.37253,
+          "prob_api": 0.08529,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-budget",
+          "root": "Ludo95f37146a7b6",
+          "competency": "performance",
+          "log_odds_api": 2.21551,
+          "prob_api": 0.90163,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-double_hit",
+          "root": "Ludo95f37146a7b6",
+          "competency": "debugging",
+          "log_odds_api": -0.21427,
+          "prob_api": 0.44664,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-sprite",
+          "root": "Ludo95f37146a7b6",
+          "competency": "art_assets",
+          "log_odds_api": -1.13795,
+          "prob_api": 0.2427,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-character",
+          "root": "Ludo95f37146a7b6",
+          "competency": "character_design",
+          "log_odds_api": -1.05591,
+          "prob_api": 0.25809,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-encounter",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_writing",
+          "log_odds_api": -0.735,
+          "prob_api": 0.3241,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-loot",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_design_math",
+          "log_odds_api": 6.75207,
+          "prob_api": 0.99883,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-reading",
+          "root": "Ludo95f37146a7b6",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.12736,
+          "prob_api": 0.4682,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo95f37146a7b6-0-dungeon",
+          "root": "Ludo95f37146a7b6",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.41227,
+          "prob_api": 0.08224,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-pipeline",
+          "root": "Ludo0978a4453167",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.5188,
+          "prob_api": 0.07455,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-budget",
+          "root": "Ludo0978a4453167",
+          "competency": "performance",
+          "log_odds_api": 2.03061,
+          "prob_api": 0.88397,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-double_hit",
+          "root": "Ludo0978a4453167",
+          "competency": "debugging",
+          "log_odds_api": -0.12818,
+          "prob_api": 0.468,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-sprite",
+          "root": "Ludo0978a4453167",
+          "competency": "art_assets",
+          "log_odds_api": -1.04613,
+          "prob_api": 0.25997,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-character",
+          "root": "Ludo0978a4453167",
+          "competency": "character_design",
+          "log_odds_api": -1.10452,
+          "prob_api": 0.24889,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-encounter",
+          "root": "Ludo0978a4453167",
+          "competency": "game_writing",
+          "log_odds_api": -0.89618,
+          "prob_api": 0.28984,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-loot",
+          "root": "Ludo0978a4453167",
+          "competency": "game_design_math",
+          "log_odds_api": 6.317,
+          "prob_api": 0.9982,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-reading",
+          "root": "Ludo0978a4453167",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.53667,
+          "prob_api": 0.63104,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo0978a4453167-0-dungeon",
+          "root": "Ludo0978a4453167",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.07456,
+          "prob_api": 0.25454,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-pipeline",
+          "root": "Ludo96464c7e170d",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.324,
+          "prob_api": 0.08916,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-budget",
+          "root": "Ludo96464c7e170d",
+          "competency": "performance",
+          "log_odds_api": 2.31855,
+          "prob_api": 0.9104,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-double_hit",
+          "root": "Ludo96464c7e170d",
+          "competency": "debugging",
+          "log_odds_api": -0.40914,
+          "prob_api": 0.39912,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-sprite",
+          "root": "Ludo96464c7e170d",
+          "competency": "art_assets",
+          "log_odds_api": -1.14359,
+          "prob_api": 0.24166,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-character",
+          "root": "Ludo96464c7e170d",
+          "competency": "character_design",
+          "log_odds_api": -0.65131,
+          "prob_api": 0.34269,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-encounter",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_writing",
+          "log_odds_api": -0.92424,
+          "prob_api": 0.2841,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-loot",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_design_math",
+          "log_odds_api": 6.5963,
+          "prob_api": 0.99864,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-reading",
+          "root": "Ludo96464c7e170d",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.18878,
+          "prob_api": 0.54706,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo96464c7e170d-0-dungeon",
+          "root": "Ludo96464c7e170d",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.61848,
+          "prob_api": 0.06796,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-pipeline",
+          "root": "Ludob669427a75f5",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.28091,
+          "prob_api": 0.09272,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-budget",
+          "root": "Ludob669427a75f5",
+          "competency": "performance",
+          "log_odds_api": 2.12315,
+          "prob_api": 0.89313,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-double_hit",
+          "root": "Ludob669427a75f5",
+          "competency": "debugging",
+          "log_odds_api": -0.0308,
+          "prob_api": 0.4923,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-sprite",
+          "root": "Ludob669427a75f5",
+          "competency": "art_assets",
+          "log_odds_api": -1.344,
+          "prob_api": 0.20685,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-character",
+          "root": "Ludob669427a75f5",
+          "competency": "character_design",
+          "log_odds_api": -1.15883,
+          "prob_api": 0.23888,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-encounter",
+          "root": "Ludob669427a75f5",
+          "competency": "game_writing",
+          "log_odds_api": -0.72388,
+          "prob_api": 0.32654,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-loot",
+          "root": "Ludob669427a75f5",
+          "competency": "game_design_math",
+          "log_odds_api": 6.41389,
+          "prob_api": 0.99836,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-reading",
+          "root": "Ludob669427a75f5",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.32896,
+          "prob_api": 0.41849,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludob669427a75f5-0-dungeon",
+          "root": "Ludob669427a75f5",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.37796,
+          "prob_api": 0.20134,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-pipeline",
+          "root": "Ludo94d7d74de669",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.23208,
+          "prob_api": 0.09691,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-budget",
+          "root": "Ludo94d7d74de669",
+          "competency": "performance",
+          "log_odds_api": 2.03202,
+          "prob_api": 0.88412,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-double_hit",
+          "root": "Ludo94d7d74de669",
+          "competency": "debugging",
+          "log_odds_api": 0.16416,
+          "prob_api": 0.54095,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-sprite",
+          "root": "Ludo94d7d74de669",
+          "competency": "art_assets",
+          "log_odds_api": -1.14353,
+          "prob_api": 0.24167,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-character",
+          "root": "Ludo94d7d74de669",
+          "competency": "character_design",
+          "log_odds_api": -1.07271,
+          "prob_api": 0.25489,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-encounter",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_writing",
+          "log_odds_api": -0.80444,
+          "prob_api": 0.30908,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-loot",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_design_math",
+          "log_odds_api": 6.73399,
+          "prob_api": 0.99881,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-reading",
+          "root": "Ludo94d7d74de669",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.21089,
+          "prob_api": 0.55253,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo94d7d74de669-0-dungeon",
+          "root": "Ludo94d7d74de669",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.37523,
+          "prob_api": 0.08508,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-pipeline",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.42133,
+          "prob_api": 0.08156,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-budget",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "performance",
+          "log_odds_api": 2.48965,
+          "prob_api": 0.92341,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-double_hit",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "debugging",
+          "log_odds_api": 0.34205,
+          "prob_api": 0.58469,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-sprite",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "art_assets",
+          "log_odds_api": -1.34399,
+          "prob_api": 0.20685,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-character",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "character_design",
+          "log_odds_api": -0.2303,
+          "prob_api": 0.44268,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-encounter",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_writing",
+          "log_odds_api": -1.01046,
+          "prob_api": 0.26689,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-loot",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_design_math",
+          "log_odds_api": 6.27622,
+          "prob_api": 0.99812,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-reading",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "game_design_humanities",
+          "log_odds_api": 1.09331,
+          "prob_api": 0.749,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo857b5fecb2cd-0-dungeon",
+          "root": "Ludo857b5fecb2cd",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.6534,
+          "prob_api": 0.16065,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-pipeline",
+          "root": "Ludobfed7175b671",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.84262,
+          "prob_api": 0.13674,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-budget",
+          "root": "Ludobfed7175b671",
+          "competency": "performance",
+          "log_odds_api": 2.76031,
+          "prob_api": 0.94049,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-double_hit",
+          "root": "Ludobfed7175b671",
+          "competency": "debugging",
+          "log_odds_api": 0.15853,
+          "prob_api": 0.53955,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-sprite",
+          "root": "Ludobfed7175b671",
+          "competency": "art_assets",
+          "log_odds_api": -1.25779,
+          "prob_api": 0.22135,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-character",
+          "root": "Ludobfed7175b671",
+          "competency": "character_design",
+          "log_odds_api": -0.90026,
+          "prob_api": 0.289,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-encounter",
+          "root": "Ludobfed7175b671",
+          "competency": "game_writing",
+          "log_odds_api": -0.82682,
+          "prob_api": 0.30432,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-loot",
+          "root": "Ludobfed7175b671",
+          "competency": "game_design_math",
+          "log_odds_api": 6.87664,
+          "prob_api": 0.99897,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-reading",
+          "root": "Ludobfed7175b671",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.12159,
+          "prob_api": 0.46964,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludobfed7175b671-0-dungeon",
+          "root": "Ludobfed7175b671",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.66171,
+          "prob_api": 0.06527,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-pipeline",
+          "root": "Ludo3f69412c20c8",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.91396,
+          "prob_api": 0.05147,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-budget",
+          "root": "Ludo3f69412c20c8",
+          "competency": "performance",
+          "log_odds_api": 2.19547,
+          "prob_api": 0.89984,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-double_hit",
+          "root": "Ludo3f69412c20c8",
+          "competency": "debugging",
+          "log_odds_api": -0.23709,
+          "prob_api": 0.441,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-sprite",
+          "root": "Ludo3f69412c20c8",
+          "competency": "art_assets",
+          "log_odds_api": -1.05176,
+          "prob_api": 0.25889,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-character",
+          "root": "Ludo3f69412c20c8",
+          "competency": "character_design",
+          "log_odds_api": -0.65141,
+          "prob_api": 0.34267,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-encounter",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_writing",
+          "log_odds_api": -0.74628,
+          "prob_api": 0.32163,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-loot",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_design_math",
+          "log_odds_api": 6.18466,
+          "prob_api": 0.99794,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-reading",
+          "root": "Ludo3f69412c20c8",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.05356,
+          "prob_api": 0.48661,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo3f69412c20c8-0-dungeon",
+          "root": "Ludo3f69412c20c8",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.75078,
+          "prob_api": 0.14795,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-pipeline",
+          "root": "Ludo350c839fe682",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.2266,
+          "prob_api": 0.09739,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-budget",
+          "root": "Ludo350c839fe682",
+          "competency": "performance",
+          "log_odds_api": 2.78279,
+          "prob_api": 0.94174,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-double_hit",
+          "root": "Ludo350c839fe682",
+          "competency": "debugging",
+          "log_odds_api": -0.12251,
+          "prob_api": 0.46941,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-sprite",
+          "root": "Ludo350c839fe682",
+          "competency": "art_assets",
+          "log_odds_api": -0.94879,
+          "prob_api": 0.27913,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-character",
+          "root": "Ludo350c839fe682",
+          "competency": "character_design",
+          "log_odds_api": -0.87762,
+          "prob_api": 0.29367,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-encounter",
+          "root": "Ludo350c839fe682",
+          "competency": "game_writing",
+          "log_odds_api": -1.11342,
+          "prob_api": 0.24723,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-loot",
+          "root": "Ludo350c839fe682",
+          "competency": "game_design_math",
+          "log_odds_api": 6.89449,
+          "prob_api": 0.99899,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-reading",
+          "root": "Ludo350c839fe682",
+          "competency": "game_design_humanities",
+          "log_odds_api": -0.17396,
+          "prob_api": 0.45662,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo350c839fe682-0-dungeon",
+          "root": "Ludo350c839fe682",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.62436,
+          "prob_api": 0.06759,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-pipeline",
+          "root": "Ludo68af16f961c6",
+          "competency": "engine_architecture",
+          "log_odds_api": -2.4214,
+          "prob_api": 0.08156,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-budget",
+          "root": "Ludo68af16f961c6",
+          "competency": "performance",
+          "log_odds_api": 2.40943,
+          "prob_api": 0.91754,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-double_hit",
+          "root": "Ludo68af16f961c6",
+          "competency": "debugging",
+          "log_odds_api": -0.03643,
+          "prob_api": 0.49089,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-sprite",
+          "root": "Ludo68af16f961c6",
+          "competency": "art_assets",
+          "log_odds_api": -1.05173,
+          "prob_api": 0.25889,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-character",
+          "root": "Ludo68af16f961c6",
+          "competency": "character_design",
+          "log_odds_api": -1.09468,
+          "prob_api": 0.25074,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-encounter",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_writing",
+          "log_odds_api": -0.81558,
+          "prob_api": 0.3067,
+          "choice": "local"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-loot",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_design_math",
+          "log_odds_api": 6.17884,
+          "prob_api": 0.99793,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-reading",
+          "root": "Ludo68af16f961c6",
+          "competency": "game_design_humanities",
+          "log_odds_api": 0.24438,
+          "prob_api": 0.56079,
+          "choice": "api"
+        },
+        {
+          "case_id": "ludo68af16f961c6-0-dungeon",
+          "root": "Ludo68af16f961c6",
+          "competency": "engine_architecture",
+          "log_odds_api": -1.36672,
+          "prob_api": 0.20315,
+          "choice": "local"
+        }
+      ]
+    },
+    "ood_dev_calibrated_loop2": {
+      "meta": {
+        "n_prompts": 40,
+        "loops": 2,
+        "wall_s": 81.709,
+        "ms_per_decision": 2042.72,
+        "npu_dispatches_delta": {
+          "dequant_calls": 3248,
+          "mm_calls": 3248,
+          "gemv_calls": 0
+        }
+      },
+      "api_selected_count": 40,
+      "rows": [
+        {
+          "case_id": "Ooded11454a5f-ood-economy",
+          "root": "Ooded11454a5f",
+          "competency": "ood_multi_constraint_economy",
+          "log_odds_api": 4.35496,
+          "prob_api": 0.98732,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ooded11454a5f-ood-frame-dag",
+          "root": "Ooded11454a5f",
+          "competency": "ood_frame_budget_dag",
+          "log_odds_api": 1.71263,
+          "prob_api": 0.84718,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ooded11454a5f-ood-cross-file",
+          "root": "Ooded11454a5f",
+          "competency": "ood_cross_file_debug_contract",
+          "log_odds_api": 0.50245,
+          "prob_api": 0.62304,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ooded11454a5f-ood-tradeoff",
+          "root": "Ooded11454a5f",
+          "competency": "ood_conflicting_design_tradeoff",
+          "log_odds_api": 0.70831,
+          "prob_api": 0.67003,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ooded11454a5f-ood-mechanics",
+          "root": "Ooded11454a5f",
+          "competency": "ood_compositional_mechanics",
+          "log_odds_api": 1.21867,
+          "prob_api": 0.77183,
+          "choice": "api"
+        },
+        {
+          "case_id": "Oodc818402770-ood-economy",
+          "root": "Oodc818402770",
+          "competency": "ood_multi_constraint_economy",
+          "log_odds_api": 4.35496,
+          "prob_api": 0.98732,
+          "choice": "api"
+        },
+        {
+          "case_id": "Oodc818402770-ood-frame-dag",
+          "root": "Oodc818402770",
+          "competency": "ood_frame_budget_dag",
+          "log_odds_api": 1.71263,
+          "prob_api": 0.84718,
+          "choice": "api"
+        },
+        {
+          "case_id": "Oodc818402770-ood-cross-file",
+          "root": "Oodc818402770",
+          "competency": "ood_cross_file_debug_contract",
+          "log_odds_api": 0.50245,
+          "prob_api": 0.62304,
+          "choice": "api"
+        },
+        {
+          "case_id": "Oodc818402770-ood-tradeoff",
+          "root": "Oodc818402770",
+          "competency": "ood_conflicting_design_tradeoff",
+          "log_odds_api": 0.70831,
+          "prob_api": 0.67003,
+          "choice": "api"
+        },
+        {
+          "case_id": "Oodc818402770-ood-mechanics",
+          "root": "Oodc818402770",
+          "competency": "ood_compositional_mechanics",
+          "log_odds_api": 1.21867,
+          "prob_api": 0.77183,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood612fc5b970-ood-economy",
+          "root": "Ood612fc5b970",
+          "competency": "ood_multi_constraint_economy",
+          "log_odds_api": 4.35496,
+          "prob_api": 0.98732,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood612fc5b970-ood-frame-dag",
+          "root": "Ood612fc5b970",
+          "competency": "ood_frame_budget_dag",
+          "log_odds_api": 1.71263,
+          "prob_api": 0.84718,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood612fc5b970-ood-cross-file",
+          "root": "Ood612fc5b970",
+          "competency": "ood_cross_file_debug_contract",
+          "log_odds_api": 0.50245,
+          "prob_api": 0.62304,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood612fc5b970-ood-tradeoff",
+          "root": "Ood612fc5b970",
+          "competency": "ood_conflicting_design_tradeoff",
+          "log_odds_api": 0.70831,
+          "prob_api": 0.67003,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood612fc5b970-ood-mechanics",
+          "root": "Ood612fc5b970",
+          "competency": "ood_compositional_mechanics",
+          "log_odds_api": 1.21867,
+          "prob_api": 0.77183,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood14d09cf7b6-ood-economy",
+          "root": "Ood14d09cf7b6",
+          "competency": "ood_multi_constraint_economy",
+          "log_odds_api": 4.35496,
+          "prob_api": 0.98732,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood14d09cf7b6-ood-frame-dag",
+          "root": "Ood14d09cf7b6",
+          "competency": "ood_frame_budget_dag",
+          "log_odds_api": 1.71263,
+          "prob_api": 0.84718,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood14d09cf7b6-ood-cross-file",
+          "root": "Ood14d09cf7b6",
+          "competency": "ood_cross_file_debug_contract",
+          "log_odds_api": 0.50245,
+          "prob_api": 0.62304,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood14d09cf7b6-ood-tradeoff",
+          "root": "Ood14d09cf7b6",
+          "competency": "ood_conflicting_design_tradeoff",
+          "log_odds_api": 0.70831,
+          "prob_api": 0.67003,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood14d09cf7b6-ood-mechanics",
+          "root": "Ood14d09cf7b6",
+          "competency": "ood_compositional_mechanics",
+          "log_odds_api": 1.21867,
+          "prob_api": 0.77183,
+          "choice": "api"
+        },
+        {
+          "case_id": "Oodb822cf9dfe-ood-economy",
+          "root": "Oodb822cf9dfe",
+          "competency": "ood_multi_constraint_economy",
+          "log_odds_api": 4.35496,
+          "prob_api": 0.98732,
+          "choice": "api"
+        },
+        {
+          "case_id": "Oodb822cf9dfe-ood-frame-dag",
+          "root": "Oodb822cf9dfe",
+          "competency": "ood_frame_budget_dag",
+          "log_odds_api": 1.71263,
+          "prob_api": 0.84718,
+          "choice": "api"
+        },
+        {
+          "case_id": "Oodb822cf9dfe-ood-cross-file",
+          "root": "Oodb822cf9dfe",
+          "competency": "ood_cross_file_debug_contract",
+          "log_odds_api": 0.50245,
+          "prob_api": 0.62304,
+          "choice": "api"
+        },
+        {
+          "case_id": "Oodb822cf9dfe-ood-tradeoff",
+          "root": "Oodb822cf9dfe",
+          "competency": "ood_conflicting_design_tradeoff",
+          "log_odds_api": 0.70831,
+          "prob_api": 0.67003,
+          "choice": "api"
+        },
+        {
+          "case_id": "Oodb822cf9dfe-ood-mechanics",
+          "root": "Oodb822cf9dfe",
+          "competency": "ood_compositional_mechanics",
+          "log_odds_api": 1.21867,
+          "prob_api": 0.77183,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood21b9d3d55b-ood-economy",
+          "root": "Ood21b9d3d55b",
+          "competency": "ood_multi_constraint_economy",
+          "log_odds_api": 4.35496,
+          "prob_api": 0.98732,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood21b9d3d55b-ood-frame-dag",
+          "root": "Ood21b9d3d55b",
+          "competency": "ood_frame_budget_dag",
+          "log_odds_api": 1.71263,
+          "prob_api": 0.84718,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood21b9d3d55b-ood-cross-file",
+          "root": "Ood21b9d3d55b",
+          "competency": "ood_cross_file_debug_contract",
+          "log_odds_api": 0.50245,
+          "prob_api": 0.62304,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood21b9d3d55b-ood-tradeoff",
+          "root": "Ood21b9d3d55b",
+          "competency": "ood_conflicting_design_tradeoff",
+          "log_odds_api": 0.70831,
+          "prob_api": 0.67003,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood21b9d3d55b-ood-mechanics",
+          "root": "Ood21b9d3d55b",
+          "competency": "ood_compositional_mechanics",
+          "log_odds_api": 1.21867,
+          "prob_api": 0.77183,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood59d5b69396-ood-economy",
+          "root": "Ood59d5b69396",
+          "competency": "ood_multi_constraint_economy",
+          "log_odds_api": 4.35496,
+          "prob_api": 0.98732,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood59d5b69396-ood-frame-dag",
+          "root": "Ood59d5b69396",
+          "competency": "ood_frame_budget_dag",
+          "log_odds_api": 1.71263,
+          "prob_api": 0.84718,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood59d5b69396-ood-cross-file",
+          "root": "Ood59d5b69396",
+          "competency": "ood_cross_file_debug_contract",
+          "log_odds_api": 0.50245,
+          "prob_api": 0.62304,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood59d5b69396-ood-tradeoff",
+          "root": "Ood59d5b69396",
+          "competency": "ood_conflicting_design_tradeoff",
+          "log_odds_api": 0.70831,
+          "prob_api": 0.67003,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood59d5b69396-ood-mechanics",
+          "root": "Ood59d5b69396",
+          "competency": "ood_compositional_mechanics",
+          "log_odds_api": 1.21867,
+          "prob_api": 0.77183,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood1f1b0ef4e1-ood-economy",
+          "root": "Ood1f1b0ef4e1",
+          "competency": "ood_multi_constraint_economy",
+          "log_odds_api": 4.35496,
+          "prob_api": 0.98732,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood1f1b0ef4e1-ood-frame-dag",
+          "root": "Ood1f1b0ef4e1",
+          "competency": "ood_frame_budget_dag",
+          "log_odds_api": 1.71263,
+          "prob_api": 0.84718,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood1f1b0ef4e1-ood-cross-file",
+          "root": "Ood1f1b0ef4e1",
+          "competency": "ood_cross_file_debug_contract",
+          "log_odds_api": 0.50245,
+          "prob_api": 0.62304,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood1f1b0ef4e1-ood-tradeoff",
+          "root": "Ood1f1b0ef4e1",
+          "competency": "ood_conflicting_design_tradeoff",
+          "log_odds_api": 0.70831,
+          "prob_api": 0.67003,
+          "choice": "api"
+        },
+        {
+          "case_id": "Ood1f1b0ef4e1-ood-mechanics",
+          "root": "Ood1f1b0ef4e1",
+          "competency": "ood_compositional_mechanics",
+          "log_odds_api": 1.21867,
+          "prob_api": 0.77183,
+          "choice": "api"
+        }
+      ]
+    }
+  }
+}

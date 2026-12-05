@@ -1,0 +1,74 @@
+name: NEON-LUDO-02 CPU evidence
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      native_hex:
+        description: "Run pinned upstream native Hex parity and development panel"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  cpu-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e . pytest
+      - run: python -m pytest -q tests/test_neon02.py
+      - run: mkdir -p /tmp/neon02-evidence
+      - run: |
+          python -m gamejinn.neon02 \
+            --audit benchmarks/neon-ludo-01-datagoblin-lanes \
+            --notebook-pilot --output /tmp/neon02-evidence/audit-and-notebooks.json
+          python -m gamejinn.gar03 \
+            --train-seed 1111111111111111111111111111111111111111111111111111111111111111 \
+            --dev-seed 2222222222222222222222222222222222222222222222222222222222222222 \
+            --count 4 --repeats 5 --output /tmp/neon02-evidence/gar03-transfer.json
+          python - <<'PY'
+          import json, pathlib
+          p=pathlib.Path("/tmp/neon02-evidence")
+          a=json.loads((p/"audit-and-notebooks.json").read_text())
+          print("Handoff audit:",a["handoff_audit"])
+          rows=a["notebook_pilot"]["rows"]
+          print("Notebook certificate:", sum(r["certificate_pass"] for r in rows),"/",len(rows))
+          print("Full bytes:",sum(r["full_bytes"] for r in rows),"retained bytes:",sum(r["certificate_bytes"] for r in rows))
+          print("GAR03 transfer:",json.loads((p/"gar03-transfer.json").read_text())["summary"])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: neon-ludo-02-cpu-evidence
+          path: /tmp/neon02-evidence/
+  native-hex:
+    if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.native_hex)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CUDA_VISIBLE_DEVICES: ""
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: gameautoresearch/gameautoresearch.github.io
+          ref: 708509eb569a1c1f7dcbf2461801e8eee1fde1f1
+          path: upstream
+          sparse-checkout: |
+            simulators/hex
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e . numpy pytest
+      - run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: |
+          python -m gamejinn.hex03 --upstream upstream --build-dir /tmp/hex03 \
+            --output /tmp/hex03/native.json --panel
+      - uses: actions/upload-artifact@v4
+        with:
+          name: neon-ludo-02-native-hex
+          path: /tmp/hex03/native.json
