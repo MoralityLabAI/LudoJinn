@@ -37,3 +37,30 @@ def test_rejects_cycles_and_dead_ends():
     edge['next'] = 'missing'
     with pytest.raises(ValueError, match='dead end'):
         player.paths(game)
+
+
+def test_expansion_and_counterfactuals_are_exhaustively_verified():
+    records = player.load_expansion()
+    receipt = player.verify_expansion(records)
+    assert len(records) == 8
+    assert sum(row['trace_checks'] for row in receipt) == 32
+    assert all(row['base_paths'] == row['counterfactual_paths'] == 4 for row in receipt)
+    assert all(row['reachable_endings'] >= 2 for row in receipt)
+    assert all(row['base_score_optima'] != row['counterfactual_score_optima'] for row in receipt)
+    for record in records:
+        modified = player.variant(record)
+        for base, altered in zip(record['game']['transitions'], modified['transitions']):
+            assert {k: v for k, v in base.items() if k != 'score_delta'} == {
+                k: v for k, v in altered.items() if k != 'score_delta'}
+
+
+def test_expansion_rejects_false_trace_and_invalid_rule():
+    import copy
+    record = copy.deepcopy(player.load_expansion()[0])
+    record['contrasting_trajectories'][0]['counterfactual']['score'] += 1
+    with pytest.raises(ValueError, match='trace mismatch'):
+        player.verify_expansion([record])
+    record = copy.deepcopy(player.load_expansion()[0])
+    record['counterfactual']['score_adjustments'] = {'nonexistent': 1}
+    with pytest.raises(ValueError, match='existing actions'):
+        player.verify_expansion([record])
