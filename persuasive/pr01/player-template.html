@@ -38,7 +38,7 @@ function renderSimulation(message) {
   if(turn===game.turns) { const end=game.endings.find(e=>matches(e.when)); const p=document.createElement('p'); p.textContent='ENDING: '+end.id.replaceAll('_',' ')+' — restart to try another path.'; choices.append(p); return; }
   for(const action of game.actions.filter(a=>matches(a.when))) {
     const button=document.createElement('button'); button.textContent=action.id;
-    button.addEventListener('click',()=>{apply(action.delta);if(mode.value==='counterfactual') apply({score:game.counterfactual.score_adjustments[action.id] || 0}); for(const effect of game.effects) if(matches(effect.when)) apply(effect.delta);turn++;render(action.feedback);}); choices.append(button);
+    button.addEventListener('click',()=>{apply(action.delta);if(mode.value==='counterfactual') apply({score:game.counterfactual.score_adjustments[action.id] || 0}); for(const agent of (game.agents || [])) if(matches(agent.when)) apply(agent.delta); for(const effect of game.effects) if(matches(effect.when)) apply(effect.delta);turn++;render(action.feedback);}); choices.append(button);
   }
 }
 function restart(){record=records[Number(select.value)];game=record.game || record.simulation;const counterfactual=record.counterfactual || game.counterfactual;mode.disabled=!counterfactual;if(mode.disabled) mode.value='base'; state=game.initial;score=0;cost=0;simState=record.simulation ? {...game.initial} : null;turn=0;rule.textContent=mode.value==='counterfactual' ? 'Score adjustments per action: '+Object.entries(counterfactual.score_adjustments).map(([k,v])=>`${k} ${v>0?'+':''}${v}`).join(', ') : 'Original rules';render(game.title + (record.mechanics ? ' — '+record.mechanics : ' — choose an action.'));}

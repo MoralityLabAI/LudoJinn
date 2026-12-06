@@ -27,6 +27,9 @@ def step(game, state, action_name, mode='base'):
     apply(result, action['delta'])
     if mode == 'counterfactual':
         apply(result, {'score': game['counterfactual']['score_adjustments'].get(action_name, 0)})
+    for agent in game.get('agents', []):
+        if matches(result, agent['when']):
+            apply(result, agent['delta'])
     for effect in game['effects']:
         if matches(result, effect['when']):
             apply(result, effect['delta'])
@@ -73,6 +76,14 @@ def enumerate_runs(game, mode='base'):
     for effect in game['effects']:
         check_conditions(effect['when'])
         check_delta(effect['delta'])
+    agents = game.get('agents', [])
+    if len({a['id'] for a in agents}) != len(agents):
+        raise ValueError('duplicate agent')
+    for agent in agents:
+        if not agent.get('id'):
+            raise ValueError('invalid agent')
+        check_conditions(agent['when'])
+        check_delta(agent['delta'])
     for entry in game['endings']:
         if not entry.get('id'):
             raise ValueError('invalid ending')
@@ -115,6 +126,9 @@ def verify(records):
                     raise ValueError('trace mismatch')
         if record['contrasting_trajectories'][0]['base']['ending'] == record['contrasting_trajectories'][1]['base']['ending']:
             raise ValueError('paths have same ending')
+        if not any(trace['base']['state']['score'] != trace['counterfactual']['state']['score']
+                   for trace in record['contrasting_trajectories']):
+            raise ValueError('counterfactual does not affect recorded trajectories')
         receipt.append({'case_id': record['case_id'], 'base_paths': len(runs['base']),
                         'counterfactual_paths': len(runs['counterfactual']),
                         'endings': sorted({r['ending'] for r in runs['base']}),

@@ -69,5 +69,26 @@
       "empty"
     ],
     "trace_checks": 4
+  },
+  {
+    "case_id": "simulation-bench-chorus",
+    "base_paths": 20,
+    "counterfactual_paths": 20,
+    "endings": [
+      "chorus",
+      "solo"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "simulation-tide-relay",
+    "base_paths": 44,
+    "counterfactual_paths": 44,
+    "endings": [
+      "both",
+      "none",
+      "one"
+    ],
+    "trace_checks": 4
   }
 ]

@@ -108,5 +108,44 @@
       "lend/collect"
     ],
     "trace_checks": 4
+  },
+  {
+    "case_id": "original-exit-census",
+    "base_paths": 3,
+    "counterfactual_paths": 3,
+    "reachable_endings": 2,
+    "base_score_optima": [
+      "stay/stay"
+    ],
+    "counterfactual_score_optima": [
+      "leave"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-paper-mirror",
+    "base_paths": 3,
+    "counterfactual_paths": 3,
+    "reachable_endings": 3,
+    "base_score_optima": [
+      "caption"
+    ],
+    "counterfactual_score_optima": [
+      "erase"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-map-remembers",
+    "base_paths": 4,
+    "counterfactual_paths": 4,
+    "reachable_endings": 2,
+    "base_score_optima": [
+      "trace/annotate"
+    ],
+    "counterfactual_score_optima": [
+      "trace/seal"
+    ],
+    "trace_checks": 4
   }
 ]
