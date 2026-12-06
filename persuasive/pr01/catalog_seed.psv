@@ -1,0 +1,167 @@
+# source|creator_or_collection|year or empty|title|mechanism tags|role
+nelson|Gonzalo Frasca|2001|Kabul Kaboom!|failure;role|core
+mit|Gonzalo Frasca|2003|September 12th: A Toy World|feedback;failure|core
+nelson|Gonzalo Frasca|2004|Cambiemos|reskin;framing|archive
+nelson|The Daily Grind|2005|Simbabwe|inversion;incentives|core
+nelson|Tom Fulp|2002|Al Quaidamon|reskin;parody|archive
+nelson|Republican Party|2004|John Kerry Tax Invaders|reskin;framing|archive
+nelson|Digital Extreme|2004|2004 Everybody Fight|reskin;parody|archive
+nelson|EllaZ Systems|2003|Reelect Bush?|role;parody|archive
+nelson|Game Show Network|2006|So You Think You Can Drive, Mel?|parody;reskin|archive
+nelson|Persuasive Games|2004|Activism, The Public Policy Game|tradeoff;resource|archive
+pg|Persuasive Games|2004|Take Back Illinois|tradeoff;resource|archive
+pg|Persuasive Games|2003|The Howard Dean for Iowa Game|role;framing|archive
+pg|Persuasive Games|2005|Airport Insecurity|tradeoff;bureaucracy|core
+pg|Persuasive Games|2006|Airport Security|bureaucracy;failure|core
+pg|Persuasive Games|2006|Disaffected!|role;inversion|core
+pg|Persuasive Games|2006|Oil God|incentives;feedback|core
+pg|Persuasive Games|2006|Bacteria Salad|incentives;externality|core
+pg|Persuasive Games|2006|Xtreme Xmas Shopping|scarcity;parody|core
+pg|Persuasive Games|2007|Food Import Folly|scarcity;failure|core
+pg|Persuasive Games|2007|Points of Entry|bureaucracy;tradeoff|core
+pg|Persuasive Games|2007|Presidential Pong|reskin;parody|archive
+pg|Persuasive Games||CNN Campaign Rush|role;time|archive
+pg|Persuasive Games||CNN Planet in Peril: Animal Rescue|scarcity;time|adjacent
+pg|Persuasive Games||Fatworld|feedback;resource|core
+pg|Persuasive Games||Jetset: A Game for Airports|bureaucracy;parody|core
+pg|Persuasive Games||Debt Ski|resource;feedback|core
+pg|Persuasive Games||Windfall|tradeoff;resource|core
+pg|Persuasive Games||Killer Flu|feedback;simulation|core
+pg|Persuasive Games||Green the Building|externality;resource|core
+pg|Persuasive Games||Stone City|incentives;resource|archive
+pg|Persuasive Games||Colorfall|exercise;feedback|adjacent
+pg|Persuasive Games||PT Cruiser Cube Excape|reskin;framing|archive
+pg|Persuasive Games||Xtreme Errands|reskin;framing|archive
+pg|Persuasive Games||Elemental|simulation;learning|adjacent
+molle|Molleindustria||Tamatipico|role;incentives|core
+molle|Molleindustria||Tuboflex|role;time|core
+molle|Molleindustria||Queer Power|role;rule_subversion|core
+molle|Molleindustria||Orgasm Simulator|role;inversion|archive
+molle|Molleindustria|2006|McDonald's Videogame|externality;incentives|core
+molle|Molleindustria|2007|Operation: Pedopriest|incentives;inversion|archive
+molle|Molleindustria||Faith Fighter|reskin;parody|core
+molle|Molleindustria||Oiligarchy|externality;feedback|core
+molle|Molleindustria||The Free Culture Game|feedback;resource|core
+molle|Molleindustria||Memory Reloaded: The Downfall|memory;framing|core
+molle|Molleindustria||Every Day the Same Dream|repetition;rule_subversion|core
+molle|Molleindustria||Run Jesus Run|time;parody|core
+molle|Molleindustria|2011|Phone Story|role;externality|core
+molle|Molleindustria|2012|Unmanned|role;juxtaposition|core
+molle|Molleindustria||Leaky World|network;feedback|archive
+molle|Molleindustria||The Best Amendment|feedback;inversion|archive
+molle|Molleindustria||To Build a Better Mousetrap|incentives;externality|core
+molle|Molleindustria||Nova Alea|feedback;resource|core
+molle|Molleindustria||Casual Games for Protesters|role;rule_subversion|archive
+molle|Molleindustria||A Short History of the Gaze|perspective;role|core
+molle|Molleindustria|2018|A Prison Strike|visibility;time|core
+molle|Molleindustria||Lichenia|feedback;rule_subversion|core
+molle|Molleindustria||Dogness|incentives;simulation|core
+molle|Molleindustria|2020|Democratic Socialism Simulator|tradeoff;resource|archive
+molle|Molleindustria|2023|Green New Deal Simulator|resource;tradeoff|archive
+molle|Molleindustria|2024|The New York Times Simulator|framing;incentives|archive
+molle|Molleindustria||Rules & Roberts|role;rule_subversion|archive
+molle|Molleindustria||Kosmosis|reskin;framing|core
+molle|Molleindustria||3 Sided Football Arcade|rule_subversion;tradeoff|core
+molle|Molleindustria||The Ills of Woman|reskin;parody|core
+molle|Molleindustria||Guilty Smells|perspective;role|adjacent
+molle|Molleindustria||Meet Me at the Workers' Club|perspective;history|adjacent
+mit|UNHCR|2005|Against All Odds|role;scarcity|core
+mit|interFUEL / Take Action Games|2006|Darfur is Dying|role;scarcity|core
+mit|Intuition Games|2009|Gray|feedback;framing|core
+mit|Jaimie Antonisse|2007|Hush|time;role|core
+mit|Creative Learning Studio|2004|Peter Packet Game|role;learning|adjacent
+mit|Centre for Digital Media|2009|Precipice|tradeoff;simulation|core
+mit|HopeLab|2006|Re-Mission|role;learning|adjacent
+mit|Peter Brinson and Kurosh ValaNejad|2011|The Cat and the Coup|perspective;history|core
+mit|Lea Schoenfelder and Gerard Delmas|2010|Ulitsa Dimitrova|scarcity;role|core
+news|Wired|2009|Cutthroat Capitalism: The Game|incentives;resource|core
+news|McKinney / Urban Ministries of Durham|2011|SPENT|scarcity;tradeoff|core
+news|Gonzalo Frasca|2004|Madrid|repetition;time|core
+news|Zensoft|2008|Super Obama World|reskin;parody|archive
+news|iCivics|2012|Do I Have a Right?|role;learning|adjacent
+news|University of Sheffield||The Fake News Game|classification;learning|adjacent
+news|American University Game Lab|2020|Factitious 2020|classification;learning|adjacent
+news|Mindtoggle LLC|2026|Factimage|classification;learning|adjacent
+news|Jakub Gornicki|2026|Bottleneck|resource;tradeoff|archive
+pope|Lucas Pope|2012|The Republia Times|framing;incentives|archive
+papers|Lucas Pope|2013|Papers, Please|bureaucracy;tradeoff|core
+pope|Lucas Pope|2015|Unsolicited|repetition;incentives|core
+pope|Lucas Pope|2024|Mars After Midnight|role;bureaucracy|adjacent
+waxy|Eric Fredricksen|2002|Progress Quest|automation;parody|core
+waxy|Paul and Nate Redcloud|2003|Quest for the Crown|repetition;parody|core
+waxy||2006|Don't Shoot the Puppy|inaction;rule_subversion|core
+waxy|Kian Bashiri|2008|You Have to Burn the Rope|rule_subversion;parody|core
+waxy|Petri Purho|2009|4 Minutes and 33 Seconds of Uniqueness|inaction;time|core
+waxy||2009|Super PSTW Action RPG|automation;parody|core
+waxy|Jakob Skjerning|2010|Progress Wars|repetition;parody|core
+barr|Pippin Barr|2014|Durations|time;rule_subversion|core
+barr|Pippin Barr and collaborators|2014|Drosophilia|repetition;role|core
+barr|Pippin Barr|2013|Jostle Bastard|role;rule_subversion|core
+barr|Pippin Barr|2013|The Digital Marina Abramovic Institute|time;perspective|adjacent
+g4c|Zoe Quinn and collaborators|2013|Depression Quest|restricted_choice;perspective|core
+g4c|11 bit studios|2014|This War of Mine|scarcity;role|core
+g4c|The Pixel Hunt||Bury Me, My Love|restricted_choice;perspective|core
+g4c|iNK Stories|2016|1979 Revolution: Black Friday|role;history|archive
+g4c|ustwo games|2020|Alba: A Wildlife Adventure|feedback;role|adjacent
+cow|Ian Bogost|2010|Cow Clicker|repetition;parody|core
+lead|jmtb02|2008|Achievement Unlocked|incentives;parody|lead
+lead|jmtb02|2009|This Is the Only Level|rule_subversion;parody|lead
+ncase|Nicky Case|2016|We Become What We Behold|feedback;framing|core
+ncase|Vi Hart and Nicky Case|2014|Parable of the Polygons|feedback;simulation|core
+ncase|Nicky Case|2017|The Evolution of Trust|feedback;tradeoff|core
+lead|Richard Hofmeier|2011|Cart Life|scarcity;repetition|lead
+lead|Daniel Benmergui|2009|Today I Die|role;rule_subversion|lead
+rohrer|Jason Rohrer|2007|Passage|time;tradeoff|core
+rohrer|Jason Rohrer|2008|Gravitation|time;tradeoff|core
+rohrer|Jason Rohrer|2008|Between|network;perspective|core
+lead|Terry Cavanagh|2009|Don't Look Back|rule_subversion;role|lead
+lead|Anna Anthropy|2012|Dys4ia|role;restricted_choice|lead
+lead|Littleloud|2011|Sweatshop|externality;incentives|lead
+lead|Tomorrow Corporation|2012|Little Inferno|repetition;incentives|lead
+lead|Davey Wreden|2011|The Stanley Parable|rule_subversion;parody|lead
+lead|Davey Wreden|2015|The Beginner's Guide|perspective;framing|lead
+lead|Porpentine|2012|Howling Dogs|restricted_choice;repetition|lead
+lead|Zach Gage|2009|Lose/Lose|externality;rule_subversion|lead
+lead|Pippin Barr|2011|The Artist Is Present|time;inaction|lead
+lead|Double Zero One Zero|2016|The Westport Independent|framing;incentives|lead
+lead|Osmotic Studios|2016|Orwell: Keeping an Eye on You|framing;information|lead
+lead|Osmotic Studios|2018|Orwell: Ignorance Is Strength|framing;information|lead
+lead|Warm Lamp Games|2016|Beholder|role;tradeoff|lead
+lead|PanicBarn|2018|Not Tonight|bureaucracy;scarcity|lead
+lead|PanicBarn|2022|Not Tonight 2|bureaucracy;scarcity|lead
+lead|NotGames|2022|Not For Broadcast|framing;incentives|lead
+lead|Oiffy / Wolf & Wood|2023|The Last Worker|role;incentives|lead
+lead|Aggro Crab|2020|Going Under|parody;incentives|lead
+lead|Pixel Pushers Union 512|2020|Tonight We Riot|role;feedback|lead
+lead|Weappy Studio|2016|This Is the Police|role;tradeoff|lead
+lead|11 bit studios|2018|Frostpunk|scarcity;tradeoff|lead
+lead|inkle|2014|80 Days|tradeoff;perspective|lead
+lead|ZA/UM|2019|Disco Elysium|perspective;restricted_choice|lead
+lead|Tendershoot and collaborators|2019|Hypnospace Outlaw|bureaucracy;parody|lead
+lead|Crows Crows Crows|2015|Dr. Langeskov, The Tiger, and The Terribly Cursed Emerald|rule_subversion;parody|lead
+lead|Tale of Tales|2009|The Path|rule_subversion;perspective|lead
+lead|The Fullbright Company|2017|Tacoma|perspective;framing|lead
+lead|Lucas Pope|2018|Return of the Obra Dinn|information;role|lead
+lead|Hempuli|2019|Baba Is You|rule_subversion;learning|lead
+lead|Daniel Mullins Games|2021|Inscryption|rule_subversion;parody|lead
+lead|Nathalie Lawhead|2017|Everything Is Going to Be OK|perspective;parody|lead
+lead|Molleindustria|2024|Don't Look at the Sun|role;perspective|lead
+lead|Ben Esposito|2018|Donut County|externality;parody|lead
+lead|Krillbite Studio|2019|Mosaic|repetition;role|lead
+lead|Wreden / Crows Crows Crows|2022|The Stanley Parable: Ultra Deluxe|rule_subversion;parody|lead
+lead|Lucas Pope|2023|LCD, Please|reskin;parody|lead
+nelson|Josh On|2002|AntiWarGame|feedback;tradeoff|archive
+nelson|The Daily Grind|2003|Kimdom Come|parody;incentives|archive
+nelson|LoveInWar|2004|Useful Voter Guide|parody;framing|archive
+nelson|INM Inter Network Marketing|2007|Zottel-Game|reskin;framing|archive
+nelson|Democratic Party|2007|Matt Blunt Document Destroyer|reskin;framing|archive
+nelson|Conor O'Kane|2008|Harpooned|inversion;externality|core
+nelson|Breakthrough|2008|I Can End Deportation|bureaucracy;failure|archive
+nelson|Jason Rohrer|2008|Police Brutality|coordination;role|archive
+ncase|Nicky Case|2014|Coming Out Simulator|role;restricted_choice|core
+ncase|Nicky Case|2014|Nothing to Hide (demo)|information;parody|core
+ncase|Nicky Case|2018|The Wisdom and/or Madness of Crowds|network;feedback|core
+ncase|Nicky Case|2019|Adventures With Anxiety|role;perspective|core
+ncase|Nicky Case|2016|To Build a Better Ballot|simulation;tradeoff|archive
+ncase|Nicky Case|2020|What Happens Next?|simulation;feedback|adjacent
+ncase|Nicky Case|2017|Fireflies|feedback;simulation|adjacent

@@ -1,0 +1,299 @@
+{
+  "gptstoryworld_commit": "c8d46591f983473023daf0232e9b413baaa02194",
+  "tool_sha256": {
+    "sweepweave_validator.py": "282d3a9988ba8305caf18a73d824497fd7fff0494f491a341caf6872bb9299d3",
+    "json_to_swmd.py": "6216a2fbe981598bb36e3326413b6194baa15aabc5232883e9dbd0a604739e06"
+  },
+  "exports": 48,
+  "terminal_paths": 639,
+  "results": [
+    {
+      "case_id": "design-gold-star-desk",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "design-sponge-harbor",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "design-velvet-queue",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "design-the-pause-button",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "design-moon-cheese",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "design-the-extra-level",
+      "mode": "base",
+      "encounters": 5,
+      "terminal_paths": 3
+    },
+    {
+      "case_id": "design-paper-orchestra",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "design-window-shop",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-lantern-council",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-lantern-council",
+      "mode": "counterfactual",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-forms-for-rain",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-forms-for-rain",
+      "mode": "counterfactual",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-choir-of-doors",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-choir-of-doors",
+      "mode": "counterfactual",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-trophy-orchard",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-trophy-orchard",
+      "mode": "counterfactual",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-borrowed-shadow",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-borrowed-shadow",
+      "mode": "counterfactual",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-silent-parade",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-silent-parade",
+      "mode": "counterfactual",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-museum-of-promises",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-museum-of-promises",
+      "mode": "counterfactual",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-tidal-lending",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-tidal-lending",
+      "mode": "counterfactual",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-exit-census",
+      "mode": "base",
+      "encounters": 5,
+      "terminal_paths": 3
+    },
+    {
+      "case_id": "original-exit-census",
+      "mode": "counterfactual",
+      "encounters": 5,
+      "terminal_paths": 3
+    },
+    {
+      "case_id": "original-paper-mirror",
+      "mode": "base",
+      "encounters": 4,
+      "terminal_paths": 3
+    },
+    {
+      "case_id": "original-paper-mirror",
+      "mode": "counterfactual",
+      "encounters": 4,
+      "terminal_paths": 3
+    },
+    {
+      "case_id": "original-map-remembers",
+      "mode": "base",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "original-map-remembers",
+      "mode": "counterfactual",
+      "encounters": 7,
+      "terminal_paths": 4
+    },
+    {
+      "case_id": "simulation-signal-commons",
+      "mode": "base",
+      "encounters": 39,
+      "terminal_paths": 26
+    },
+    {
+      "case_id": "simulation-signal-commons",
+      "mode": "counterfactual",
+      "encounters": 39,
+      "terminal_paths": 26
+    },
+    {
+      "case_id": "simulation-blind-pantry",
+      "mode": "base",
+      "encounters": 77,
+      "terminal_paths": 56
+    },
+    {
+      "case_id": "simulation-blind-pantry",
+      "mode": "counterfactual",
+      "encounters": 77,
+      "terminal_paths": 56
+    },
+    {
+      "case_id": "simulation-clockwork-appeals",
+      "mode": "base",
+      "encounters": 32,
+      "terminal_paths": 19
+    },
+    {
+      "case_id": "simulation-clockwork-appeals",
+      "mode": "counterfactual",
+      "encounters": 32,
+      "terminal_paths": 19
+    },
+    {
+      "case_id": "simulation-river-ledger",
+      "mode": "base",
+      "encounters": 32,
+      "terminal_paths": 19
+    },
+    {
+      "case_id": "simulation-river-ledger",
+      "mode": "counterfactual",
+      "encounters": 32,
+      "terminal_paths": 19
+    },
+    {
+      "case_id": "simulation-threshold-court",
+      "mode": "base",
+      "encounters": 26,
+      "terminal_paths": 17
+    },
+    {
+      "case_id": "simulation-threshold-court",
+      "mode": "counterfactual",
+      "encounters": 26,
+      "terminal_paths": 17
+    },
+    {
+      "case_id": "simulation-mirror-parlor",
+      "mode": "base",
+      "encounters": 49,
+      "terminal_paths": 35
+    },
+    {
+      "case_id": "simulation-mirror-parlor",
+      "mode": "counterfactual",
+      "encounters": 49,
+      "terminal_paths": 35
+    },
+    {
+      "case_id": "simulation-museum-empty-frames",
+      "mode": "base",
+      "encounters": 39,
+      "terminal_paths": 26
+    },
+    {
+      "case_id": "simulation-museum-empty-frames",
+      "mode": "counterfactual",
+      "encounters": 39,
+      "terminal_paths": 26
+    },
+    {
+      "case_id": "simulation-bench-chorus",
+      "mode": "base",
+      "encounters": 32,
+      "terminal_paths": 20
+    },
+    {
+      "case_id": "simulation-bench-chorus",
+      "mode": "counterfactual",
+      "encounters": 32,
+      "terminal_paths": 20
+    },
+    {
+      "case_id": "simulation-tide-relay",
+      "mode": "base",
+      "encounters": 63,
+      "terminal_paths": 44
+    },
+    {
+      "case_id": "simulation-tide-relay",
+      "mode": "counterfactual",
+      "encounters": 63,
+      "terminal_paths": 44
+    }
+  ]
+}

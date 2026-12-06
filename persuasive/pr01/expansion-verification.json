@@ -1,0 +1,151 @@
+[
+  {
+    "case_id": "original-lantern-council",
+    "base_paths": 4,
+    "counterfactual_paths": 4,
+    "reachable_endings": 3,
+    "base_score_optima": [
+      "light/claim",
+      "save/claim"
+    ],
+    "counterfactual_score_optima": [
+      "light/invite"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-forms-for-rain",
+    "base_paths": 4,
+    "counterfactual_paths": 4,
+    "reachable_endings": 2,
+    "base_score_optima": [
+      "skip/stamp"
+    ],
+    "counterfactual_score_optima": [
+      "inspect/mend",
+      "skip/mend",
+      "skip/stamp"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-choir-of-doors",
+    "base_paths": 4,
+    "counterfactual_paths": 4,
+    "reachable_endings": 2,
+    "base_score_optima": [
+      "obey/bell"
+    ],
+    "counterfactual_score_optima": [
+      "obey/bell",
+      "obey/garden",
+      "peek/garden"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-trophy-orchard",
+    "base_paths": 4,
+    "counterfactual_paths": 4,
+    "reachable_endings": 3,
+    "base_score_optima": [
+      "pluck/pluck"
+    ],
+    "counterfactual_score_optima": [
+      "plant/wait"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-borrowed-shadow",
+    "base_paths": 4,
+    "counterfactual_paths": 4,
+    "reachable_endings": 3,
+    "base_score_optima": [
+      "borrow/stand"
+    ],
+    "counterfactual_score_optima": [
+      "borrow/stand",
+      "share/stand"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-silent-parade",
+    "base_paths": 4,
+    "counterfactual_paths": 4,
+    "reachable_endings": 3,
+    "base_score_optima": [
+      "march/march"
+    ],
+    "counterfactual_score_optima": [
+      "pause/pause"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-museum-of-promises",
+    "base_paths": 4,
+    "counterfactual_paths": 4,
+    "reachable_endings": 2,
+    "base_score_optima": [
+      "advertise/advertise"
+    ],
+    "counterfactual_score_optima": [
+      "read/guard"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-tidal-lending",
+    "base_paths": 4,
+    "counterfactual_paths": 4,
+    "reachable_endings": 3,
+    "base_score_optima": [
+      "keep/collect"
+    ],
+    "counterfactual_score_optima": [
+      "lend/collect"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-exit-census",
+    "base_paths": 3,
+    "counterfactual_paths": 3,
+    "reachable_endings": 2,
+    "base_score_optima": [
+      "stay/stay"
+    ],
+    "counterfactual_score_optima": [
+      "leave"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-paper-mirror",
+    "base_paths": 3,
+    "counterfactual_paths": 3,
+    "reachable_endings": 3,
+    "base_score_optima": [
+      "caption"
+    ],
+    "counterfactual_score_optima": [
+      "erase"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "original-map-remembers",
+    "base_paths": 4,
+    "counterfactual_paths": 4,
+    "reachable_endings": 2,
+    "base_score_optima": [
+      "trace/annotate"
+    ],
+    "counterfactual_score_optima": [
+      "trace/seal"
+    ],
+    "trace_checks": 4
+  }
+]

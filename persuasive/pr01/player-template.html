@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameJinn Microgames</title><style>
+:root{color-scheme:dark}body{background:#17182a;color:#f7e8c9;font:18px monospace;max-width:760px;margin:2rem auto;padding:0 1rem}main{border:4px solid #e5bb68;background:#30304c;padding:1.4rem;box-shadow:8px 8px #11111c}h1{color:#ffcf70;font-size:1.6rem}button,select{font:inherit;background:#46547a;color:#fff;border:3px solid #9fd2bf;padding:.6rem;margin:.3rem;cursor:pointer}button:hover,button:focus{background:#6e7390}#screen{border:4px solid #111;background:#1c243c;min-height:5rem;padding:1rem;line-height:1.5}#stats{color:#9fd2bf}small{line-height:1.5}canvas{width:100%;max-width:480px;height:auto;image-rendering:pixelated;border:4px solid #111;background:#1c243c;display:block}
+</style></head><body><main><h1>GAMEJINN MICROGAMES</h1><label for="game">Game</label> <select id="game"></select><label for="mode">Rules</label> <select id="mode"><option value="base">Original</option><option value="counterfactual">Counterfactual</option></select><button id="restart">Restart</button><p id="rule"></p><canvas id="scene" width="160" height="64" aria-label="Pixel scene showing player and game state"></canvas><p id="stats"></p><div id="screen" aria-live="polite"></div><div id="choices"></div><p><small>Each action advances a deterministic graph. Score and cost use the authored rules; try both rule sets and replay different paths.</small></p></main><script>
+'use strict';
+const data = __GAME_DATA__;
+const records = data.original.map(game => ({game})).concat(data.expansion, data.simulations);
+const select = document.getElementById('game'), mode = document.getElementById('mode'), screen = document.getElementById('screen');
+const choices = document.getElementById('choices'), stats = document.getElementById('stats'), rule = document.getElementById('rule');
+const ctx = document.getElementById('scene').getContext('2d');
+let record, game, state, score, cost, simState, turn;
+for (const [i, r] of records.entries()) { const o = document.createElement('option'); o.value=i; o.textContent=(r.game || r.simulation).title; select.append(o); }
+function draw() {
+  ctx.fillStyle='#1c243c';ctx.fillRect(0,0,160,64);ctx.fillStyle='#46547a';ctx.fillRect(0,48,160,16);
+  ctx.fillStyle='#e5bb68';ctx.fillRect(24,24,12,12);ctx.fillStyle='#9fd2bf';ctx.fillRect(22,36,16,12);
+  ctx.fillStyle='#d97779';ctx.fillRect(94,28,24,20);ctx.fillStyle='#f7e8c9';ctx.fillRect(100,33,12,8);
+  const mark = Array.from(state).reduce((n,c)=>n+c.charCodeAt(0),0)%8;
+  ctx.fillStyle='#9fd2bf'; for(let i=0;i<=mark;i++) ctx.fillRect(54+i*5,12,3,3);
+}
+function render(message) {
+  if (record.simulation) return renderSimulation(message);
+  screen.textContent = message; stats.textContent = `SCORE ${score}   COST ${cost}   STATE ${state}`; draw();
+  choices.replaceChildren();
+  if (game.terminal.includes(state)) { const p=document.createElement('p'); p.textContent='ENDING: '+state.replaceAll('_',' ')+' — restart to try another path.'; choices.append(p); return; }
+  for (const edge of game.transitions.filter(e => e.state === state)) {
+    const button=document.createElement('button'); button.textContent=edge.action;
+    button.addEventListener('click', () => { const adjustments = mode.value === 'counterfactual' ? record.counterfactual.score_adjustments : {}; score+=edge.score_delta+(adjustments[edge.action] || 0); cost+=edge.cost_delta; state=edge.next; render(edge.feedback); }); choices.append(button);
+  }
+}
+function matches(conditions) { return conditions.every(c => c.op==='ge' ? simState[c.var]>=c.value : c.op==='le' ? simState[c.var]<=c.value : simState[c.var]===c.value); }
+function apply(delta) { for(const [key,value] of Object.entries(delta)) simState[key]+=value; }
+function renderSimulation(message) {
+  screen.textContent=message; state='turn '+turn; draw();
+  const shown=Object.keys(simState).filter(key=>game.visible.includes(key) || (game.reveal[key] && simState[game.reveal[key]]>0));
+  stats.textContent=`TURN ${turn}/${game.turns}   `+shown.map(key=>`${key.toUpperCase()} ${simState[key]}`).join('   ');
+  choices.replaceChildren();
+  if(turn===game.turns) { const end=game.endings.find(e=>matches(e.when)); const p=document.createElement('p'); p.textContent='ENDING: '+end.id.replaceAll('_',' ')+' — restart to try another path.'; choices.append(p); return; }
+  for(const action of game.actions.filter(a=>matches(a.when))) {
+    const button=document.createElement('button'); button.textContent=action.id;
+    button.addEventListener('click',()=>{apply(action.delta);if(mode.value==='counterfactual') apply({score:game.counterfactual.score_adjustments[action.id] || 0}); for(const agent of (game.agents || [])) if(matches(agent.when)) apply(agent.delta); for(const effect of game.effects) if(matches(effect.when)) apply(effect.delta);turn++;render(action.feedback);}); choices.append(button);
+  }
+}
+function restart(){record=records[Number(select.value)];game=record.game || record.simulation;const counterfactual=record.counterfactual || game.counterfactual;mode.disabled=!counterfactual;if(mode.disabled) mode.value='base'; state=game.initial;score=0;cost=0;simState=record.simulation ? {...game.initial} : null;turn=0;rule.textContent=mode.value==='counterfactual' ? 'Score adjustments per action: '+Object.entries(counterfactual.score_adjustments).map(([k,v])=>`${k} ${v>0?'+':''}${v}`).join(', ') : 'Original rules';render(game.title + (record.mechanics ? ' — '+record.mechanics : ' — choose an action.'));}
+select.addEventListener('change',restart);mode.addEventListener('change',restart);document.getElementById('restart').addEventListener('click',restart);restart();
+</script></body></html>
