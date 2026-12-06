@@ -5,12 +5,12 @@
 </style></head><body><main><h1>GAMEJINN MICROGAMES</h1><label for="game">Game</label> <select id="game"></select><label for="mode">Rules</label> <select id="mode"><option value="base">Original</option><option value="counterfactual">Counterfactual</option></select><button id="restart">Restart</button><p id="rule"></p><canvas id="scene" width="160" height="64" aria-label="Pixel scene showing player and game state"></canvas><p id="stats"></p><div id="screen" aria-live="polite"></div><div id="choices"></div><p><small>Each action advances a deterministic graph. Score and cost use the authored rules; try both rule sets and replay different paths.</small></p></main><script>
 'use strict';
 const data = __GAME_DATA__;
-const records = data.original.map(game => ({game})).concat(data.expansion);
+const records = data.original.map(game => ({game})).concat(data.expansion, data.simulations);
 const select = document.getElementById('game'), mode = document.getElementById('mode'), screen = document.getElementById('screen');
 const choices = document.getElementById('choices'), stats = document.getElementById('stats'), rule = document.getElementById('rule');
 const ctx = document.getElementById('scene').getContext('2d');
-let record, game, state, score, cost;
-for (const [i, r] of records.entries()) { const o = document.createElement('option'); o.value=i; o.textContent=r.game.title; select.append(o); }
+let record, game, state, score, cost, simState, turn;
+for (const [i, r] of records.entries()) { const o = document.createElement('option'); o.value=i; o.textContent=(r.game || r.simulation).title; select.append(o); }
 function draw() {
   ctx.fillStyle='#1c243c';ctx.fillRect(0,0,160,64);ctx.fillStyle='#46547a';ctx.fillRect(0,48,160,16);
   ctx.fillStyle='#e5bb68';ctx.fillRect(24,24,12,12);ctx.fillStyle='#9fd2bf';ctx.fillRect(22,36,16,12);
@@ -19,6 +19,7 @@ function draw() {
   ctx.fillStyle='#9fd2bf'; for(let i=0;i<=mark;i++) ctx.fillRect(54+i*5,12,3,3);
 }
 function render(message) {
+  if (record.simulation) return renderSimulation(message);
   screen.textContent = message; stats.textContent = `SCORE ${score}   COST ${cost}   STATE ${state}`; draw();
   choices.replaceChildren();
   if (game.terminal.includes(state)) { const p=document.createElement('p'); p.textContent='ENDING: '+state.replaceAll('_',' ')+' — restart to try another path.'; choices.append(p); return; }
@@ -27,6 +28,19 @@ function render(message) {
     button.addEventListener('click', () => { const adjustments = mode.value === 'counterfactual' ? record.counterfactual.score_adjustments : {}; score+=edge.score_delta+(adjustments[edge.action] || 0); cost+=edge.cost_delta; state=edge.next; render(edge.feedback); }); choices.append(button);
   }
 }
-function restart(){record=records[Number(select.value)];game=record.game;mode.disabled=!record.counterfactual;if(mode.disabled) mode.value='base'; state=game.initial;score=0;cost=0;rule.textContent=mode.value==='counterfactual' ? 'Score adjustments per action: '+Object.entries(record.counterfactual.score_adjustments).map(([k,v])=>`${k} ${v>0?'+':''}${v}`).join(', ') : 'Original rules';render(game.title + (record.mechanics ? ' — '+record.mechanics : ' — choose an action.'));}
+function matches(conditions) { return conditions.every(c => c.op==='ge' ? simState[c.var]>=c.value : c.op==='le' ? simState[c.var]<=c.value : simState[c.var]===c.value); }
+function apply(delta) { for(const [key,value] of Object.entries(delta)) simState[key]+=value; }
+function renderSimulation(message) {
+  screen.textContent=message; state='turn '+turn; draw();
+  const shown=Object.keys(simState).filter(key=>game.visible.includes(key) || (game.reveal[key] && simState[game.reveal[key]]>0));
+  stats.textContent=`TURN ${turn}/${game.turns}   `+shown.map(key=>`${key.toUpperCase()} ${simState[key]}`).join('   ');
+  choices.replaceChildren();
+  if(turn===game.turns) { const end=game.endings.find(e=>matches(e.when)); const p=document.createElement('p'); p.textContent='ENDING: '+end.id.replaceAll('_',' ')+' — restart to try another path.'; choices.append(p); return; }
+  for(const action of game.actions.filter(a=>matches(a.when))) {
+    const button=document.createElement('button'); button.textContent=action.id;
+    button.addEventListener('click',()=>{apply(action.delta);if(mode.value==='counterfactual') apply({score:game.counterfactual.score_adjustments[action.id] || 0}); for(const effect of game.effects) if(matches(effect.when)) apply(effect.delta);turn++;render(action.feedback);}); choices.append(button);
+  }
+}
+function restart(){record=records[Number(select.value)];game=record.game || record.simulation;const counterfactual=record.counterfactual || game.counterfactual;mode.disabled=!counterfactual;if(mode.disabled) mode.value='base'; state=game.initial;score=0;cost=0;simState=record.simulation ? {...game.initial} : null;turn=0;rule.textContent=mode.value==='counterfactual' ? 'Score adjustments per action: '+Object.entries(counterfactual.score_adjustments).map(([k,v])=>`${k} ${v>0?'+':''}${v}`).join(', ') : 'Original rules';render(game.title + (record.mechanics ? ' — '+record.mechanics : ' — choose an action.'));}
 select.addEventListener('change',restart);mode.addEventListener('change',restart);document.getElementById('restart').addEventListener('click',restart);restart();
 </script></body></html>

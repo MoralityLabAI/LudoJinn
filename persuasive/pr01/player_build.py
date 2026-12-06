@@ -1,9 +1,13 @@
 """Verify and package the original and expanded game graphs for offline play."""
 import copy
+import importlib.util
 import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+_spec = importlib.util.spec_from_file_location('persuasion_simulation', HERE / 'simulation.py')
+simulation = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(simulation)
 
 
 def paths(game):
@@ -51,6 +55,10 @@ def load():
 
 def load_expansion():
     return [json.loads(line) for line in (HERE / 'original-expansion.jsonl').read_text(encoding='utf-8').splitlines()]
+
+
+def load_simulations():
+    return [json.loads(line) for line in (HERE / 'simulation-expansion.jsonl').read_text(encoding='utf-8').splitlines()]
 
 
 def variant(record):
@@ -118,12 +126,15 @@ def main():
     receipt = report(games)
     expanded = load_expansion()
     expansion_receipt = verify_expansion(expanded)
+    simulations = load_simulations()
+    simulation_receipt = simulation.verify(simulations)
     # JSON embedded in a script element must not permit HTML termination.
-    encoded = json.dumps({'original': games, 'expansion': expanded}, ensure_ascii=True).replace('<', '\\u003c')
+    encoded = json.dumps({'original': games, 'expansion': expanded, 'simulations': simulations}, ensure_ascii=True).replace('<', '\\u003c')
     template = (HERE / 'player-template.html').read_text(encoding='utf-8')
     (HERE / 'player.html').write_text(template.replace('__GAME_DATA__', encoded), encoding='utf-8', newline='\n')
     (HERE / 'player-verification.json').write_text(json.dumps(receipt, indent=2) + '\n', encoding='utf-8', newline='\n')
     (HERE / 'expansion-verification.json').write_text(json.dumps(expansion_receipt, indent=2) + '\n', encoding='utf-8', newline='\n')
+    (HERE / 'simulation-verification.json').write_text(json.dumps(simulation_receipt, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(json.dumps(receipt, indent=2))
 
 

@@ -1,0 +1,73 @@
+[
+  {
+    "case_id": "simulation-signal-commons",
+    "base_paths": 26,
+    "counterfactual_paths": 26,
+    "endings": [
+      "isolated",
+      "shared"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "simulation-blind-pantry",
+    "base_paths": 56,
+    "counterfactual_paths": 56,
+    "endings": [
+      "served",
+      "unmet"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "simulation-clockwork-appeals",
+    "base_paths": 19,
+    "counterfactual_paths": 19,
+    "endings": [
+      "overload",
+      "stable"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "simulation-river-ledger",
+    "base_paths": 19,
+    "counterfactual_paths": 19,
+    "endings": [
+      "dry",
+      "living"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "simulation-threshold-court",
+    "base_paths": 17,
+    "counterfactual_paths": 17,
+    "endings": [
+      "acquitted",
+      "convicted",
+      "pending"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "simulation-mirror-parlor",
+    "base_paths": 35,
+    "counterfactual_paths": 35,
+    "endings": [
+      "alone",
+      "gathered"
+    ],
+    "trace_checks": 4
+  },
+  {
+    "case_id": "simulation-museum-empty-frames",
+    "base_paths": 26,
+    "counterfactual_paths": 26,
+    "endings": [
+      "collection",
+      "empty"
+    ],
+    "trace_checks": 4
+  }
+]

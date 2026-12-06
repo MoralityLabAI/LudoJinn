@@ -64,3 +64,38 @@ def test_expansion_rejects_false_trace_and_invalid_rule():
     record['counterfactual']['score_adjustments'] = {'nonexistent': 1}
     with pytest.raises(ValueError, match='existing actions'):
         player.verify_expansion([record])
+
+
+def test_resource_simulations_cover_paths_and_known_traces():
+    records = player.load_simulations()
+    receipts = player.simulation.verify(records)
+    assert len(records) == 7
+    assert sum(r['base_paths'] for r in receipts) == 198
+    assert sum(r['trace_checks'] for r in receipts) == 28
+    assert all(len(r['endings']) >= 2 for r in receipts)
+    pantry = records[1]['simulation']
+    assert 'need' not in pantry['visible'] and pantry['reveal']['need'] == 'inspected'
+    with pytest.raises(ValueError, match='unavailable'):
+        state = pantry['initial'].copy()
+        state['food'] = 0
+        player.simulation.step(pantry, state, 'auction')
+
+
+def test_resource_verifier_rejects_corrupt_trace():
+    import copy
+    record = copy.deepcopy(player.load_simulations()[0])
+    record['contrasting_trajectories'][0]['counterfactual']['state']['score'] += 1
+    with pytest.raises(ValueError, match='trace mismatch'):
+        player.simulation.verify([record])
+
+
+def test_simulation_rejects_invalid_conditions_and_negative_resources():
+    import copy
+    game = copy.deepcopy(player.load_simulations()[0]['simulation'])
+    game['effects'][0]['when'][0]['op'] = 'unknown'
+    with pytest.raises(ValueError, match='invalid condition'):
+        player.simulation.enumerate_runs(game)
+    game = copy.deepcopy(player.load_simulations()[0]['simulation'])
+    game['actions'][0]['delta']['lanterns'] = -3
+    with pytest.raises(ValueError, match='negative resource'):
+        player.simulation.enumerate_runs(game)
