@@ -1,0 +1,63 @@
+{
+  "catalog_count": 166,
+  "catalog_scope": {
+    "adjacent": 16,
+    "archive": 35,
+    "core": 75,
+    "lead": 40
+  },
+  "catalog_source_counts": {
+    "barr": 4,
+    "cow": 1,
+    "g4c": 5,
+    "lead": 40,
+    "mit": 10,
+    "molle": 32,
+    "ncase": 10,
+    "nelson": 17,
+    "news": 9,
+    "papers": 1,
+    "pg": 24,
+    "pope": 3,
+    "rohrer": 3,
+    "waxy": 7
+  },
+  "catalog_status": {
+    "catalog_listed_not_playtested": 126,
+    "discovery_lead": 40
+  },
+  "design_counts": {
+    "dev": 4,
+    "heldout": 4,
+    "train": 8
+  },
+  "fixture_counts": {
+    "dev": 64,
+    "heldout": 128,
+    "train": 192
+  },
+  "original_sft_count": 200,
+  "roots": {
+    "dev": 4,
+    "heldout": 8,
+    "train": 12
+  },
+  "source_urls": {
+    "barr": "https://pippinbarr.com/games/",
+    "cow": "https://ianbogost.com/games/cow_clicker/",
+    "g4c": "https://www.gamesforchange.org/games/",
+    "lead": null,
+    "mit": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/pages/serious-games/",
+    "molle": "https://molleindustria.org/portfolio/",
+    "ncase": "https://ncase.me/projects/",
+    "nelson": "https://www.kmjn.org/notes/newsgames_of_the_2000s.html",
+    "news": "https://journalismgames.org/",
+    "papers": "https://www.gamesforchange.org/games/papers-please/",
+    "pg": "https://persuasivegames.com/games/",
+    "pope": "https://dukope.com/",
+    "rohrer": "https://github.com/jasonrohrer/jason-rohrer/blob/master/bio.txt",
+    "waxy": "https://waxy.org/2011/02/metagames_games_about_games/"
+  },
+  "split_limit": "New fictional worlds; same task templates; not independent evidence of satire generation or human persuasion.",
+  "version": "pr-v1"
+}

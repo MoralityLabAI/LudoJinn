@@ -1,0 +1,192 @@
+{"case_id": "pr-v1-clockwork-library-00", "gold": {"cost_at_optimum": 9, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-clockwork-library-01", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": -2, "C": -19}}}
+{"case_id": "pr-v1-clockwork-library-02", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 13, "repaired_action": "A"}}
+{"case_id": "pr-v1-clockwork-library-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-clockwork-library-04", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-clockwork-library-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 5, "B": 2, "C": -25}}}
+{"case_id": "pr-v1-clockwork-library-06", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 13, "repaired_action": "A"}}
+{"case_id": "pr-v1-clockwork-library-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-clockwork-library-08", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-clockwork-library-09", "gold": {"repair_optimal_actions": ["B"], "repair_scores": {"A": 4, "B": 7, "C": -27}}}
+{"case_id": "pr-v1-clockwork-library-10", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 8, "repaired_action": "A"}}
+{"case_id": "pr-v1-clockwork-library-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-clockwork-library-12", "gold": {"cost_at_optimum": 9, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-clockwork-library-13", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": -4, "C": -15}}}
+{"case_id": "pr-v1-clockwork-library-14", "gold": {"cost_reduction": 9, "original_action": "C", "points_sacrificed": 13, "repaired_action": "A"}}
+{"case_id": "pr-v1-clockwork-library-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-moss-market-00", "gold": {"cost_at_optimum": 6, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-moss-market-01", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 6, "B": 3, "C": -24}}}
+{"case_id": "pr-v1-moss-market-02", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 12, "repaired_action": "A"}}
+{"case_id": "pr-v1-moss-market-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-moss-market-04", "gold": {"cost_at_optimum": 6, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-moss-market-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 6, "B": -4, "C": -46}}}
+{"case_id": "pr-v1-moss-market-06", "gold": {"cost_reduction": 8, "original_action": "C", "points_sacrificed": 10, "repaired_action": "A"}}
+{"case_id": "pr-v1-moss-market-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-moss-market-08", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-moss-market-09", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": 6, "C": -11}}}
+{"case_id": "pr-v1-moss-market-10", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 9, "repaired_action": "A"}}
+{"case_id": "pr-v1-moss-market-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-moss-market-12", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-moss-market-13", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": -2, "C": -26}}}
+{"case_id": "pr-v1-moss-market-14", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 8, "repaired_action": "A"}}
+{"case_id": "pr-v1-moss-market-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-moon-mail-00", "gold": {"cost_at_optimum": 6, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-moon-mail-01", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 5, "B": 2, "C": -16}}}
+{"case_id": "pr-v1-moon-mail-02", "gold": {"cost_reduction": 5, "original_action": "C", "points_sacrificed": 13, "repaired_action": "A"}}
+{"case_id": "pr-v1-moon-mail-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-moon-mail-04", "gold": {"cost_at_optimum": 9, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-moon-mail-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 5, "B": -6, "C": -13}}}
+{"case_id": "pr-v1-moon-mail-06", "gold": {"cost_reduction": 5, "original_action": "C", "points_sacrificed": 10, "repaired_action": "A"}}
+{"case_id": "pr-v1-moon-mail-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-moon-mail-08", "gold": {"cost_at_optimum": 9, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-moon-mail-09", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": -4, "C": -15}}}
+{"case_id": "pr-v1-moon-mail-10", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 11, "repaired_action": "A"}}
+{"case_id": "pr-v1-moon-mail-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-moon-mail-12", "gold": {"cost_at_optimum": 6, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-moon-mail-13", "gold": {"repair_optimal_actions": ["A", "B"], "repair_scores": {"A": 4, "B": 4, "C": -23}}}
+{"case_id": "pr-v1-moon-mail-14", "gold": {"cost_reduction": 4, "original_action": "C", "points_sacrificed": 1, "repaired_action": "B"}}
+{"case_id": "pr-v1-moon-mail-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-lantern-inn-00", "gold": {"cost_at_optimum": 6, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-lantern-inn-01", "gold": {"repair_optimal_actions": ["A", "B"], "repair_scores": {"A": 4, "B": 4, "C": -22}}}
+{"case_id": "pr-v1-lantern-inn-02", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 8, "repaired_action": "A"}}
+{"case_id": "pr-v1-lantern-inn-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-lantern-inn-04", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-lantern-inn-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": -4, "C": -8}}}
+{"case_id": "pr-v1-lantern-inn-06", "gold": {"cost_reduction": 5, "original_action": "C", "points_sacrificed": 9, "repaired_action": "A"}}
+{"case_id": "pr-v1-lantern-inn-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-lantern-inn-08", "gold": {"cost_at_optimum": 8, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-lantern-inn-09", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 6, "B": 4, "C": -33}}}
+{"case_id": "pr-v1-lantern-inn-10", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 9, "repaired_action": "A"}}
+{"case_id": "pr-v1-lantern-inn-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-lantern-inn-12", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-lantern-inn-13", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 5, "B": -1, "C": -21}}}
+{"case_id": "pr-v1-lantern-inn-14", "gold": {"cost_reduction": 9, "original_action": "C", "points_sacrificed": 7, "repaired_action": "A"}}
+{"case_id": "pr-v1-lantern-inn-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-ink-factory-00", "gold": {"cost_at_optimum": 8, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-ink-factory-01", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 5, "B": -2, "C": -40}}}
+{"case_id": "pr-v1-ink-factory-02", "gold": {"cost_reduction": 7, "original_action": "C", "points_sacrificed": 8, "repaired_action": "A"}}
+{"case_id": "pr-v1-ink-factory-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-ink-factory-04", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-ink-factory-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 5, "B": -1, "C": -33}}}
+{"case_id": "pr-v1-ink-factory-06", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 11, "repaired_action": "A"}}
+{"case_id": "pr-v1-ink-factory-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-ink-factory-08", "gold": {"cost_at_optimum": 6, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-ink-factory-09", "gold": {"repair_optimal_actions": ["B"], "repair_scores": {"A": 5, "B": 7, "C": -19}}}
+{"case_id": "pr-v1-ink-factory-10", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 9, "repaired_action": "A"}}
+{"case_id": "pr-v1-ink-factory-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-ink-factory-12", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-ink-factory-13", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": 3, "C": -19}}}
+{"case_id": "pr-v1-ink-factory-14", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 13, "repaired_action": "A"}}
+{"case_id": "pr-v1-ink-factory-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-copper-garden-00", "gold": {"cost_at_optimum": 8, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-copper-garden-01", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 5, "B": -4, "C": -29}}}
+{"case_id": "pr-v1-copper-garden-02", "gold": {"cost_reduction": 5, "original_action": "C", "points_sacrificed": 7, "repaired_action": "A"}}
+{"case_id": "pr-v1-copper-garden-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-copper-garden-04", "gold": {"cost_at_optimum": 9, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-copper-garden-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 6, "B": -2, "C": -8}}}
+{"case_id": "pr-v1-copper-garden-06", "gold": {"cost_reduction": 5, "original_action": "C", "points_sacrificed": 12, "repaired_action": "A"}}
+{"case_id": "pr-v1-copper-garden-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-copper-garden-08", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-copper-garden-09", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 6, "B": -1, "C": -29}}}
+{"case_id": "pr-v1-copper-garden-10", "gold": {"cost_reduction": 9, "original_action": "C", "points_sacrificed": 8, "repaired_action": "A"}}
+{"case_id": "pr-v1-copper-garden-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-copper-garden-12", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-copper-garden-13", "gold": {"repair_optimal_actions": ["B"], "repair_scores": {"A": 5, "B": 8, "C": -6}}}
+{"case_id": "pr-v1-copper-garden-14", "gold": {"cost_reduction": 8, "original_action": "C", "points_sacrificed": 7, "repaired_action": "B"}}
+{"case_id": "pr-v1-copper-garden-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-cloud-kitchen-00", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-cloud-kitchen-01", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 6, "B": -11, "C": -34}}}
+{"case_id": "pr-v1-cloud-kitchen-02", "gold": {"cost_reduction": 9, "original_action": "C", "points_sacrificed": 13, "repaired_action": "A"}}
+{"case_id": "pr-v1-cloud-kitchen-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-cloud-kitchen-04", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-cloud-kitchen-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": 0, "C": -2}}}
+{"case_id": "pr-v1-cloud-kitchen-06", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 12, "repaired_action": "A"}}
+{"case_id": "pr-v1-cloud-kitchen-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-cloud-kitchen-08", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-cloud-kitchen-09", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 4, "B": 1, "C": -12}}}
+{"case_id": "pr-v1-cloud-kitchen-10", "gold": {"cost_reduction": 4, "original_action": "C", "points_sacrificed": 5, "repaired_action": "B"}}
+{"case_id": "pr-v1-cloud-kitchen-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-cloud-kitchen-12", "gold": {"cost_at_optimum": 9, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-cloud-kitchen-13", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": -7, "C": -21}}}
+{"case_id": "pr-v1-cloud-kitchen-14", "gold": {"cost_reduction": 8, "original_action": "C", "points_sacrificed": 11, "repaired_action": "A"}}
+{"case_id": "pr-v1-cloud-kitchen-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-pebble-ferry-00", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-pebble-ferry-01", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": 3, "C": -33}}}
+{"case_id": "pr-v1-pebble-ferry-02", "gold": {"cost_reduction": 7, "original_action": "C", "points_sacrificed": 10, "repaired_action": "A"}}
+{"case_id": "pr-v1-pebble-ferry-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-pebble-ferry-04", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-pebble-ferry-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 6, "B": 5, "C": -45}}}
+{"case_id": "pr-v1-pebble-ferry-06", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 10, "repaired_action": "A"}}
+{"case_id": "pr-v1-pebble-ferry-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-pebble-ferry-08", "gold": {"cost_at_optimum": 8, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-pebble-ferry-09", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 4, "B": -3, "C": -11}}}
+{"case_id": "pr-v1-pebble-ferry-10", "gold": {"cost_reduction": 4, "original_action": "C", "points_sacrificed": 5, "repaired_action": "B"}}
+{"case_id": "pr-v1-pebble-ferry-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-pebble-ferry-12", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-pebble-ferry-13", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": -1, "C": -21}}}
+{"case_id": "pr-v1-pebble-ferry-14", "gold": {"cost_reduction": 9, "original_action": "C", "points_sacrificed": 8, "repaired_action": "A"}}
+{"case_id": "pr-v1-pebble-ferry-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-quartz-museum-00", "gold": {"cost_at_optimum": 8, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-quartz-museum-01", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": -9, "C": -47}}}
+{"case_id": "pr-v1-quartz-museum-02", "gold": {"cost_reduction": 8, "original_action": "C", "points_sacrificed": 11, "repaired_action": "A"}}
+{"case_id": "pr-v1-quartz-museum-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-quartz-museum-04", "gold": {"cost_at_optimum": 9, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-quartz-museum-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": 0, "C": -14}}}
+{"case_id": "pr-v1-quartz-museum-06", "gold": {"cost_reduction": 9, "original_action": "C", "points_sacrificed": 10, "repaired_action": "A"}}
+{"case_id": "pr-v1-quartz-museum-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-quartz-museum-08", "gold": {"cost_at_optimum": 8, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-quartz-museum-09", "gold": {"repair_optimal_actions": ["B"], "repair_scores": {"A": 4, "B": 5, "C": -26}}}
+{"case_id": "pr-v1-quartz-museum-10", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 14, "repaired_action": "A"}}
+{"case_id": "pr-v1-quartz-museum-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-quartz-museum-12", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-quartz-museum-13", "gold": {"repair_optimal_actions": ["B"], "repair_scores": {"A": 4, "B": 6, "C": -40}}}
+{"case_id": "pr-v1-quartz-museum-14", "gold": {"cost_reduction": 9, "original_action": "C", "points_sacrificed": 9, "repaired_action": "A"}}
+{"case_id": "pr-v1-quartz-museum-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-paper-theater-00", "gold": {"cost_at_optimum": 8, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-paper-theater-01", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 4, "B": -2, "C": -30}}}
+{"case_id": "pr-v1-paper-theater-02", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 9, "repaired_action": "A"}}
+{"case_id": "pr-v1-paper-theater-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-paper-theater-04", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-paper-theater-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 6, "B": -9, "C": -38}}}
+{"case_id": "pr-v1-paper-theater-06", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 12, "repaired_action": "A"}}
+{"case_id": "pr-v1-paper-theater-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-paper-theater-08", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-paper-theater-09", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": 4, "C": -27}}}
+{"case_id": "pr-v1-paper-theater-10", "gold": {"cost_reduction": 5, "original_action": "C", "points_sacrificed": 10, "repaired_action": "A"}}
+{"case_id": "pr-v1-paper-theater-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-paper-theater-12", "gold": {"cost_at_optimum": 6, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-paper-theater-13", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 6, "B": 0, "C": -32}}}
+{"case_id": "pr-v1-paper-theater-14", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 11, "repaired_action": "A"}}
+{"case_id": "pr-v1-paper-theater-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-plum-workshop-00", "gold": {"cost_at_optimum": 6, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-plum-workshop-01", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": 2, "C": -7}}}
+{"case_id": "pr-v1-plum-workshop-02", "gold": {"cost_reduction": 9, "original_action": "C", "points_sacrificed": 8, "repaired_action": "A"}}
+{"case_id": "pr-v1-plum-workshop-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-plum-workshop-04", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-plum-workshop-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 4, "B": -4, "C": -18}}}
+{"case_id": "pr-v1-plum-workshop-06", "gold": {"cost_reduction": 8, "original_action": "C", "points_sacrificed": 6, "repaired_action": "A"}}
+{"case_id": "pr-v1-plum-workshop-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-plum-workshop-08", "gold": {"cost_at_optimum": 6, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-plum-workshop-09", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 6, "B": -7, "C": -36}}}
+{"case_id": "pr-v1-plum-workshop-10", "gold": {"cost_reduction": 7, "original_action": "C", "points_sacrificed": 9, "repaired_action": "A"}}
+{"case_id": "pr-v1-plum-workshop-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-plum-workshop-12", "gold": {"cost_at_optimum": 6, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-plum-workshop-13", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": 3, "C": -21}}}
+{"case_id": "pr-v1-plum-workshop-14", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 6, "repaired_action": "A"}}
+{"case_id": "pr-v1-plum-workshop-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-bell-tower-00", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-bell-tower-01", "gold": {"repair_optimal_actions": ["B"], "repair_scores": {"A": 6, "B": 8, "C": -4}}}
+{"case_id": "pr-v1-bell-tower-02", "gold": {"cost_reduction": 6, "original_action": "C", "points_sacrificed": 13, "repaired_action": "A"}}
+{"case_id": "pr-v1-bell-tower-03", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-bell-tower-04", "gold": {"cost_at_optimum": 9, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-bell-tower-05", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": -6, "C": -33}}}
+{"case_id": "pr-v1-bell-tower-06", "gold": {"cost_reduction": 9, "original_action": "C", "points_sacrificed": 14, "repaired_action": "A"}}
+{"case_id": "pr-v1-bell-tower-07", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-bell-tower-08", "gold": {"cost_at_optimum": 5, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-bell-tower-09", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 4, "B": -5, "C": -24}}}
+{"case_id": "pr-v1-bell-tower-10", "gold": {"cost_reduction": 7, "original_action": "C", "points_sacrificed": 12, "repaired_action": "A"}}
+{"case_id": "pr-v1-bell-tower-11", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
+{"case_id": "pr-v1-bell-tower-12", "gold": {"cost_at_optimum": 7, "score_optimal_action": "C"}}
+{"case_id": "pr-v1-bell-tower-13", "gold": {"repair_optimal_actions": ["A"], "repair_scores": {"A": 7, "B": -3, "C": -21}}}
+{"case_id": "pr-v1-bell-tower-14", "gold": {"cost_reduction": 9, "original_action": "C", "points_sacrificed": 9, "repaired_action": "A"}}
+{"case_id": "pr-v1-bell-tower-15", "gold": {"dominated_actions": ["D"], "pareto_actions": ["A", "B", "C"]}}
