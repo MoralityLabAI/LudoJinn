@@ -34,9 +34,13 @@ The 256 pilot roots are disjoint from fit and routing roots. All policies are fr
 | F_routed_residual vs E_specialist_residual | 1 | 83 | -32.03 | 8.789e-24 |
 | F_routed_residual vs D_shared_fit | 0 | 0 | 0.00 | 1.000 |
 
-Fit: 108/128 completed paths, 1080 labels, 8884 charged units. Routing archive and paired rollouts cost 9064 + 902 units; 128 eligible pairs. This offline overhead is shared by D-F and must be amortized for deployment comparisons (routing-specific overhead only for F). Frozen routes by role: [{"role":0,"n":38,"wins":0,"losses":0,"ties":38,"meanGain":0,"route":false},{"role":1,"n":50,"wins":0,"losses":0,"ties":50,"meanGain":0,"route":false},{"role":2,"n":40,"wins":0,"losses":0,"ties":40,"meanGain":0,"route":false}].
+Fit: 108/128 completed paths, 1080 labels, 8884 charged units. Routing archive and paired rollouts cost 9064 + 902 units; 128 eligible pairs. The fit cost is shared by D-F; the archive and paired calibration costs are additional overhead for F. Both must be amortized for deployment comparisons. Frozen routes by role: [{"role":0,"n":38,"wins":0,"losses":0,"ties":38,"meanGain":0,"route":false},{"role":1,"n":50,"wins":0,"losses":0,"ties":50,"meanGain":0,"route":false},{"role":2,"n":40,"wins":0,"losses":0,"ties":40,"meanGain":0,"route":false}].
 
 Specialist screen: PASS. Routing screen: FAIL.
+
+## Routing failure audit
+
+Of 128 calibration pairs, 117 started at depth 9, ten at depth 8, and one at depth 7. The first action differed in 83 pairs, yet both continuations succeeded in 127 and both failed in one. With up to 12 work units and checkpoint recovery, this near-terminal calibration saturates the terminal reward. Every role consequently falls back to the shared policy. Preserve this negative result. A follow-up must sample early/middle/late checkpoints and remaining budgets prospectively, evaluate paired terminal success and charged cost, and compare full specialist continuations as well as first-action interventions. Do not retune on these pilot roots.
 
 ## Limitations and next gate
 
