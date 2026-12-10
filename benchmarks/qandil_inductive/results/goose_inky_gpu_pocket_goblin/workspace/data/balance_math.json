@@ -1,0 +1,29 @@
+{
+  "loot_tables": [
+    {
+      "id": "shard_charm",
+      "draws": 3,
+      "charm_probability": "1/3",
+      "at_least_one": "19/27",
+      "mean_shards": "1"
+    },
+    {
+      "id": "gold_charm",
+      "draws": 2,
+      "charm_probability": "1/2",
+      "at_least_one": "3/4",
+      "mean_shards": "1"
+    }
+  ],
+  "combat_economy": {
+    "boss_hp": 60,
+    "max_turns": 20,
+    "stamina_cap": 100,
+    "regen_per_turn": 5,
+    "weapon_dmg": 12,
+    "stamina_cost": 20,
+    "drop_prob": "1/2",
+    "gold_reward": 50,
+    "ev_gold_band": [25, 75]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "arm": "goose_bonsai25_npu",
+  "mode": "Bonsai 2.5 27B NPU (RAM) + Goose 1.53",
+  "started_utc": "2026-12-05T16:34:16.496959+00:00",
+  "steps": [
+    {
+      "step": 1,
+      "name": "verify_01",
+      "evaluated_utc": "2026-12-05T16:34:16.498063+00:00",
+      "core_after": 8.0,
+      "total_after": 8.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 8.0
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 2,
+      "name": "verify_02",
+      "evaluated_utc": "2026-12-05T16:35:25.154529+00:00",
+      "core_after": 8.0,
+      "total_after": 8.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 8.0
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 3,
+      "name": "verify_03",
+      "evaluated_utc": "2026-12-05T16:57:12.132891+00:00",
+      "core_after": 8.0,
+      "total_after": 8.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 8.0
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 4,
+      "name": "verify_04",
+      "evaluated_utc": "2026-12-05T16:58:36.518505+00:00",
+      "core_after": 8.0,
+      "total_after": 8.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 8.0
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 5,
+      "name": "verify_05",
+      "evaluated_utc": "2026-12-05T17:12:12.601893+00:00",
+      "core_after": 8.0,
+      "total_after": 8.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 8.0
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 6,
+      "name": "verify_06",
+      "evaluated_utc": "2026-12-05T17:12:13.579164+00:00",
+      "core_after": 8.0,
+      "total_after": 8.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 8.0
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    }
+  ],
+  "latest_eval": {
+    "schema": "QANDIL-INDUCTIVE-BENCH/eval/v1",
+    "evaluated_utc": "2026-12-05T17:12:13.579164+00:00",
+    "elapsed_s": 0.01,
+    "workspace": "<QANDIL_BENCH_ROOT>\\runs\\goose_bonsai25_npu\\workspace",
+    "core_benchmark_100": 8.0,
+    "richness_bonus": 0.0,
+    "total_score": 8.0,
+    "all_core_tracks_pass": false,
+    "tracks": {
+      "A_chrome_runtime_30": {
+        "pass": false,
+        "score": 0.0,
+        "reason": "missing workspace/index.html",
+        "checks": {
+          "index_exists": false,
+          "boot_zero_errors": false,
+          "canvas_nonblank": false,
+          "movement_diff": false,
+          "attack_responsive": false,
+          "raf_timing_ok": false
+        }
+      },
+      "B_ludojinn_contracts_36": {
+        "score": 0.0,
+        "max_score": 36.0,
+        "passed_count": 0,
+        "total_tracks": 6,
+        "details": {
+          "art_assets": {
+            "passed": 0,
+            "total": 0,
+            "ok": false
+          },
+          "character_design": {
+            "passed": 0,
+            "total": 0,
+            "ok": false
+          },
+          "game_writing_sweepweave": {
+            "passed": 0,
+            "total": 0,
+            "sweepweave_exported": 0,
+            "ok": false
+          },
+          "game_design_humanities": {
+            "passed": 0,
+            "total": 0,
+            "ok": false
+          },
+          "game_design_math": {
+            "passed": 0,
+            "total": 0,
+            "ok": false
+          },
+          "debugging": {
+            "ok": false
+          }
+        },
+        "issues": []
+      },
+      "C_crystalis_zelda_world_24": {
+        "score": 0.0,
+        "max_score": 24.0,
+        "pass": false,
+        "issues": [
+          "world_rooms.json parse error: Expecting ',' delimiter: line 1 column 1559 (char 1558)"
+        ],
+        "counts": {}
+      },
+      "D_thematic_cohesion_10": {
+        "score": 8.0,
+        "max_score": 10.0,
+        "islamic_hits": [
+          "astrolabe",
+          "qanat",
+          "girih",
+          "hikma",
+          "hijaz"
+        ],
+        "crystalis_hits": [
+          "wind",
+          "water",
+          "flame",
+          "resonance",
+          "ice",
+          "bridge",
+          "blade",
+          "boss"
+        ],
+        "zelda_hits": [
+          "secret",
+          "cracked",
+          "brazier",
+          "chest"
+        ]
+      }
+    }
+  },
+  "updated_utc": "2026-12-05T17:12:13.580760+00:00"
+}

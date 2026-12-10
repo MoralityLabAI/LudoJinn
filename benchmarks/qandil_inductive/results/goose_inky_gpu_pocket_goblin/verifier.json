@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-u",
+    "<QANDIL_BENCH_ROOT>\\benchmark\\goose_verify_gate.py",
+    "<QANDIL_BENCH_ROOT>\\runs\\goose_inky_gpu_pocket_goblin\\workspace",
+    "--run-dir",
+    "<QANDIL_BENCH_ROOT>\\runs\\goose_inky_gpu_pocket_goblin",
+    "--arm-name",
+    "goose_inky_gpu_pocket_goblin",
+    "--mode",
+    "Inky-2-Mini GPU (18097) + Pocket Goblin (Goose GDK)",
+    "--pass-threshold",
+    "82.0"
+  ],
+  "editable": [
+    "index.html",
+    "src/engine.js",
+    "data/world_rooms.json",
+    "data/sprites.json",
+    "data/characters.json",
+    "data/encounters.json",
+    "data/encounters_contracts.json",
+    "data/humanities.json",
+    "data/balance_math.json",
+    "data/debug_and_perf.json"
+  ],
+  "creatable": [],
+  "timeout_seconds": 90
+}

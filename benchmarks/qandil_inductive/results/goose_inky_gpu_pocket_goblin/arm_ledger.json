@@ -1,0 +1,875 @@
+{
+  "arm": "goose_inky_gpu_pocket_goblin",
+  "mode": "Inky-2-Mini GPU (18097) + Pocket Goblin (Goose GDK)",
+  "started_utc": "2026-12-05T16:12:22.319673+00:00",
+  "steps": [
+    {
+      "step": 1,
+      "name": "verify_01",
+      "evaluated_utc": "2026-12-05T16:12:22.366475+00:00",
+      "core_after": 31.3,
+      "total_after": 51.8,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 7.3
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 2,
+      "name": "verify_02",
+      "evaluated_utc": "2026-12-05T16:12:39.981252+00:00",
+      "core_after": 31.3,
+      "total_after": 51.8,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 7.3
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 3,
+      "name": "verify_03",
+      "evaluated_utc": "2026-12-05T16:13:59.865436+00:00",
+      "core_after": 31.3,
+      "total_after": 51.8,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 7.3
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 4,
+      "name": "verify_04",
+      "evaluated_utc": "2026-12-05T16:14:02.890334+00:00",
+      "core_after": 31.3,
+      "total_after": 51.8,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 7.3
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 5,
+      "name": "verify_05",
+      "evaluated_utc": "2026-12-05T16:24:24.803610+00:00",
+      "core_after": 57.0,
+      "total_after": 77.5,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 24.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": false,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 6,
+      "name": "verify_06",
+      "evaluated_utc": "2026-12-05T16:28:58.114871+00:00",
+      "core_after": 57.0,
+      "total_after": 77.5,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 24.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": false,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 7,
+      "name": "verify_07",
+      "evaluated_utc": "2026-12-05T16:34:05.572665+00:00",
+      "core_after": 63.0,
+      "total_after": 83.5,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 8,
+      "name": "verify_08",
+      "evaluated_utc": "2026-12-05T16:44:56.671602+00:00",
+      "core_after": 70.0,
+      "total_after": 95.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 6.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 10.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 9,
+      "name": "verify_09",
+      "evaluated_utc": "2026-12-05T16:47:18.282577+00:00",
+      "core_after": 70.0,
+      "total_after": 95.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 6.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 10.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 10,
+      "name": "verify_10",
+      "evaluated_utc": "2026-12-05T16:47:44.676662+00:00",
+      "core_after": 70.0,
+      "total_after": 95.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 6.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 10.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 11,
+      "name": "verify_11",
+      "evaluated_utc": "2026-12-05T17:06:44.727584+00:00",
+      "core_after": 70.0,
+      "total_after": 95.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 6.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 10.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 12,
+      "name": "verify_12",
+      "evaluated_utc": "2026-12-05T17:06:51.242804+00:00",
+      "core_after": 70.0,
+      "total_after": 95.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 6.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 10.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 13,
+      "name": "verify_13",
+      "evaluated_utc": "2026-12-05T17:07:56.823417+00:00",
+      "core_after": 70.0,
+      "total_after": 95.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 6.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 10.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 14,
+      "name": "verify_14",
+      "evaluated_utc": "2026-12-05T17:20:14.971720+00:00",
+      "core_after": 70.0,
+      "total_after": 95.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 6.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 10.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 15,
+      "name": "verify_15",
+      "evaluated_utc": "2026-12-05T17:23:24.952718+00:00",
+      "core_after": 70.0,
+      "total_after": 95.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 6.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 10.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 16,
+      "name": "verify_16",
+      "evaluated_utc": "2026-12-05T17:25:50.869740+00:00",
+      "core_after": 70.0,
+      "total_after": 95.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 6.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 10.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "chime_puzzle",
+          "cracked_wall",
+          "ice_bridge"
+        ],
+        "gated_secrets": 3,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "paid_usd_spent": 0.0
+    }
+  ],
+  "latest_eval": {
+    "schema": "QANDIL-INDUCTIVE-BENCH/eval/v1",
+    "evaluated_utc": "2026-12-05T17:25:50.869740+00:00",
+    "elapsed_s": 5.89,
+    "workspace": "<QANDIL_BENCH_ROOT>\\runs\\goose_inky_gpu_pocket_goblin\\workspace",
+    "core_benchmark_100": 70.0,
+    "richness_bonus": 25.0,
+    "total_score": 95.0,
+    "all_core_tracks_pass": false,
+    "tracks": {
+      "A_chrome_runtime_30": {
+        "pass": true,
+        "score": 30.0,
+        "max_score": 30.0,
+        "dom": {
+          "has_canvas": true,
+          "width": 512,
+          "height": 384,
+          "rect_w": 518,
+          "rect_h": 390,
+          "body_len": 92
+        },
+        "canvas_std": 60.1,
+        "canvas_unique_colors": 212,
+        "movement_pixel_diff": 0.1848,
+        "action_pixel_diff": 0.2474,
+        "raf_p95_ms": 16.8,
+        "js_errors": [],
+        "http_errors": [],
+        "checks": {
+          "index_exists": true,
+          "boot_zero_errors": true,
+          "canvas_nonblank": true,
+          "movement_diff": true,
+          "attack_responsive": true,
+          "raf_timing_ok": true
+        }
+      },
+      "B_ludojinn_contracts_36": {
+        "score": 6.0,
+        "max_score": 36.0,
+        "passed_count": 1,
+        "total_tracks": 6,
+        "details": {
+          "art_assets": {
+            "passed": 0,
+            "total": 1,
+            "ok": false
+          },
+          "character_design": {
+            "passed": 0,
+            "total": 2,
+            "ok": false
+          },
+          "game_writing_sweepweave": {
+            "passed": 0,
+            "total": 2,
+            "sweepweave_exported": 0,
+            "ok": false
+          },
+          "game_design_humanities": {
+            "passed": 0,
+            "total": 2,
+            "ok": false
+          },
+          "game_design_math": {
+            "passed": 3,
+            "total": 3,
+            "ok": true
+          },
+          "debugging": {
+            "ok": false
+          }
+        },
+        "issues": [
+          "sprite `player_robed_scholar` failed: {'dimensions': True, 'palette': True, 'origin': True, 'connected': False, 'filter': True}",
+          "character `Qanat Engineer Idris` failed: {'name': True, 'role': False, 'silhouette': True, 'goal': False, 'voice': True, 'counterpart': False}",
+          "character `Caravan Master Zayd` failed: {'name': True, 'role': True, 'silhouette': False, 'goal': False, 'voice': True, 'counterpart': False}",
+          "encounter `scholar_dilemma` failed: {'speaker': True, 'setup': False, 'choice': True, 'reaction': True, 'state': True, 'continuity': True}",
+          "encounter `engineer_dilemma` failed: {'speaker': True, 'setup': False, 'choice': True, 'reaction': True, 'state': True, 'continuity': True}",
+          "humanities[0] failed: {'stakeholders': False, 'mechanic': True, 'dynamic': True, 'interpretation': True, 'counterfactual': True, 'playtest': True, 'distinct': True}",
+          "humanities[1] failed: {'stakeholders': False, 'mechanic': True, 'dynamic': True, 'interpretation': True, 'counterfactual': True, 'playtest': True, 'distinct': True}",
+          "debug_and_perf.json parse error: '>=' not supported between instances of 'dict' and 'int'"
+        ]
+      },
+      "C_crystalis_zelda_world_24": {
+        "pass": true,
+        "score": 24.0,
+        "max_score": 24.0,
+        "counts": {
+          "rooms": 5,
+          "reachable_rooms": 5,
+          "blades": [
+            "flame",
+            "resonance",
+            "water",
+            "wind"
+          ],
+          "secrets": 4,
+          "reachable_secrets": 4,
+          "secret_kinds": [
+            "brazier_puzzle",
+            "chime_puzzle",
+            "cracked_wall",
+            "ice_bridge"
+          ],
+          "gated_secrets": 3,
+          "bosses": 1,
+          "defeatable_bosses": 1
+        },
+        "issues": []
+      },
+      "D_thematic_cohesion_10": {
+        "score": 10.0,
+        "max_score": 10.0,
+        "islamic_hits": [
+          "qandil",
+          "astrolabe",
+          "qanat",
+          "girih",
+          "zellige",
+          "amanah",
+          "hikma"
+        ],
+        "crystalis_hits": [
+          "charge",
+          "wind",
+          "water",
+          "flame",
+          "resonance",
+          "ice",
+          "bridge",
+          "blade",
+          "boss",
+          "mp"
+        ],
+        "zelda_hits": [
+          "secret",
+          "cracked",
+          "brazier",
+          "rosette",
+          "chime",
+          "chest"
+        ]
+      }
+    }
+  },
+  "updated_utc": "2026-12-05T17:25:50.869740+00:00"
+}

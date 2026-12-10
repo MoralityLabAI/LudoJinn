@@ -1,0 +1,105 @@
+{
+  "updated_utc": "2026-12-05T17:26:58.911046+00:00",
+  "arms": {
+    "_archive_v2_unbounded_think_inky": {
+      "mode": "Inky-2-Mini GPU (18097) + Pocket Goblin (Goose GDK)",
+      "verifications": 3,
+      "core_benchmark_100": 0.0,
+      "richness_bonus": 0.0,
+      "total_score": 0.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 0.0
+      },
+      "trace_files": [
+        "gdk_r02.json",
+        "gdk_r02.stderr.log",
+        "gdk_r03.json",
+        "gdk_r03.stderr.log",
+        "inky-wire.jsonl",
+        "mcp-wire.jsonl",
+        "session_r01.json",
+        "session_r01.preflight.jsonl",
+        "session_r02.json",
+        "session_r02.preflight.jsonl",
+        "session_r03.json",
+        "session_r03.preflight.jsonl"
+      ],
+      "paid_usd_spent": 0.0
+    },
+    "arm_3_sequential_bonsai_npu_inky": {
+      "mode": "sequential",
+      "verifications": 2,
+      "core_benchmark_100": 74.4,
+      "richness_bonus": 29.5,
+      "total_score": 103.9,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 6.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 8.4
+      },
+      "trace_files": [],
+      "paid_usd_spent": 0.0
+    },
+    "goose_bonsai25_npu": {
+      "mode": "Bonsai 2.5 27B NPU (RAM) + Goose 1.53",
+      "verifications": 6,
+      "core_benchmark_100": 8.0,
+      "richness_bonus": 0.0,
+      "total_score": 8.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 0.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 8.0
+      },
+      "trace_files": [
+        "bonsai-wire.jsonl",
+        "goose_r01.stderr.log",
+        "goose_r02.stderr.log",
+        "goose_r03.stderr.log",
+        "goose_stream_r01.jsonl",
+        "goose_stream_r02.jsonl",
+        "goose_stream_r03.jsonl",
+        "mcp_trace.jsonl"
+      ],
+      "paid_usd_spent": 0.0
+    },
+    "goose_inky_gpu_pocket_goblin": {
+      "mode": "Inky-2-Mini GPU (18097) + Pocket Goblin (Goose GDK)",
+      "verifications": 16,
+      "core_benchmark_100": 70.0,
+      "richness_bonus": 25.0,
+      "total_score": 95.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 6.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 10.0
+      },
+      "trace_files": [
+        "gdk_r01.json",
+        "gdk_r01.stderr.log",
+        "gdk_r02.json",
+        "gdk_r02.stderr.log",
+        "gdk_r03.json",
+        "gdk_r03.stderr.log",
+        "inky-wire.jsonl",
+        "mcp-wire.jsonl",
+        "session_r01.json",
+        "session_r01.preflight.jsonl",
+        "session_r02.json",
+        "session_r02.preflight.jsonl",
+        "session_r03.preflight.jsonl"
+      ],
+      "paid_usd_spent": 0.0
+    }
+  }
+}

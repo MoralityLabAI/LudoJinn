@@ -1,0 +1,10 @@
+ALL CORE FILES EXIST (['data/balance_math.json', 'data/characters.json', 'data/debug_and_perf.json', 'data/encounters.json', 'data/encounters_contracts.json', 'data/humanities.json', 'data/sprites.json', 'data/world_rooms.json', 'index.html', 'src/engine.js']). Use `run_verifier`, `context_read(uri=...)`, and `apply_edit(handle, old, new)` to polish and fix any remaining issues!
+
+EXACT POCKET GOBLIN TOOL SIGNATURES (follow verbatim!):
+- `create_file`: {"path": "data/world_rooms.json", "content": "<COMPLETE VALID FILE, NEVER write a placeholder — create_file works ONCE per path!>"}
+- `context_read`: {"uri": "data/world_rooms.json"}  (argument MUST be `uri`, NOT `path` or `file_path`! Returns `handle`.)
+- `apply_edit`: {"handle": "<handle from context_read>", "old": "<exact existing substring>", "new": "<replacement>"}
+- `run_verifier`: {}  (runs real headless Chrome CDP + LudoJinn + World BFS and returns exact scores & errors!)
+KEEP EACH FILE CONCISE & COMPLETE (120-260 lines) so it never truncates.
+
+ROUND 3 (Playability, Visual Richness & Zelda Secrets Polish): Call `run_verifier` first to inspect your current scores. Use `context_read(uri=...)` + `apply_edit` on `src/engine.js` and `index.html` to make human playtesting awesome: rich sacred-geometry girih/zellige tiles, sprites rendered from `data/sprites.json`, vivid Lv1/Lv2/Lv3 elemental charge auras & projectiles, Astrolabe secret chime indicator, interactive SweepWeave NPC dialogue from `data/encounters.json`, minimap (`M`), save/load, and verify with `run_verifier`!

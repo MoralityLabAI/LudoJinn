@@ -1,0 +1,301 @@
+{
+  "arm": "arm_3_sequential_bonsai_npu_inky",
+  "mode": "sequential",
+  "started_utc": "2026-12-05T14:23:38.274416+00:00",
+  "steps": [
+    {
+      "step": 1,
+      "name": "world_and_contracts_foundation",
+      "kind": "contracts_plus_world",
+      "status": "accepted",
+      "hypothesis": "Fix the two malformed 17-character bottom rows in courtyard_astrolabe and date_palm_oasis (D exit tile at x=8) so every grid row is exactly 16 chars with 12 rows.",
+      "wrote_files": [
+        "data/world_rooms.json"
+      ],
+      "elapsed_s": 240.77,
+      "core_before": 0.0,
+      "core_after": 67.2,
+      "total_before": 0.0,
+      "total_after": 96.7,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 7.2
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "push_rosette"
+        ],
+        "gated_secrets": 2,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "provenance": {
+        "s1_char": "bonsai_arm6",
+        "s1_enc": "bonsai_arm6",
+        "s1_hum": "bonsai_arm6",
+        "s1_art": "inky_base_fallback",
+        "s1_math": "bonsai_arm6",
+        "s1_econ": "bonsai_arm6",
+        "s1_dbg": "inky_base_fallback",
+        "bonsai_part2_score": 52.2,
+        "inky_part2_score": 96.7,
+        "part2_escalation": "escalated_inky_won",
+        "inductive_files": "inky_base_8192 (1 files: ['data/world_rooms.json'])"
+      },
+      "bonsai_calls": 8,
+      "inky_calls": 6,
+      "npu_meta": {
+        "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+        "loops": 4,
+        "batch_states": 7,
+        "npu_total_ms": 55.024,
+        "npu_ms_per_decision": 7.8606,
+        "cpu_q4_total_ms": 3.395,
+        "mean_q4_rel_l2_err": 0.06813,
+        "cosine_logits_npu_vs_cpu_q4": 0.999997,
+        "cosine_logits_npu_vs_cpu_fp32": 0.999993,
+        "decision_agreement_vs_cpu_q4": 1.0,
+        "decision_agreement_vs_cpu_fp32": 1.0,
+        "npu_dispatches_delta": {
+          "dequant_calls": 8,
+          "mm_calls": 8,
+          "gemv_calls": 0
+        },
+        "gpu_vram_allocated_by_process_mib": 0
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 2,
+      "name": "inductive_playable_engine_v1",
+      "kind": "engine_build",
+      "status": "accepted",
+      "hypothesis": "Build a self-contained Crystalis-style action-RPG engine (index.html + src/engine.js) that loads the world/sprites/encounters JSON with graceful fallbacks, renders girih/zellige tiles, moves smoothly, charges Lv1-3 elemental beams, switches",
+      "wrote_files": [
+        "index.html",
+        "src/engine.js"
+      ],
+      "elapsed_s": 207.77,
+      "core_before": 67.2,
+      "core_after": 74.4,
+      "total_before": 96.7,
+      "total_after": 103.9,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 6.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 8.4
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": false,
+        "canvas_nonblank": true,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [
+        "SyntaxError: Unexpected end of input",
+        "SyntaxError: Unexpected end of input"
+      ],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 4,
+        "reachable_secrets": 4,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "push_rosette"
+        ],
+        "gated_secrets": 2,
+        "bosses": 1,
+        "defeatable_bosses": 1
+      },
+      "provenance": {
+        "bonsai_part2_score": 96.7,
+        "inky_part2_score": 103.9,
+        "part2_escalation": "escalated_inky_won",
+        "inductive_files": "inky_base_8192 (2 files: ['index.html', 'src/engine.js'])"
+      },
+      "bonsai_calls": 1,
+      "inky_calls": 2,
+      "npu_meta": null,
+      "paid_usd_spent": 0.0
+    }
+  ],
+  "latest_eval": {
+    "schema": "QANDIL-INDUCTIVE-BENCH/eval/v1",
+    "evaluated_utc": "2026-12-05T14:31:11.940873+00:00",
+    "elapsed_s": 5.32,
+    "workspace": "<QANDIL_BENCH_ROOT>\\runs\\arm_3_sequential_bonsai_npu_inky\\workspace",
+    "core_benchmark_100": 74.4,
+    "richness_bonus": 29.5,
+    "total_score": 103.9,
+    "all_core_tracks_pass": false,
+    "tracks": {
+      "A_chrome_runtime_30": {
+        "pass": false,
+        "score": 6.0,
+        "max_score": 30.0,
+        "dom": {
+          "has_canvas": true,
+          "width": 512,
+          "height": 384,
+          "rect_w": 518,
+          "rect_h": 390,
+          "body_len": 70
+        },
+        "canvas_std": 19.17,
+        "canvas_unique_colors": 95,
+        "movement_pixel_diff": 0.0,
+        "action_pixel_diff": 0.0,
+        "raf_p95_ms": 16.7,
+        "js_errors": [
+          "SyntaxError: Unexpected end of input",
+          "SyntaxError: Unexpected end of input"
+        ],
+        "http_errors": [],
+        "checks": {
+          "index_exists": true,
+          "boot_zero_errors": false,
+          "canvas_nonblank": true,
+          "movement_diff": false,
+          "attack_responsive": false,
+          "raf_timing_ok": false
+        }
+      },
+      "B_ludojinn_contracts_36": {
+        "score": 36.0,
+        "max_score": 36.0,
+        "passed_count": 6,
+        "total_tracks": 6,
+        "details": {
+          "art_assets": {
+            "passed": 1,
+            "total": 1,
+            "ok": true
+          },
+          "character_design": {
+            "passed": 1,
+            "total": 1,
+            "ok": true
+          },
+          "game_writing_sweepweave": {
+            "passed": 1,
+            "total": 1,
+            "sweepweave_exported": 1,
+            "ok": true
+          },
+          "game_design_humanities": {
+            "passed": 1,
+            "total": 1,
+            "ok": true
+          },
+          "game_design_math": {
+            "passed": 2,
+            "total": 2,
+            "ok": true
+          },
+          "debugging": {
+            "ok": true
+          }
+        },
+        "issues": []
+      },
+      "C_crystalis_zelda_world_24": {
+        "pass": true,
+        "score": 24.0,
+        "max_score": 24.0,
+        "counts": {
+          "rooms": 5,
+          "reachable_rooms": 5,
+          "blades": [
+            "flame",
+            "resonance",
+            "water",
+            "wind"
+          ],
+          "secrets": 4,
+          "reachable_secrets": 4,
+          "secret_kinds": [
+            "brazier_puzzle",
+            "cracked_wall",
+            "ice_bridge",
+            "push_rosette"
+          ],
+          "gated_secrets": 2,
+          "bosses": 1,
+          "defeatable_bosses": 1
+        },
+        "issues": []
+      },
+      "D_thematic_cohesion_10": {
+        "score": 8.4,
+        "max_score": 10.0,
+        "islamic_hits": [
+          "astrolabe",
+          "qanat",
+          "hijaz",
+          "dinar"
+        ],
+        "crystalis_hits": [
+          "charge",
+          "wind",
+          "water",
+          "flame",
+          "resonance",
+          "ice",
+          "bridge",
+          "blade",
+          "boss",
+          "mp"
+        ],
+        "zelda_hits": [
+          "secret",
+          "cracked",
+          "brazier",
+          "rosette",
+          "illusion",
+          "chime",
+          "chest",
+          "push"
+        ]
+      }
+    }
+  },
+  "updated_utc": "2026-12-05T14:31:11.940873+00:00"
+}

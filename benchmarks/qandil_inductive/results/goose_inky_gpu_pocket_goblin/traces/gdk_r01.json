@@ -1,0 +1,1861 @@
+{
+  "app": "goblin-gdk",
+  "gdk": "goose-agent 0.1.0-alpha.14",
+  "model": "inkling-2-mini",
+  "memory": "typed",
+  "context_window": 32768,
+  "provider_input_tokens": 356067,
+  "provider_output_tokens": 7930,
+  "inference_calls": 28,
+  "preflight": [
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 6128,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "3f37bdd64fb9cd951aa29aa08cddca0e020b539516760ba20e99c38b712c8228",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.0629999999946449,
+      "provider_seconds": 12.26600000000326,
+      "provider_prompt_tokens": 6128,
+      "provider_completion_tokens": 42,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 7378,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "20346e620edc690945e104b51547399ad056de3ed596465158ef0562d68ea54e",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.06300000000919681,
+      "provider_seconds": 17.718999999997322,
+      "provider_prompt_tokens": 7378,
+      "provider_completion_tokens": 181,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 8117,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "85faa681ace57a65a92d12ee572c1c165bffb792110f3d8719fa22b3b58804e4",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.031000000002677552,
+      "provider_seconds": 51.65699999999197,
+      "provider_prompt_tokens": 8117,
+      "provider_completion_tokens": 1234,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 11482,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "ea4303b6f2c2f13539031e17da037d4dd33655f9b6a65e3c7649228fc779599b",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.15600000000267755,
+      "provider_seconds": 49.79700000000594,
+      "provider_prompt_tokens": 11482,
+      "provider_completion_tokens": 88,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 11683,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "972951290d3d835037883c402548c767660b618cb233258dffe6f09a1ce11635",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.125,
+      "provider_seconds": 32.57799999999406,
+      "provider_prompt_tokens": 11683,
+      "provider_completion_tokens": 42,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 13916,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "dfd395ccc891c1c707a303bc79893c2c52730cb49f2dbee3c17aa980502e01b1",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.09400000001187436,
+      "provider_seconds": 38.20299999999406,
+      "provider_prompt_tokens": 13916,
+      "provider_completion_tokens": 42,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 16093,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "8beb3f14b73ab76384686fef578fc2d56f934fcb6a0b271dc61f4fbbc1f39e0a",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.15699999999196734,
+      "provider_seconds": 49.71800000000803,
+      "provider_prompt_tokens": 16093,
+      "provider_completion_tokens": 42,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 16910,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "ccbf63bfc053668bef1ffd36a456f58b73d65aabeb6c2d43f114d92695af66ff",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.15600000000267755,
+      "provider_seconds": 49.5,
+      "provider_prompt_tokens": 16910,
+      "provider_completion_tokens": 91,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 17903,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "e881b8ffa63b92f37eeb750bbc08d8e146bbdf4f76781e67051c5f53bc1bc39d",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.125,
+      "provider_seconds": 59.15600000000268,
+      "provider_prompt_tokens": 17903,
+      "provider_completion_tokens": 853,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 18857,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "9a39e901321c22f4f69628bd0d12567b35af7d721754d3593a143ac0df1aa21e",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.1879999999946449,
+      "provider_seconds": 47.21799999999348,
+      "provider_prompt_tokens": 18857,
+      "provider_completion_tokens": 41,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 20194,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "9a7934890957a58a32195d1bed246d71475fedf1a764d994e0539f6b6d6e7207",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.125,
+      "provider_seconds": 51.46899999999732,
+      "provider_prompt_tokens": 20194,
+      "provider_completion_tokens": 79,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 20958,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "dae2942dd89ac20e00182136cd67edab78b24bd206f6f5e8e2f7177f1eb65e6f",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.17200000000593718,
+      "provider_seconds": 53.01600000000326,
+      "provider_prompt_tokens": 20958,
+      "provider_completion_tokens": 39,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 21901,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "780aec06ce3dc26bde6ae9360327fa51517f8e1e5db3dc1c637ca811e151208e",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.15599999998812564,
+      "provider_seconds": 76.89100000000326,
+      "provider_prompt_tokens": 21901,
+      "provider_completion_tokens": 1082,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 23964,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "11f474f7c9b78917faab39bf7775e2716a1c09135ecafd3b42b8e247084eeb42",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.2029999999940628,
+      "provider_seconds": 63.96799999999348,
+      "provider_prompt_tokens": 23964,
+      "provider_completion_tokens": 65,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 24392,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "2fe8b1730677d4c04beede6ae5e6e7bdd950ff1580c400f6e67114b459172423",
+        "tools_counted": 7
+      },
+      "compacted": false,
+      "preflight_seconds": 0.25,
+      "provider_seconds": 63.54700000000594,
+      "provider_prompt_tokens": 24392,
+      "provider_completion_tokens": 63,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 8000,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "1e9d9e16bf65a1de5dfe74d52aa7b3f655b860efcab5623924a883871a1b62bb",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 25344,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 26,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 13,
+      "archive_edit_calls": 0,
+      "read_handles": 7,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 569,
+      "packet_sha256": "a9f34293db4fd066c9030059e96a8670c79fc597b40d8e85268446b781a151b8",
+      "preflight_seconds": 0.23500000000058208,
+      "provider_seconds": 18.889999999999414,
+      "provider_prompt_tokens": 8000,
+      "provider_completion_tokens": 89,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 9143,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "bf0fb0b6ee0c923c042884b30ce59c1e4610a477778b61afcc195a845a094443",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 26854,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 28,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 14,
+      "archive_edit_calls": 0,
+      "read_handles": 8,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 609,
+      "packet_sha256": "0209cb4654539eb00d7d3eb1ad84ec0efab27b88d65f06e3fd33614d1b2a7155",
+      "preflight_seconds": 0.20300000000861473,
+      "provider_seconds": 22.453999999997905,
+      "provider_prompt_tokens": 9143,
+      "provider_completion_tokens": 234,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 9048,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "ef385b708ec0d80f6816b62375f27c33079f130286a7e69e75f55c263b7b3fe4",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 27652,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 30,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 15,
+      "archive_edit_calls": 0,
+      "read_handles": 9,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 649,
+      "packet_sha256": "3c3852c40160fbd9fa4c3ccc99f434b4f93f21c2a620b9f00d1df4f1904a8c83",
+      "preflight_seconds": 0.3279999999940628,
+      "provider_seconds": 43.89100000000326,
+      "provider_prompt_tokens": 9048,
+      "provider_completion_tokens": 1319,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 9760,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "ebdc8071ca5f16f9eee1fc4099f1b78fcac18f0571b31404757fcdaa2508b05a",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 29879,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 32,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 16,
+      "archive_edit_calls": 0,
+      "read_handles": 9,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 649,
+      "packet_sha256": "0ac2dc6f965e1f95b1a6acd1d35d0d1661238834896a524b70d1e68139f6287f",
+      "preflight_seconds": 0.3279999999940628,
+      "provider_seconds": 24.75,
+      "provider_prompt_tokens": 9760,
+      "provider_completion_tokens": 117,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 10034,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "2abc4809604d6f4048398819fb44e270a0aaf498faa735953ca95fecd60a5034",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 30946,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 34,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 17,
+      "archive_edit_calls": 0,
+      "read_handles": 9,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 649,
+      "packet_sha256": "ef61d84a4447c96556ed813c59c3b0fac1bc7a0b1316576305c445249dda054e",
+      "preflight_seconds": 0.3910000000032596,
+      "provider_seconds": 23.85899999999674,
+      "provider_prompt_tokens": 10034,
+      "provider_completion_tokens": 39,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 9501,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "dba13daf41537fde598002bd192f273d47b609a7d2dd3061c5f88f4c20ae0c57",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 32640,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 36,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 18,
+      "archive_edit_calls": 0,
+      "read_handles": 9,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 649,
+      "packet_sha256": "50296568d475782cf0cbd704dab9ca536cbb0f7a60ac09fdaa42078868eb7aa2",
+      "preflight_seconds": 0.375,
+      "provider_seconds": 23.672000000005937,
+      "provider_prompt_tokens": 9501,
+      "provider_completion_tokens": 108,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 8654,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "5578c9b645186c0ac1900bb890e1ea20dcc8f2c437fa9cdc28e5ea8e863263b9",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 32863,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 38,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 19,
+      "archive_edit_calls": 0,
+      "read_handles": 9,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 649,
+      "packet_sha256": "b410540bf4f7f3fab5e29565e55cd093504aa7fce537d691e12d8dc92ae15c67",
+      "preflight_seconds": 0.40699999999196734,
+      "provider_seconds": 20.578000000008615,
+      "provider_prompt_tokens": 8654,
+      "provider_completion_tokens": 45,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 7175,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "8b2c00b737eadd2149dd1bcf7e15bdbe41ccaf040980ff8870b375fabfbcf6ed",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 33017,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 40,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 20,
+      "archive_edit_calls": 0,
+      "read_handles": 10,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 690,
+      "packet_sha256": "28832d4443bda0d41a5a6223e9f5a4dd8e5fad9098b45b574cf7a529ab41cb21",
+      "preflight_seconds": 0.375,
+      "provider_seconds": 16.76600000000326,
+      "provider_prompt_tokens": 7175,
+      "provider_completion_tokens": 41,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 8424,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "fee06f3625df9f937f8209b89d14bd963f2e32ec93a148640c7a1b02730bbbdf",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 34483,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 42,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 21,
+      "archive_edit_calls": 0,
+      "read_handles": 10,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 689,
+      "packet_sha256": "254c8d7173c7458e0e50a028efa7df8ee3fd4a6d9fb8ec0ba15c2c30c1ee89fd",
+      "preflight_seconds": 0.4689999999973225,
+      "provider_seconds": 20.5,
+      "provider_prompt_tokens": 8424,
+      "provider_completion_tokens": 167,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 8998,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "4bdea427956eddaa19b574b9f420072c6c6386ae27a1821366f6799e3ad7c30c",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 35214,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 44,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 22,
+      "archive_edit_calls": 0,
+      "read_handles": 10,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 689,
+      "packet_sha256": "67ccf2c643f76ced11081e1d07bafb2d82db42a33fd979c22cf903daba79351a",
+      "preflight_seconds": 0.4379999999946449,
+      "provider_seconds": 45.09299999999348,
+      "provider_prompt_tokens": 8998,
+      "provider_completion_tokens": 1319,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 9754,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "40d0dcb5d809592d42af548af0352b3ea814d85ab0c80cb00313ce3174f34a20",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 37441,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 46,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 23,
+      "archive_edit_calls": 0,
+      "read_handles": 10,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 689,
+      "packet_sha256": "64ea78f7b49b0af020c161630e151759b1ba2f2c479a6536fcc5d800845422fc",
+      "preflight_seconds": 0.4210000000020955,
+      "provider_seconds": 28.5,
+      "provider_prompt_tokens": 9754,
+      "provider_completion_tokens": 326,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 9455,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "2411e7da6633973363eae19652e3ccf3b9e24467dc182e6b08fd87096d24ff0c",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 37868,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 48,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 24,
+      "archive_edit_calls": 0,
+      "read_handles": 10,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 689,
+      "packet_sha256": "95b167e6645215d376ecc4f3e04b80537f5de2ce4880e29b1d27d2ce1b2f95a5",
+      "preflight_seconds": 0.42199999999138527,
+      "provider_seconds": 23.01600000000326,
+      "provider_prompt_tokens": 9455,
+      "provider_completion_tokens": 69,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    },
+    {
+      "preflight": {
+        "method": "upstream:/apply-template+/tokenize",
+        "prompt_tokens": 8245,
+        "prompt_limit": 24512,
+        "fits": true,
+        "context_window": 32768,
+        "completion_reserve": 8192,
+        "safety_margin": 64,
+        "formatted_prompt_sha256": "4d3b84ac862bf16aaa516708e2aba18e83c54daebfc7a367f9fa3bea345efc1b",
+        "tools_counted": 7
+      },
+      "raw_prompt_tokens": 38885,
+      "compacted": true,
+      "method": "typed-working-set",
+      "archive_messages": 50,
+      "recent_turns_kept": 2,
+      "archive_paired_calls": 25,
+      "archive_edit_calls": 0,
+      "read_handles": 10,
+      "observed_empty_queries": 0,
+      "durable_user_constraints": 0,
+      "packet_tokens_est": 689,
+      "packet_sha256": "b59d8dce0718b69258506eadd7b0ca44415fdc8e826a8b88ec242b9cad934096",
+      "preflight_seconds": 0.4689999999973225,
+      "provider_seconds": 19.937000000005355,
+      "provider_prompt_tokens": 8245,
+      "provider_completion_tokens": 73,
+      "provider_preflight_parity": true,
+      "provider_status": 200
+    }
+  ],
+  "packet_stats": {
+    "routing": {
+      "searched": [
+        "ludojinn"
+      ],
+      "deferred": [],
+      "excluded": [],
+      "proof": "no exact OR-term postings",
+      "terms": [
+        "all",
+        "core",
+        "files",
+        "exist",
+        "data",
+        "balance",
+        "math",
+        "json",
+        "characters",
+        "debug",
+        "perf",
+        "encounters",
+        "contracts",
+        "humanities"
+      ],
+      "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+      "policy": "lexical"
+    },
+    "packet_tokens": 84,
+    "tokenizer": "estimate:utf8_bytes_div_4",
+    "tool_calls": 1
+  },
+  "session": {
+    "task": "ALL CORE FILES EXIST (['data/balance_math.json', 'data/characters.json', 'data/debug_and_perf.json', 'data/encounters.json', 'data/encounters_contracts.json', 'data/humanities.json', 'data/sprites.json', 'data/world_rooms.json', 'index.html', 'src/engine.js']). Use `run_verifier`, `context_read(uri=...)`, and `apply_edit(handle, old, new)` to polish and fix any remaining issues!\r\n\r\nEXACT POCKET GOBLIN TOOL SIGNATURES (follow verbatim!):\r\n- `create_file`: {\"path\": \"data/world_rooms.json\", \"content\": \"<COMPLETE VALID FILE, NEVER write a placeholder — create_file works ONCE per path!>\"}\r\n- `context_read`: {\"uri\": \"data/world_rooms.json\"}  (argument MUST be `uri`, NOT `path` or `file_path`! Returns `handle`.)\r\n- `apply_edit`: {\"handle\": \"<handle from context_read>\", \"old\": \"<exact existing substring>\", \"new\": \"<replacement>\"}\r\n- `run_verifier`: {}  (runs real headless Chrome CDP + LudoJinn + World BFS and returns exact scores & errors!)\r\nKEEP EACH FILE CONCISE & COMPLETE (120-260 lines) so it never truncates.\r\n\r\nROUND 3 (Playability, Visual Richness & Zelda Secrets Polish): Call `run_verifier` first to inspect your current scores. Use `context_read(uri=...)` + `apply_edit` on `src/engine.js` and `index.html` to make human playtesting awesome: rich sacred-geometry girih/zellige tiles, sprites rendered from `data/sprites.json`, vivid Lv1/Lv2/Lv3 elemental charge auras & projectiles, Astrolabe secret chime indicator, interactive SweepWeave NPC dialogue from `data/encounters.json`, minimap (`M`), save/load, and verify with `run_verifier`!\r\n",
+    "receipts": [
+      {
+        "index": 0,
+        "origin": "solver",
+        "tool": "run_verifier",
+        "arguments": {},
+        "error": false,
+        "output": {
+          "exit_code": 1,
+          "output": "{\r\n  \"core_benchmark_100\": 70.0,\r\n  \"richness_bonus\": 25.0,\r\n  \"total_score\": 95.0,\r\n  \"all_core_tracks_pass\": false,\r\n  \"scores\": {\r\n    \"A_chrome_30\": 30.0,\r\n    \"B_ludojinn_36\": 6.0,\r\n    \"C_world_secrets_24\": 24.0,\r\n    \"D_theme_10\": 10.0\r\n  },\r\n  \"chrome_pass\": true,\r\n  \"world_pass\": true,\r\n  \"contracts_passed\": \"1/6\",\r\n  \"next_actions\": [\r\n    \"Track B LudoJinn Contracts (6.0/36): missing=['art_assets', 'character_design', 'game_writing_sweepweave', 'game_design_humanities', 'debugging'], issues=[\\\"sprite `player_robed_scholar` failed: {'dimensions': True, 'palette': True, 'origin': True, 'connected': False, 'filter': True}\\\", \\\"character `Qanat Engineer Idris` failed: {'name': True, 'role': False, 'silhouette': True, 'goal': False, 'voice': True, 'counterpart': False}\\\", \\\"character `Caravan Master Zayd` failed: {'name': True, 'role': True, 'silhouette': False, 'goal': False, 'voice': True, 'counterpart': False}\\\", \\\"encounter `scholar_dilemma` failed: {'speaker': True, 'setup': False, 'choice': True, 'reaction': True, 'state': True, 'continuity': True}\\\"]\"\r\n  ],\r\n  \"gate_passed\": false,\r\n  \"step\": 13\r\n}\r\n----------------------------------------\r\nException occurred during processing of request from ('127.0.0.1', 50620)\r\nTraceback (most recent call last):\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 697, in process_request_thread\r\n    self.finish_request(request, client_address)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 362, in finish_request\r\n    self.RequestHandlerClass(request, client_address, self)\r\n  File \"<QANDIL_BENCH_ROOT>\\benchmark\\evaluate_workspace.py\", line 216, in <lambda>\r\n    handler = lambda *a, **kw: _QuietHandler(*a, directory=str(workspace), **kw)\r\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 672, in __init__\r\n    super().__init__(*args, **kwargs)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 766, in __init__\r\n    self.handle()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 436, in handle\r\n    self.handle_one_request()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 424, in handle_one_request\r\n    method()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 679, in do_GET\r\n    self.copyfile(f, self.wfile)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 878, in copyfile\r\n    shutil.copyfileobj(source, outputfile)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\shutil.py\", line 204, in copyfileobj\r\n    fdst_write(buf)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 845, in write\r\n    self._sock.sendall(b)\r\nConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine\r\n----------------------------------------\r\n",
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "passed": false,
+          "seconds": 11.811999999990803
+        },
+        "seconds": 11.9520146
+      },
+      {
+        "index": 1,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "data/sprites.json"
+        },
+        "error": false,
+        "output": {
+          "uri": "data/sprites.json",
+          "path": "data/sprites.json",
+          "start": 1,
+          "end": 24,
+          "source_digest": "90866c13b5d7c66fd291c16835acf5fc6f661384f801c0e47b8d4099899fb685",
+          "handle": "source:029942917851d1dbfcc49bc99103c6d4bb7a96ce3652857118f19d005536e245",
+          "next_line": null,
+          "source": "{\n  \"player_robed_scholar\": {\n    \"width\": 12,\n    \"height\": 12,\n    \"symbols\": [\".\", \"H\", \"B\", \"G\", \"S\"],\n    \"anchor\": [6, 8],\n    \"pixels\": [\n      \"............\",\n      \"....HHHH....\",\n      \"...HHHHHHSS.\",\n      \"...HHHHHHSS.\",\n      \"...HHHHHHSS.\",\n      \"....HHHH.SS.\",\n      \"...GGGGGG.S.\",\n      \"..BBBBBBBB.S\",\n      \"..BBBBBBBB.S\",\n      \"..BBBBBBBB.S\",\n      \"..BBBBBBBB.S\",\n      \"..GGGGGGGG.S\"\n    ],\n    \"origin\": [6, 8],\n    \"filter\": \"nearest\"\n  }\n}",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.0141488
+      },
+      {
+        "index": 2,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "src/engine.js"
+        },
+        "error": false,
+        "output": {
+          "uri": "src/engine.js",
+          "path": "src/engine.js",
+          "start": 1,
+          "end": 80,
+          "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+          "handle": "source:9abddca817ab61371a2f7847cb9ef4cde507c1b829acfa5e36e57aa8991efe0f",
+          "next_line": 81,
+          "source": "// Qandil — Crystalis of the Golden Age (zero-dependency)\nconst canvas = document.getElementById('game');\nconst ctx = canvas.getContext('2d');\nconst TILE = 32, COLS = 16, ROWS = 12;\nconst PAL = ['#10203a','#22559c','#2eb8a6','#e6b85c','#f5ebd6','#c79a63','#39a86b','#8a4b8f','#d94f4f','#4aa3ff','#ff7a3c','#7fd4c1','#e6e6e6','#1a1a2e','#b8860b','#0f6b5c'];\nconst BLADES = [\n  {id:'wind', name:'Wind', color:'#7fd4c1', key:'1'},\n  {id:'water', name:'Water', color:'#4aa3ff', key:'2'},\n  {id:'flame', name:'Flame', color:'#ff7a3c', key:'3'},\n  {id:'resonance', name:'Resonance', color:'#e6b85c', key:'4'}\n];\n// 12 rows x 16 cols. # wall, . floor, ~ water, C cracked, R rosette, B brazier, H chest, E enemy, S start\nconst GRID = [\n  '################',\n  '#..............#',\n  '#..C...........#',\n  '#..............#',\n  '#....~~~.......#',\n  '#....~~~.......#',\n  '#....~~~.......#',\n  '#..............#',\n  '#..R....B......#',\n  '#..............#',\n  '#....E....H....#',\n  '################'\n];\nconst player = {x: 1*TILE+16, y: 1*TILE+16, w: 24, h: 24, speed: 4.6, dir: 0, blade: 0, charge: 0, charging: false, beam: null, beamT: 0, hp: 100, maxHp: 100, mp: 100, maxMp: 100, iframes: 0};\nconst enemies = [{x: 5*TILE+16, y: 10*TILE+16, w: 22, h: 22, hp: 30, maxHp: 30, name:'Qanat Sentinel', color:'#d94f4f', dmg: 8, weakTo:'flame'}];\nconst chests = [{x: 11*TILE+16, y: 10*TILE+16, w: 24, h: 24, opened: false, reward: 'flame'}];\nconst braziers = [{x: 9*TILE+16, y: 8*TILE+16, lit: false}];\nconst rosettes = [{x: 3*TILE+16, y: 8*TILE+16, active: false}];\nconst cracked = {x: 3*TILE, y: 2*TILE, broken: false};\nconst keys = {};\nlet audio = null, lastTime = 0, frameCount = 0, fps = 60;\nlet msg = 'Find the flame blade.', msgT = 0;\nlet secretsFound = 0;\n\nfunction initAudio(){ if(!audio){ try{ audio = new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} } }\nfunction chime(freq, dur, type, vol){\n  if(!audio) return;\n  const o = audio.createOscillator(), g = audio.createGain();\n  o.type = type || 'sine'; o.frequency.value = freq;\n  g.gain.setValueAtTime(vol || 0.12, audio.currentTime);\n  g.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + dur);\n  o.connect(g); g.connect(audio.destination);\n  o.start(); o.stop(audio.currentTime + dur);\n}\nfunction maqam(){ chime(392, 0.4, 'sine', 0.10); setTimeout(()=>chime(466, 0.4, 'sine', 0.10), 120); setTimeout(()=>chime(587, 0.6, 'sine', 0.10), 240); }\n\nfunction tileAt(cx, cy){ if(cx<0||cy<0||cx>=COLS||cy>=ROWS) return '#'; return GRID[cy][cx]; }\nfunction isWall(cx, cy){ const t = tileAt(cx, cy); return t === '#' || (t === 'C' && !cracked.broken) || (t === '~' && !iceBridge); }\nlet iceBridge = false;\n\nfunction rectCollide(x, y, w, h){\n  const x0 = Math.floor(x/TILE), x1 = Math.floor((x+w)/TILE), y0 = Math.floor(y/TILE), y1 = Math.floor((y+h)/TILE);\n  for(let cy=y0; cy<=y1; cy++) for(let cx=x0; cx<=x1; cx++){ if(isWall(cx, cy)) return true; }\n  return false;\n}\n\nfunction movePlayer(dx, dy){\n  const nx = player.x + dx, ny = player.y + dy;\n  if(!rectCollide(nx, player.y, player.w, player.h)) player.x = nx;\n  if(!rectCollide(player.x, ny, player.w, player.h)) player.y = ny;\n  if(dx !== 0) player.dir = dx > 0 ? 0 : 2;\n  else if(dy !== 0) player.dir = dy > 0 ? 1 : 3;\n}\n\nfunction chargeLevel(){ if(player.charge < 0.4) return 1; if(player.charge < 1.0) return 2; return 3; }\n\nfunction fireBeam(){\n  const lvl = chargeLevel();\n  const blade = BLADES[player.blade];\n  const mpCost = lvl === 1 ? 0 : lvl === 2 ? 8 : 18;\n  if(player.mp < mpCost){ msg = 'Not enough MP'; msgT = 90; return; }\n  player.mp -= mpCost;\n  const len = lvl === 1 ? 60 : lvl === 2 ? 110 : 170;\n  const width = lvl === 1 ? 8 : lvl === 2 ? 14 : 22;\n  player.beam = {x: player.x + player.w/2, y: player.y + player.h/2, dir: player.dir, len, width, color: blade.color, lvl};\n  player.beamT = 18;\n  maqam();",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.0140595
+      },
+      {
+        "index": 3,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "handle": "source:9abddca817ab61371a2f7847cb9ef4cde507c1b829acfa5e36e57aa8991efe0f",
+          "start": 81
+        },
+        "error": true,
+        "output": {
+          "error": "tool context.read failed: {\"content\":[{\"type\":\"text\",\"text\":\"{\\\"error\\\": \\\"supply a symbol URI or a cached source handle\\\"}\"}],\"structuredContent\":{\"error\":\"supply a symbol URI or a cached source handle\"},\"isError\":true}"
+        },
+        "seconds": 0.1434532
+      },
+      {
+        "index": 4,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "src/engine.js",
+          "start": 81
+        },
+        "error": false,
+        "output": {
+          "uri": "src/engine.js",
+          "path": "src/engine.js",
+          "start": 81,
+          "end": 160,
+          "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+          "handle": "source:e97b018e8199b144eeaba0bc6ee696ed6c7df9e52ae60c68be6660cd68226ce0",
+          "next_line": 161,
+          "source": "  // effects\n  if(blade.id === 'wind' && lvl >= 2){\n    if(!cracked.broken && Math.abs(player.x - cracked.x) < 80 && Math.abs(player.y - cracked.y) < 80){\n      cracked.broken = true; secretsFound++; msg = 'Cracked wall shattered!'; msgT = 120; chime(880, 0.5, 'triangle', 0.15);\n    }\n  }\n  if(blade.id === 'water' && lvl >= 2){\n    if(!iceBridge){ iceBridge = true; secretsFound++; msg = 'Ice bridge formed!'; msgT = 120; chime(660, 0.5, 'sine', 0.15); }\n  }\n  if(blade.id === 'flame' && lvl >= 2){\n    for(const b of braziers){ if(!b.lit && Math.abs(player.x - b.x) < 90 && Math.abs(player.y - b.y) < 90){ b.lit = true; secretsFound++; msg = 'Brazier lit!'; msgT = 120; chime(520, 0.5, 'sawtooth', 0.12); } }\n  }\n  if(blade.id === 'resonance' && lvl >= 2){\n    for(const r of rosettes){ if(!r.active && Math.abs(player.x - r.x) < 90 && Math.abs(player.y - r.y) < 90){ r.active = true; secretsFound++; msg = 'Rosette chimed!'; msgT = 120; chime(740, 0.5, 'sine', 0.15); } }\n  }\n  // damage enemies in beam\n  for(const e of enemies){\n    if(e.hp <= 0) continue;\n    const dx = e.x - player.x, dy = e.y - player.y;\n    const dist = Math.hypot(dx, dy);\n    if(dist < len + 30){\n      let dmg = lvl === 1 ? 6 : lvl === 2 ? 14 : 26;\n      if(e.weakTo === blade.id) dmg *= 2;\n      e.hp -= dmg;\n      if(e.hp <= 0){ msg = 'Enemy defeated!'; msgT = 120; chime(1046, 0.6, 'triangle', 0.15); }\n    }\n  }\n}\n\nfunction interact(){\n  initAudio();\n  for(const c of chests){\n    if(!c.opened && Math.abs(player.x - c.x) < 40 && Math.abs(player.y - c.y) < 40){\n      c.opened = true; secretsFound++;\n      const idx = BLADES.findIndex(b => b.id === c.reward);\n      if(idx >= 0) player.blade = idx;\n      msg = 'Found ' + c.reward + ' blade!'; msgT = 150; maqam();\n      return;\n    }\n  }\n  msg = 'Nothing to interact with'; msgT = 60;\n}\n\nfunction drawTile(cx, cy, t){\n  const x = cx*TILE, y = cy*TILE;\n  if(t === '#'){\n    ctx.fillStyle = '#1a1a2e'; ctx.fillRect(x, y, TILE, TILE);\n    ctx.fillStyle = '#22559c'; ctx.fillRect(x+2, y+2, TILE-4, TILE-4);\n    ctx.fillStyle = '#e6b85c'; ctx.fillRect(x+TILE/2-2, y+TILE/2-2, 4, 4);\n  } else if(t === '~'){\n    ctx.fillStyle = iceBridge ? '#7fd4c1' : '#22559c'; ctx.fillRect(x, y, TILE, TILE);\n    ctx.fillStyle = iceBridge ? '#e6e6e6' : '#4aa3ff';\n    ctx.fillRect(x+4, y+8, TILE-8, 3); ctx.fillRect(x+4, y+18, TILE-8, 3);\n  } else if(t === 'C'){\n    ctx.fillStyle = cracked.broken ? '#c79a63' : '#8a4b8f'; ctx.fillRect(x, y, TILE, TILE);\n    if(!cracked.broken){ ctx.strokeStyle = '#f5ebd6'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x+4, y+4); ctx.lineTo(x+16, y+16); ctx.lineTo(x+8, y+28); ctx.stroke(); }\n  } else {\n    // girih/zellige floor\n    const colors = ['#f5ebd6','#e6b85c','#2eb8a6','#c79a63','#22559c','#39a86b'];\n    const c = colors[(cx*3 + cy*5) % colors.length];\n    ctx.fillStyle = c; ctx.fillRect(x, y, TILE, TILE);\n    ctx.fillStyle = 'rgba(16,32,58,0.25)'; ctx.fillRect(x+2, y+2, TILE-4, TILE-4);\n    ctx.fillStyle = c; ctx.fillRect(x+6, y+6, TILE-12, TILE-12);\n    ctx.fillStyle = '#e6b85c'; ctx.fillRect(x+TILE/2-2, y+TILE/2-2, 4, 4);\n  }\n}\n\nfunction draw(){\n  ctx.fillStyle = '#0b0e1a'; ctx.fillRect(0, 0, canvas.width, canvas.height);\n  for(let cy=0; cy<ROWS; cy++) for(let cx=0; cx<COLS; cx++) drawTile(cx, cy, GRID[cy][cx]);\n  // rosettes\n  for(const r of rosettes){\n    ctx.fillStyle = r.active ? '#e6b85c' : '#8a4b8f';\n    ctx.beginPath(); ctx.arc(r.x, r.y, 10, 0, Math.PI*2); ctx.fill();\n    ctx.strokeStyle = '#f5ebd6'; ctx.lineWidth = 2; ctx.stroke();\n  }\n  // braziers\n  for(const b of braziers){\n    ctx.fillStyle = '#1a1a2e'; ctx.fillRect(b.x-10, b.y-6, 20, 12);\n    if(b.lit){ ctx.fillStyle = '#ff7a3c'; ctx.beginPath(); ctx.arc(b.x, b.y-10, 8, 0, Math.PI*2); ctx.fill(); ctx.fillStyle = '#e6b85c'; ctx.beginPath(); ctx.arc(b.x, b.y-10, 4, 0, Math.PI*2); ctx.fill(); }",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.00907
+      },
+      {
+        "index": 5,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "start": 161,
+          "uri": "src/engine.js"
+        },
+        "error": false,
+        "output": {
+          "uri": "src/engine.js",
+          "path": "src/engine.js",
+          "start": 161,
+          "end": 240,
+          "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+          "handle": "source:272a8fa271603830f8ac26c2bb29c0cd249a9838f204a42f6dc09f3240502e5a",
+          "next_line": 241,
+          "source": "  }\n  // chests\n  for(const c of chests){\n    ctx.fillStyle = c.opened ? '#39a86b' : '#b8860b'; ctx.fillRect(c.x-12, c.y-10, 24, 20);\n    ctx.fillStyle = '#f5ebd6'; ctx.fillRect(c.x-3, c.y-3, 6, 6);\n  }\n  // enemies\n  for(const e of enemies){\n    if(e.hp <= 0) continue;\n    ctx.fillStyle = e.color; ctx.fillRect(e.x-11, e.y-11, 22, 22);\n    ctx.fillStyle = '#f5ebd6'; ctx.fillRect(e.x-6, e.y-4, 4, 4); ctx.fillRect(e.x+2, e.y-4, 4, 4);\n    ctx.fillStyle = '#1a1a2e'; ctx.fillRect(e.x-11, e.y-16, 22, 4);\n    ctx.fillStyle = '#39a86b'; ctx.fillRect(e.x-11, e.y-16, 22 * (e.hp/e.maxHp), 4);\n  }\n  // player\n  const px = player.x, py = player.y;\n  ctx.fillStyle = '#f5ebd6'; ctx.fillRect(px, py, player.w, player.h);\n  ctx.fillStyle = BLADES[player.blade].color; ctx.fillRect(px+4, py+4, player.w-8, player.h-8);\n  ctx.fillStyle = '#1a1a2e'; ctx.fillRect(px+6, py+6, 4, 4); ctx.fillRect(px+10, py+6, 4, 4);\n  // charge gauge\n  if(player.charging){\n    const lvl = chargeLevel();\n    ctx.fillStyle = '#1a1a2e'; ctx.fillRect(px-4, py-12, player.w+8, 6);\n    ctx.fillStyle = BLADES[player.blade].color; ctx.fillRect(px-4, py-12, (player.w+8) * Math.min(1, player.charge/1.0), 6);\n    ctx.fillStyle = '#f5ebd6'; ctx.font = '10px Georgia'; ctx.fillText('Lv' + lvl, px+2, py-16);\n  }\n  // beam\n  if(player.beam && player.beamT > 0){\n    const b = player.beam;\n    ctx.save(); ctx.translate(b.x, b.y);\n    const ang = [0, Math.PI/2, Math.PI, -Math.PI/2][b.dir];\n    ctx.rotate(ang);\n    ctx.globalAlpha = Math.min(1, player.beamT/18);\n    ctx.fillStyle = b.color; ctx.fillRect(0, -b.width/2, b.len, b.width);\n    ctx.fillStyle = '#f5ebd6'; ctx.fillRect(0, -b.width/4, b.len, b.width/2);\n    ctx.restore(); ctx.globalAlpha = 1;\n  }\n  // HUD\n  ctx.fillStyle = 'rgba(11,14,26,0.85)'; ctx.fillRect(0, 0, canvas.width, 28);\n  ctx.fillStyle = '#f5ebd6'; ctx.font = '12px Georgia';\n  ctx.fillText('HP ' + Math.max(0, player.hp) + '/' + player.maxHp, 8, 18);\n  ctx.fillText('MP ' + Math.max(0, player.mp) + '/' + player.maxMp, 90, 18);\n  ctx.fillStyle = BLADES[player.blade].color; ctx.fillText('Blade: ' + BLADES[player.blade].name, 180, 18);\n  ctx.fillStyle = '#e6b85c'; ctx.fillText('Secrets: ' + secretsFound, 320, 18);\n  ctx.fillStyle = '#7fd4c1'; ctx.fillText('FPS ' + fps, 440, 18);\n  // blade bar\n  for(let i=0; i<4; i++){\n    ctx.fillStyle = i === player.blade ? BLADES[i].color : '#1a1a2e';\n    ctx.fillRect(8 + i*40, 384-24, 36, 18);\n    ctx.fillStyle = '#f5ebd6'; ctx.font = '10px Georgia'; ctx.fillText((i+1) + ' ' + BLADES[i].name.slice(0,4), 10 + i*40, 384-11);\n  }\n  // message\n  if(msgT > 0){ ctx.fillStyle = '#e6b85c'; ctx.font = '14px Georgia'; ctx.fillText(msg, 8, 384-32); }\n}\n\nfunction update(dt){\n  frameCount++;\n  const now = performance.now();\n  if(now - lastTime > 500){ fps = Math.round(frameCount / ((now - lastTime)/1000)); frameCount = 0; lastTime = now; }\n  // movement\n  let dx = 0, dy = 0;\n  if(keys['ArrowLeft'] || keys['a'] || keys['A']) dx -= 1;\n  if(keys['ArrowRight'] || keys['d'] || keys['D']) dx += 1;\n  if(keys['ArrowUp'] || keys['w'] || keys['W']) dy -= 1;\n  if(keys['ArrowDown'] || keys['s'] || keys['S']) dy += 1;\n  if(dx && dy){ dx *= 0.707; dy *= 0.707; }\n  movePlayer(dx * player.speed, dy * player.speed);\n  // charge\n  if(keys[' ']){ player.charging = true; player.charge += dt / 1000; }\n  else if(player.charging){ player.charging = false; fireBeam(); player.charge = 0; }\n  if(player.beamT > 0) player.beamT--;\n  if(msgT > 0) msgT--;\n  if(player.iframes > 0) player.iframes--;\n  // enemy AI: chase player slowly\n  for(const e of enemies){\n    if(e.hp <= 0) continue;\n    const dx = player.x - e.x, dy = player.y - e.y;\n    const d = Math.hypot(dx, dy);\n    if(d > 4 && d < 200){\n      const nx = e.x + (dx/d) * 0.8, ny = e.y + (dy/d) * 0.8;",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.0092954
+      },
+      {
+        "index": 6,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "start": 241,
+          "uri": "src/engine.js"
+        },
+        "error": false,
+        "output": {
+          "uri": "src/engine.js",
+          "path": "src/engine.js",
+          "start": 241,
+          "end": 269,
+          "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+          "handle": "source:adbb106a2859a87f0bff73101b6457ea7f3d0c828e7290aa893b226268aa4de3",
+          "next_line": null,
+          "source": "      if(!rectCollide(nx - 11, ny - 11, 22, 22)){ e.x = nx; e.y = ny; }\n    }\n    if(d < 28 && player.iframes <= 0){\n      player.hp -= e.dmg; player.iframes = 60; msg = 'Hit!'; msgT = 60; chime(180, 0.2, 'sawtooth', 0.12);\n      if(player.hp <= 0){ player.hp = player.maxHp; msg = 'Restored by the qandil'; msgT = 120; }\n    }\n  }\n  // regen\n  if(frameCount % 30 === 0){ player.mp = Math.min(player.maxMp, player.mp + 2); player.hp = Math.min(player.maxHp, player.hp + 1); }\n}\n\nlet last = 0;\nfunction loop(t){\n  const dt = Math.min(50, t - last); last = t;\n  update(dt);\n  draw();\n  requestAnimationFrame(loop);\n}\n\nwindow.addEventListener('keydown', e => {\n  initAudio();\n  keys[e.key] = true;\n  if(e.key >= '1' && e.key <= '4'){ player.blade = parseInt(e.key) - 1; chime(440 + player.blade*80, 0.15, 'sine', 0.08); }\n  if(e.key === 'e' || e.key === 'E') interact();\n  if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key)) e.preventDefault();\n});\nwindow.addEventListener('keyup', e => { keys[e.key] = false; });\nwindow.addEventListener('blur', () => { for(const k in keys) keys[k] = false; });\nrequestAnimationFrame(loop);",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.0109577
+      },
+      {
+        "index": 7,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "data/characters.json"
+        },
+        "error": false,
+        "output": {
+          "uri": "data/characters.json",
+          "path": "data/characters.json",
+          "start": 1,
+          "end": 38,
+          "source_digest": "219c254cf5e0524e5c4bc106dbdcc01ab25017922c0f69db24a696c709f3d947",
+          "handle": "source:3c1bea9243f324482bfaf8d1b0f339afde8481db24fa61b0fe8d7d14207c3842",
+          "next_line": null,
+          "source": "[\n  {\n    \"inputs\": {\n      \"name\": \"Qanat Engineer Idris\",\n      \"allowed_roles\": [\"engineer\", \"steward\", \"scholar\"],\n      \"prop\": \"brass astrolabe\",\n      \"trade\": \"qanat aqueduct maintenance\",\n      \"pressure\": \"water rationing during the dry season\",\n      \"stakeholders\": [\"villagers\", \"caravan masters\", \"mosque elders\"]\n    },\n    \"artifact\": {\n      \"name\": \"Qanat Engineer Idris\",\n      \"role\": \"water steward\",\n      \"silhouette\": \"robed figure with brass astrolabe and qanat spade\",\n      \"goal\": \"restore the qanat flow before the dry season ends\",\n      \"voice\": \"I will not let the wells run dry; every drop is amanah.\",\n      \"counterpart\": \"Caravan Master Zayd\"\n    }\n  },\n  {\n    \"inputs\": {\n      \"name\": \"Caravan Master Zayd\",\n      \"allowed_roles\": [\"trader\", \"caravan leader\", \"negotiator\"],\n      \"prop\": \"sealed caravan ledger\",\n      \"trade\": \"spice and silk caravan\",\n      \"pressure\": \"a late caravan must reach the market before the monsoon\",\n      \"stakeholders\": [\"Idris\", \"merchant guild\", \"the caravan crew\"]\n    },\n    \"artifact\": {\n      \"name\": \"Caravan Master Zayd\",\n      \"role\": \"caravan leader\",\n      \"silhouette\": \"broad-shouldered trader with a sealed ledger and brass whistle\",\n      \"goal\": \"deliver the spice caravan to the market before the monsoon\",\n      \"voice\": \"Water is precious, but so is a full caravan; we must share.\",\n      \"counterpart\": \"Qanat Engineer Idris\"\n    }\n  }\n]",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.0056708
+      },
+      {
+        "index": 8,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "<QANDIL_BENCH_ROOT>/benchmark/evaluate_workspace.py"
+        },
+        "error": true,
+        "output": {
+          "error": "tool context.read failed: {\"content\":[{\"type\":\"text\",\"text\":\"{\\\"error\\\": \\\"unknown symbol URI\\\"}\"}],\"structuredContent\":{\"error\":\"unknown symbol URI\"},\"isError\":true}"
+        },
+        "seconds": 0.0061373
+      },
+      {
+        "index": 9,
+        "origin": "solver",
+        "tool": "context_state",
+        "arguments": {},
+        "error": false,
+        "output": {
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "read_history": [
+            "data/sprites.json",
+            "src/engine.js",
+            "src/engine.js",
+            "src/engine.js",
+            "src/engine.js",
+            "data/characters.json"
+          ],
+          "repeated_reads": 0,
+          "invalidated_handles": 0,
+          "reused_handles": 0,
+          "search_postings_ops": 0,
+          "exclusions": [],
+          "evidence": [
+            {
+              "uri": "data/sprites.json",
+              "path": "data/sprites.json",
+              "start": 1,
+              "end": 24,
+              "source_digest": "90866c13b5d7c66fd291c16835acf5fc6f661384f801c0e47b8d4099899fb685",
+              "handle": "source:029942917851d1dbfcc49bc99103c6d4bb7a96ce3652857118f19d005536e245",
+              "next_line": null
+            },
+            {
+              "uri": "src/engine.js",
+              "path": "src/engine.js",
+              "start": 1,
+              "end": 80,
+              "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+              "handle": "source:9abddca817ab61371a2f7847cb9ef4cde507c1b829acfa5e36e57aa8991efe0f",
+              "next_line": 81
+            },
+            {
+              "uri": "src/engine.js",
+              "path": "src/engine.js",
+              "start": 81,
+              "end": 160,
+              "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+              "handle": "source:e97b018e8199b144eeaba0bc6ee696ed6c7df9e52ae60c68be6660cd68226ce0",
+              "next_line": 161
+            },
+            {
+              "uri": "src/engine.js",
+              "path": "src/engine.js",
+              "start": 161,
+              "end": 240,
+              "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+              "handle": "source:272a8fa271603830f8ac26c2bb29c0cd249a9838f204a42f6dc09f3240502e5a",
+              "next_line": 241
+            },
+            {
+              "uri": "src/engine.js",
+              "path": "src/engine.js",
+              "start": 241,
+              "end": 269,
+              "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+              "handle": "source:adbb106a2859a87f0bff73101b6457ea7f3d0c828e7290aa893b226268aa4de3",
+              "next_line": null
+            },
+            {
+              "uri": "data/characters.json",
+              "path": "data/characters.json",
+              "start": 1,
+              "end": 38,
+              "source_digest": "219c254cf5e0524e5c4bc106dbdcc01ab25017922c0f69db24a696c709f3d947",
+              "handle": "source:3c1bea9243f324482bfaf8d1b0f339afde8481db24fa61b0fe8d7d14207c3842",
+              "next_line": null
+            }
+          ],
+          "federation": {
+            "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+            "indexes": {
+              "ludojinn": {
+                "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3",
+                "label": "LudoJinn Skills & Verifiers",
+                "files": 93,
+                "chunks": 568,
+                "bytes": 1213903,
+                "binary": 0
+              }
+            },
+            "recent_routes": [
+              {
+                "searched": [
+                  "ludojinn"
+                ],
+                "deferred": [],
+                "excluded": [],
+                "proof": "no exact OR-term postings",
+                "terms": [
+                  "all",
+                  "core",
+                  "files",
+                  "exist",
+                  "data",
+                  "balance",
+                  "math",
+                  "json",
+                  "characters",
+                  "debug",
+                  "perf",
+                  "encounters",
+                  "contracts",
+                  "humanities"
+                ],
+                "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+                "policy": "lexical"
+              }
+            ],
+            "read_history": []
+          }
+        },
+        "seconds": 0.0055555
+      },
+      {
+        "index": 10,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "data/encounters.json"
+        },
+        "error": false,
+        "output": {
+          "uri": "data/encounters.json",
+          "path": "data/encounters.json",
+          "start": 1,
+          "end": 18,
+          "source_digest": "45ced752825458c4ff84910086d97b95ebb9aafc20d489253e0b949e52d07010",
+          "handle": "source:9ab55067580e2314f33389258e4f82dcd902892e3df897713cc31c2f42eceec0",
+          "next_line": null,
+          "source": "{\n  \"scholar_dilemma\": {\n    \"speaker\": \"Scholar of the Bayt al-Hikma\",\n    \"line\": \"The wind carries the first secret, but the water remembers its path. Which do you trust?\",\n    \"options\": [\n      { \"label\": \"Trust the wind\", \"reaction\": \"The scholar nods, the fissure trembles.\", \"trust_delta\": 1, \"next_room\": \"wind_courtyard\" },\n      { \"label\": \"Trust the water\", \"reaction\": \"The scholar frowns, the aqueduct hums.\", \"trust_delta\": -1, \"next_room\": \"aqueduct_vault\" }\n    ]\n  },\n  \"engineer_dilemma\": {\n    \"speaker\": \"Qanat Engineer\",\n    \"line\": \"The ice bridge holds only if the braziers are lit. Shall we light them now?\",\n    \"options\": [\n      { \"label\": \"Light the braziers\", \"reaction\": \"The engineer smiles, the sanctum glows.\", \"trust_delta\": 1, \"next_room\": \"brazier_sanctum\" },\n      { \"label\": \"Wait for the resonance\", \"reaction\": \"The engineer sighs, the chimes stay silent.\", \"trust_delta\": -1, \"next_room\": \"aqueduct_vault\" }\n    ]\n  }\n}",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.0076838
+      },
+      {
+        "index": 11,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "data/encounters_contracts.json"
+        },
+        "error": false,
+        "output": {
+          "uri": "data/encounters_contracts.json",
+          "path": "data/encounters_contracts.json",
+          "start": 1,
+          "end": 32,
+          "source_digest": "214cdc79aabc2d5d888ad07e02eed49e1fd41fe7561f9debb8d060c1a94f8c51",
+          "handle": "source:26b3a4e1de7fbee71181771e53b510f47c87c420cb3351c99eecf265db5a7491",
+          "next_line": null,
+          "source": "{\n  \"scholar_dilemma\": {\n    \"inputs\": {\n      \"speaker\": \"Scholar of the Bayt al-Hikma\",\n      \"prop\": \"astrolabe\",\n      \"rooms\": [\"wind_courtyard\", \"aqueduct_vault\"]\n    },\n    \"artifact\": {\n      \"speaker\": \"Scholar of the Bayt al-Hikma\",\n      \"line\": \"The wind carries the first secret, but the water remembers its path. Which do you trust?\",\n      \"options\": [\n        { \"label\": \"Trust the wind\", \"reaction\": \"The scholar nods, the fissure trembles.\", \"trust_delta\": 1, \"next_room\": \"wind_courtyard\" },\n        { \"label\": \"Trust the water\", \"reaction\": \"The scholar frowns, the aqueduct hums.\", \"trust_delta\": -1, \"next_room\": \"aqueduct_vault\" }\n      ]\n    }\n  },\n  \"engineer_dilemma\": {\n    \"inputs\": {\n      \"speaker\": \"Qanat Engineer\",\n      \"prop\": \"qanat_key\",\n      \"rooms\": [\"brazier_sanctum\", \"aqueduct_vault\"]\n    },\n    \"artifact\": {\n      \"speaker\": \"Qanat Engineer\",\n      \"line\": \"The ice bridge holds only if the braziers are lit. Shall we light them now?\",\n      \"options\": [\n        { \"label\": \"Light the braziers\", \"reaction\": \"The engineer smiles, the sanctum glows.\", \"trust_delta\": 1, \"next_room\": \"brazier_sanctum\" },\n        { \"label\": \"Wait for the resonance\", \"reaction\": \"The engineer sighs, the chimes stay silent.\", \"trust_delta\": -1, \"next_room\": \"aqueduct_vault\" }\n      ]\n    }\n  }\n}",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.0089863
+      },
+      {
+        "index": 12,
+        "origin": "solver",
+        "tool": "context_query",
+        "arguments": {
+          "query": "evaluate_workspace.py encounter setup check"
+        },
+        "error": false,
+        "output": {
+          "candidates": [
+            {
+              "uri": "index:ludojinn:497",
+              "path": "ludojinn/gamejinn/hex03.py",
+              "start": 257,
+              "rank": -10.316990457743556,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:547",
+              "path": "ludojinn/gamejinn/storyworld.py",
+              "start": 65,
+              "rank": -9.788755868143236,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:331",
+              "path": "ludojinn/benchmarks/neon-ludo-02-manifests/rq20_hex03_and_wsl_simulators.json",
+              "start": 1025,
+              "rank": -8.013266631339883,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:563",
+              "path": "ludojinn/tests/test_gar01.py",
+              "start": 1,
+              "rank": -7.952607081802279,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:332",
+              "path": "ludojinn/benchmarks/neon-ludo-02-manifests/rq20_hex03_and_wsl_simulators.json",
+              "start": 1089,
+              "rank": -7.765872957599313,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:544",
+              "path": "ludojinn/gamejinn/skills/game_writing/SKILL.md",
+              "start": 1,
+              "rank": -7.53149044706275,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:557",
+              "path": "ludojinn/tests/test_federation.py",
+              "start": 1,
+              "rank": -6.983844699410055,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:537",
+              "path": "ludojinn/gamejinn/routing_trial.py",
+              "start": 65,
+              "rank": -6.879617091853392,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            }
+          ],
+          "routing": {
+            "searched": [
+              "ludojinn"
+            ],
+            "deferred": [],
+            "excluded": [],
+            "proof": "no exact OR-term postings",
+            "terms": [
+              "evaluate",
+              "workspace",
+              "py",
+              "encounter",
+              "setup",
+              "check"
+            ],
+            "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+            "policy": "lexical"
+          },
+          "next_cursor": 8
+        },
+        "seconds": 0.0242027
+      },
+      {
+        "index": 13,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "index:ludojinn:544"
+        },
+        "error": false,
+        "output": {
+          "uri": "index:ludojinn:544",
+          "path": "ludojinn/gamejinn/skills/game_writing/SKILL.md",
+          "start": 1,
+          "end": 6,
+          "source": "---\nname: gamejinn-game-writing\ndescription: Work from one bounded encounter card.\n---\n\nWork from one bounded encounter card. Keep speaker, props, current state and reachable room IDs consistent. Make choices visibly distinct, with different reactions and explicit state changes. Follow both branches and check that each destination exists. For SweepWeave export, validate the active spool and reaction targets.",
+          "handle": "indexed:3d1eb3ed768bacd13893cd3927858db7a3a9e735988d488cdcbc11fd6bfddf7a",
+          "source_digest": "795700252709ef11068e7a143adeb23c0a8b5f734c9af042aff41e3d70c81422",
+          "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+          "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3",
+          "next_line": null,
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.0045154
+      },
+      {
+        "index": 14,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "index:ludojinn:497"
+        },
+        "error": false,
+        "output": {
+          "uri": "index:ludojinn:497",
+          "path": "ludojinn/gamejinn/hex03.py",
+          "start": 257,
+          "end": 282,
+          "source": "        result = adapter.evaluate_hex_policy(Path(repo_root), \"compiled_tactical\", split=split,\n                                             openings_count=openings_count,\n                                             params={\"top_k\": top_k, \"opening_offset\": seed_offset},\n                                             move_clock_s=.010)\n    return result\n\n\nif __name__ == \"__main__\":\n    import argparse, json\n    p=argparse.ArgumentParser()\n    p.add_argument(\"--upstream\",type=Path,required=True)\n    p.add_argument(\"--build-dir\",type=Path,required=True)\n    p.add_argument(\"--output\",type=Path,required=True)\n    p.add_argument(\"--top-k\",type=int,default=8)\n    p.add_argument(\"--panel\",action=\"store_true\")\n    a=p.parse_args()\n    revision=subprocess.check_output([\"git\",\"-C\",str(a.upstream),\"rev-parse\",\"HEAD\"],text=True).strip()\n    if revision != \"708509eb569a1c1f7dcbf2461801e8eee1fde1f1\":\n        raise RuntimeError(\"wrong pinned upstream revision\")\n    if subprocess.check_output([\"git\",\"-C\",str(a.upstream),\"status\",\"--porcelain\",\"--untracked-files=no\"],text=True).strip():\n        raise RuntimeError(\"upstream tracked files modified\")\n    k=CompiledDistance(build_kernel(a.build_dir))\n    report={\"native_parity\":native_parity(a.upstream,k,top_k=a.top_k)}\n    if a.panel:\n        report[\"native_panel\"]=native_panel(a.upstream,k,top_k=a.top_k)\n    a.output.write_text(json.dumps(report,indent=2)+\"\\n\",encoding=\"utf-8\")",
+          "handle": "indexed:dc9dcfa8c9613c7a5d08ddfecdf94993373c1c8a5c8914a911e6fb9d0c5c34e0",
+          "source_digest": "7d706175832af23d7c33d4754624e1d3bb14f39a67d8c01ec1097494aa274e3f",
+          "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+          "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3",
+          "next_line": null,
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.0033512
+      },
+      {
+        "index": 15,
+        "origin": "solver",
+        "tool": "run_verifier",
+        "arguments": {},
+        "error": false,
+        "output": {
+          "exit_code": 1,
+          "output": "{\r\n  \"core_benchmark_100\": 70.0,\r\n  \"richness_bonus\": 25.0,\r\n  \"total_score\": 95.0,\r\n  \"all_core_tracks_pass\": false,\r\n  \"scores\": {\r\n    \"A_chrome_30\": 30.0,\r\n    \"B_ludojinn_36\": 6.0,\r\n    \"C_world_secrets_24\": 24.0,\r\n    \"D_theme_10\": 10.0\r\n  },\r\n  \"chrome_pass\": true,\r\n  \"world_pass\": true,\r\n  \"contracts_passed\": \"1/6\",\r\n  \"next_actions\": [\r\n    \"Track B LudoJinn Contracts (6.0/36): missing=['art_assets', 'character_design', 'game_writing_sweepweave', 'game_design_humanities', 'debugging'], issues=[\\\"sprite `player_robed_scholar` failed: {'dimensions': True, 'palette': True, 'origin': True, 'connected': False, 'filter': True}\\\", \\\"character `Qanat Engineer Idris` failed: {'name': True, 'role': False, 'silhouette': True, 'goal': False, 'voice': True, 'counterpart': False}\\\", \\\"character `Caravan Master Zayd` failed: {'name': True, 'role': True, 'silhouette': False, 'goal': False, 'voice': True, 'counterpart': False}\\\", \\\"encounter `scholar_dilemma` failed: {'speaker': True, 'setup': False, 'choice': True, 'reaction': True, 'state': True, 'continuity': True}\\\"]\"\r\n  ],\r\n  \"gate_passed\": false,\r\n  \"step\": 14\r\n}\r\n----------------------------------------\r\nException occurred during processing of request from ('127.0.0.1', 54982)\r\nTraceback (most recent call last):\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 697, in process_request_thread\r\n    self.finish_request(request, client_address)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 362, in finish_request\r\n    self.RequestHandlerClass(request, client_address, self)\r\n  File \"<QANDIL_BENCH_ROOT>\\benchmark\\evaluate_workspace.py\", line 216, in <lambda>\r\n    handler = lambda *a, **kw: _QuietHandler(*a, directory=str(workspace), **kw)\r\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 672, in __init__\r\n    super().__init__(*args, **kwargs)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 766, in __init__\r\n    self.handle()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 436, in handle\r\n    self.handle_one_request()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 424, in handle_one_request\r\n    method()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 679, in do_GET\r\n    self.copyfile(f, self.wfile)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 878, in copyfile\r\n    shutil.copyfileobj(source, outputfile)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\shutil.py\", line 204, in copyfileobj\r\n    fdst_write(buf)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 845, in write\r\n    self._sock.sendall(b)\r\nConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine\r\n----------------------------------------\r\n",
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "passed": false,
+          "seconds": 11.875
+        },
+        "seconds": 12.0383935
+      },
+      {
+        "index": 16,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "data/sprites.json"
+        },
+        "error": false,
+        "output": {
+          "uri": "data/sprites.json",
+          "path": "data/sprites.json",
+          "start": 1,
+          "end": 24,
+          "source_digest": "90866c13b5d7c66fd291c16835acf5fc6f661384f801c0e47b8d4099899fb685",
+          "handle": "source:029942917851d1dbfcc49bc99103c6d4bb7a96ce3652857118f19d005536e245",
+          "next_line": null,
+          "source": "{\n  \"player_robed_scholar\": {\n    \"width\": 12,\n    \"height\": 12,\n    \"symbols\": [\".\", \"H\", \"B\", \"G\", \"S\"],\n    \"anchor\": [6, 8],\n    \"pixels\": [\n      \"............\",\n      \"....HHHH....\",\n      \"...HHHHHHSS.\",\n      \"...HHHHHHSS.\",\n      \"...HHHHHHSS.\",\n      \"....HHHH.SS.\",\n      \"...GGGGGG.S.\",\n      \"..BBBBBBBB.S\",\n      \"..BBBBBBBB.S\",\n      \"..BBBBBBBB.S\",\n      \"..BBBBBBBB.S\",\n      \"..GGGGGGGG.S\"\n    ],\n    \"origin\": [6, 8],\n    \"filter\": \"nearest\"\n  }\n}",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "This exact source is already available. Skip another lookup. Propose apply_edit using the handle and an exact old substring if this is the location to fix."
+        },
+        "seconds": 0.0036633
+      },
+      {
+        "index": 17,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "data/characters.json"
+        },
+        "error": false,
+        "output": {
+          "uri": "data/characters.json",
+          "path": "data/characters.json",
+          "start": 1,
+          "end": 38,
+          "source_digest": "219c254cf5e0524e5c4bc106dbdcc01ab25017922c0f69db24a696c709f3d947",
+          "handle": "source:3c1bea9243f324482bfaf8d1b0f339afde8481db24fa61b0fe8d7d14207c3842",
+          "next_line": null,
+          "source": "[\n  {\n    \"inputs\": {\n      \"name\": \"Qanat Engineer Idris\",\n      \"allowed_roles\": [\"engineer\", \"steward\", \"scholar\"],\n      \"prop\": \"brass astrolabe\",\n      \"trade\": \"qanat aqueduct maintenance\",\n      \"pressure\": \"water rationing during the dry season\",\n      \"stakeholders\": [\"villagers\", \"caravan masters\", \"mosque elders\"]\n    },\n    \"artifact\": {\n      \"name\": \"Qanat Engineer Idris\",\n      \"role\": \"water steward\",\n      \"silhouette\": \"robed figure with brass astrolabe and qanat spade\",\n      \"goal\": \"restore the qanat flow before the dry season ends\",\n      \"voice\": \"I will not let the wells run dry; every drop is amanah.\",\n      \"counterpart\": \"Caravan Master Zayd\"\n    }\n  },\n  {\n    \"inputs\": {\n      \"name\": \"Caravan Master Zayd\",\n      \"allowed_roles\": [\"trader\", \"caravan leader\", \"negotiator\"],\n      \"prop\": \"sealed caravan ledger\",\n      \"trade\": \"spice and silk caravan\",\n      \"pressure\": \"a late caravan must reach the market before the monsoon\",\n      \"stakeholders\": [\"Idris\", \"merchant guild\", \"the caravan crew\"]\n    },\n    \"artifact\": {\n      \"name\": \"Caravan Master Zayd\",\n      \"role\": \"caravan leader\",\n      \"silhouette\": \"broad-shouldered trader with a sealed ledger and brass whistle\",\n      \"goal\": \"deliver the spice caravan to the market before the monsoon\",\n      \"voice\": \"Water is precious, but so is a full caravan; we must share.\",\n      \"counterpart\": \"Qanat Engineer Idris\"\n    }\n  }\n]",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "This exact source is already available. Skip another lookup. Propose apply_edit using the handle and an exact old substring if this is the location to fix."
+        },
+        "seconds": 0.0030387
+      },
+      {
+        "index": 18,
+        "origin": "solver",
+        "tool": "context_query",
+        "arguments": {
+          "query": "character artifact role goal counterpart validation"
+        },
+        "error": false,
+        "output": {
+          "candidates": [
+            {
+              "uri": "index:ludojinn:551",
+              "path": "ludojinn/gamejinn/verify.py",
+              "start": 65,
+              "rank": -17.08724471539007,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:456",
+              "path": "ludojinn/gamejinn/data.py",
+              "start": 129,
+              "rank": -16.287056939119584,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:539",
+              "path": "ludojinn/gamejinn/skills/character_design/SKILL.md",
+              "start": 1,
+              "rank": -8.827366295922207,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:453",
+              "path": "ludojinn/gamejinn/control.py",
+              "start": 129,
+              "rank": -8.363601470507918,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:475",
+              "path": "ludojinn/gamejinn/gar02.py",
+              "start": 193,
+              "rank": -7.8297090467606045,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:474",
+              "path": "ludojinn/gamejinn/gar02.py",
+              "start": 129,
+              "rank": -7.352995901975474,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:476",
+              "path": "ludojinn/gamejinn/gar02.py",
+              "start": 257,
+              "rank": -7.282471768082778,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:153",
+              "path": "ludojinn/benchmarks/neon-ludo-02-manifests/corpus_repair_01_audit.json",
+              "start": 257,
+              "rank": -6.993059016900923,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            }
+          ],
+          "routing": {
+            "searched": [
+              "ludojinn"
+            ],
+            "deferred": [],
+            "excluded": [],
+            "proof": "no exact OR-term postings",
+            "terms": [
+              "character",
+              "artifact",
+              "role",
+              "goal",
+              "counterpart",
+              "validation"
+            ],
+            "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+            "policy": "lexical"
+          },
+          "next_cursor": 8
+        },
+        "seconds": 0.0087813
+      },
+      {
+        "index": 19,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "index:ludojinn:551"
+        },
+        "error": false,
+        "output": {
+          "uri": "index:ludojinn:551",
+          "path": "ludojinn/gamejinn/verify.py",
+          "start": 65,
+          "end": 128,
+          "source": "        if point not in opaque or point in visited:\n            continue\n        visited.add(point)\n        x, y = point\n        pending.extend(((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)))\n    return {\"dimensions\": shape, \"palette\": palette, \"origin\": anchor,\n            \"connected\": bool(opaque) and visited == opaque, \"filter\": output[\"filter\"] == \"nearest\"}\n\n\ndef character(inputs, output):\n    return {\n        \"name\": output[\"name\"] == inputs[\"name\"],\n        \"role\": output[\"role\"] in inputs[\"allowed_roles\"],\n        \"silhouette\": prose(output[\"silhouette\"]) and mentions(output[\"silhouette\"], inputs[\"prop\"]),\n        \"goal\": prose(output[\"goal\"]) and all(mentions(output[\"goal\"], inputs[key]) for key in (\"trade\", \"pressure\")),\n        \"voice\": prose(output[\"voice\"], 140),\n        \"counterpart\": output[\"counterpart\"] in inputs[\"stakeholders\"],\n    }\n\n\ndef reading(inputs, output):\n    return {\n        \"stakeholders\": same_ids(output[\"stakeholders\"], inputs[\"groups\"]),\n        \"mechanic\": prose(output[\"mechanic\"]) and mentions(output[\"mechanic\"], \"token\"),\n        \"dynamic\": prose(output[\"dynamic\"]),\n        \"interpretation\": prose(output[\"interpretation\"]),\n        \"counterfactual\": prose(output[\"counterfactual\"]) and mentions(output[\"counterfactual\"], \"wait\"),\n        \"playtest\": prose(output[\"playtest\"]),\n        \"distinct\": len({v.strip().casefold() for v in output.values() if type(v) is str}) == 5,\n    }\n\n\ndef encounter(inputs, output):\n    opts = output[\"options\"]\n    shape = type(opts) is list and len(opts) == 2 and all(\n        type(o) is dict and set(o) == {\"label\", \"reaction\", \"trust_delta\", \"next_room\"} for o in opts\n    )\n    labels = [o[\"label\"].strip().casefold() for o in opts if type(o[\"label\"]) is str] if shape else []\n    reactions = [o[\"reaction\"].strip().casefold() for o in opts if type(o[\"reaction\"]) is str] if shape else []\n    deltas = [o[\"trust_delta\"] for o in opts if type(o[\"trust_delta\"]) is int] if shape else []\n    rooms = [o[\"next_room\"] for o in opts] if shape else []\n    return {\n        \"speaker\": output[\"speaker\"] == inputs[\"speaker\"],\n        \"setup\": prose(output[\"line\"]) and mentions(output[\"line\"], inputs[\"prop\"]),\n        \"choice\": len(set(labels)) == 2 and all(2 <= len(label) <= 55 for label in labels),\n        \"reaction\": len(set(reactions)) == 2 and all(prose(r) for r in reactions),\n        \"state\": sorted(deltas) == [-1, 1],\n        \"continuity\": same_ids(rooms, inputs[\"rooms\"]),\n    }\n\n\ndef dungeon(inputs, output):\n    target = {(a, b): inputs[\"pickup\"] if b == inputs[\"gate_room\"] else None\n              for a, neighbors in inputs[\"rooms\"].items() for b in neighbors}\n    edges = output[\"edges\"]\n    valid = type(edges) is list and all(\n        type(edge) is dict and set(edge) == {\"from\", \"to\", \"requires\"}\n        and all(type(edge[k]) is str for k in (\"from\", \"to\"))\n        for edge in edges\n    )\n    actual = {(e[\"from\"], e[\"to\"]): e[\"requires\"] for e in edges} if valid else {}\n    wiring = valid and len(edges) == len(actual) and actual == target\n    win, locked = output[\"win_replay\"], output[\"locked_replay\"]\n    return {",
+          "handle": "indexed:5b5e009a1eb7ba0a514eb3684fa93bfe4e64190e08382a0882dbea724e394016",
+          "source_digest": "4aeabc0790c733b0f0e281e0a0d24e2c4b57364aa6c33ee923e5bac930dff412",
+          "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+          "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3",
+          "next_line": null,
+          "next_action_hint": "If this is the location to fix, call apply_edit next using this handle, one exact old substring, and its replacement."
+        },
+        "seconds": 0.0023084
+      },
+      {
+        "index": 20,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "handle": "indexed:5b5e009a1eb7ba0a514eb3684fa93bfe4e64190e08382a0882dbea724e394016",
+          "start": 1
+        },
+        "error": true,
+        "output": {
+          "error": "tool context.read failed: {\"structuredContent\":{\"error\":\"supply an indexed source URI or a previously returned handle\"},\"isError\":true,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"error\\\": \\\"supply an indexed source URI or a previously returned handle\\\"}\"}]}"
+        },
+        "seconds": 0.0012627
+      },
+      {
+        "index": 21,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "index:ludojinn:551",
+          "start": 1
+        },
+        "error": true,
+        "output": {
+          "error": "tool context.read failed: {\"structuredContent\":{\"error\":\"start is outside the indexed source section\"},\"isError\":true,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"error\\\": \\\"start is outside the indexed source section\\\"}\"}]}"
+        },
+        "seconds": 0.0018305
+      },
+      {
+        "index": 22,
+        "origin": "solver",
+        "tool": "run_verifier",
+        "arguments": {},
+        "error": false,
+        "output": {
+          "exit_code": 1,
+          "output": "{\r\n  \"core_benchmark_100\": 70.0,\r\n  \"richness_bonus\": 25.0,\r\n  \"total_score\": 95.0,\r\n  \"all_core_tracks_pass\": false,\r\n  \"scores\": {\r\n    \"A_chrome_30\": 30.0,\r\n    \"B_ludojinn_36\": 6.0,\r\n    \"C_world_secrets_24\": 24.0,\r\n    \"D_theme_10\": 10.0\r\n  },\r\n  \"chrome_pass\": true,\r\n  \"world_pass\": true,\r\n  \"contracts_passed\": \"1/6\",\r\n  \"next_actions\": [\r\n    \"Track B LudoJinn Contracts (6.0/36): missing=['art_assets', 'character_design', 'game_writing_sweepweave', 'game_design_humanities', 'debugging'], issues=[\\\"sprite `player_robed_scholar` failed: {'dimensions': True, 'palette': True, 'origin': True, 'connected': False, 'filter': True}\\\", \\\"character `Qanat Engineer Idris` failed: {'name': True, 'role': False, 'silhouette': True, 'goal': False, 'voice': True, 'counterpart': False}\\\", \\\"character `Caravan Master Zayd` failed: {'name': True, 'role': True, 'silhouette': False, 'goal': False, 'voice': True, 'counterpart': False}\\\", \\\"encounter `scholar_dilemma` failed: {'speaker': True, 'setup': False, 'choice': True, 'reaction': True, 'state': True, 'continuity': True}\\\"]\"\r\n  ],\r\n  \"gate_passed\": false,\r\n  \"step\": 15\r\n}\r\n----------------------------------------\r\nException occurred during processing of request from ('127.0.0.1', 54701)\r\nTraceback (most recent call last):\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 697, in process_request_thread\r\n    self.finish_request(request, client_address)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 362, in finish_request\r\n    self.RequestHandlerClass(request, client_address, self)\r\n  File \"<QANDIL_BENCH_ROOT>\\benchmark\\evaluate_workspace.py\", line 216, in <lambda>\r\n    handler = lambda *a, **kw: _QuietHandler(*a, directory=str(workspace), **kw)\r\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 672, in __init__\r\n    super().__init__(*args, **kwargs)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 766, in __init__\r\n    self.handle()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 436, in handle\r\n    self.handle_one_request()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 424, in handle_one_request\r\n    method()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 679, in do_GET\r\n    self.copyfile(f, self.wfile)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 878, in copyfile\r\n    shutil.copyfileobj(source, outputfile)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\shutil.py\", line 204, in copyfileobj\r\n    fdst_write(buf)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 845, in write\r\n    self._sock.sendall(b)\r\nConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine\r\n----------------------------------------\r\n",
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "passed": false,
+          "seconds": 11.39100000000326
+        },
+        "seconds": 11.5009783
+      },
+      {
+        "index": 23,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "data/sprites.json"
+        },
+        "error": false,
+        "output": {
+          "uri": "data/sprites.json",
+          "path": "data/sprites.json",
+          "start": 1,
+          "end": 24,
+          "source_digest": "90866c13b5d7c66fd291c16835acf5fc6f661384f801c0e47b8d4099899fb685",
+          "handle": "source:029942917851d1dbfcc49bc99103c6d4bb7a96ce3652857118f19d005536e245",
+          "next_line": null,
+          "source": "{\n  \"player_robed_scholar\": {\n    \"width\": 12,\n    \"height\": 12,\n    \"symbols\": [\".\", \"H\", \"B\", \"G\", \"S\"],\n    \"anchor\": [6, 8],\n    \"pixels\": [\n      \"............\",\n      \"....HHHH....\",\n      \"...HHHHHHSS.\",\n      \"...HHHHHHSS.\",\n      \"...HHHHHHSS.\",\n      \"....HHHH.SS.\",\n      \"...GGGGGG.S.\",\n      \"..BBBBBBBB.S\",\n      \"..BBBBBBBB.S\",\n      \"..BBBBBBBB.S\",\n      \"..BBBBBBBB.S\",\n      \"..GGGGGGGG.S\"\n    ],\n    \"origin\": [6, 8],\n    \"filter\": \"nearest\"\n  }\n}",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "This exact source is already available. Skip another lookup. Propose apply_edit using the handle and an exact old substring if this is the location to fix."
+        },
+        "seconds": 0.0041945
+      },
+      {
+        "index": 24,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "data/characters.json"
+        },
+        "error": false,
+        "output": {
+          "uri": "data/characters.json",
+          "path": "data/characters.json",
+          "start": 1,
+          "end": 38,
+          "source_digest": "219c254cf5e0524e5c4bc106dbdcc01ab25017922c0f69db24a696c709f3d947",
+          "handle": "source:3c1bea9243f324482bfaf8d1b0f339afde8481db24fa61b0fe8d7d14207c3842",
+          "next_line": null,
+          "source": "[\n  {\n    \"inputs\": {\n      \"name\": \"Qanat Engineer Idris\",\n      \"allowed_roles\": [\"engineer\", \"steward\", \"scholar\"],\n      \"prop\": \"brass astrolabe\",\n      \"trade\": \"qanat aqueduct maintenance\",\n      \"pressure\": \"water rationing during the dry season\",\n      \"stakeholders\": [\"villagers\", \"caravan masters\", \"mosque elders\"]\n    },\n    \"artifact\": {\n      \"name\": \"Qanat Engineer Idris\",\n      \"role\": \"water steward\",\n      \"silhouette\": \"robed figure with brass astrolabe and qanat spade\",\n      \"goal\": \"restore the qanat flow before the dry season ends\",\n      \"voice\": \"I will not let the wells run dry; every drop is amanah.\",\n      \"counterpart\": \"Caravan Master Zayd\"\n    }\n  },\n  {\n    \"inputs\": {\n      \"name\": \"Caravan Master Zayd\",\n      \"allowed_roles\": [\"trader\", \"caravan leader\", \"negotiator\"],\n      \"prop\": \"sealed caravan ledger\",\n      \"trade\": \"spice and silk caravan\",\n      \"pressure\": \"a late caravan must reach the market before the monsoon\",\n      \"stakeholders\": [\"Idris\", \"merchant guild\", \"the caravan crew\"]\n    },\n    \"artifact\": {\n      \"name\": \"Caravan Master Zayd\",\n      \"role\": \"caravan leader\",\n      \"silhouette\": \"broad-shouldered trader with a sealed ledger and brass whistle\",\n      \"goal\": \"deliver the spice caravan to the market before the monsoon\",\n      \"voice\": \"Water is precious, but so is a full caravan; we must share.\",\n      \"counterpart\": \"Qanat Engineer Idris\"\n    }\n  }\n]",
+          "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+          "next_action_hint": "This exact source is already available. Skip another lookup. Propose apply_edit using the handle and an exact old substring if this is the location to fix."
+        },
+        "seconds": 0.0033961
+      },
+      {
+        "index": 25,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "uri": "<QANDIL_BENCH_ROOT>/benchmark/evaluate_workspace.py"
+        },
+        "error": true,
+        "output": {
+          "error": "tool context.read failed: {\"content\":[{\"type\":\"text\",\"text\":\"{\\\"error\\\": \\\"unknown symbol URI\\\"}\"}],\"structuredContent\":{\"error\":\"unknown symbol URI\"},\"isError\":true}"
+        },
+        "seconds": 0.0025335
+      },
+      {
+        "index": 26,
+        "origin": "solver",
+        "tool": "context_query",
+        "arguments": {
+          "query": "characters.json artifact role goal counterpart check"
+        },
+        "error": false,
+        "output": {
+          "candidates": [
+            {
+              "uri": "index:ludojinn:551",
+              "path": "ludojinn/gamejinn/verify.py",
+              "start": 65,
+              "rank": -16.308562228501543,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:456",
+              "path": "ludojinn/gamejinn/data.py",
+              "start": 129,
+              "rank": -15.219337191299648,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:453",
+              "path": "ludojinn/gamejinn/control.py",
+              "start": 129,
+              "rank": -11.25162314634722,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:546",
+              "path": "ludojinn/gamejinn/storyworld.py",
+              "start": 1,
+              "rank": -9.564412007421495,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:475",
+              "path": "ludojinn/gamejinn/gar02.py",
+              "start": 193,
+              "rank": -7.8297090467606045,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:474",
+              "path": "ludojinn/gamejinn/gar02.py",
+              "start": 129,
+              "rank": -7.352995901975474,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:476",
+              "path": "ludojinn/gamejinn/gar02.py",
+              "start": 257,
+              "rank": -7.282471768082778,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            },
+            {
+              "uri": "index:ludojinn:153",
+              "path": "ludojinn/benchmarks/neon-ludo-02-manifests/corpus_repair_01_audit.json",
+              "start": 257,
+              "rank": -6.99306020823718,
+              "index": "ludojinn",
+              "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3"
+            }
+          ],
+          "routing": {
+            "searched": [
+              "ludojinn"
+            ],
+            "deferred": [],
+            "excluded": [],
+            "proof": "no exact OR-term postings",
+            "terms": [
+              "characters",
+              "json",
+              "artifact",
+              "role",
+              "goal",
+              "counterpart",
+              "check"
+            ],
+            "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+            "policy": "lexical"
+          },
+          "next_cursor": 8
+        },
+        "seconds": 0.0090379
+      },
+      {
+        "index": 27,
+        "origin": "solver",
+        "tool": "context_read",
+        "arguments": {
+          "handle": "index:ludojinn:551"
+        },
+        "error": true,
+        "output": {
+          "error": "tool context.read failed: {\"structuredContent\":{\"error\":\"unknown indexed source handle\"},\"isError\":true,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"error\\\": \\\"unknown indexed source handle\\\"}\"}]}"
+        },
+        "seconds": 0.0012557
+      }
+    ],
+    "evidence": [],
+    "tool_calls": 29,
+    "calls_left": 27,
+    "inference_calls": 28,
+    "iterations_left": 0,
+    "packet_budget": 4096,
+    "patch_pending": false,
+    "verified": false,
+    "verification": {
+      "exit_code": 1,
+      "output": "{\r\n  \"core_benchmark_100\": 70.0,\r\n  \"richness_bonus\": 25.0,\r\n  \"total_score\": 95.0,\r\n  \"all_core_tracks_pass\": false,\r\n  \"scores\": {\r\n    \"A_chrome_30\": 30.0,\r\n    \"B_ludojinn_36\": 6.0,\r\n    \"C_world_secrets_24\": 24.0,\r\n    \"D_theme_10\": 10.0\r\n  },\r\n  \"chrome_pass\": true,\r\n  \"world_pass\": true,\r\n  \"contracts_passed\": \"1/6\",\r\n  \"next_actions\": [\r\n    \"Track B LudoJinn Contracts (6.0/36): missing=['art_assets', 'character_design', 'game_writing_sweepweave', 'game_design_humanities', 'debugging'], issues=[\\\"sprite `player_robed_scholar` failed: {'dimensions': True, 'palette': True, 'origin': True, 'connected': False, 'filter': True}\\\", \\\"character `Qanat Engineer Idris` failed: {'name': True, 'role': False, 'silhouette': True, 'goal': False, 'voice': True, 'counterpart': False}\\\", \\\"character `Caravan Master Zayd` failed: {'name': True, 'role': True, 'silhouette': False, 'goal': False, 'voice': True, 'counterpart': False}\\\", \\\"encounter `scholar_dilemma` failed: {'speaker': True, 'setup': False, 'choice': True, 'reaction': True, 'state': True, 'continuity': True}\\\"]\"\r\n  ],\r\n  \"gate_passed\": false,\r\n  \"step\": 15\r\n}\r\n----------------------------------------\r\nException occurred during processing of request from ('127.0.0.1', 54701)\r\nTraceback (most recent call last):\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 697, in process_request_thread\r\n    self.finish_request(request, client_address)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 362, in finish_request\r\n    self.RequestHandlerClass(request, client_address, self)\r\n  File \"<QANDIL_BENCH_ROOT>\\benchmark\\evaluate_workspace.py\", line 216, in <lambda>\r\n    handler = lambda *a, **kw: _QuietHandler(*a, directory=str(workspace), **kw)\r\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 672, in __init__\r\n    super().__init__(*args, **kwargs)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 766, in __init__\r\n    self.handle()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 436, in handle\r\n    self.handle_one_request()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 424, in handle_one_request\r\n    method()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 679, in do_GET\r\n    self.copyfile(f, self.wfile)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 878, in copyfile\r\n    shutil.copyfileobj(source, outputfile)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\shutil.py\", line 204, in copyfileobj\r\n    fdst_write(buf)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 845, in write\r\n    self._sock.sendall(b)\r\nConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine\r\n----------------------------------------\r\n",
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": false,
+      "seconds": 11.39100000000326
+    },
+    "unresolved_subgoal": "Propose a minimal edit for the relevant source just read.",
+    "answer_only": false
+  },
+  "state": {
+    "revision": "f1fbf181c3c4b3e012a5fd30837dc4962fc671212e218dba6cbb9fabb41d1684",
+    "read_history": [
+      "data/sprites.json",
+      "src/engine.js",
+      "src/engine.js",
+      "src/engine.js",
+      "src/engine.js",
+      "data/characters.json",
+      "data/encounters.json",
+      "data/encounters_contracts.json",
+      "data/sprites.json",
+      "data/characters.json",
+      "data/sprites.json",
+      "data/characters.json"
+    ],
+    "repeated_reads": 4,
+    "invalidated_handles": 0,
+    "reused_handles": 0,
+    "search_postings_ops": 0,
+    "exclusions": [],
+    "evidence": [
+      {
+        "uri": "data/sprites.json",
+        "path": "data/sprites.json",
+        "start": 1,
+        "end": 24,
+        "source_digest": "90866c13b5d7c66fd291c16835acf5fc6f661384f801c0e47b8d4099899fb685",
+        "handle": "source:029942917851d1dbfcc49bc99103c6d4bb7a96ce3652857118f19d005536e245",
+        "next_line": null
+      },
+      {
+        "uri": "src/engine.js",
+        "path": "src/engine.js",
+        "start": 1,
+        "end": 80,
+        "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+        "handle": "source:9abddca817ab61371a2f7847cb9ef4cde507c1b829acfa5e36e57aa8991efe0f",
+        "next_line": 81
+      },
+      {
+        "uri": "src/engine.js",
+        "path": "src/engine.js",
+        "start": 81,
+        "end": 160,
+        "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+        "handle": "source:e97b018e8199b144eeaba0bc6ee696ed6c7df9e52ae60c68be6660cd68226ce0",
+        "next_line": 161
+      },
+      {
+        "uri": "src/engine.js",
+        "path": "src/engine.js",
+        "start": 161,
+        "end": 240,
+        "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+        "handle": "source:272a8fa271603830f8ac26c2bb29c0cd249a9838f204a42f6dc09f3240502e5a",
+        "next_line": 241
+      },
+      {
+        "uri": "src/engine.js",
+        "path": "src/engine.js",
+        "start": 241,
+        "end": 269,
+        "source_digest": "c64dfcf0b4607a23e9ab5b6d80132ef20f54548a1f7ba6b295ca6b5e504bb509",
+        "handle": "source:adbb106a2859a87f0bff73101b6457ea7f3d0c828e7290aa893b226268aa4de3",
+        "next_line": null
+      },
+      {
+        "uri": "data/characters.json",
+        "path": "data/characters.json",
+        "start": 1,
+        "end": 38,
+        "source_digest": "219c254cf5e0524e5c4bc106dbdcc01ab25017922c0f69db24a696c709f3d947",
+        "handle": "source:3c1bea9243f324482bfaf8d1b0f339afde8481db24fa61b0fe8d7d14207c3842",
+        "next_line": null
+      },
+      {
+        "uri": "data/encounters.json",
+        "path": "data/encounters.json",
+        "start": 1,
+        "end": 18,
+        "source_digest": "45ced752825458c4ff84910086d97b95ebb9aafc20d489253e0b949e52d07010",
+        "handle": "source:9ab55067580e2314f33389258e4f82dcd902892e3df897713cc31c2f42eceec0",
+        "next_line": null
+      },
+      {
+        "uri": "data/encounters_contracts.json",
+        "path": "data/encounters_contracts.json",
+        "start": 1,
+        "end": 32,
+        "source_digest": "214cdc79aabc2d5d888ad07e02eed49e1fd41fe7561f9debb8d060c1a94f8c51",
+        "handle": "source:26b3a4e1de7fbee71181771e53b510f47c87c420cb3351c99eecf265db5a7491",
+        "next_line": null
+      }
+    ],
+    "patch": "",
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "changed_paths": [],
+    "approved": false,
+    "verified": false,
+    "edits": [],
+    "verification": {
+      "exit_code": 1,
+      "output": "{\r\n  \"core_benchmark_100\": 70.0,\r\n  \"richness_bonus\": 25.0,\r\n  \"total_score\": 95.0,\r\n  \"all_core_tracks_pass\": false,\r\n  \"scores\": {\r\n    \"A_chrome_30\": 30.0,\r\n    \"B_ludojinn_36\": 6.0,\r\n    \"C_world_secrets_24\": 24.0,\r\n    \"D_theme_10\": 10.0\r\n  },\r\n  \"chrome_pass\": true,\r\n  \"world_pass\": true,\r\n  \"contracts_passed\": \"1/6\",\r\n  \"next_actions\": [\r\n    \"Track B LudoJinn Contracts (6.0/36): missing=['art_assets', 'character_design', 'game_writing_sweepweave', 'game_design_humanities', 'debugging'], issues=[\\\"sprite `player_robed_scholar` failed: {'dimensions': True, 'palette': True, 'origin': True, 'connected': False, 'filter': True}\\\", \\\"character `Qanat Engineer Idris` failed: {'name': True, 'role': False, 'silhouette': True, 'goal': False, 'voice': True, 'counterpart': False}\\\", \\\"character `Caravan Master Zayd` failed: {'name': True, 'role': True, 'silhouette': False, 'goal': False, 'voice': True, 'counterpart': False}\\\", \\\"encounter `scholar_dilemma` failed: {'speaker': True, 'setup': False, 'choice': True, 'reaction': True, 'state': True, 'continuity': True}\\\"]\"\r\n  ],\r\n  \"gate_passed\": false,\r\n  \"step\": 15\r\n}\r\n----------------------------------------\r\nException occurred during processing of request from ('127.0.0.1', 54701)\r\nTraceback (most recent call last):\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 697, in process_request_thread\r\n    self.finish_request(request, client_address)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 362, in finish_request\r\n    self.RequestHandlerClass(request, client_address, self)\r\n  File \"<QANDIL_BENCH_ROOT>\\benchmark\\evaluate_workspace.py\", line 216, in <lambda>\r\n    handler = lambda *a, **kw: _QuietHandler(*a, directory=str(workspace), **kw)\r\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 672, in __init__\r\n    super().__init__(*args, **kwargs)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 766, in __init__\r\n    self.handle()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 436, in handle\r\n    self.handle_one_request()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 424, in handle_one_request\r\n    method()\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 679, in do_GET\r\n    self.copyfile(f, self.wfile)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\http\\server.py\", line 878, in copyfile\r\n    shutil.copyfileobj(source, outputfile)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\shutil.py\", line 204, in copyfileobj\r\n    fdst_write(buf)\r\n  File \"<LOCAL_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\socketserver.py\", line 845, in write\r\n    self._sock.sendall(b)\r\nConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine\r\n----------------------------------------\r\n",
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": false,
+      "seconds": 11.39100000000326
+    },
+    "verifier_calls": 3,
+    "federation": {
+      "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+      "indexes": {
+        "ludojinn": {
+          "commit": "b053a0496710cd1b82261896b3a8d54a01f768a3",
+          "label": "LudoJinn Skills & Verifiers",
+          "files": 93,
+          "chunks": 568,
+          "bytes": 1213903,
+          "binary": 0
+        }
+      },
+      "recent_routes": [
+        {
+          "searched": [
+            "ludojinn"
+          ],
+          "deferred": [],
+          "excluded": [],
+          "proof": "no exact OR-term postings",
+          "terms": [
+            "all",
+            "core",
+            "files",
+            "exist",
+            "data",
+            "balance",
+            "math",
+            "json",
+            "characters",
+            "debug",
+            "perf",
+            "encounters",
+            "contracts",
+            "humanities"
+          ],
+          "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+          "policy": "lexical"
+        },
+        {
+          "searched": [
+            "ludojinn"
+          ],
+          "deferred": [],
+          "excluded": [],
+          "proof": "no exact OR-term postings",
+          "terms": [
+            "evaluate",
+            "workspace",
+            "py",
+            "encounter",
+            "setup",
+            "check"
+          ],
+          "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+          "policy": "lexical"
+        },
+        {
+          "searched": [
+            "ludojinn"
+          ],
+          "deferred": [],
+          "excluded": [],
+          "proof": "no exact OR-term postings",
+          "terms": [
+            "character",
+            "artifact",
+            "role",
+            "goal",
+            "counterpart",
+            "validation"
+          ],
+          "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+          "policy": "lexical"
+        },
+        {
+          "searched": [
+            "ludojinn"
+          ],
+          "deferred": [],
+          "excluded": [],
+          "proof": "no exact OR-term postings",
+          "terms": [
+            "characters",
+            "json",
+            "artifact",
+            "role",
+            "goal",
+            "counterpart",
+            "check"
+          ],
+          "revision": "7cf79faa465dde22f61194b425ecbd319e10a6bd8ea35d826ea71143ae2db36f",
+          "policy": "lexical"
+        }
+      ],
+      "read_history": [
+        "index:ludojinn:544",
+        "index:ludojinn:497",
+        "index:ludojinn:551"
+      ]
+    },
+    "controller_calls": 0,
+    "controller_seconds": 0.0,
+    "retrieval_seconds": 0.1220000000030268
+  },
+  "answer": "",
+  "wall_seconds": 1092.5447009,
+  "error": null
+}

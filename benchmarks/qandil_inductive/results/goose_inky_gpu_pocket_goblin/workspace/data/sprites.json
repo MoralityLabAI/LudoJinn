@@ -1,0 +1,24 @@
+{
+  "player_robed_scholar": {
+    "width": 12,
+    "height": 12,
+    "symbols": [".", "H", "B", "G", "S"],
+    "anchor": [6, 8],
+    "pixels": [
+      "............",
+      "....HHHH....",
+      "...HHHHHHSS.",
+      "...HHHHHHSS.",
+      "...HHHHHHSS.",
+      "....HHHH.SS.",
+      "...GGGGGG.S.",
+      "..BBBBBBBB.S",
+      "..BBBBBBBB.S",
+      "..BBBBBBBB.S",
+      "..BBBBBBBB.S",
+      "..GGGGGGGG.S"
+    ],
+    "origin": [6, 8],
+    "filter": "nearest"
+  }
+}

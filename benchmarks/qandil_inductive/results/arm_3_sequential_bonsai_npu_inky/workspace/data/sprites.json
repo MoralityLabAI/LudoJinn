@@ -1,0 +1,37 @@
+{
+  "player_wayfarer": {
+    "width": 12,
+    "height": 12,
+    "symbols": [
+      ".",
+      "K",
+      "W",
+      "T",
+      "G",
+      "S"
+    ],
+    "anchor": [
+      6,
+      8
+    ],
+    "pixels": [
+      "............",
+      "....KKKK....",
+      "...KWWWK....",
+      "..KWWWWWK...",
+      "..KSSSSK....",
+      "...KSSK.....",
+      "..KTTTTK....",
+      ".KTTTTTTK...",
+      ".KTTGTTTK...",
+      ".KTTTTTTK...",
+      "..KTTTTK....",
+      "..KK..KK...."
+    ],
+    "origin": [
+      6,
+      8
+    ],
+    "filter": "nearest"
+  }
+}

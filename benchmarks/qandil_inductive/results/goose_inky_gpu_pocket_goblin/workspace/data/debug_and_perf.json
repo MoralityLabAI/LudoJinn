@@ -1,0 +1,20 @@
+{
+  "frame_budget_us": 16660,
+  "cooldown_case": {
+    "inputs": {
+      "start_hp": 100,
+      "damage": 25,
+      "cooldown_frames": 30,
+      "contacts": [
+        {"frame": 0, "accepted": true},
+        {"frame": 10, "accepted": false},
+        {"frame": 35, "accepted": true}
+      ]
+    },
+    "artifact": {
+      "write_cooldown_at": "accepted_contact",
+      "blocked_when": "frame_lt_ready",
+      "hp_trace": [100, 75, 75, 50]
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "title": "Crystalis Golden Age",
+  "start": {"room": "courtyard_astrolabe", "x": 8, "y": 1},
+  "rooms": [
+    {
+      "id": "courtyard_astrolabe",
+      "title": "Courtyard of the Astrolabe",
+      "region": "oasis",
+      "biome": "observatory",
+      "grid": [
+        "################",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............D",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "########D#######"
+      ],
+      "exits": [
+        {"x": 15, "y": 5, "targetRoom": "sanctum_east_wind", "targetX": 1, "targetY": 5},
+        {"x": 8, "y": 11, "targetRoom": "date_palm_oasis", "targetX": 8, "targetY": 1}
+      ],
+      "npcs": [
+        {"id": "npc_astrolabe", "name": "Astrolabe Maker", "x": 3, "y": 2, "sprite": "astrolabe_maker", "encounterId": "enc_astrolabe"}
+      ],
+      "enemies": [],
+      "chests": [
+        {"id": "chest_water", "x": 2, "y": 1, "rewardBlade": "water", "hidden": false}
+      ],
+      "braziers": [],
+      "blocks": [],
+      "chimes": [],
+      "secrets": []
+    },
+    {
+      "id": "sanctum_east_wind",
+      "title": "East Wind Sanctum",
+      "region": "sanctum",
+      "biome": "sanctum",
+      "grid": [
+        "################",
+        "#..............#",
+        "#.............C#",
+        "#..............#",
+        "#..............#",
+        "D..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "################"
+      ],
+      "exits": [
+        {"x": 0, "y": 5, "targetRoom": "courtyard_astrolabe", "targetX": 15, "targetY": 5}
+      ],
+      "npcs": [],
+      "enemies": [
+        {"id": "boss_wind", "name": "Wind Warden", "boss": true, "x": 8, "y": 2, "hp": 40, "maxHp": 40, "damage": 8, "weakTo": "wind", "rewardSeal": "seal_wind"}
+      ],
+      "chests": [
+        {"id": "chest_wind_alcove", "x": 14, "y": 3, "rewardHeart": 2, "hidden": true, "revealFlag": "secret_wind_alcove"}
+      ],
+      "braziers": [],
+      "blocks": [],
+      "chimes": [],
+      "secrets": [
+        {"id": "secret_wind_alcove", "kind": "cracked_wall", "requiresBlade": "wind", "requiresLevel": 1, "flag": "secret_wind_alcove", "label": "Cracked masonry alcove"}
+      ]
+    },
+    {
+      "id": "date_palm_oasis",
+      "title": "Date Palm Oasis",
+      "region": "oasis",
+      "biome": "oasis",
+      "grid": [
+        "################",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............D",
+        "#...R..........#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "########D#######"
+      ],
+      "exits": [
+        {"x": 15, "y": 5, "targetRoom": "qanat_aqueduct", "targetX": 1, "targetY": 5},
+        {"x": 8, "y": 11, "targetRoom": "courtyard_astrolabe", "targetX": 8, "targetY": 11}
+      ],
+      "npcs": [
+        {"id": "npc_botanist", "name": "Botanist", "x": 2, "y": 2, "sprite": "botanist", "encounterId": "enc_botanist"}
+      ],
+      "enemies": [
+        {"id": "enemy_oasis_1", "name": "Oasis Thorn", "boss": false, "x": 10, "y": 8, "hp": 12, "maxHp": 12, "damage": 4, "weakTo": "wind"}
+      ],
+      "chests": [],
+      "braziers": [],
+      "blocks": [
+        {"id": "block_rosette", "x": 4, "y": 3, "locked": false}
+      ],
+      "chimes": [],
+      "secrets": [
+        {"id": "secret_rosette", "kind": "push_rosette", "requiresBlade": "wind", "requiresLevel": 1, "flag": "secret_rosette", "label": "Push the mosaic block onto the rosette"}
+      ]
+    },
+    {
+      "id": "qanat_aqueduct",
+      "title": "Qanat Aqueduct",
+      "region": "aqueduct",
+      "biome": "aqueduct",
+      "grid": [
+        "################",
+        "#......~~......#",
+        "#......~~......#",
+        "#......~~......#",
+        "#......~~......#",
+        "D......~~......D",
+        "#......~~......#",
+        "#......~~......#",
+        "#......~~......#",
+        "#......~~......#",
+        "#......~~......#",
+        "################"
+      ],
+      "exits": [
+        {"x": 0, "y": 5, "targetRoom": "date_palm_oasis", "targetX": 15, "targetY": 5},
+        {"x": 15, "y": 5, "targetRoom": "lantern_cloister", "targetX": 1, "targetY": 5}
+      ],
+      "npcs": [
+        {"id": "npc_hydrologist", "name": "Canal Hydrologist", "x": 2, "y": 2, "sprite": "hydrologist", "encounterId": "enc_hydrologist"}
+      ],
+      "enemies": [],
+      "chests": [
+        {"id": "chest_flame", "x": 12, "y": 2, "rewardBlade": "flame", "hidden": true, "revealFlag": "secret_ice_bridge"}
+      ],
+      "braziers": [],
+      "blocks": [],
+      "chimes": [],
+      "secrets": [
+        {"id": "secret_ice_bridge", "kind": "ice_bridge", "requiresBlade": "water", "requiresLevel": 2, "flag": "secret_ice_bridge", "label": "Freeze the aqueduct into an ice bridge"}
+      ]
+    },
+    {
+      "id": "lantern_cloister",
+      "title": "Lantern Cloister",
+      "region": "sanctum",
+      "biome": "sanctum",
+      "grid": [
+        "################",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "D..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "################"
+      ],
+      "exits": [
+        {"x": 0, "y": 5, "targetRoom": "qanat_aqueduct", "targetX": 15, "targetY": 5}
+      ],
+      "npcs": [
+        {"id": "npc_calligrapher", "name": "Calligrapher", "x": 2, "y": 8, "sprite": "calligrapher", "encounterId": "enc_calligrapher"}
+      ],
+      "enemies": [],
+      "chests": [
+        {"id": "chest_resonance", "x": 8, "y": 9, "rewardBlade": "resonance", "hidden": true, "revealFlag": "secret_braziers"}
+      ],
+      "braziers": [
+        {"x": 3, "y": 2, "lit": false},
+        {"x": 12, "y": 2, "lit": false}
+      ],
+      "blocks": [],
+      "chimes": [],
+      "secrets": [
+        {"id": "secret_braziers", "kind": "brazier_puzzle", "requiresBlade": "flame", "requiresLevel": 3, "flag": "secret_braziers", "label": "Light the twin braziers"}
+      ]
+    }
+  ]
+}

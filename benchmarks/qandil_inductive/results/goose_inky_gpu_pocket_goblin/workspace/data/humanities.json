@@ -1,0 +1,28 @@
+[
+  {
+    "inputs": {
+      "groups": ["scholars", "engineers", "travelers"]
+    },
+    "artifact": {
+      "stakeholders": ["Scholar of the Bayt al-Hikma", "Qanat Engineer", "Traveler"],
+      "mechanic": "A token of trust is exchanged when a secret is revealed, marking the traveler as a steward of the water.",
+      "dynamic": "Trust accumulates as secrets are uncovered, but each reveal also exposes the traveler to new obligations.",
+      "interpretation": "The token rewards patient inquiry over haste, aligning with amanah as stewardship of shared knowledge.",
+      "counterfactual": "If the traveler waited for the resonance blade before revealing the secret, the scholar would trust them less.",
+      "playtest": "A playtester should record whether the token feels earned or arbitrary, and whether the scholar's reaction changes the room."
+    }
+  },
+  {
+    "inputs": {
+      "groups": ["artisans", "elders", "guards"]
+    },
+    "artifact": {
+      "stakeholders": ["Zellige Artisan", "Elder of the Courtyard", "Guard of the Sanctum"],
+      "mechanic": "A token of craft is earned by lighting braziers, marking the traveler as a keeper of the sanctum's light.",
+      "dynamic": "Craft tokens accumulate as braziers are lit, but each lighting also reveals a hidden vault that guards must defend.",
+      "interpretation": "The token rewards deliberate craft over haste, aligning with mizan as fair balance of light and shadow.",
+      "counterfactual": "If the traveler waited for the flame blade before lighting the braziers, the elder would trust them less.",
+      "playtest": "A playtester should record whether the token feels earned or arbitrary, and whether the elder's reaction changes the room."
+    }
+  }
+]

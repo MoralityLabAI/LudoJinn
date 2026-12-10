@@ -1,0 +1,2 @@
+ROUND 3 GOAL: Call `run_benchmark()` first to inspect all 4 tracks.
+Polish `index.html`, `src/engine.js`, and `data/world_rooms.json` so all 4 tracks pass and human playtesting feels crisp: vivid girih tiles, pixel sprites from `data/sprites.json`, Lv1-Lv3 charge beams, Astrolabe secret chimes, SweepWeave NPC dialogue from `data/encounters.json`, and minimap (`M`). Call `run_benchmark()` to verify!

@@ -1,0 +1,36 @@
+{
+  "revisions": [
+    {
+      "step": 1,
+      "name": "world_and_contracts_foundation",
+      "source": "inky_base_8192 (1 files: ['data/world_rooms.json'])",
+      "hypothesis": "Fix the two malformed 17-character bottom rows in courtyard_astrolabe and date_palm_oasis (D exit tile at x=8) so every grid row is exactly 16 chars with 12 rows.",
+      "wrote_files": [
+        "data/world_rooms.json"
+      ],
+      "core_100": 67.2,
+      "total_score": 96.7
+    },
+    {
+      "step": 2,
+      "name": "inductive_playable_engine_v1",
+      "source": "inky_base_8192 (2 files: ['index.html', 'src/engine.js'])",
+      "hypothesis": "Build a self-contained Crystalis-style action-RPG engine (index.html + src/engine.js) that loads the world/sprites/encounters JSON with graceful fallbacks, renders girih/zellige tiles, moves smoothly, charges Lv1-3 elemental beams, switches",
+      "wrote_files": [
+        "index.html",
+        "src/engine.js"
+      ],
+      "core_100": 74.4,
+      "total_score": 103.9
+    }
+  ],
+  "failures": [
+    {
+      "step": 2,
+      "task": "inductive_playable_engine_v1",
+      "model": "bonsai_arm6",
+      "reason": "no_extractable_files",
+      "excerpt": "{\"hypothesis\": \"Author a complete self-contained HTML5 Canvas + WebAudio Crystalis-style action-RPG with rich girih/zellige tile rendering, hold-to-charge elemental blades, Zelda-style secrets, SweepW"
+    }
+  ]
+}

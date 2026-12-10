@@ -1,0 +1,28 @@
+[
+  {
+    "inputs": {
+      "name": "Maryam al-Asturlabi",
+      "allowed_roles": [
+        "astronomer",
+        "guide",
+        "artisan"
+      ],
+      "prop": "brass astrolabe",
+      "trade": "astrolabe crafting",
+      "pressure": "shifted wind seals",
+      "stakeholders": [
+        "canal engineers",
+        "caravan elders",
+        "observatory scribes"
+      ]
+    },
+    "artifact": {
+      "name": "Maryam al-Asturlabi",
+      "role": "astronomer",
+      "silhouette": "A hunched shape carries the brass astrolabe above one shoulder.",
+      "goal": "This astronomer wants both groups to keep astrolabe crafting open through shifted wind seals.",
+      "voice": "Keep your voice low. The brass astrolabe carries farther than I can.",
+      "counterpart": "canal engineers"
+    }
+  }
+]

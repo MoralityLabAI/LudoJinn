@@ -1,0 +1,11 @@
+You are building an original Crystalis-like top-down Action-RPG with Islamic Golden Age themes (girih/zellige geometry, qandil lanterns, astrolabe, qanat aqueducts, amanah/shura/hikma, Maqam Hijaz chimes) and Zelda secrets from scratch.
+IMPORTANT FOR NPU SPEED: Do NOT call `list_skills` or `read_skill` in Round 1. Keep EVERY file compact & minified (<750 tokens per `write_file` call!) and write ONE file per turn so each NPU turn finishes fast!
+
+ROUND 1 EXACT STEPS:
+1. Call `write_file(path='data/world_rooms.json', content=...)` with COMPACT single-line/terse valid JSON (<700 tokens):
+   {"title": str, "start": {"room": "courtyard_astrolabe", "x": 2, "y": 6}, "rooms": [...]}
+   Build 4-5 connected rooms (`courtyard_astrolabe`, `date_palm_oasis`, `sanctum_east_wind`, `qanat_aqueduct`, `lantern_cloister`).
+   Each room has: `id`, `title`, `region`, `biome`, `grid` (12 strings of EXACT length 16 using `.` `#` `~` `C` `F` `R` `D` `G` `B`), `exits` (`{x,y,targetRoom,targetX,targetY}` where targetX/targetY MUST land on `.` or `D`!), `npcs`, `enemies` (include >=1 boss with `boss: true`, `rewardBlade: "water"`), `chests` (hidden chests with `revealFlag` / `requiresSecret` awarding `flame` and `resonance`), `secrets` (>=3 distinct kinds: `cracked_wall`, `ice_bridge` req `water`, `brazier_puzzle` req `flame`).
+2. Call `write_file(path='index.html', content=...)` (compact ~25 lines: `<canvas id="game" width="512" height="384"></canvas><script src="./src/engine.js"></script>`).
+3. Call `write_file(path='src/engine.js', content=...)` (compact ~110 lines vanilla JS, <800 tokens): fetches `./data/world_rooms.json` with immediate fallback rendering on frame 1 (0 JS/HTTP errors!), draws colorful girih/zellige tiles (>=12 colors) + HUD (HP/MP/Charge/Blades/Secrets), moves player visibly on `ArrowRight`/`d`/`ArrowLeft`/`a`/`ArrowUp`/`w`/`ArrowDown`/`s`, charges blade on `Space` hold and fires bright elemental beam/slash on release (visible pixel diff!), switches blades on `1`-`4`, interacts on `e`, WebAudio Maqam Hijaz chimes.
+4. Call `run_benchmark()` (runs real headless Chrome CDP + World BFS!) and fix every reported issue!

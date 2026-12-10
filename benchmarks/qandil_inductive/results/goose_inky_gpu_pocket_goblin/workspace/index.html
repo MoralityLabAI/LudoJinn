@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qandil — Crystalis of the Golden Age</title>
+<style>
+  html, body { margin:0; padding:0; background:#0b0e1a; height:100%; overflow:hidden; }
+  body { display:flex; align-items:center; justify-content:center; font-family:Georgia, serif; }
+  #wrap { position:relative; }
+  canvas { display:block; image-rendering:pixelated; border:3px solid #c79a63; border-radius:6px; box-shadow:0 0 40px rgba(230,184,92,.25); background:#10203a; }
+  #hint { position:absolute; bottom:-26px; left:0; right:0; text-align:center; color:#e6b85c; font-size:12px; letter-spacing:1px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="512" height="384"></canvas>
+  <div id="hint">WASD / Arrows move &nbsp;•&nbsp; Hold SPACE to charge, release to strike &nbsp;•&nbsp; 1-4 blades &nbsp;•&nbsp; E interact</div>
+</div>
+<script src="./src/engine.js"></script>
+</body>
+</html>

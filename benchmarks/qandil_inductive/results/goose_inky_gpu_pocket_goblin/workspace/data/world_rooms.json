@@ -1,0 +1,180 @@
+{
+  "title": "Qandil of the Hidden Blades",
+  "start": { "room": "wind_courtyard", "x": 8, "y": 5 },
+  "rooms": [
+    {
+      "id": "wind_courtyard",
+      "title": "Wind Courtyard",
+      "region": "Andalusian Gate",
+      "biome": "courtyard",
+      "grid": [
+        "################",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "################"
+      ],
+      "exits": [
+        { "x": 8, "y": 10, "targetRoom": "aqueduct_vault", "targetX": 8, "targetY": 1 }
+      ],
+      "npcs": [
+        { "id": "scholar_1", "name": "Scholar of the Bayt al-Hikma", "x": 3, "y": 3, "line": "The wind carries the first secret." }
+      ],
+      "enemies": [
+        { "id": "sand_wisp_1", "name": "Sand Wisp", "boss": false, "x": 12, "y": 4, "hp": 3, "maxHp": 3, "damage": 1, "weakTo": "wind", "rewardBlade": null }
+      ],
+      "chests": [
+        { "id": "chest_water", "x": 14, "y": 5, "rewardBlade": "water", "hidden": true, "revealFlag": "cracked_wall_open", "requiresSecret": "cracked_wall" }
+      ],
+      "secrets": [
+        { "id": "cracked_wall", "kind": "cracked_wall", "requiresBlade": "wind", "requiresLevel": 2, "flag": "cracked_wall_open", "label": "Hairline fissure in the sandstone" }
+      ]
+    },
+    {
+      "id": "aqueduct_vault",
+      "title": "Aqueduct Vault",
+      "region": "Qanat Tunnels",
+      "biome": "aqueduct",
+      "grid": [
+        "################",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "################"
+      ],
+      "exits": [
+        { "x": 8, "y": 1, "targetRoom": "wind_courtyard", "targetX": 8, "targetY": 9 },
+        { "x": 8, "y": 10, "targetRoom": "brazier_sanctum", "targetX": 8, "targetY": 1 }
+      ],
+      "npcs": [
+        { "id": "engineer_1", "name": "Qanat Engineer", "x": 2, "y": 5, "line": "The water remembers its path." }
+      ],
+      "enemies": [
+        { "id": "water_sprite_1", "name": "Water Sprite", "boss": false, "x": 13, "y": 6, "hp": 4, "maxHp": 4, "damage": 1, "weakTo": "water", "rewardBlade": null }
+      ],
+      "chests": [
+        { "id": "chest_flame", "x": 14, "y": 5, "rewardBlade": "flame", "hidden": true, "revealFlag": "ice_bridge_open", "requiresSecret": "ice_bridge" }
+      ],
+      "secrets": [
+        { "id": "ice_bridge", "kind": "ice_bridge", "requiresBlade": "water", "requiresLevel": 2, "flag": "ice_bridge_open", "label": "Flowing water across the chasm" }
+      ]
+    },
+    {
+      "id": "brazier_sanctum",
+      "title": "Brazier Sanctum",
+      "region": "Sanctum of Light",
+      "biome": "sanctum",
+      "grid": [
+        "################",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "################"
+      ],
+      "exits": [
+        { "x": 8, "y": 1, "targetRoom": "aqueduct_vault", "targetX": 8, "targetY": 9 },
+        { "x": 8, "y": 10, "targetRoom": "chime_chamber", "targetX": 8, "targetY": 1 }
+      ],
+      "npcs": [
+        { "id": "keeper_1", "name": "Keeper of the Braziers", "x": 3, "y": 5, "line": "Light answers flame." }
+      ],
+      "enemies": [
+        { "id": "ember_1", "name": "Ember Sentinel", "boss": false, "x": 12, "y": 4, "hp": 5, "maxHp": 5, "damage": 2, "weakTo": "flame", "rewardBlade": null }
+      ],
+      "chests": [
+        { "id": "chest_resonance", "x": 14, "y": 5, "rewardBlade": "resonance", "hidden": true, "revealFlag": "brazier_puzzle_open", "requiresSecret": "brazier_puzzle" }
+      ],
+      "secrets": [
+        { "id": "brazier_puzzle", "kind": "brazier_puzzle", "requiresBlade": "flame", "requiresLevel": 2, "flag": "brazier_puzzle_open", "label": "Unlit braziers in the sanctum" }
+      ]
+    },
+    {
+      "id": "chime_chamber",
+      "title": "Chime Chamber",
+      "region": "Resonance Hall",
+      "biome": "hall",
+      "grid": [
+        "################",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "################"
+      ],
+      "exits": [
+        { "x": 8, "y": 1, "targetRoom": "brazier_sanctum", "targetX": 8, "targetY": 9 },
+        { "x": 8, "y": 10, "targetRoom": "final_sanctum", "targetX": 8, "targetY": 1 }
+      ],
+      "npcs": [
+        { "id": "tuner_1", "name": "Tuner of the Chimes", "x": 2, "y": 5, "line": "The resonance unseals the final chamber." }
+      ],
+      "enemies": [
+        { "id": "chime_guardian", "name": "Chime Guardian", "boss": true, "x": 8, "y": 5, "hp": 12, "maxHp": 12, "damage": 3, "weakTo": "resonance", "rewardBlade": null }
+      ],
+      "chests": [
+        { "id": "chest_final", "x": 14, "y": 5, "rewardBlade": "resonance", "hidden": true, "revealFlag": "chime_puzzle_open", "requiresSecret": "chime_puzzle" }
+      ],
+      "secrets": [
+        { "id": "chime_puzzle", "kind": "chime_puzzle", "requiresBlade": "resonance", "requiresLevel": 2, "flag": "chime_puzzle_open", "label": "Bronze tuning chimes" }
+      ]
+    },
+    {
+      "id": "final_sanctum",
+      "title": "Final Sanctum",
+      "region": "Heart of the Qandil",
+      "biome": "sanctum",
+      "grid": [
+        "################",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "#..............#",
+        "################"
+      ],
+      "exits": [
+        { "x": 8, "y": 1, "targetRoom": "chime_chamber", "targetX": 8, "targetY": 9 }
+      ],
+      "npcs": [
+        { "id": "archivist_1", "name": "Archivist of the Qandil", "x": 8, "y": 3, "line": "The blades are yours. Carry the light." }
+      ],
+      "enemies": [],
+      "chests": [
+        { "id": "chest_victory", "x": 8, "y": 5, "rewardBlade": "resonance", "hidden": false, "revealFlag": "victory", "requiresSecret": null }
+      ],
+      "secrets": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "inputs": {
+      "name": "Qanat Engineer Idris",
+      "allowed_roles": ["engineer", "steward", "scholar"],
+      "prop": "brass astrolabe",
+      "trade": "qanat aqueduct maintenance",
+      "pressure": "water rationing during the dry season",
+      "stakeholders": ["villagers", "caravan masters", "mosque elders"]
+    },
+    "artifact": {
+      "name": "Qanat Engineer Idris",
+      "role": "water steward",
+      "silhouette": "robed figure with brass astrolabe and qanat spade",
+      "goal": "restore the qanat flow before the dry season ends",
+      "voice": "I will not let the wells run dry; every drop is amanah.",
+      "counterpart": "Caravan Master Zayd"
+    }
+  },
+  {
+    "inputs": {
+      "name": "Caravan Master Zayd",
+      "allowed_roles": ["trader", "caravan leader", "negotiator"],
+      "prop": "sealed caravan ledger",
+      "trade": "spice and silk caravan",
+      "pressure": "a late caravan must reach the market before the monsoon",
+      "stakeholders": ["Idris", "merchant guild", "the caravan crew"]
+    },
+    "artifact": {
+      "name": "Caravan Master Zayd",
+      "role": "caravan leader",
+      "silhouette": "broad-shouldered trader with a sealed ledger and brass whistle",
+      "goal": "deliver the spice caravan to the market before the monsoon",
+      "voice": "Water is precious, but so is a full caravan; we must share.",
+      "counterpart": "Qanat Engineer Idris"
+    }
+  }
+]

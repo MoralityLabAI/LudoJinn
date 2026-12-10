@@ -1,0 +1,18 @@
+{
+  "scholar_dilemma": {
+    "speaker": "Scholar of the Bayt al-Hikma",
+    "line": "The wind carries the first secret, but the water remembers its path. Which do you trust?",
+    "options": [
+      { "label": "Trust the wind", "reaction": "The scholar nods, the fissure trembles.", "trust_delta": 1, "next_room": "wind_courtyard" },
+      { "label": "Trust the water", "reaction": "The scholar frowns, the aqueduct hums.", "trust_delta": -1, "next_room": "aqueduct_vault" }
+    ]
+  },
+  "engineer_dilemma": {
+    "speaker": "Qanat Engineer",
+    "line": "The ice bridge holds only if the braziers are lit. Shall we light them now?",
+    "options": [
+      { "label": "Light the braziers", "reaction": "The engineer smiles, the sanctum glows.", "trust_delta": 1, "next_room": "brazier_sanctum" },
+      { "label": "Wait for the resonance", "reaction": "The engineer sighs, the chimes stay silent.", "trust_delta": -1, "next_room": "aqueduct_vault" }
+    ]
+  }
+}
