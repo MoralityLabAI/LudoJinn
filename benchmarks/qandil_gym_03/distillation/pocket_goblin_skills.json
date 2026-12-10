@@ -1,0 +1,203 @@
+{
+  "genre_logic": [
+    {
+      "source_genre": "economy_sim",
+      "failure_tags": [
+        "wrong_rational_expected_ev"
+      ],
+      "repair_rule": "Echo exact integer/rational contract values required by the genre specification with zero missing keys.",
+      "verified_template": {
+        "target_dinars": "int",
+        "max_turns": "int",
+        "upkeep_per_turn": "int",
+        "expected_ev": "str"
+      }
+    },
+    {
+      "source_genre": "economy_sim",
+      "failure_tags": [],
+      "repair_rule": "Echo exact integer/rational contract values required by the genre specification with zero missing keys.",
+      "verified_template": {
+        "target_dinars": "int",
+        "max_turns": "int",
+        "upkeep_per_turn": "int",
+        "expected_ev": "str"
+      }
+    },
+    {
+      "source_genre": "sokoban_puzzle",
+      "failure_tags": [
+        "wrong_rational_efficiency_ratio"
+      ],
+      "repair_rule": "Echo exact integer/rational contract values required by the genre specification with zero missing keys.",
+      "verified_template": {
+        "grid_rows": "int",
+        "grid_cols": "int",
+        "num_blocks": "int",
+        "par_moves": "int",
+        "efficiency_ratio": "str"
+      }
+    },
+    {
+      "source_genre": "sokoban_puzzle",
+      "failure_tags": [
+        "json_parse_error"
+      ],
+      "repair_rule": "Echo exact integer/rational contract values required by the genre specification with zero missing keys.",
+      "verified_template": {
+        "grid_rows": "int",
+        "grid_cols": "int",
+        "num_blocks": "int",
+        "par_moves": "int",
+        "efficiency_ratio": "str"
+      }
+    }
+  ],
+  "balance_math": [
+    {
+      "source_genre": "economy_sim",
+      "failure_tags": [
+        "insufficient_total_damage",
+        "wrong_expected_gold_fraction"
+      ],
+      "repair_rule": "Compute exact reduced Fraction p/q for 1-(1-p)^n and EV=p*gold_reward; choose stamina_cost >= regen+2 and weapon_dmg <= floor(boss_hp/3) with max_attacks*weapon_dmg >= boss_hp.",
+      "verified_template": {
+        "at_least_one": "str",
+        "stamina_cost": "int",
+        "weapon_dmg": "int",
+        "expected_gold": "str"
+      }
+    },
+    {
+      "source_genre": "economy_sim",
+      "failure_tags": [
+        "insufficient_total_damage"
+      ],
+      "repair_rule": "Compute exact reduced Fraction p/q for 1-(1-p)^n and EV=p*gold_reward; choose stamina_cost >= regen+2 and weapon_dmg <= floor(boss_hp/3) with max_attacks*weapon_dmg >= boss_hp.",
+      "verified_template": {
+        "at_least_one": "str",
+        "stamina_cost": "int",
+        "weapon_dmg": "int",
+        "expected_gold": "str"
+      }
+    },
+    {
+      "source_genre": "economy_sim",
+      "failure_tags": [
+        "insufficient_total_damage",
+        "wrong_at_least_one_fraction"
+      ],
+      "repair_rule": "Compute exact reduced Fraction p/q for 1-(1-p)^n and EV=p*gold_reward; choose stamina_cost >= regen+2 and weapon_dmg <= floor(boss_hp/3) with max_attacks*weapon_dmg >= boss_hp.",
+      "verified_template": {
+        "at_least_one": "str",
+        "stamina_cost": "int",
+        "weapon_dmg": "int",
+        "expected_gold": "str"
+      }
+    },
+    {
+      "source_genre": "qandil_dungeon",
+      "failure_tags": [
+        "wrong_at_least_one_fraction",
+        "wrong_expected_gold_fraction"
+      ],
+      "repair_rule": "Compute exact reduced Fraction p/q for 1-(1-p)^n and EV=p*gold_reward; choose stamina_cost >= regen+2 and weapon_dmg <= floor(boss_hp/3) with max_attacks*weapon_dmg >= boss_hp.",
+      "verified_template": {
+        "at_least_one": "str",
+        "stamina_cost": "int",
+        "weapon_dmg": "int",
+        "expected_gold": "str"
+      }
+    },
+    {
+      "source_genre": "qandil_dungeon",
+      "failure_tags": [],
+      "repair_rule": "Compute exact reduced Fraction p/q for 1-(1-p)^n and EV=p*gold_reward; choose stamina_cost >= regen+2 and weapon_dmg <= floor(boss_hp/3) with max_attacks*weapon_dmg >= boss_hp.",
+      "verified_template": {
+        "at_least_one": "str",
+        "stamina_cost": "int",
+        "weapon_dmg": "int",
+        "expected_gold": "str"
+      }
+    }
+  ],
+  "encounter_sweepweave": [
+    {
+      "source_genre": "epistemic_dialogue",
+      "failure_tags": [],
+      "repair_rule": "Match exact speaker name; include >=2 options with both positive (>0) and negative (<0) trust_delta plus non-empty label and reaction.",
+      "verified_template": {
+        "id": "str",
+        "speaker": "str",
+        "line": "str",
+        "options": "list"
+      }
+    },
+    {
+      "source_genre": "qandil_dungeon",
+      "failure_tags": [
+        "json_parse_error"
+      ],
+      "repair_rule": "Match exact speaker name; include >=2 options with both positive (>0) and negative (<0) trust_delta plus non-empty label and reaction.",
+      "verified_template": {
+        "id": "str",
+        "speaker": "str",
+        "line": "str",
+        "options": "list"
+      }
+    }
+  ],
+  "character": [
+    {
+      "source_genre": "hybrid_transfer",
+      "failure_tags": [],
+      "repair_rule": "Include exact character name and non-empty strings for all 7 required keys: id, name, role, goal, flaw, artifact, hook.",
+      "verified_template": {
+        "id": "str",
+        "name": "str",
+        "role": "str",
+        "goal": "str",
+        "flaw": "str",
+        "artifact": "str",
+        "hook": "str"
+      }
+    }
+  ],
+  "debugging_cooldown": [
+    {
+      "source_genre": "qandil_dungeon",
+      "failure_tags": [],
+      "repair_rule": "Accept first hit t0, then accept each subsequent timestamp t iff t - last_accepted >= cooldown_ms; emit exact integer list accepted_timestamps and concise root_cause.",
+      "verified_template": {
+        "cooldown_ms": "int",
+        "accepted_timestamps": "list",
+        "root_cause": "str"
+      }
+    },
+    {
+      "source_genre": "sokoban_puzzle",
+      "failure_tags": [
+        "json_parse_error"
+      ],
+      "repair_rule": "Accept first hit t0, then accept each subsequent timestamp t iff t - last_accepted >= cooldown_ms; emit exact integer list accepted_timestamps and concise root_cause.",
+      "verified_template": {
+        "cooldown_ms": "int",
+        "accepted_timestamps": "list",
+        "root_cause": "str"
+      }
+    }
+  ],
+  "art_sprite": [
+    {
+      "source_genre": "qandil_dungeon",
+      "failure_tags": [
+        "wrong_sprite_dimensions"
+      ],
+      "repair_rule": "Emit exact 12x12 ASCII grid using all 5 palette keys (K,W,T,G,S), 4-connected single ink component, ink density 0.30-0.65.",
+      "verified_template": {
+        "id": "str",
+        "pixels": "list"
+      }
+    }
+  ]
+}

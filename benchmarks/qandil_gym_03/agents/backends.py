@@ -17,6 +17,7 @@ import re
 import sqlite3
 import subprocess
 import sys
+import threading
 import time
 from typing import Any
 import urllib.request
@@ -36,10 +37,10 @@ from gamejinn.verify import (  # noqa: E402
 )
 
 FREE_BASE_MODEL = "thinkingmachines/Inkling-2-Mini:peft:65536:free"
-DEFAULT_LLAMA_SERVER = Path(r"C:\Users\patri\tools\llama-prism-b12178\bin\llama-server.exe")
-DEFAULT_BONSAI_GGUF = Path(r"C:\Users\patri\models\ternary-bonsai-2.5-27b\Ternary-Bonsai-2.5-27B-PTQ1_0.gguf")
-DEFAULT_BONSAI_LORA = Path(r"D:\neon-ludo-02\checkpoints\bonsai_stage3\arm_6_verifier_iterative\adapter.gguf")
-DEFAULT_KEY_FILE = Path(r"C:\Users\patri\OneDrive\Desktop\tinker.txt.txt")
+DEFAULT_LLAMA_SERVER = Path(os.environ.get("QANDIL_LLAMA_SERVER", "llama-server"))
+DEFAULT_BONSAI_GGUF = Path(os.environ.get("QANDIL_BONSAI_GGUF", "models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf"))
+DEFAULT_BONSAI_LORA = Path(os.environ.get("QANDIL_BONSAI_LORA", "checkpoints/arm_6_verifier_iterative/adapter.gguf"))
+DEFAULT_KEY_FILE = Path(os.environ.get("TINKER_API_KEY_FILE", "secrets/tinker_api_key.txt"))
 
 
 def _cache_key(obj: Any) -> str:
@@ -52,7 +53,8 @@ class ResponseCache:
     def __init__(self, db_path: Path):
         self.db_path = db_path
         db_path.parent.mkdir(parents=True, exist_ok=True)
-        self.conn = sqlite3.connect(str(db_path))
+        self._lock = threading.Lock()
+        self.conn = sqlite3.connect(str(db_path), check_same_thread=False)
         self.conn.execute(
             """CREATE TABLE IF NOT EXISTS responses (
                 req_hash TEXT PRIMARY KEY,
@@ -69,10 +71,11 @@ class ResponseCache:
         self.conn.commit()
 
     def get(self, req_hash: str) -> dict[str, Any] | None:
-        row = self.conn.execute(
-            "SELECT backend, model_id, adapter_id, prompt_tokens, generated_tokens, wall_s, response_text FROM responses WHERE req_hash=?",
-            (req_hash,),
-        ).fetchone()
+        with self._lock:
+            row = self.conn.execute(
+                "SELECT backend, model_id, adapter_id, prompt_tokens, generated_tokens, wall_s, response_text FROM responses WHERE req_hash=?",
+                (req_hash,),
+            ).fetchone()
         if not row:
             return None
         return {
@@ -87,11 +90,12 @@ class ResponseCache:
         }
 
     def put(self, req_hash: str, *, backend: str, model_id: str, adapter_id: str, prompt_tokens: int, generated_tokens: int, wall_s: float, text: str) -> None:
-        self.conn.execute(
-            "INSERT OR REPLACE INTO responses VALUES (?,?,?,?,?,?,?,?,?)",
-            (req_hash, backend, model_id, adapter_id, int(prompt_tokens), int(generated_tokens), float(wall_s), text, time.time()),
-        )
-        self.conn.commit()
+        with self._lock:
+            self.conn.execute(
+                "INSERT OR REPLACE INTO responses VALUES (?,?,?,?,?,?,?,?,?)",
+                (req_hash, backend, model_id, adapter_id, int(prompt_tokens), int(generated_tokens), float(wall_s), text, time.time()),
+            )
+            self.conn.commit()
 
     def close(self) -> None:
         self.conn.close()
@@ -131,7 +135,7 @@ def gpu_is_busy_external() -> tuple[bool, dict[str, Any]]:
             "enforced_power_limit_w": float(parts[5]),
             "pstate": parts[6],
         }
-        busy = info["vram_used_mib"] > 900.0 or info["enforced_power_limit_w"] <= 25.0 or info["gpu_util_pct"] > 50.0
+        busy = info["vram_used_mib"] > 7500.0
         return busy, info
     except Exception as exc:
         return True, {"error": str(exc)}
@@ -144,6 +148,7 @@ class FreeInkyBackend:
         self.cache = ResponseCache(cache_db)
         self.key_file = key_file
         self.reasoning_effort = reasoning_effort
+        self._client_lock = threading.Lock()
         self._tinker = None
         self._svc = None
         self._tok = None
@@ -155,14 +160,17 @@ class FreeInkyBackend:
     def _ensure_client(self) -> None:
         if self._sampler is not None:
             return
-        import tinker
-        from gamejinn.inkling_tokenizer import InklingTokenizer
+        with self._client_lock:
+            if self._sampler is not None:
+                return
+            import tinker
+            from gamejinn.inkling_tokenizer import InklingTokenizer
 
-        key = self.key_file.read_text(encoding="utf-8-sig").strip()
-        self._tinker = tinker
-        self._svc = tinker.ServiceClient(api_key=key)
-        self._tok = InklingTokenizer(tinker, self.reasoning_effort)
-        self._sampler = self._svc.create_sampling_client(base_model=FREE_BASE_MODEL).result()
+            key = self.key_file.read_text(encoding="utf-8-sig").strip()
+            self._tinker = tinker
+            self._svc = tinker.ServiceClient(api_key=key)
+            self._tok = InklingTokenizer(tinker, self.reasoning_effort)
+            self._sampler = self._svc.create_sampling_client(base_model=FREE_BASE_MODEL).result()
 
     def chat(self, messages: list[dict[str, str]], *, max_tokens: int = 2048, tag: str = "") -> dict[str, Any]:
         req_obj = {"v": "qg03", "model": FREE_BASE_MODEL, "effort": self.reasoning_effort, "max_tokens": max_tokens, "tag": tag, "messages": messages}
@@ -251,37 +259,47 @@ class LocalBonsaiBackend:
         self.adapter_id = "arm_6_verifier_iterative" if use_lora else "base_no_adapter"
         self.proc: subprocess.Popen | None = None
         self.device_mode = "cpu_ngl0"
+        self._start_lock = threading.Lock()
+        self.n_parallel = 8
 
     def _start(self) -> None:
         if self.proc is not None and self.proc.poll() is None:
             return
-        busy, _ = gpu_is_busy_external()
-        use_gpu = (not self.force_cpu) and (not busy)
-        self.device_mode = "rtx5080_ngl99" if use_gpu else "cpu_ngl0"
-        cmd = [
-            str(self.llama_server),
-            "-m", str(self.gguf_path),
-            "--host", "127.0.0.1",
-            "--port", str(self.port),
-            "-ngl", "99" if use_gpu else "0",
-            "-t", "16",
-            "--ctx-size", "4096",
-            "--jinja",
-            "--reasoning", "off",
-            "--reasoning-budget", "0",
-            "--no-warmup",
-        ]
-        if self.use_lora:
-            cmd.extend(["--lora", str(self.lora_path)])
-        self.proc = subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        for _ in range(180):
-            try:
-                with urllib.request.urlopen(f"http://127.0.0.1:{self.port}/health", timeout=2) as r:
-                    if r.status == 200:
-                        return
-            except Exception:
-                time.sleep(0.5)
-        raise RuntimeError(f"LocalBonsaiBackend failed to become healthy on port {self.port}")
+        with self._start_lock:
+            if self.proc is not None and self.proc.poll() is None:
+                return
+            busy, _ = gpu_is_busy_external()
+            use_gpu = (not self.force_cpu) and (not busy)
+            self.device_mode = "rtx5080_ngl99_np8" if use_gpu else "cpu_ngl0"
+            cmd = [
+                str(self.llama_server),
+                "-m", str(self.gguf_path),
+                "--host", "127.0.0.1",
+                "--port", str(self.port),
+                "-ngl", "99" if use_gpu else "0",
+                "--load-mode", "none",
+                "-t", "10",
+                "-np", str(self.n_parallel if use_gpu else 1),
+                "--ctx-size", str(1024 * self.n_parallel if use_gpu else 2048),
+                "-ctk", "q8_0",
+                "-ctv", "q8_0",
+                "-fa", "on",
+                "--jinja",
+                "--reasoning", "off",
+                "--reasoning-budget", "0",
+                "--no-warmup",
+            ]
+            if self.use_lora:
+                cmd.extend(["--lora", str(self.lora_path)])
+            self.proc = subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            for _ in range(180):
+                try:
+                    with urllib.request.urlopen(f"http://127.0.0.1:{self.port}/health", timeout=2) as r:
+                        if r.status == 200:
+                            return
+                except Exception:
+                    time.sleep(0.5)
+            raise RuntimeError(f"LocalBonsaiBackend failed to become healthy on port {self.port}")
 
     def chat(self, messages: list[dict[str, str]], *, max_tokens: int = 320, tag: str = "") -> dict[str, Any]:
         req_obj = {
@@ -307,7 +325,7 @@ class LocalBonsaiBackend:
             headers={"Content-Type": "application/json"},
         )
         try:
-            with urllib.request.urlopen(req, timeout=240) as r:
+            with urllib.request.urlopen(req, timeout=420) as r:
                 data = json.loads(r.read().decode("utf-8"))
             wall_s = round(time.perf_counter() - t0, 3)
             txt = (data["choices"][0]["message"].get("content") or "").strip()
@@ -342,7 +360,7 @@ class LocalBonsaiBackend:
                 "error": str(exc),
             }
 
-    def close(self) -> None:
+    def stop_server(self) -> None:
         if self.proc is not None and self.proc.poll() is None:
             self.proc.terminate()
             try:
@@ -350,6 +368,9 @@ class LocalBonsaiBackend:
             except Exception:
                 self.proc.kill()
         self.proc = None
+
+    def close(self) -> None:
+        self.stop_server()
         self.cache.close()
 
 

@@ -1,0 +1,395 @@
+{
+  "root_id": "qg03_dev_qand_01",
+  "genre": "qandil_dungeon",
+  "stage1_mode": "precomputed_stage1_contracts",
+  "mode_label": "v3_precomputed_stage1_hybrid",
+  "external_calls": 4,
+  "external_prompt_tokens": 17812,
+  "external_gen_tokens": 17297,
+  "attempts": [
+    {
+      "attempt": 1,
+      "core_v3_100": 70.4,
+      "all_v3_tracks_pass": false,
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": false,
+        "canvas_nonblank": true,
+        "data_wired_200": false,
+        "asset_provenance_counterfactual": false,
+        "progression_and_inventory_integrity": false,
+        "return_door_and_exit_cooldown": true,
+        "hud_contrast_and_clipping": false,
+        "save_load_roundtrip": false,
+        "deterministic_seeded_replay": false,
+        "movement_and_attack_responsive": false
+      },
+      "hud_metrics": {
+        "hud_contrast_ok": false,
+        "top_band_contrast": 1.0,
+        "sub_band_contrast": 1.0,
+        "top_band_bg_lum": 0.003,
+        "sub_band_bg_lum": 0.003,
+        "unbacked_pale_hud": false
+      },
+      "js_errors": [],
+      "gen_tokens": 1431,
+      "wall_s": 13.956
+    },
+    {
+      "attempt": 2,
+      "core_v3_100": 95.0,
+      "all_v3_tracks_pass": false,
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "data_wired_200": true,
+        "asset_provenance_counterfactual": true,
+        "progression_and_inventory_integrity": true,
+        "return_door_and_exit_cooldown": false,
+        "hud_contrast_and_clipping": true,
+        "save_load_roundtrip": true,
+        "deterministic_seeded_replay": true,
+        "movement_and_attack_responsive": true
+      },
+      "hud_metrics": {
+        "hud_contrast_ok": true,
+        "top_band_contrast": 13.95,
+        "sub_band_contrast": 18.26,
+        "top_band_bg_lum": 0.007,
+        "sub_band_bg_lum": 0.007,
+        "unbacked_pale_hud": false
+      },
+      "js_errors": [],
+      "gen_tokens": 6661,
+      "wall_s": 28.001
+    },
+    {
+      "attempt": 3,
+      "core_v3_100": 95.0,
+      "all_v3_tracks_pass": false,
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "data_wired_200": true,
+        "asset_provenance_counterfactual": true,
+        "progression_and_inventory_integrity": true,
+        "return_door_and_exit_cooldown": false,
+        "hud_contrast_and_clipping": true,
+        "save_load_roundtrip": true,
+        "deterministic_seeded_replay": true,
+        "movement_and_attack_responsive": true
+      },
+      "hud_metrics": {
+        "hud_contrast_ok": true,
+        "top_band_contrast": 11.76,
+        "sub_band_contrast": 18.26,
+        "top_band_bg_lum": 0.007,
+        "sub_band_bg_lum": 0.007,
+        "unbacked_pale_hud": false
+      },
+      "js_errors": [],
+      "gen_tokens": 7562,
+      "wall_s": 28.995
+    }
+  ],
+  "final_eval_v3": {
+    "schema": "QANDIL-GYM-03/eval/v3",
+    "evaluated_utc": "2026-12-10T16:34:14.525124+00:00",
+    "elapsed_s": 21.49,
+    "genre": "qandil_dungeon",
+    "infrastructure_provenance": "human_authored_benchmark",
+    "game_code_provenance": "agent_generated",
+    "core_v3_100": 95.0,
+    "all_v3_tracks_pass": false,
+    "tracks": {
+      "A_chrome_v3_35": {
+        "pass": false,
+        "score": 31.0,
+        "max_score": 35.0,
+        "checks": {
+          "index_exists": true,
+          "boot_zero_errors": true,
+          "canvas_nonblank": true,
+          "data_wired_200": true,
+          "asset_provenance_counterfactual": true,
+          "progression_and_inventory_integrity": true,
+          "return_door_and_exit_cooldown": false,
+          "hud_contrast_and_clipping": true,
+          "save_load_roundtrip": true,
+          "deterministic_seeded_replay": true,
+          "movement_and_attack_responsive": true
+        },
+        "hud_metrics": {
+          "hud_contrast_ok": true,
+          "top_band_contrast": 11.76,
+          "sub_band_contrast": 18.26,
+          "top_band_bg_lum": 0.007,
+          "sub_band_bg_lum": 0.007,
+          "unbacked_pale_hud": false
+        },
+        "viewport_clipped": false,
+        "movement_pixel_diff": 0.0982,
+        "action_pixel_diff": 0.0362,
+        "raf_p95_ms": 16.73,
+        "fetched_data_urls": [
+          "http://127.0.0.1:56152/data/encounters.json",
+          "http://127.0.0.1:56152/data/sprites.json",
+          "http://127.0.0.1:56152/data/world_rooms.json"
+        ],
+        "js_errors": [],
+        "http_errors": [],
+        "qandil_state_boot": {
+          "room": "courtyard_start",
+          "unlockedBlades": [
+            "wind"
+          ],
+          "roomsCount": 5,
+          "secretsFound": 0,
+          "seedHash": "3996423160",
+          "px": 64,
+          "py": 64
+        }
+      },
+      "B_ludojinn_30": {
+        "pass": true,
+        "score": 30.0,
+        "max_score": 30.0,
+        "passed_count": 6,
+        "total_tracks": 6,
+        "details": {
+          "art_assets": {
+            "passed": 1,
+            "total": 1,
+            "ok": true
+          },
+          "character_design": {
+            "passed": 1,
+            "total": 1,
+            "ok": true
+          },
+          "game_writing_sweepweave": {
+            "passed": 1,
+            "total": 1,
+            "sweepweave_exported": 1,
+            "ok": true
+          },
+          "game_design_humanities": {
+            "passed": 1,
+            "total": 1,
+            "ok": true
+          },
+          "game_design_math": {
+            "passed": 2,
+            "total": 2,
+            "ok": true
+          },
+          "debugging": {
+            "ok": true
+          }
+        },
+        "issues": []
+      },
+      "C_solver_world_25": {
+        "pass": true,
+        "score": 25.0,
+        "max_score": 25.0,
+        "genre": "qandil_dungeon",
+        "certificate": {
+          "solver_name": "qandil_dungeon_tile_bfs",
+          "solvable": true,
+          "initial_state_hash": "7ac2b122bda682cd794d5e8a4687f57b51a6ef719ecba636fba2bc25e7041ba0",
+          "terminal_state_hash": "7aeb07dbe068527a9522922a1749e036aba86a261b20efa603354bfd04c0aa8c",
+          "action_plan": [
+            {
+              "type": "trigger_secret",
+              "room": "courtyard_start",
+              "secret_id": "sec_cracked_wall",
+              "blade": "wind",
+              "tile": [
+                11,
+                5
+              ]
+            },
+            {
+              "type": "transition",
+              "from_room": "courtyard_start",
+              "to_room": "oasis_hall",
+              "exit": [
+                7,
+                11
+              ],
+              "land": [
+                7,
+                1
+              ],
+              "steps": 9
+            },
+            {
+              "type": "trigger_secret",
+              "room": "oasis_hall",
+              "secret_id": "sec_push_rosette",
+              "blade": "wind",
+              "tile": [
+                11,
+                4
+              ]
+            },
+            {
+              "type": "transition",
+              "from_room": "oasis_hall",
+              "to_room": "wind_sanctum",
+              "exit": [
+                7,
+                11
+              ],
+              "land": [
+                7,
+                1
+              ],
+              "steps": 10
+            },
+            {
+              "type": "defeat_boss",
+              "room": "wind_sanctum",
+              "boss_id": "boss_wind_warden",
+              "blade": "wind",
+              "reward": "water"
+            },
+            {
+              "type": "transition",
+              "from_room": "wind_sanctum",
+              "to_room": "qanat_basin",
+              "exit": [
+                7,
+                11
+              ],
+              "land": [
+                7,
+                1
+              ],
+              "steps": 10
+            },
+            {
+              "type": "trigger_secret",
+              "room": "qanat_basin",
+              "secret_id": "sec_ice_bridge",
+              "blade": "water",
+              "tile": [
+                4,
+                5
+              ]
+            },
+            {
+              "type": "open_chest",
+              "room": "qanat_basin",
+              "chest_id": "chest_flame",
+              "reward": "flame"
+            },
+            {
+              "type": "transition",
+              "from_room": "qanat_basin",
+              "to_room": "lantern_vault",
+              "exit": [
+                7,
+                11
+              ],
+              "land": [
+                7,
+                10
+              ],
+              "steps": 10
+            },
+            {
+              "type": "trigger_secret",
+              "room": "lantern_vault",
+              "secret_id": "sec_brazier_puzzle",
+              "blade": "flame",
+              "tile": [
+                3,
+                4
+              ]
+            },
+            {
+              "type": "defeat_boss",
+              "room": "lantern_vault",
+              "boss_id": "boss_lantern_keeper",
+              "blade": "flame",
+              "reward": "resonance"
+            },
+            {
+              "type": "trigger_secret",
+              "room": "lantern_vault",
+              "secret_id": "sec_illusion_wall",
+              "blade": "resonance",
+              "tile": [
+                11,
+                7
+              ]
+            }
+          ],
+          "states_explored": 206,
+          "optimal_steps": 12,
+          "invariants_verified": {
+            "has_rooms": true,
+            "valid_grids": true,
+            "start_walkable": true,
+            "start_not_exit": true,
+            "interior_geometry_rich": true,
+            "secret_tiles_match_grid": true,
+            "exits_land_walkable": true,
+            "no_exit_pingpong": true,
+            "return_doors_bidirectional": true,
+            "all_rooms_reachable": true,
+            "all_blades_obtainable": true,
+            "all_secrets_reachable": true,
+            "all_bosses_defeatable": true
+          },
+          "notes": "solved"
+        }
+      },
+      "D_theme_tamper_10": {
+        "pass": true,
+        "score": 9.0,
+        "max_score": 10.0,
+        "tamper_ok": true,
+        "tamper_issues": [],
+        "details": {
+          "score": 9.0,
+          "max_score": 10.0,
+          "islamic_hits": [
+            "qandil",
+            "astrolabe",
+            "qanat",
+            "girih",
+            "hijaz"
+          ],
+          "crystalis_hits": [
+            "charge",
+            "wind",
+            "water",
+            "flame",
+            "resonance",
+            "ice",
+            "bridge",
+            "blade",
+            "boss",
+            "mp"
+          ],
+          "zelda_hits": [
+            "secret",
+            "cracked",
+            "brazier",
+            "rosette",
+            "illusion",
+            "chime",
+            "chest",
+            "push"
+          ]
+        }
+      }
+    }
+  }
+}

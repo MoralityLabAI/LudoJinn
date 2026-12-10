@@ -1,0 +1,25 @@
+{
+  "loot_tables": [
+    {
+      "id": "oasis_loot",
+      "draws": 3,
+      "charm_probability": "1/5",
+      "at_least_one": "61/125",
+      "mean_shards": "12/5"
+    }
+  ],
+  "combat_economy": {
+    "boss_hp": 36,
+    "max_turns": 8,
+    "stamina_cap": 48,
+    "regen_per_turn": 6,
+    "ev_gold_band": [
+      40,
+      55
+    ],
+    "weapon_dmg": 6,
+    "stamina_cost": 8,
+    "drop_prob": "1/2",
+    "gold_reward": 80
+  }
+}

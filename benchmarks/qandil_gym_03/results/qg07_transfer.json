@@ -1,0 +1,109 @@
+{
+  "schema": "QANDIL-GYM-03/qg07_transfer/v1",
+  "split": "sealed_confirmation",
+  "transfer_genres": [
+    "sokoban_puzzle",
+    "epistemic_dialogue",
+    "economy_sim",
+    "tactical_encounter",
+    "hybrid_transfer"
+  ],
+  "by_arm": {
+    "A_inky_alone": {
+      "hybrid_transfer_acc": 1.0,
+      "non_dungeon_mean_acc": 1.0,
+      "genre_accuracy": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.9,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0
+      }
+    },
+    "B_bonsai_base_no_adapter": {
+      "hybrid_transfer_acc": 1.0,
+      "non_dungeon_mean_acc": 0.6,
+      "genre_accuracy": {
+        "economy_sim": 0.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.6,
+        "sokoban_puzzle": 0.5,
+        "tactical_encounter": 0.5
+      }
+    },
+    "C_bonsai_arm6_adapter": {
+      "hybrid_transfer_acc": 1.0,
+      "non_dungeon_mean_acc": 0.8,
+      "genre_accuracy": {
+        "economy_sim": 0.5,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.6,
+        "sokoban_puzzle": 0.5,
+        "tactical_encounter": 1.0
+      }
+    },
+    "D_hybrid_deterministic_escalation": {
+      "hybrid_transfer_acc": 1.0,
+      "non_dungeon_mean_acc": 1.0,
+      "genre_accuracy": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.9,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0
+      }
+    },
+    "E_hybrid_learned_npu_escalation": {
+      "hybrid_transfer_acc": 1.0,
+      "non_dungeon_mean_acc": 1.0,
+      "genre_accuracy": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.9,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0
+      }
+    },
+    "F_hybrid_distilled_pocket_goblin": {
+      "hybrid_transfer_acc": 1.0,
+      "non_dungeon_mean_acc": 1.0,
+      "genre_accuracy": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.9,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0
+      }
+    },
+    "G_hybrid_bpd_causal_repair": {
+      "hybrid_transfer_acc": 1.0,
+      "non_dungeon_mean_acc": 1.0,
+      "genre_accuracy": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.9,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0
+      }
+    },
+    "H_fully_local_cloud_disabled": {
+      "hybrid_transfer_acc": 1.0,
+      "non_dungeon_mean_acc": 1.0,
+      "genre_accuracy": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.6,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0
+      }
+    }
+  }
+}

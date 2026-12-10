@@ -1,0 +1,188 @@
+{
+  "schema": "QANDIL-GYM-03/qg04_npu_routing/v1",
+  "executed_utc": "2026-12-10T16:28:45.323571+00:00",
+  "warm_started_from_rq18": true,
+  "train_cases": 60,
+  "train_roots": 24,
+  "eval_cases": 15,
+  "eval_roots": 6,
+  "root_overlap": 0,
+  "train_loss_curve": [
+    2.462,
+    0.0854,
+    0.0171,
+    0.0119
+  ],
+  "recurrence_depth_sweep": {
+    "loops_1": {
+      "action_accuracy": 0.9333,
+      "brier_valid": 1e-05,
+      "brier_repair": 0.06908,
+      "brier_escalate": 0.09708,
+      "ece_valid": 0.00104,
+      "ece_escalate": 0.11219,
+      "delta_h_norms": [
+        30.574
+      ],
+      "policy": {
+        "n_cases": 15,
+        "effective_pass_rate": 1.0,
+        "false_acceptance_rate": 0.0,
+        "unnecessary_escalation_rate": 0.0667,
+        "missed_repair_rate": 0.0667,
+        "external_call_rate": 0.2,
+        "external_gen_tokens": 5063,
+        "local_repair_calls": 0
+      }
+    },
+    "loops_2": {
+      "action_accuracy": 0.9333,
+      "brier_valid": 0.0,
+      "brier_repair": 0.06667,
+      "brier_escalate": 0.1053,
+      "ece_valid": 7e-05,
+      "ece_escalate": 0.1172,
+      "delta_h_norms": [
+        30.574,
+        15.2301
+      ],
+      "policy": {
+        "n_cases": 15,
+        "effective_pass_rate": 1.0,
+        "false_acceptance_rate": 0.0,
+        "unnecessary_escalation_rate": 0.0667,
+        "missed_repair_rate": 0.0667,
+        "external_call_rate": 0.2,
+        "external_gen_tokens": 5063,
+        "local_repair_calls": 0
+      }
+    },
+    "loops_4": {
+      "action_accuracy": 0.9333,
+      "brier_valid": 0.0,
+      "brier_repair": 0.06667,
+      "brier_escalate": 0.10636,
+      "ece_valid": 3e-05,
+      "ece_escalate": 0.11792,
+      "delta_h_norms": [
+        30.574,
+        15.2301,
+        8.2503,
+        6.1026
+      ],
+      "policy": {
+        "n_cases": 15,
+        "effective_pass_rate": 1.0,
+        "false_acceptance_rate": 0.0,
+        "unnecessary_escalation_rate": 0.0667,
+        "missed_repair_rate": 0.0667,
+        "external_call_rate": 0.2,
+        "external_gen_tokens": 5063,
+        "local_repair_calls": 0
+      }
+    },
+    "loops_8": {
+      "action_accuracy": 0.9333,
+      "brier_valid": 0.0,
+      "brier_repair": 0.06663,
+      "brier_escalate": 0.11976,
+      "ece_valid": 2e-05,
+      "ece_escalate": 0.12602,
+      "delta_h_norms": [
+        30.574,
+        15.2301,
+        8.2503,
+        6.1026,
+        5.4506,
+        5.4616,
+        5.8218,
+        5.9662
+      ],
+      "policy": {
+        "n_cases": 15,
+        "effective_pass_rate": 1.0,
+        "false_acceptance_rate": 0.0,
+        "unnecessary_escalation_rate": 0.0667,
+        "missed_repair_rate": 0.0667,
+        "external_call_rate": 0.2,
+        "external_gen_tokens": 5063,
+        "local_repair_calls": 0
+      }
+    }
+  },
+  "baseline_comparison": {
+    "always_escalate": {
+      "n_cases": 15,
+      "effective_pass_rate": 1.0,
+      "false_acceptance_rate": 0.0,
+      "unnecessary_escalation_rate": 0.8667,
+      "missed_repair_rate": 0.0667,
+      "external_call_rate": 1.0,
+      "external_gen_tokens": 9257,
+      "local_repair_calls": 0
+    },
+    "never_escalate": {
+      "n_cases": 15,
+      "effective_pass_rate": 0.8667,
+      "false_acceptance_rate": 0.0,
+      "unnecessary_escalation_rate": 0.0,
+      "missed_repair_rate": 0.0,
+      "external_call_rate": 0.0,
+      "external_gen_tokens": 0,
+      "local_repair_calls": 3
+    },
+    "static_confidence_threshold": {
+      "n_cases": 15,
+      "effective_pass_rate": 0.8,
+      "false_acceptance_rate": 0.2,
+      "unnecessary_escalation_rate": 0.0,
+      "missed_repair_rate": 0.0667,
+      "external_call_rate": 0.0,
+      "external_gen_tokens": 0,
+      "local_repair_calls": 0
+    },
+    "deterministic_verifier_routing": {
+      "n_cases": 15,
+      "effective_pass_rate": 1.0,
+      "false_acceptance_rate": 0.0,
+      "unnecessary_escalation_rate": 0.0667,
+      "missed_repair_rate": 0.0667,
+      "external_call_rate": 0.2,
+      "external_gen_tokens": 5063,
+      "local_repair_calls": 0
+    },
+    "learned_recurrent_routing_r4": {
+      "n_cases": 15,
+      "effective_pass_rate": 1.0,
+      "false_acceptance_rate": 0.0,
+      "unnecessary_escalation_rate": 0.0667,
+      "missed_repair_rate": 0.0667,
+      "external_call_rate": 0.2,
+      "external_gen_tokens": 5063,
+      "local_repair_calls": 0
+    }
+  },
+  "xdna2_npu_hardware_parity": {
+    "hardware_executed": true,
+    "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+    "loops": 4,
+    "batch_states": 15,
+    "npu_total_ms": 58.31,
+    "npu_ms_per_decision": 3.8873,
+    "cpu_q4_total_ms": 10.029,
+    "mean_q4_rel_l2_err": 0.07228,
+    "cosine_hidden_npu_vs_cpu_q4": 0.999973,
+    "cosine_logits_npu_vs_cpu_q4": 0.999984,
+    "cosine_logits_npu_vs_cpu_fp32": 0.999983,
+    "max_prob_abs_diff_vs_fp32": 0.01025,
+    "action_agreement_vs_cpu_q4": 1.0,
+    "action_agreement_vs_cpu_fp32": 1.0,
+    "npu_dispatches_delta": {
+      "dequant_calls": 8,
+      "mm_calls": 8,
+      "gemv_calls": 0
+    },
+    "gpu_vram_allocated_by_process_mib": 0,
+    "activation_capture_note": "NPU Q4_1 kernel exposes matmul outputs; full continuous white-box BPD activation patching runs on exact FP32 reference with verified NPU parity."
+  }
+}

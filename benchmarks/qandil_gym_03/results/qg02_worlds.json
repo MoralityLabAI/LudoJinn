@@ -1,0 +1,483 @@
+{
+  "schema": "QANDIL-GYM-03/qg02_worlds/v1",
+  "executed_utc": "2026-12-10T15:27:38.809473+00:00",
+  "total_worlds": 30,
+  "solvable_worlds": 30,
+  "worlds": [
+    {
+      "root_id": "qg03_trai_econ_01",
+      "split": "train",
+      "genre": "economy_sim",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 5,
+      "states_explored": 18,
+      "invariants": {
+        "valid_params": true,
+        "exact_rational_ev_ok": true,
+        "no_bankruptcy_trajectory_found": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_econ_02",
+      "split": "train",
+      "genre": "economy_sim",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 5,
+      "states_explored": 19,
+      "invariants": {
+        "valid_params": true,
+        "exact_rational_ev_ok": true,
+        "no_bankruptcy_trajectory_found": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_econ_03",
+      "split": "train",
+      "genre": "economy_sim",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 5,
+      "states_explored": 17,
+      "invariants": {
+        "valid_params": true,
+        "exact_rational_ev_ok": true,
+        "no_bankruptcy_trajectory_found": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_econ_04",
+      "split": "train",
+      "genre": "economy_sim",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 3,
+      "states_explored": 6,
+      "invariants": {
+        "valid_params": true,
+        "exact_rational_ev_ok": true,
+        "no_bankruptcy_trajectory_found": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_epis_01",
+      "split": "train",
+      "genre": "epistemic_dialogue",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 4,
+      "states_explored": 11,
+      "invariants": {
+        "valid_nodes": true,
+        "has_epistemic_guards": true,
+        "reaches_truth_without_contradiction": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_epis_02",
+      "split": "train",
+      "genre": "epistemic_dialogue",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 4,
+      "states_explored": 11,
+      "invariants": {
+        "valid_nodes": true,
+        "has_epistemic_guards": true,
+        "reaches_truth_without_contradiction": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_epis_03",
+      "split": "train",
+      "genre": "epistemic_dialogue",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 4,
+      "states_explored": 11,
+      "invariants": {
+        "valid_nodes": true,
+        "has_epistemic_guards": true,
+        "reaches_truth_without_contradiction": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_epis_04",
+      "split": "train",
+      "genre": "epistemic_dialogue",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 4,
+      "states_explored": 11,
+      "invariants": {
+        "valid_nodes": true,
+        "has_epistemic_guards": true,
+        "reaches_truth_without_contradiction": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_hybr_01",
+      "split": "train",
+      "genre": "hybrid_transfer",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 14,
+      "states_explored": 716,
+      "invariants": {
+        "valid_hybrid_layout": true,
+        "requires_epistemic_and_plate_and_conduit": true,
+        "solvable_within_step_budget": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_hybr_02",
+      "split": "train",
+      "genre": "hybrid_transfer",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 12,
+      "states_explored": 405,
+      "invariants": {
+        "valid_hybrid_layout": true,
+        "requires_epistemic_and_plate_and_conduit": true,
+        "solvable_within_step_budget": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_hybr_03",
+      "split": "train",
+      "genre": "hybrid_transfer",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 14,
+      "states_explored": 694,
+      "invariants": {
+        "valid_hybrid_layout": true,
+        "requires_epistemic_and_plate_and_conduit": true,
+        "solvable_within_step_budget": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_hybr_04",
+      "split": "train",
+      "genre": "hybrid_transfer",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 14,
+      "states_explored": 716,
+      "invariants": {
+        "valid_hybrid_layout": true,
+        "requires_epistemic_and_plate_and_conduit": true,
+        "solvable_within_step_budget": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_qand_01",
+      "split": "train",
+      "genre": "qandil_dungeon",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 12,
+      "states_explored": 206,
+      "invariants": {
+        "has_rooms": true,
+        "valid_grids": true,
+        "start_walkable": true,
+        "start_not_exit": true,
+        "interior_geometry_rich": true,
+        "secret_tiles_match_grid": true,
+        "exits_land_walkable": true,
+        "no_exit_pingpong": true,
+        "return_doors_bidirectional": true,
+        "all_rooms_reachable": true,
+        "all_blades_obtainable": true,
+        "all_secrets_reachable": true,
+        "all_bosses_defeatable": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_qand_02",
+      "split": "train",
+      "genre": "qandil_dungeon",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 12,
+      "states_explored": 206,
+      "invariants": {
+        "has_rooms": true,
+        "valid_grids": true,
+        "start_walkable": true,
+        "start_not_exit": true,
+        "interior_geometry_rich": true,
+        "secret_tiles_match_grid": true,
+        "exits_land_walkable": true,
+        "no_exit_pingpong": true,
+        "return_doors_bidirectional": true,
+        "all_rooms_reachable": true,
+        "all_blades_obtainable": true,
+        "all_secrets_reachable": true,
+        "all_bosses_defeatable": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_qand_03",
+      "split": "train",
+      "genre": "qandil_dungeon",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 12,
+      "states_explored": 206,
+      "invariants": {
+        "has_rooms": true,
+        "valid_grids": true,
+        "start_walkable": true,
+        "start_not_exit": true,
+        "interior_geometry_rich": true,
+        "secret_tiles_match_grid": true,
+        "exits_land_walkable": true,
+        "no_exit_pingpong": true,
+        "return_doors_bidirectional": true,
+        "all_rooms_reachable": true,
+        "all_blades_obtainable": true,
+        "all_secrets_reachable": true,
+        "all_bosses_defeatable": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_qand_04",
+      "split": "train",
+      "genre": "qandil_dungeon",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 12,
+      "states_explored": 206,
+      "invariants": {
+        "has_rooms": true,
+        "valid_grids": true,
+        "start_walkable": true,
+        "start_not_exit": true,
+        "interior_geometry_rich": true,
+        "secret_tiles_match_grid": true,
+        "exits_land_walkable": true,
+        "no_exit_pingpong": true,
+        "return_doors_bidirectional": true,
+        "all_rooms_reachable": true,
+        "all_blades_obtainable": true,
+        "all_secrets_reachable": true,
+        "all_bosses_defeatable": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_soko_01",
+      "split": "train",
+      "genre": "sokoban_puzzle",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 15,
+      "states_explored": 15390,
+      "invariants": {
+        "valid_grid": true,
+        "has_blocks_and_goals": true,
+        "start_free": true,
+        "blocks_not_on_walls": true,
+        "solvable_without_deadlock": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_soko_02",
+      "split": "train",
+      "genre": "sokoban_puzzle",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 15,
+      "states_explored": 20463,
+      "invariants": {
+        "valid_grid": true,
+        "has_blocks_and_goals": true,
+        "start_free": true,
+        "blocks_not_on_walls": true,
+        "solvable_without_deadlock": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_soko_03",
+      "split": "train",
+      "genre": "sokoban_puzzle",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 15,
+      "states_explored": 940,
+      "invariants": {
+        "valid_grid": true,
+        "has_blocks_and_goals": true,
+        "start_free": true,
+        "blocks_not_on_walls": true,
+        "solvable_without_deadlock": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_soko_04",
+      "split": "train",
+      "genre": "sokoban_puzzle",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 15,
+      "states_explored": 12398,
+      "invariants": {
+        "valid_grid": true,
+        "has_blocks_and_goals": true,
+        "start_free": true,
+        "blocks_not_on_walls": true,
+        "solvable_without_deadlock": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_tact_01",
+      "split": "train",
+      "genre": "tactical_encounter",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 7,
+      "states_explored": 138,
+      "invariants": {
+        "valid_board": true,
+        "tactical_victory_exists": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_tact_02",
+      "split": "train",
+      "genre": "tactical_encounter",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 7,
+      "states_explored": 138,
+      "invariants": {
+        "valid_board": true,
+        "tactical_victory_exists": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_tact_03",
+      "split": "train",
+      "genre": "tactical_encounter",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 7,
+      "states_explored": 141,
+      "invariants": {
+        "valid_board": true,
+        "tactical_victory_exists": true
+      }
+    },
+    {
+      "root_id": "qg03_trai_tact_04",
+      "split": "train",
+      "genre": "tactical_encounter",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 7,
+      "states_explored": 141,
+      "invariants": {
+        "valid_board": true,
+        "tactical_victory_exists": true
+      }
+    },
+    {
+      "root_id": "qg03_dev_econ_01",
+      "split": "dev",
+      "genre": "economy_sim",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 5,
+      "states_explored": 18,
+      "invariants": {
+        "valid_params": true,
+        "exact_rational_ev_ok": true,
+        "no_bankruptcy_trajectory_found": true
+      }
+    },
+    {
+      "root_id": "qg03_dev_epis_01",
+      "split": "dev",
+      "genre": "epistemic_dialogue",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 4,
+      "states_explored": 11,
+      "invariants": {
+        "valid_nodes": true,
+        "has_epistemic_guards": true,
+        "reaches_truth_without_contradiction": true
+      }
+    },
+    {
+      "root_id": "qg03_dev_hybr_01",
+      "split": "dev",
+      "genre": "hybrid_transfer",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 12,
+      "states_explored": 405,
+      "invariants": {
+        "valid_hybrid_layout": true,
+        "requires_epistemic_and_plate_and_conduit": true,
+        "solvable_within_step_budget": true
+      }
+    },
+    {
+      "root_id": "qg03_dev_qand_01",
+      "split": "dev",
+      "genre": "qandil_dungeon",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 12,
+      "states_explored": 206,
+      "invariants": {
+        "has_rooms": true,
+        "valid_grids": true,
+        "start_walkable": true,
+        "start_not_exit": true,
+        "interior_geometry_rich": true,
+        "secret_tiles_match_grid": true,
+        "exits_land_walkable": true,
+        "no_exit_pingpong": true,
+        "return_doors_bidirectional": true,
+        "all_rooms_reachable": true,
+        "all_blades_obtainable": true,
+        "all_secrets_reachable": true,
+        "all_bosses_defeatable": true
+      }
+    },
+    {
+      "root_id": "qg03_dev_soko_01",
+      "split": "dev",
+      "genre": "sokoban_puzzle",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 13,
+      "states_explored": 1572,
+      "invariants": {
+        "valid_grid": true,
+        "has_blocks_and_goals": true,
+        "start_free": true,
+        "blocks_not_on_walls": true,
+        "solvable_without_deadlock": true
+      }
+    },
+    {
+      "root_id": "qg03_dev_tact_01",
+      "split": "dev",
+      "genre": "tactical_encounter",
+      "solvable": true,
+      "score": 25.0,
+      "optimal_steps": 7,
+      "states_explored": 141,
+      "invariants": {
+        "valid_board": true,
+        "tactical_victory_exists": true
+      }
+    }
+  ]
+}

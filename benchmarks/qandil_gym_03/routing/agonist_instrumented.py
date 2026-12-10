@@ -12,6 +12,7 @@ from __future__ import annotations
 
 from hashlib import sha256
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -210,8 +211,8 @@ def verify_xdna2_npu_parity(
     X_np: np.ndarray,
     *,
     loops: int = 4,
-    bluebeam_py: Path = Path(r"C:\Users\patri\.venvs\bluebeam\Scripts\python.exe"),
-    npu_deli_root: Path = Path(r"C:\Users\patri\.gemini\antigravity\scratch\npu-deli-runner"),
+    bluebeam_py: Path = Path(os.environ.get("QANDIL_XDNA2_PYTHON", "python")),
+    npu_deli_root: Path = Path(os.environ.get("QANDIL_NPU_DELI_ROOT", "npu-deli-runner")),
 ) -> dict[str, Any]:
     """Execute the trained shared-weight looped backbone LIVE on AMD XDNA2 NPU (Q4_1)
     via Bluebeam venv and verify numerical fidelity separately from task-level routing accuracy."""

@@ -1,0 +1,53 @@
+{
+  "schema": "QANDIL-GYM-03/qg03_browser_debug/v1",
+  "executed_utc": "2026-12-10T16:31:54.415870+00:00",
+  "total_bugs": 4,
+  "repaired_bugs": 3,
+  "repair_rate": 0.75,
+  "cases": [
+    {
+      "bug_mutation": "mut_14_low_contrast_hud_on_ivory",
+      "target_gate": "hud_contrast_and_clipping",
+      "before_gate_passed": false,
+      "after_gate_passed": true,
+      "repaired": true,
+      "before_score_35": 27.0,
+      "after_score_35": 31.0,
+      "gen_tokens": 3637,
+      "wall_s": 21.627
+    },
+    {
+      "bug_mutation": "mut_02_fake_inventory_update",
+      "target_gate": "progression_and_inventory_integrity",
+      "before_gate_passed": false,
+      "after_gate_passed": true,
+      "repaired": true,
+      "before_score_35": 25.0,
+      "after_score_35": 31.0,
+      "gen_tokens": 3910,
+      "wall_s": 17.93
+    },
+    {
+      "bug_mutation": "mut_08_save_discards_progression",
+      "target_gate": "save_load_roundtrip",
+      "before_gate_passed": false,
+      "after_gate_passed": true,
+      "repaired": true,
+      "before_score_35": 27.0,
+      "after_score_35": 31.0,
+      "gen_tokens": 3679,
+      "wall_s": 14.933
+    },
+    {
+      "bug_mutation": "mut_17_data_fetch_404_hardcoded_grid",
+      "target_gate": "data_wired_200",
+      "before_gate_passed": false,
+      "after_gate_passed": false,
+      "repaired": false,
+      "before_score_35": 6.0,
+      "after_score_35": 11.0,
+      "gen_tokens": 3711,
+      "wall_s": 20.977
+    }
+  ]
+}

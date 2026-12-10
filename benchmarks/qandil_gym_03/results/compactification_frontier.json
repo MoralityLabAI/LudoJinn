@@ -1,0 +1,69 @@
+{
+  "split": "sealed_confirmation",
+  "n_roots": 12,
+  "n_cases": 30,
+  "baseline_armA_capability": 0.9667,
+  "baseline_armA_ext_gen_tokens": 20094,
+  "frontier": [
+    {
+      "external_budget_frac": 1.0,
+      "max_external_cases": 30,
+      "actual_external_calls": 6,
+      "external_prompt_tokens": 1068,
+      "external_gen_tokens": 9908,
+      "capability_pass_rate": 0.9667,
+      "retention_eta": 1.0,
+      "ext_gen_token_reduction_rho": 0.5069
+    },
+    {
+      "external_budget_frac": 0.75,
+      "max_external_cases": 22,
+      "actual_external_calls": 6,
+      "external_prompt_tokens": 1068,
+      "external_gen_tokens": 9908,
+      "capability_pass_rate": 0.9667,
+      "retention_eta": 1.0,
+      "ext_gen_token_reduction_rho": 0.5069
+    },
+    {
+      "external_budget_frac": 0.5,
+      "max_external_cases": 15,
+      "actual_external_calls": 6,
+      "external_prompt_tokens": 1068,
+      "external_gen_tokens": 9908,
+      "capability_pass_rate": 0.9667,
+      "retention_eta": 1.0,
+      "ext_gen_token_reduction_rho": 0.5069
+    },
+    {
+      "external_budget_frac": 0.25,
+      "max_external_cases": 8,
+      "actual_external_calls": 6,
+      "external_prompt_tokens": 1068,
+      "external_gen_tokens": 9908,
+      "capability_pass_rate": 0.9667,
+      "retention_eta": 1.0,
+      "ext_gen_token_reduction_rho": 0.5069
+    },
+    {
+      "external_budget_frac": 0.1,
+      "max_external_cases": 3,
+      "actual_external_calls": 1,
+      "external_prompt_tokens": 228,
+      "external_gen_tokens": 900,
+      "capability_pass_rate": 0.9,
+      "retention_eta": 0.931,
+      "ext_gen_token_reduction_rho": 0.9552
+    },
+    {
+      "external_budget_frac": 0.0,
+      "max_external_cases": 0,
+      "actual_external_calls": 0,
+      "external_prompt_tokens": 0,
+      "external_gen_tokens": 0,
+      "capability_pass_rate": 0.8667,
+      "retention_eta": 0.8966,
+      "ext_gen_token_reduction_rho": 1.0
+    }
+  ]
+}

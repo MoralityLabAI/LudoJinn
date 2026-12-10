@@ -1,0 +1,270 @@
+{
+  "IFID": "SW-GAMEJINN-ENC_MARYAM",
+  "storyworld_title": "InductiveGame handoff",
+  "storyworld_author": "GameJinn",
+  "sweepweave_version": "0.1.9",
+  "about_text": {
+    "script_element_type": "Pointer",
+    "pointer_type": "String Constant",
+    "value": "Encounter enc_maryam"
+  },
+  "css_theme": "dark",
+  "debug_mode": false,
+  "display_mode": 1,
+  "creation_time": 0,
+  "modified_time": 0,
+  "language": "en",
+  "characters": [
+    {
+      "id": "char_player",
+      "name": "Player",
+      "bnumber_properties": {
+        "trust": 0
+      }
+    },
+    {
+      "id": "char_guide",
+      "name": "Maryam al-Asturlabi",
+      "bnumber_properties": {
+        "trust": 0
+      }
+    }
+  ],
+  "authored_properties": [
+    {
+      "id": "trust",
+      "property_name": "Trust",
+      "property_type": "bounded number",
+      "default_value": 0
+    }
+  ],
+  "spools": [
+    {
+      "id": "spool_gamejinn",
+      "spool_name": "The handoff",
+      "spool_type": "General",
+      "creation_index": 0,
+      "starts_active": true,
+      "creation_time": 0,
+      "modified_time": 0,
+      "encounters": [
+        "page_handoff",
+        "page_courtyard_astrolabe",
+        "page_date_palm_oasis"
+      ]
+    }
+  ],
+  "encounters": [
+    {
+      "id": "page_handoff",
+      "title": "The handoff",
+      "text_script": {
+        "script_element_type": "Pointer",
+        "pointer_type": "String Constant",
+        "value": "I can lend you the brass astrolabe if you'll use it where everyone can see."
+      },
+      "connected_spools": [
+        "spool_gamejinn"
+      ],
+      "characters_present": [
+        "char_player",
+        "char_guide"
+      ],
+      "earliest_turn": 0,
+      "latest_turn": 0,
+      "acceptability_script": {
+        "script_element_type": "Pointer",
+        "pointer_type": "Boolean Constant",
+        "value": true
+      },
+      "desirability_script": {
+        "script_element_type": "Pointer",
+        "pointer_type": "Bounded Number Constant",
+        "value": 0
+      },
+      "options": [
+        {
+          "id": "option_1",
+          "text_script": {
+            "script_element_type": "Pointer",
+            "pointer_type": "String Constant",
+            "value": "Make the handoff public"
+          },
+          "visibility_script": {
+            "script_element_type": "Pointer",
+            "pointer_type": "Boolean Constant",
+            "value": true
+          },
+          "performability_script": {
+            "script_element_type": "Pointer",
+            "pointer_type": "Boolean Constant",
+            "value": true
+          },
+          "reactions": [
+            {
+              "id": "reaction_1",
+              "text_script": {
+                "script_element_type": "Pointer",
+                "pointer_type": "String Constant",
+                "value": "The courtyard gate opens early to let both groups pass."
+              },
+              "consequence_id": "page_courtyard_astrolabe",
+              "after_effects": [
+                {
+                  "effect_type": "Bounded Number Effect",
+                  "Set": {
+                    "pointer_type": "Bounded Number Pointer",
+                    "script_element_type": "Pointer",
+                    "character": "char_player",
+                    "keyring": [
+                      "trust"
+                    ],
+                    "coefficient": 1
+                  },
+                  "to": {
+                    "script_element_type": "Pointer",
+                    "pointer_type": "Bounded Number Constant",
+                    "value": 1
+                  }
+                }
+              ],
+              "desirability_script": {
+                "script_element_type": "Pointer",
+                "pointer_type": "Bounded Number Constant",
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "option_2",
+          "text_script": {
+            "script_element_type": "Pointer",
+            "pointer_type": "String Constant",
+            "value": "Take it up the back path"
+          },
+          "visibility_script": {
+            "script_element_type": "Pointer",
+            "pointer_type": "Boolean Constant",
+            "value": true
+          },
+          "performability_script": {
+            "script_element_type": "Pointer",
+            "pointer_type": "Boolean Constant",
+            "value": true
+          },
+          "reactions": [
+            {
+              "id": "reaction_2",
+              "text_script": {
+                "script_element_type": "Pointer",
+                "pointer_type": "String Constant",
+                "value": "She pulls the shutters closed and won't meet your eyes."
+              },
+              "consequence_id": "page_date_palm_oasis",
+              "after_effects": [
+                {
+                  "effect_type": "Bounded Number Effect",
+                  "Set": {
+                    "pointer_type": "Bounded Number Pointer",
+                    "script_element_type": "Pointer",
+                    "character": "char_player",
+                    "keyring": [
+                      "trust"
+                    ],
+                    "coefficient": 1
+                  },
+                  "to": {
+                    "script_element_type": "Pointer",
+                    "pointer_type": "Bounded Number Constant",
+                    "value": -1
+                  }
+                }
+              ],
+              "desirability_script": {
+                "script_element_type": "Pointer",
+                "pointer_type": "Bounded Number Constant",
+                "value": 1
+              }
+            }
+          ]
+        }
+      ],
+      "creation_index": 0,
+      "creation_time": 0,
+      "modified_time": 0
+    },
+    {
+      "id": "page_courtyard_astrolabe",
+      "title": "Courtyard_Astrolabe",
+      "text_script": {
+        "script_element_type": "Pointer",
+        "pointer_type": "String Constant",
+        "value": "You reach the courtyard_astrolabe."
+      },
+      "connected_spools": [
+        "spool_gamejinn"
+      ],
+      "characters_present": [
+        "char_player",
+        "char_guide"
+      ],
+      "earliest_turn": 1,
+      "latest_turn": 1,
+      "acceptability_script": {
+        "script_element_type": "Pointer",
+        "pointer_type": "Boolean Constant",
+        "value": true
+      },
+      "desirability_script": {
+        "script_element_type": "Pointer",
+        "pointer_type": "Bounded Number Constant",
+        "value": 0
+      },
+      "options": [],
+      "creation_index": 1,
+      "creation_time": 0,
+      "modified_time": 0
+    },
+    {
+      "id": "page_date_palm_oasis",
+      "title": "Date_Palm_Oasis",
+      "text_script": {
+        "script_element_type": "Pointer",
+        "pointer_type": "String Constant",
+        "value": "You reach the date_palm_oasis."
+      },
+      "connected_spools": [
+        "spool_gamejinn"
+      ],
+      "characters_present": [
+        "char_player",
+        "char_guide"
+      ],
+      "earliest_turn": 1,
+      "latest_turn": 1,
+      "acceptability_script": {
+        "script_element_type": "Pointer",
+        "pointer_type": "Boolean Constant",
+        "value": true
+      },
+      "desirability_script": {
+        "script_element_type": "Pointer",
+        "pointer_type": "Bounded Number Constant",
+        "value": 0
+      },
+      "options": [],
+      "creation_index": 2,
+      "creation_time": 0,
+      "modified_time": 0
+    }
+  ],
+  "unique_id_seeds": {
+    "character": 2,
+    "spool": 1,
+    "encounter": 3,
+    "option": 2,
+    "reaction": 2,
+    "authored_property": 1
+  }
+}

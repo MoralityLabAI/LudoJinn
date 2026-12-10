@@ -1,0 +1,23 @@
+[
+  {
+    "inputs": {
+      "groups": [
+        "wayfarers",
+        "canal_engineers",
+        "caravan_elders"
+      ]
+    },
+    "artifact": {
+      "stakeholders": [
+        "wayfarers",
+        "canal_engineers",
+        "caravan_elders"
+      ],
+      "mechanic": "Each group receives one token and may lend it to another group.",
+      "dynamic": "Groups have an incentive to protect access next round.",
+      "interpretation": "The rule rewards players who make trust visible.",
+      "counterfactual": "Groups must wait one turn before claiming a token.",
+      "playtest": "Record which group receives the token first each round."
+    }
+  }
+]

@@ -198,61 +198,93 @@ def collect_paired_contract_trajectories(
     log_prefix: str = "",
 ) -> list[dict[str, Any]]:
     """Run matched local (Arm C, optional Arm B), bounded local repair, skill-assisted repair,
-    and free-tier teacher (Arm A) across identical contract cases with full telemetry & caching."""
-    records: list[dict[str, Any]] = []
+    and free-tier teacher (Arm A) using continuous `-np 8` GPU batching for ~6-7x speedup."""
+    from concurrent.futures import ThreadPoolExecutor
+
     sys_msg = {"role": "system", "content": "You are a strict game-contract generator. Output ONLY valid JSON with no markdown prose."}
+    workers = max(1, getattr(local_adapted, "n_parallel", 4))
 
-    for idx, c in enumerate(cases):
+    # Stage 1: Batched Arm C initial local pass (8 concurrent slots -> single weight read per decode step!)
+    def _run_c_init(c: dict[str, Any]):
         msgs = [sys_msg, {"role": "user", "content": c["prompt_text"]}]
+        res = local_adapted.chat(msgs, max_tokens=280, tag=f"armC_init_{c['case_id']}")
+        return res, verify_contract_task(c["contract_kind"], c["spec"], res["text"])
 
-        # 1. Local Bonsai + arm_6 LoRA (Arm C initial pass)
-        res_loc = local_adapted.chat(msgs, max_tokens=320, tag=f"armC_init_{c['case_id']}")
-        v_loc = verify_contract_task(c["contract_kind"], c["spec"], res_loc["text"])
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        c_init_out = list(ex.map(_run_c_init, cases))
+    if log_prefix:
+        loc_ok = sum(1 for _, v in c_init_out if v["passed"])
+        print(f"  [{log_prefix} Arm C init] {loc_ok}/{len(cases)} ({loc_ok/max(1,len(cases)):.1%}) passed", flush=True)
 
-        # 2. Bounded local repair attempt #1 (only if initial failed; feeds verifier failures back!)
-        res_rep = {"text": "", "prompt_tokens": 0, "generated_tokens": 0, "wall_s": 0.0}
-        v_rep = dict(v_loc)
-        if not v_loc["passed"]:
-            rep_msgs = [
+    # Stage 2: Batched bounded local repair #1 ONLY on failing Arm C cases!
+    def _run_c_rep(pair):
+        c, (res_loc, v_loc) = pair
+        if v_loc["passed"]:
+            return {"text": "", "prompt_tokens": 0, "generated_tokens": 0, "wall_s": 0.0}, dict(v_loc)
+        rep_msgs = [
+            sys_msg,
+            {
+                "role": "user",
+                "content": (
+                    f"{c['prompt_text']}\n\nYour previous JSON failed verification with errors: {v_loc['failures']}.\n"
+                    f"Previous output: {res_loc['text'][:500]}\nReturn ONLY the corrected valid JSON."
+                ),
+            },
+        ]
+        res = local_adapted.chat(rep_msgs, max_tokens=280, tag=f"armC_repair_{c['case_id']}")
+        return res, verify_contract_task(c["contract_kind"], c["spec"], res["text"])
+
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        c_rep_out = list(ex.map(_run_c_rep, zip(cases, c_init_out)))
+    if log_prefix:
+        rep_ok = sum(1 for (_, v0), (_, v1) in zip(c_init_out, c_rep_out) if (v0["passed"] or v1["passed"]))
+        print(f"  [{log_prefix} Arm C +local_repair] {rep_ok}/{len(cases)} ({rep_ok/max(1,len(cases)):.1%}) passed", flush=True)
+
+    # Stage 3: Batched Pocket Goblin skill-assisted local repair (Arm F) if skill_memory supplied
+    if skill_memory is not None:
+        def _run_skill(pair):
+            c, (_, v_loc), (res_rep, v_rep) = pair
+            if v_loc["passed"]:
+                return {"text": "", "prompt_tokens": 0, "generated_tokens": 0, "wall_s": 0.0}, dict(v_loc)
+            hint = skill_memory.retrieve_hint(c["contract_kind"], v_loc["failures"])
+            if not hint:
+                return res_rep, v_rep
+            sk_msgs = [
                 sys_msg,
                 {
                     "role": "user",
-                    "content": (
-                        f"{c['prompt_text']}\n\nYour previous JSON failed verification with errors: {v_loc['failures']}.\n"
-                        f"Previous output: {res_loc['text'][:600]}\nReturn ONLY the corrected valid JSON."
-                    ),
+                    "content": f"{c['prompt_text']}\n\n{hint}\nPrevious errors: {v_loc['failures']}.\nReturn ONLY the corrected valid JSON.",
                 },
             ]
-            res_rep = local_adapted.chat(rep_msgs, max_tokens=320, tag=f"armC_repair_{c['case_id']}")
-            v_rep = verify_contract_task(c["contract_kind"], c["spec"], res_rep["text"])
+            res = local_adapted.chat(sk_msgs, max_tokens=280, tag=f"armF_skill_repair_{c['case_id']}")
+            return res, verify_contract_task(c["contract_kind"], c["spec"], res["text"])
 
-        # 3. Pocket Goblin skill-assisted local repair (for Arm F, if skill_memory supplied and still failing)
-        res_skill = {"text": "", "prompt_tokens": 0, "generated_tokens": 0, "wall_s": 0.0}
-        v_skill = dict(v_rep)
-        if skill_memory is not None and not v_loc["passed"]:
-            hint = skill_memory.retrieve_hint(c["contract_kind"], v_loc["failures"])
-            if hint:
-                sk_msgs = [
-                    sys_msg,
-                    {
-                        "role": "user",
-                        "content": (
-                            f"{c['prompt_text']}\n\n{hint}\n"
-                            f"Previous errors: {v_loc['failures']}.\nReturn ONLY the corrected valid JSON."
-                        ),
-                    },
-                ]
-                res_skill = local_adapted.chat(sk_msgs, max_tokens=320, tag=f"armF_skill_repair_{c['case_id']}")
-                v_skill = verify_contract_task(c["contract_kind"], c["spec"], res_skill["text"])
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            c_skill_out = list(ex.map(_run_skill, zip(cases, c_init_out, c_rep_out)))
+    else:
+        c_skill_out = [({"text": "", "prompt_tokens": 0, "generated_tokens": 0, "wall_s": 0.0}, dict(v1)) for _, v1 in c_rep_out]
 
-        # 4. Optional Base Bonsai without adapter (Arm B)
-        res_base = None
-        v_base = None
-        if include_base and local_base is not None:
-            res_base = local_base.chat(msgs, max_tokens=320, tag=f"armB_base_{c['case_id']}")
-            v_base = verify_contract_task(c["contract_kind"], c["spec"], res_base["text"])
+    # Stop local_adapted before launching local_base so only ONE 27B model occupies GPU/RAM!
+    if include_base and local_base is not None:
+        local_adapted.stop_server()
+        def _run_b(c: dict[str, Any]):
+            msgs = [sys_msg, {"role": "user", "content": c["prompt_text"]}]
+            res = local_base.chat(msgs, max_tokens=280, tag=f"armB_base_{c['case_id']}")
+            return res, verify_contract_task(c["contract_kind"], c["spec"], res["text"])
 
-        # 5. Free-tier Inkling-2-Mini (Arm A baseline & teacher repair oracle — $0.00!)
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            b_out = list(ex.map(_run_b, cases))
+        local_base.stop_server()
+        if log_prefix:
+            bok = sum(1 for _, v in b_out if v["passed"])
+            print(f"  [{log_prefix} Arm B Base Bonsai] {bok}/{len(cases)} ({bok/max(1,len(cases)):.1%}) passed", flush=True)
+    else:
+        b_out = [(None, None) for _ in cases]
+
+    # Stage 4: Collect teacher Inkling-2-Mini results (mostly instant SQLite cache hits!)
+    records: list[dict[str, Any]] = []
+    for c, (res_loc, v_loc), (res_rep, v_rep), (res_sk, v_sk), (res_base, v_base) in zip(cases, c_init_out, c_rep_out, c_skill_out, b_out):
+        msgs = [sys_msg, {"role": "user", "content": c["prompt_text"]}]
         res_tea = teacher_inky.chat(msgs, max_tokens=2048, tag=f"armA_inky_{c['case_id']}")
         v_tea = verify_contract_task(c["contract_kind"], c["spec"], res_tea["text"])
         tea_retries = 0
@@ -281,14 +313,13 @@ def collect_paired_contract_trajectories(
                 v_tea = v_tea2
                 tea_txt = res_tea2["text"]
 
-        rec = {
+        records.append({
             "case_id": c["case_id"],
             "root_id": c["root_id"],
             "split": c["split"],
             "genre": c["genre"],
             "contract_kind": c["contract_kind"],
             "prompt_text": c["prompt_text"],
-            # Arm C (Local Bonsai + arm_6)
             "local_output": res_loc["text"],
             "local_valid": bool(v_loc["passed"]),
             "parsed_ok": bool(v_loc["parsed"]),
@@ -298,20 +329,16 @@ def collect_paired_contract_trajectories(
             "local_gen_tokens": int(res_loc["generated_tokens"]),
             "local_wall_s": float(res_loc["wall_s"]),
             "local_backend": res_loc.get("backend", "local_bonsai"),
-            # Bounded local repair
             "local_repair_output": res_rep["text"],
             "local_repair_valid": bool(v_rep["passed"]),
             "local_repair_gen_tokens": int(res_rep["generated_tokens"]),
             "local_repair_wall_s": float(res_rep["wall_s"]),
             "local_repair_attempts": 0 if v_loc["passed"] else 1,
-            # Pocket Goblin skill repair (Arm F)
-            "skill_repair_valid": bool(v_skill["passed"]),
-            "skill_repair_gen_tokens": int(res_skill["generated_tokens"]),
-            # Arm B (Base Bonsai without adapter)
+            "skill_repair_valid": bool(v_sk["passed"]),
+            "skill_repair_gen_tokens": int(res_sk["generated_tokens"]),
             "base_bonsai_valid": bool(v_base["passed"]) if v_base is not None else None,
             "base_bonsai_gen_tokens": int(res_base["generated_tokens"]) if res_base is not None else None,
             "base_bonsai_wall_s": float(res_base["wall_s"]) if res_base is not None else None,
-            # Arm A (Free Inkling-2-Mini teacher)
             "teacher_output": tea_txt,
             "teacher_valid": bool(v_tea["passed"]),
             "teacher_prompt_tokens": tea_ptok,
@@ -323,17 +350,10 @@ def collect_paired_contract_trajectories(
                 {"step": "local_repair", "attempted": not v_loc["passed"], "passed": bool(v_rep["passed"])},
                 {"step": "teacher_eval", "passed": bool(v_tea["passed"]), "retries": tea_retries},
             ],
-        }
-        records.append(rec)
-        if log_prefix and ((idx + 1) % 5 == 0 or (idx + 1) == len(cases)):
-            loc_rate = sum(1 for r in records if r["local_valid"]) / len(records)
-            rep_rate = sum(1 for r in records if (r["local_valid"] or r["local_repair_valid"])) / len(records)
-            tea_rate = sum(1 for r in records if r["teacher_valid"]) / len(records)
-            print(
-                f"  [{log_prefix} {idx+1}/{len(cases)}] loc={loc_rate:.2%} +rep={rep_rate:.2%} tea={tea_rate:.2%} "
-                f"(last={c['case_id']} loc={v_loc['passed']} tea={v_tea['passed']})",
-                flush=True,
-            )
+        })
+    if log_prefix:
+        tea_ok = sum(1 for r in records if r["teacher_valid"])
+        print(f"  [{log_prefix} Arm A Free Inky] {tea_ok}/{len(records)} ({tea_ok/max(1,len(records)):.1%}) passed", flush=True)
     return records
 
 

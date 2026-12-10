@@ -19,6 +19,7 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 import json
+import os
 from pathlib import Path
 from typing import Any
 
@@ -168,7 +169,7 @@ def train_and_evaluate_qg04(
     train_records: list[dict[str, Any]],
     eval_records: list[dict[str, Any]],
     *,
-    pretrained_backbone: Path = Path(r"D:\neon-ludo-02\checkpoints\rq18_controllers\looped_agonist_npu_v1.pt"),
+    pretrained_backbone: Path = Path(os.environ.get("QANDIL_RQ18_AGONIST_CKPT", "checkpoints/looped_agonist_npu_v1.pt")),
     save_ckpt: Path | None = None,
     epochs: int = 90,
     seed: int = 202603,

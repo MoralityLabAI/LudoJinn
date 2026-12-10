@@ -1,0 +1,15 @@
+{
+  "captured_utc": "2026-12-10T15:57:36.359703+00:00",
+  "gpu_external_busy": false,
+  "gpu_telemetry": {
+    "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "vram_used_mib": 1659.0,
+    "vram_total_mib": 16303.0,
+    "gpu_util_pct": 23.0,
+    "power_draw_w": 66.55,
+    "enforced_power_limit_w": 80.0,
+    "pstate": "P4"
+  },
+  "bonsai_execution_mode": "rtx5080_ngl99",
+  "npu_hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)"
+}
