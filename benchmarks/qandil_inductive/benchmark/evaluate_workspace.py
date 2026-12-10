@@ -696,36 +696,48 @@ def eval_world_and_secrets(workspace: Path) -> dict:
             r = rooms[rid]
             greq = r.get("gateRequires")
             gate_open = (greq is None) or (greq in blades)
-            for s in r.get("secrets", []):
+            for si, s in enumerate(r.get("secrets", [])):
+                if not isinstance(s, dict):
+                    continue
+                sid = str(s.get("id") or f"{rid}:secret:{si}")
                 req = s.get("requiresBlade", "wind")
-                if req in blades and s["id"] not in secrets_found:
-                    secrets_found.add(s["id"])
+                if req in blades and sid not in secrets_found:
+                    secrets_found.add(sid)
                     changed = True
-            for en in r.get("enemies", []):
-                if en.get("boss") and en["id"] not in bosses_down and gate_open:
+            for ei, en in enumerate(r.get("enemies", [])):
+                if not isinstance(en, dict):
+                    continue
+                eid = str(en.get("id") or f"{rid}:enemy:{ei}")
+                if en.get("boss") and eid not in bosses_down and gate_open:
                     imm = set(en.get("immuneTo", []))
                     if any(b not in imm for b in blades):
-                        bosses_down.add(en["id"])
+                        bosses_down.add(eid)
                         if en.get("rewardBlade"):
                             blades.add(en["rewardBlade"])
                         changed = True
-            for ch in r.get("chests", []):
-                if ch["id"] in opened:
+            for ci, ch in enumerate(r.get("chests", [])):
+                if not isinstance(ch, dict):
+                    continue
+                cid = str(ch.get("id") or f"{rid}:chest:{ci}")
+                if cid in opened:
                     continue
                 if ch.get("hidden"):
                     rf = ch.get("revealFlag")
-                    if not any(s.get("flag") == rf and s["id"] in secrets_found for s in r.get("secrets", [])):
+                    if not any(
+                        isinstance(s, dict) and s.get("flag") == rf and str(s.get("id") or f"{rid}:secret:{si}") in secrets_found
+                        for si, s in enumerate(r.get("secrets", []))
+                    ):
                         continue
                 if ch.get("requiresSecret") and ch["requiresSecret"] not in secrets_found:
                     continue
                 if ch.get("rewardBlade"):
                     blades.add(ch["rewardBlade"])
-                opened.add(ch["id"])
+                opened.add(cid)
                 changed = True
 
-    all_secrets = [s["id"] for r in rooms.values() for s in r.get("secrets", [])]
-    all_bosses = [e["id"] for r in rooms.values() for e in r.get("enemies", []) if e.get("boss")]
-    secret_kinds = sorted({s.get("kind", "unknown") for r in rooms.values() for s in r.get("secrets", [])})
+    all_secrets = [str(s.get("id") or f"{rid}:secret:{si}") for rid, r in rooms.items() for si, s in enumerate(r.get("secrets", [])) if isinstance(s, dict)]
+    all_bosses = [str(e.get("id") or f"{rid}:enemy:{ei}") for rid, r in rooms.items() for ei, e in enumerate(r.get("enemies", [])) if isinstance(e, dict) and e.get("boss")]
+    secret_kinds = sorted({s.get("kind", "unknown") for r in rooms.values() for s in r.get("secrets", []) if isinstance(s, dict)})
 
     avg_interior_features = interior_feature_total / max(1, len(rooms))
     interior_ok = avg_interior_features >= 3.0 and secret_tiles_ok

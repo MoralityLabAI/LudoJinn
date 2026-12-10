@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05T17:26:58.911046+00:00",
+  "updated_utc": "2026-12-10T14:32:51.474631+00:00",
   "arms": {
     "_archive_v2_unbounded_think_inky": {
       "mode": "Inky-2-Mini GPU (18097) + Pocket Goblin (Goose GDK)",
@@ -98,6 +98,34 @@
         "session_r02.json",
         "session_r02.preflight.jsonl",
         "session_r03.preflight.jsonl"
+      ],
+      "paid_usd_spent": 0.0
+    },
+    "v2_hybrid_ludojinn_pocket_goblin": {
+      "mode": "v2 Hybrid: LudoJinn arm_6 + XDNA2 NPU + Pocket Goblin GPU Inky",
+      "verifications": 16,
+      "core_benchmark_100": 99.0,
+      "richness_bonus": 35.0,
+      "total_score": 134.0,
+      "all_core_tracks_pass": true,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "trace_files": [
+        "gdk_s2_r01.json",
+        "gdk_s2_r01.stderr.log",
+        "inky-free-wire.jsonl",
+        "inky-wire.jsonl",
+        "llama_bonsai_arm6_gpu_v2.log",
+        "llama_inky_v2.log",
+        "mcp-wire.jsonl",
+        "mcp_trace.jsonl",
+        "session_s2_r01.json",
+        "session_s2_r01.preflight.jsonl",
+        "stage1_ludojinn_receipt.json"
       ],
       "paid_usd_spent": 0.0
     }

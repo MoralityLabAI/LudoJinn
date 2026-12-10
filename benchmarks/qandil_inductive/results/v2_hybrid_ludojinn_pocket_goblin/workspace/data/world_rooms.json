@@ -1,0 +1,176 @@
+{
+  "title": "The Brass Astrolabe",
+  "start": {"room": "courtyard_astrolabe", "x": 2, "y": 6},
+  "rooms": [
+    {
+      "id": "courtyard_astrolabe",
+      "title": "Courtyard of the Astrolabe",
+      "palette": "limestone_ivory",
+      "grid": [
+        "################",
+        "#..............#",
+        "#..#......#....#",
+        "#..............#",
+        "#.....C........#",
+        "#..#......#....#",
+        "#..#...........#",
+        "#..............#",
+        "#.....#........#",
+        "#..#......#....#",
+        "#.....#........#",
+        "#######D########"
+      ],
+      "exits": [
+        {"x": 7, "y": 11, "targetRoom": "date_palm_oasis", "targetX": 7, "targetY": 1}
+      ],
+      "secrets": [
+        {"id": "sec_cracked_wall", "kind": "cracked_wall", "requiresBlade": "wind", "requiresLevel": 1, "label": "Cracked Masonry", "flag": "flag_cracked_wall"}
+      ],
+      "enemies": [],
+      "chests": [],
+      "npcs": [
+        {"id": "npc_maryam", "name": "Maryam al-Asturlabi", "encounterId": "enc_maryam", "sprite": "player_wayfarer", "x": 5, "y": 6}
+      ],
+      "braziers": [],
+      "blocks": []
+    },
+    {
+      "id": "date_palm_oasis",
+      "title": "Date Palm Oasis",
+      "palette": "emerald_sand",
+      "grid": [
+        "#######D########",
+        "#..............#",
+        "#..#........#..#",
+        "#.....#........#",
+        "#.....R........#",
+        "#..#......#....#",
+        "#..............#",
+        "#.....#........#",
+        "#..#......#....#",
+        "#.....#........#",
+        "#..............#",
+        "#######D########"
+      ],
+      "exits": [
+        {"x": 7, "y": 0, "targetRoom": "sanctum_east_wind", "targetX": 7, "targetY": 10},
+        {"x": 7, "y": 11, "targetRoom": "courtyard_astrolabe", "targetX": 7, "targetY": 1}
+      ],
+      "secrets": [
+        {"id": "sec_push_rosette", "kind": "push_rosette", "requiresBlade": "wind", "requiresLevel": 1, "label": "Floor Rosette", "flag": "flag_push_rosette"}
+      ],
+      "enemies": [
+        {"id": "foe_oasis_1", "name": "Oasis Shade", "x": 3, "y": 3, "hp": 12},
+        {"id": "foe_oasis_2", "name": "Oasis Shade", "x": 12, "y": 7, "hp": 12}
+      ],
+      "chests": [],
+      "npcs": [],
+      "braziers": [],
+      "blocks": [
+        {"x": 5, "y": 6}
+      ]
+    },
+    {
+      "id": "sanctum_east_wind",
+      "title": "Sanctum of the East Wind",
+      "palette": "lapis_brass",
+      "grid": [
+        "#######D########",
+        "#..............#",
+        "#.#..........#.#",
+        "#.....#........#",
+        "#.....#........#",
+        "#..#......#....#",
+        "#..............#",
+        "#.....#........#",
+        "#..#......#....#",
+        "#.....#........#",
+        "#..............#",
+        "#######D########"
+      ],
+      "exits": [
+        {"x": 7, "y": 0, "targetRoom": "qanat_aqueduct", "targetX": 7, "targetY": 10},
+        {"x": 7, "y": 11, "targetRoom": "date_palm_oasis", "targetX": 7, "targetY": 0}
+      ],
+      "secrets": [],
+      "enemies": [
+        {"id": "boss_wind_warden", "name": "Wind Warden", "x": 7, "y": 4, "hp": 40, "boss": true, "immuneTo": [], "rewardBlade": "water"}
+      ],
+      "chests": [],
+      "npcs": [],
+      "braziers": [],
+      "blocks": []
+    },
+    {
+      "id": "qanat_aqueduct",
+      "title": "Qanat Aqueduct",
+      "palette": "turquoise_lapis",
+      "grid": [
+        "#######D########",
+        "#..............#",
+        "#..#......#....#",
+        "#..............#",
+        "#..~~~~~~~.....#",
+        "#..~~~~~~~.....#",
+        "#..~~~~~~~.....#",
+        "#..............#",
+        "#.....#........#",
+        "#..............#",
+        "#..............#",
+        "#######D########"
+      ],
+      "exits": [
+        {"x": 7, "y": 0, "targetRoom": "lantern_cloister", "targetX": 7, "targetY": 1},
+        {"x": 7, "y": 11, "targetRoom": "sanctum_east_wind", "targetX": 7, "targetY": 0}
+      ],
+      "secrets": [
+        {"id": "sec_ice_bridge", "kind": "ice_bridge", "requiresBlade": "water", "requiresLevel": 2, "label": "Frozen Aqueduct", "flag": "flag_ice_bridge"}
+      ],
+      "enemies": [
+        {"id": "foe_qanat_1", "name": "Silt Lurker", "x": 12, "y": 3, "hp": 16}
+      ],
+      "chests": [
+        {"id": "chest_flame", "x": 7, "y": 1, "hidden": true, "revealFlag": "flag_ice_bridge", "rewardBlade": "flame"}
+      ],
+      "npcs": [],
+      "braziers": [],
+      "blocks": []
+    },
+    {
+      "id": "lantern_cloister",
+      "title": "Cloister of Lanterns",
+      "palette": "gold_ivory",
+      "grid": [
+        "################",
+        "#..............#",
+        "#..#......#....#",
+        "#.....#........#",
+        "#.B.......B....#",
+        "#..............#",
+        "#.....F........#",
+        "#.....#........#",
+        "#.....#........#",
+        "#..#......#....#",
+        "#..............#",
+        "################"
+      ],
+      "exits": [
+        {"x": 7, "y": 1, "targetRoom": "qanat_aqueduct", "targetX": 7, "targetY": 10}
+      ],
+      "secrets": [
+        {"id": "sec_brazier_puzzle", "kind": "brazier_puzzle", "requiresBlade": "flame", "requiresLevel": 3, "label": "Twin Braziers", "flag": "flag_brazier_puzzle"},
+        {"id": "sec_illusion_wall", "kind": "illusion_wall", "requiresBlade": "resonance", "requiresLevel": 4, "label": "Shimmering Wall", "flag": "flag_illusion_wall"}
+      ],
+      "enemies": [
+        {"id": "boss_lantern_keeper", "name": "Lantern Keeper", "x": 7, "y": 2, "hp": 50, "boss": true, "immuneTo": ["wind"], "rewardBlade": "resonance"}
+      ],
+      "chests": [],
+      "npcs": [],
+      "braziers": [
+        {"x": 2, "y": 4},
+        {"x": 10, "y": 4}
+      ],
+      "blocks": []
+    }
+  ]
+}

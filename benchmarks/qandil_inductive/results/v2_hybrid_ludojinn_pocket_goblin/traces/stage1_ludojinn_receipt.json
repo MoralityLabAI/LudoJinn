@@ -1,0 +1,32 @@
+{
+  "stage": 1,
+  "completed_utc": "2026-12-10T11:45:58.064213+00:00",
+  "npu_meta": {
+    "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+    "loops": 4,
+    "batch_states": 7,
+    "npu_total_ms": 56.602,
+    "npu_ms_per_decision": 8.086,
+    "cpu_q4_total_ms": 3.905,
+    "mean_q4_rel_l2_err": 0.06813,
+    "cosine_logits_npu_vs_cpu_q4": 0.999998,
+    "cosine_logits_npu_vs_cpu_fp32": 0.999996,
+    "decision_agreement_vs_cpu_q4": 1.0,
+    "decision_agreement_vs_cpu_fp32": 1.0,
+    "npu_dispatches_delta": {
+      "dequant_calls": 8,
+      "mm_calls": 8,
+      "gemv_calls": 0
+    },
+    "gpu_vram_allocated_by_process_mib": 0
+  },
+  "provenance": {
+    "s1_char": "bonsai_arm6",
+    "s1_enc": "bonsai_arm6",
+    "s1_hum": "bonsai_arm6",
+    "s1_art": "inky_base_fallback",
+    "s1_math": "bonsai_arm6",
+    "s1_econ": "bonsai_arm6",
+    "s1_dbg": "inky_base_fallback"
+  }
+}

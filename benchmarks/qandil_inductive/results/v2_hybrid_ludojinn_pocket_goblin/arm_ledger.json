@@ -1,0 +1,810 @@
+{
+  "arm": "v2_hybrid_ludojinn_pocket_goblin",
+  "mode": "v2 Hybrid: LudoJinn arm_6 + XDNA2 NPU + Pocket Goblin GPU Inky",
+  "started_utc": "2026-12-10T11:45:57.771953+00:00",
+  "steps": [
+    {
+      "step": 1,
+      "name": "verify_01",
+      "evaluated_utc": "2026-12-10T11:45:57.831234+00:00",
+      "core_after": 37.95,
+      "total_after": 46.95,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 1.95
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 2,
+      "name": "verify_02",
+      "evaluated_utc": "2026-12-10T14:11:19.094672+00:00",
+      "core_after": 37.95,
+      "total_after": 46.95,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 1.95
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 3,
+      "name": "verify_03",
+      "evaluated_utc": "2026-12-10T14:11:56.476578+00:00",
+      "core_after": 37.95,
+      "total_after": 46.95,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 1.95
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 4,
+      "name": "verify_04",
+      "evaluated_utc": "2026-12-10T14:12:33.992570+00:00",
+      "core_after": 40.4,
+      "total_after": 49.4,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 4.4
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 5,
+      "name": "verify_05",
+      "evaluated_utc": "2026-12-10T14:13:04.533461+00:00",
+      "core_after": 42.7,
+      "total_after": 51.7,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 0.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 6.7
+      },
+      "chrome_checks": {
+        "index_exists": false,
+        "boot_zero_errors": false,
+        "canvas_nonblank": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 6,
+      "name": "verify_06",
+      "evaluated_utc": "2026-12-10T14:14:37.088044+00:00",
+      "core_after": 49.0,
+      "total_after": 58.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 4.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": false,
+        "canvas_nonblank": true,
+        "data_wired_200": false,
+        "progression_wired": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [
+        "SyntaxError: Unexpected end of input"
+      ],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 7,
+      "name": "verify_07",
+      "evaluated_utc": "2026-12-10T14:17:29.198091+00:00",
+      "core_after": 49.0,
+      "total_after": 58.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 4.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 0.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": false,
+        "canvas_nonblank": true,
+        "data_wired_200": false,
+        "progression_wired": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [
+        "SyntaxError: Unexpected end of input"
+      ],
+      "world_counts": {},
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 8,
+      "name": "verify_08",
+      "evaluated_utc": "2026-12-10T14:23:09.427714+00:00",
+      "core_after": 69.0,
+      "total_after": 104.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 4.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 20.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": false,
+        "canvas_nonblank": true,
+        "data_wired_200": false,
+        "progression_wired": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [
+        "SyntaxError: Unexpected end of input"
+      ],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "avg_interior_tiles": 6.8,
+        "secret_tiles_match_grid": true,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 5,
+        "reachable_secrets": 5,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "illusion_wall",
+          "push_rosette"
+        ],
+        "gated_secrets": 3,
+        "bosses": 2,
+        "defeatable_bosses": 2
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 9,
+      "name": "verify_09",
+      "evaluated_utc": "2026-12-10T14:25:46.753562+00:00",
+      "core_after": 67.0,
+      "total_after": 102.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 4.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 18.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": false,
+        "canvas_nonblank": true,
+        "data_wired_200": false,
+        "progression_wired": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [
+        "SyntaxError: Unexpected end of input",
+        "SyntaxError: Unexpected end of input"
+      ],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "avg_interior_tiles": 0.0,
+        "secret_tiles_match_grid": true,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 5,
+        "reachable_secrets": 5,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "illusion_wall",
+          "push_rosette"
+        ],
+        "gated_secrets": 3,
+        "bosses": 2,
+        "defeatable_bosses": 2
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 10,
+      "name": "verify_10",
+      "evaluated_utc": "2026-12-10T14:27:16.744642+00:00",
+      "core_after": 67.0,
+      "total_after": 102.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 4.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 18.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": false,
+        "canvas_nonblank": true,
+        "data_wired_200": false,
+        "progression_wired": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [
+        "SyntaxError: Unexpected end of input"
+      ],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "avg_interior_tiles": 0.0,
+        "secret_tiles_match_grid": true,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 5,
+        "reachable_secrets": 5,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "illusion_wall",
+          "push_rosette"
+        ],
+        "gated_secrets": 3,
+        "bosses": 2,
+        "defeatable_bosses": 2
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 11,
+      "name": "verify_11",
+      "evaluated_utc": "2026-12-10T14:28:09.200254+00:00",
+      "core_after": 67.0,
+      "total_after": 102.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 4.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 18.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": false,
+        "canvas_nonblank": true,
+        "data_wired_200": false,
+        "progression_wired": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [
+        "SyntaxError: Unexpected end of input"
+      ],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "avg_interior_tiles": 2.0,
+        "secret_tiles_match_grid": true,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 5,
+        "reachable_secrets": 5,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "illusion_wall",
+          "push_rosette"
+        ],
+        "gated_secrets": 3,
+        "bosses": 2,
+        "defeatable_bosses": 2
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 12,
+      "name": "verify_12",
+      "evaluated_utc": "2026-12-10T14:28:55.200913+00:00",
+      "core_after": 73.0,
+      "total_after": 108.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 4.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": false,
+        "canvas_nonblank": true,
+        "data_wired_200": false,
+        "progression_wired": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [
+        "SyntaxError: Unexpected end of input"
+      ],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "avg_interior_tiles": 12.8,
+        "secret_tiles_match_grid": true,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 5,
+        "reachable_secrets": 5,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "illusion_wall",
+          "push_rosette"
+        ],
+        "gated_secrets": 3,
+        "bosses": 2,
+        "defeatable_bosses": 2
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 13,
+      "name": "verify_13",
+      "evaluated_utc": "2026-12-10T14:31:19.090419+00:00",
+      "core_after": 73.6,
+      "total_after": 108.6,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 4.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 9.6
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": false,
+        "canvas_nonblank": true,
+        "data_wired_200": false,
+        "progression_wired": false,
+        "movement_diff": false,
+        "attack_responsive": false,
+        "raf_timing_ok": false
+      },
+      "chrome_errors": [
+        "SyntaxError: Unexpected end of input"
+      ],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "avg_interior_tiles": 12.8,
+        "secret_tiles_match_grid": true,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 5,
+        "reachable_secrets": 5,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "illusion_wall",
+          "push_rosette"
+        ],
+        "gated_secrets": 3,
+        "bosses": 2,
+        "defeatable_bosses": 2
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 14,
+      "name": "verify_14",
+      "evaluated_utc": "2026-12-10T14:32:06.540116+00:00",
+      "core_after": 95.0,
+      "total_after": 130.0,
+      "all_core_tracks_pass": false,
+      "track_scores": {
+        "A_chrome_runtime_30": 26.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "data_wired_200": true,
+        "progression_wired": true,
+        "movement_diff": false,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "avg_interior_tiles": 12.8,
+        "secret_tiles_match_grid": true,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 5,
+        "reachable_secrets": 5,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "illusion_wall",
+          "push_rosette"
+        ],
+        "gated_secrets": 3,
+        "bosses": 2,
+        "defeatable_bosses": 2
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 15,
+      "name": "verify_15",
+      "evaluated_utc": "2026-12-10T14:32:41.481782+00:00",
+      "core_after": 99.0,
+      "total_after": 134.0,
+      "all_core_tracks_pass": true,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "data_wired_200": true,
+        "progression_wired": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "avg_interior_tiles": 12.8,
+        "secret_tiles_match_grid": true,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 5,
+        "reachable_secrets": 5,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "illusion_wall",
+          "push_rosette"
+        ],
+        "gated_secrets": 3,
+        "bosses": 2,
+        "defeatable_bosses": 2
+      },
+      "paid_usd_spent": 0.0
+    },
+    {
+      "step": 16,
+      "name": "verify_16",
+      "evaluated_utc": "2026-12-10T14:32:51.401211+00:00",
+      "core_after": 99.0,
+      "total_after": 134.0,
+      "all_core_tracks_pass": true,
+      "track_scores": {
+        "A_chrome_runtime_30": 30.0,
+        "B_ludojinn_contracts_36": 36.0,
+        "C_crystalis_zelda_world_24": 24.0,
+        "D_thematic_cohesion_10": 9.0
+      },
+      "chrome_checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "data_wired_200": true,
+        "progression_wired": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      },
+      "chrome_errors": [],
+      "world_counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "avg_interior_tiles": 12.8,
+        "secret_tiles_match_grid": true,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 5,
+        "reachable_secrets": 5,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "illusion_wall",
+          "push_rosette"
+        ],
+        "gated_secrets": 3,
+        "bosses": 2,
+        "defeatable_bosses": 2
+      },
+      "paid_usd_spent": 0.0
+    }
+  ],
+  "latest_eval": {
+    "schema": "QANDIL-INDUCTIVE-BENCH/eval/v2",
+    "evaluated_utc": "2026-12-10T14:32:51.401211+00:00",
+    "elapsed_s": 8.45,
+    "workspace": "<BENCH_ROOT>\\runs\\v2_hybrid_ludojinn_pocket_goblin\\workspace",
+    "core_benchmark_100": 99.0,
+    "richness_bonus": 35.0,
+    "total_score": 134.0,
+    "all_core_tracks_pass": true,
+    "tracks": {
+      "A_chrome_runtime_30": {
+        "pass": true,
+        "score": 30.0,
+        "max_score": 30.0,
+        "dom": {
+          "has_canvas": true,
+          "width": 512,
+          "height": 384,
+          "rect_w": 512,
+          "rect_h": 384,
+          "body_len": 154,
+          "qandil_state": {
+            "room": "courtyard_astrolabe",
+            "unlockedBlades": [
+              "wind"
+            ],
+            "roomsCount": 5,
+            "secretsFound": 0
+          }
+        },
+        "canvas_std": 79.71,
+        "canvas_unique_colors": 1249,
+        "movement_pixel_diff": 0.1322,
+        "action_pixel_diff": 0.0508,
+        "raf_p95_ms": 16.7,
+        "fetched_data_urls": [
+          "http://127.0.0.1:52310/data/encounters.json",
+          "http://127.0.0.1:52310/data/sprites.json",
+          "http://127.0.0.1:52310/data/world_rooms.json"
+        ],
+        "js_errors": [],
+        "http_errors": [],
+        "checks": {
+          "index_exists": true,
+          "boot_zero_errors": true,
+          "canvas_nonblank": true,
+          "data_wired_200": true,
+          "progression_wired": true,
+          "movement_diff": true,
+          "attack_responsive": true,
+          "raf_timing_ok": true
+        }
+      },
+      "B_ludojinn_contracts_36": {
+        "score": 36.0,
+        "max_score": 36.0,
+        "passed_count": 6,
+        "total_tracks": 6,
+        "details": {
+          "art_assets": {
+            "passed": 1,
+            "total": 1,
+            "ok": true
+          },
+          "character_design": {
+            "passed": 1,
+            "total": 1,
+            "ok": true
+          },
+          "game_writing_sweepweave": {
+            "passed": 1,
+            "total": 1,
+            "sweepweave_exported": 1,
+            "ok": true
+          },
+          "game_design_humanities": {
+            "passed": 1,
+            "total": 1,
+            "ok": true
+          },
+          "game_design_math": {
+            "passed": 2,
+            "total": 2,
+            "ok": true
+          },
+          "debugging": {
+            "ok": true
+          }
+        },
+        "issues": []
+      },
+      "C_crystalis_zelda_world_24": {
+        "pass": true,
+        "score": 24.0,
+        "max_score": 24.0,
+        "counts": {
+          "rooms": 5,
+          "reachable_rooms": 5,
+          "avg_interior_tiles": 12.8,
+          "secret_tiles_match_grid": true,
+          "blades": [
+            "flame",
+            "resonance",
+            "water",
+            "wind"
+          ],
+          "secrets": 5,
+          "reachable_secrets": 5,
+          "secret_kinds": [
+            "brazier_puzzle",
+            "cracked_wall",
+            "ice_bridge",
+            "illusion_wall",
+            "push_rosette"
+          ],
+          "gated_secrets": 3,
+          "bosses": 2,
+          "defeatable_bosses": 2
+        },
+        "issues": []
+      },
+      "D_thematic_cohesion_10": {
+        "score": 9.0,
+        "max_score": 10.0,
+        "islamic_hits": [
+          "qandil",
+          "astrolabe",
+          "qanat",
+          "hijaz",
+          "dinar"
+        ],
+        "crystalis_hits": [
+          "charge",
+          "wind",
+          "water",
+          "flame",
+          "resonance",
+          "ice",
+          "bridge",
+          "blade",
+          "boss",
+          "mp"
+        ],
+        "zelda_hits": [
+          "secret",
+          "cracked",
+          "brazier",
+          "rosette",
+          "illusion",
+          "chime",
+          "chest",
+          "push"
+        ]
+      }
+    }
+  },
+  "updated_utc": "2026-12-10T14:32:51.401211+00:00"
+}

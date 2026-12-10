@@ -29,14 +29,17 @@ import sys
 import time
 import urllib.request
 
-BENCH_ROOT = Path(r"<QANDIL_BENCH_ROOT>")
-HYBRID_ROOT = Path(r"<POCKET_GOBLIN_ROOT>")
+BENCH_ROOT = Path(r"<BENCH_ROOT>")
+HYBRID_ROOT = Path(r"<POCKET_GOBLIN_REPO>")
 RUNS_DIR = BENCH_ROOT / "runs"
 ARM_NAME = "v2_hybrid_ludojinn_pocket_goblin"
 FEDERATION_DIR = BENCH_ROOT / "ludojinn_federation"
-GOBLIN_GDK = Path(r"<GOBLIN_GDK_TARGET>\release\goblin-gdk.exe")
-LLAMA_INKY = Path(r"<LOCAL_TOOLS_DIR>\llama-b12686\bin\llama-server.exe")
-INKY_GGUF = Path(r"<LOCAL_MODEL_ASSETS>\inkling-2-mini\Inkling-2-Mini-Unsloth-UD-Q3_K_XL.gguf")
+GOBLIN_GDK = Path(r"<CARGO_TARGET_DIR>\release\goblin-gdk.exe")
+LLAMA_INKY = Path(r"<USER_HOME>\tools\llama-b12686\bin\llama-server.exe")
+INKY_GGUF = Path(r"<MODEL_ASSETS>\inkling-2-mini\Inkling-2-Mini-Unsloth-UD-Q3_K_XL.gguf")
+LLAMA_PRISM = Path(r"<USER_HOME>\tools\llama-prism-b12178\bin\llama-server.exe")
+BONSAI_GGUF = Path(r"<USER_HOME>\models\ternary-bonsai-2.5-27b\Ternary-Bonsai-2.5-27B-PTQ1_0.gguf")
+BONSAI_LORA = Path(r"<NEON_LUDO_02>\checkpoints\bonsai_stage3\arm_6_verifier_iterative\adapter.gguf")
 VERIFY_GATE = BENCH_ROOT / "benchmark" / "goose_verify_gate.py"
 STATUS_JSON = BENCH_ROOT / "live_status.json"
 
@@ -167,45 +170,50 @@ def _wait_health(port: int, timeout_s: int = 180) -> bool:
     return False
 
 
-def run_stage2_pocket_goblin(run_dir: Path, rounds: int = 2, iterations: int = 22, port: int = 18097) -> dict:
-    """Stage 2 (runs inside vramorama 14500M lease): Local GPU Inky + Pocket Goblin GDK -> v2-wired 100/100 game!"""
+def run_stage2_pocket_goblin(run_dir: Path, rounds: int = 2, iterations: int = 22, port: int = 18097, backend: str = "auto") -> dict:
+    """Stage 2 (runs inside vramorama lease): Pocket Goblin GDK (`goblin-gdk.exe`) -> v2-wired game!
+
+    Backends:
+      - `inky_gguf`: Local GPU `Inkling-2-Mini-Unsloth-UD-Q3_K_XL.gguf` (`32K` ctx, `14.5 GiB` VRAM)
+      - `bonsai_arm6_gpu`: Local GPU `Ternary-Bonsai-2.5-27B-PTQ1_0.gguf` + LudoJinn `arm_6` LoRA (`16K` ctx, `~7.8 GiB` VRAM)
+    """
     ws = run_dir / "workspace"
     traces = run_dir / "traces"
     traces.mkdir(parents=True, exist_ok=True)
     init_clean_git_workspace(ws)
     evidence_file = build_skills_evidence_packet(run_dir / "skills_evidence_packet.md")
 
-    # Start local GPU Inkling-2-Mini (--load-mode none --reasoning-budget 1280)
-    srv_log = (traces / "llama_inky_v2.log").open("w", encoding="utf-8")
-    srv_cmd = [
-        str(LLAMA_INKY),
-        "-m", str(INKY_GGUF),
-        "--alias", "inkling-2-mini",
-        "--host", "127.0.0.1",
-        "--port", str(port),
-        "-ngl", "99",
-        "--load-mode", "none",
-        "--ctx-size", "32768",
-        "-np", "1",
-        "-ctk", "q8_0",
-        "-ctv", "q8_0",
-        "-fa", "on",
-        "-b", "512",
-        "-ub", "128",
-        "--jinja",
-        "--reasoning-budget", "1280",
-        "--no-reasoning-preserve",
-        "--fit", "off",
-        "--cache-ram", "0",
-        "--seed", "523",
-        "--temp", "0.2",
-        "--no-warmup",
-    ]
+    if backend == "auto":
+        backend = "inky_gguf" if INKY_GGUF.exists() else "bonsai_arm6_gpu"
+
+    srv_log = (traces / f"llama_{backend}_v2.log").open("w", encoding="utf-8")
+    if backend == "inky_gguf":
+        model_alias = "inkling-2-mini"
+        ctx_window = 32768
+        max_tok = 8192
+        srv_cmd = [
+            str(LLAMA_INKY), "-m", str(INKY_GGUF), "--alias", model_alias,
+            "--host", "127.0.0.1", "--port", str(port), "-ngl", "99", "--load-mode", "none",
+            "--ctx-size", str(ctx_window), "-np", "1", "-ctk", "q8_0", "-ctv", "q8_0", "-fa", "on",
+            "-b", "512", "-ub", "128", "--jinja", "--reasoning-budget", "1280", "--no-reasoning-preserve",
+            "--fit", "off", "--cache-ram", "0", "--seed", "523", "--temp", "0.2", "--no-warmup",
+        ]
+    else:
+        model_alias = "bonsai-2.5-arm6"
+        ctx_window = 16384
+        max_tok = 4096
+        srv_cmd = [
+            str(LLAMA_PRISM), "-m", str(BONSAI_GGUF), "--lora", str(BONSAI_LORA), "--alias", model_alias,
+            "--host", "127.0.0.1", "--port", str(port), "-ngl", "99", "--load-mode", "none",
+            "--ctx-size", str(ctx_window), "-np", "1", "-ctk", "q8_0", "-ctv", "q8_0", "-fa", "on",
+            "-b", "256", "-ub", "128", "--jinja", "--reasoning", "off", "--reasoning-budget", "0",
+            "--no-reasoning-preserve", "--seed", "523", "--temp", "0.2", "--no-warmup",
+        ]
     srv = subprocess.Popen(srv_cmd, stdout=srv_log, stderr=subprocess.STDOUT)
     try:
-        set_status("stage2_booting_inky_gpu")
+        set_status(f"stage2_booting_{backend}")
         if not _wait_health(port, timeout_s=180):
-            raise TimeoutError(f"Inkling llama-server on {port} failed health check")
+            raise TimeoutError(f"{backend} llama-server on {port} failed health check")
 
         base_url = f"http://127.0.0.1:{port}/v1/"
         stage2_targets = ["data/world_rooms.json", "index.html", "src/engine.js"]
@@ -298,12 +306,12 @@ def run_stage2_pocket_goblin(run_dir: Path, rounds: int = 2, iterations: int = 2
                 "--evidence-file", str(evidence_file),
                 "--session-file", str(traces / f"session_s2_r{rd:02d}.json"),
                 "--base-url", base_url,
-                "--model", "inkling-2-mini",
-                "--context-window", "32768",
-                "--max-tokens", "8192",
+                "--model", model_alias,
+                "--context-window", str(ctx_window),
+                "--max-tokens", str(max_tok),
                 "--max-agent-iterations", str(iterations),
                 "--max-tool-calls", str(iterations * 2),
-                "--budget", "4096",
+                "--budget", "3072" if ctx_window <= 16384 else "4096",
                 "--memory-mode", "typed",
                 "--deduplicate-reads",
                 "--verifier", str(verifier_path),
@@ -342,6 +350,7 @@ def run_stage2_pocket_goblin(run_dir: Path, rounds: int = 2, iterations: int = 2
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage", choices=["all", "stage1", "stage2"], default="all")
+    ap.add_argument("--stage2-backend", choices=["auto", "inky_gguf", "bonsai_arm6_gpu"], default="auto")
     ap.add_argument("--rounds", type=int, default=2)
     ap.add_argument("--iterations", type=int, default=24)
     args = ap.parse_args()
@@ -350,7 +359,7 @@ def main():
     if args.stage == "stage1":
         run_stage1_contracts(run_dir)
     elif args.stage == "stage2":
-        run_stage2_pocket_goblin(run_dir, rounds=args.rounds, iterations=args.iterations)
+        run_stage2_pocket_goblin(run_dir, rounds=args.rounds, iterations=args.iterations, backend=args.stage2_backend)
     else:
         # Orchestrate Stage 1 and Stage 2 sequentially through separate vramorama leases so both
         # queue safely behind any external GPU job and respect the power-cap guard!
@@ -360,15 +369,17 @@ def main():
              sys.executable, "-u", str(Path(__file__).resolve()), "--stage", "stage1"],
             check=True,
         )
-        print("=== QUEUEING v2 HYBRID STAGE 2 (Local GPU Inky + Pocket Goblin -> v2-Wired Game) via vramorama ===", flush=True)
+        s2_vram = "14500M" if (args.stage2_backend == "inky_gguf" or (args.stage2_backend == "auto" and INKY_GGUF.exists())) else "9000M"
+        print(f"=== QUEUEING v2 HYBRID STAGE 2 ({args.stage2_backend} + Pocket Goblin -> v2-Wired Game, {s2_vram}) via vramorama ===", flush=True)
         subprocess.run(
-            ["vramorama", "run", "--vram", "14500M", "--owner", "qandil-v2-inky", "--guard-power", "1800", "--",
+            ["vramorama", "run", "--vram", s2_vram, "--owner", "qandil-v2-stage2", "--guard-power", "1800", "--",
              sys.executable, "-u", str(Path(__file__).resolve()), "--stage", "stage2",
+             "--stage2-backend", args.stage2_backend,
              "--rounds", str(args.rounds), "--iterations", str(args.iterations)],
             check=True,
         )
         # Final Tinker $0.00 billing check + Git commit!
-        subprocess.run([sys.executable, "-u", r"<NEON_LUDO_02_DIR>\scripts\check_tinker_billing_nl02.py"], check=False)
+        subprocess.run([sys.executable, "-u", r"<NEON_LUDO_02>\scripts\check_tinker_billing_nl02.py"], check=False)
         subprocess.run(["git", "-C", str(BENCH_ROOT), "add", "-A"], check=False)
         subprocess.run(["git", "-C", str(BENCH_ROOT), "commit", "-m", "v2 Hybrid LudoJinn arm_6 + Pocket Goblin GPU Inky run complete"], check=False)
         print("\n[v2 HYBRID COMPLETE]", flush=True)

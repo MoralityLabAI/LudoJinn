@@ -1,0 +1,30 @@
+{
+  "enc_maryam": {
+    "inputs": {
+      "speaker": "Maryam al-Asturlabi",
+      "prop": "brass astrolabe",
+      "rooms": [
+        "courtyard_astrolabe",
+        "date_palm_oasis"
+      ]
+    },
+    "artifact": {
+      "speaker": "Maryam al-Asturlabi",
+      "line": "I can lend you the brass astrolabe if you'll use it where everyone can see.",
+      "options": [
+        {
+          "label": "Make the handoff public",
+          "reaction": "The courtyard gate opens early to let both groups pass.",
+          "trust_delta": 1,
+          "next_room": "courtyard_astrolabe"
+        },
+        {
+          "label": "Take it up the back path",
+          "reaction": "She pulls the shutters closed and won't meet your eyes.",
+          "trust_delta": -1,
+          "next_room": "date_palm_oasis"
+        }
+      ]
+    }
+  }
+}

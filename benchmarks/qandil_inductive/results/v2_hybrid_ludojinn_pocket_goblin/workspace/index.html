@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qandil — Crystalis of the Islamic Golden Age</title>
+<style>
+  :root{
+    --lapis:#0b1e4b; --lapis-deep:#060f2b; --gold:#d4af37; --gold-soft:#f0d98c;
+    --ink:#e9e2cf; --teal:#2e8b8b;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    background:
+      radial-gradient(ellipse at 50% -10%, #1a2f63 0%, var(--lapis-deep) 60%),
+      var(--lapis-deep);
+    color:var(--ink); font-family:Georgia,'Times New Roman',serif; padding:18px;
+    background-image:
+      repeating-linear-gradient(45deg, rgba(212,175,55,.05) 0 2px, transparent 2px 26px),
+      repeating-linear-gradient(-45deg, rgba(212,175,55,.05) 0 2px, transparent 2px 26px),
+      radial-gradient(ellipse at 50% -10%, #1a2f63 0%, var(--lapis-deep) 60%);
+  }
+  header{text-align:center; margin-bottom:12px;}
+  h1{
+    font-size:1.9rem; letter-spacing:.35em; color:var(--gold);
+    text-shadow:0 0 18px rgba(212,175,55,.45); font-weight:normal; text-transform:uppercase;
+  }
+  .subtitle{
+    margin-top:6px; font-size:.72rem; letter-spacing:.5em; color:var(--gold-soft);
+    text-transform:uppercase; opacity:.85;
+  }
+  .rule{
+    width:340px; height:14px; margin:10px auto 0;
+    background:
+      linear-gradient(90deg, transparent, var(--gold) 20%, var(--gold) 80%, transparent) center/100% 1px no-repeat;
+    position:relative;
+  }
+  .rule::after{
+    content:"✦"; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+    color:var(--gold); font-size:.9rem; background:var(--lapis-deep); padding:0 10px;
+  }
+  #stage{
+    position:relative; border:2px solid var(--gold); border-radius:6px;
+    box-shadow:0 0 0 6px rgba(212,175,55,.12), 0 0 40px rgba(0,0,0,.7), inset 0 0 30px rgba(0,0,0,.6);
+    background:#000;
+  }
+  canvas{display:block; border-radius:4px; image-rendering:pixelated;}
+  #controls{
+    margin-top:12px; display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:center;
+    font-size:.72rem; letter-spacing:.12em; color:var(--gold-soft); text-transform:uppercase;
+  }
+  #controls span b{color:var(--gold); font-weight:normal;}
+  #dialogue-box{
+    display:none; position:absolute; left:50%; bottom:14px; transform:translateX(-50%);
+    width:88%; max-width:440px; padding:14px 18px; z-index:10;
+    background:linear-gradient(180deg, rgba(11,30,75,.96), rgba(6,15,43,.96));
+    border:1px solid var(--gold); border-radius:8px;
+    box-shadow:0 0 24px rgba(212,175,55,.35);
+    font-size:.85rem; line-height:1.5; color:var(--ink); text-align:center;
+  }
+  #dialogue-box .speaker{color:var(--gold); letter-spacing:.3em; font-size:.65rem; text-transform:uppercase; display:block; margin-bottom:6px;}
+  #dialogue-box .hint{margin-top:8px; font-size:.62rem; color:var(--gold-soft); letter-spacing:.2em; text-transform:uppercase; opacity:.8;}
+</style>
+</head>
+<body>
+  <header>
+    <h1>Qandil</h1>
+    <div class="subtitle">Crystalis of the Islamic Golden Age</div>
+    <div class="rule"></div>
+  </header>
+
+  <div id="stage">
+    <canvas id="game" width="512" height="384"></canvas>
+    <div id="dialogue-box">
+      <span class="speaker" id="dlg-speaker">Qandil</span>
+      <span id="dlg-text"></span>
+      <div class="hint">Press E to continue</div>
+    </div>
+  </div>
+
+  <div id="controls">
+    <span><b>WASD / Arrows</b> Move</span>
+    <span><b>Hold SPACE</b> Charge Lv1–Lv3 Blade</span>
+    <span><b>1–4</b> Switch Unlocked Blades</span>
+    <span><b>E</b> Interact / SweepWeave</span>
+    <span><b>M</b> Minimap</span>
+  </div>
+
+  <script src="./src/engine.js"></script>
+</body>
+</html>
