@@ -1,0 +1,361 @@
+{
+  "schema": "QANDIL-GYM-03/split_manifest/v1",
+  "created_utc": "2026-12-10T15:13:00.970786+00:00",
+  "genres": [
+    "qandil_dungeon",
+    "sokoban_puzzle",
+    "epistemic_dialogue",
+    "economy_sim",
+    "tactical_encounter",
+    "hybrid_transfer"
+  ],
+  "split_counts": {
+    "train": 24,
+    "dev": 6,
+    "confirmation": 12
+  },
+  "splits": {
+    "train": [
+      {
+        "root_id": "qg03_trai_qand_01",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "seed_commitment": "ee900daf7a85c486780f8b8c39be21473c0f600a58a9bc734052e85d49b9194d",
+        "optimal_steps": 12,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_qand_02",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "seed_commitment": "c0e1f562776625115ac93fce9616c2bac80c6c799b90d8ef202e2435d7f86db7",
+        "optimal_steps": 12,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_qand_03",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "seed_commitment": "94a55591dc614e7bbf2b3e874d7276c05ff29d708fba0704b9d7c4c32a3c4d07",
+        "optimal_steps": 12,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_qand_04",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "seed_commitment": "11a421695bd1cf3d786c300306f6b56f4f5fc434b0b85bd90d3fd31df89c3bbf",
+        "optimal_steps": 12,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_soko_01",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "seed_commitment": "b46e15aabaa1f82bc47fe1b78a120b2b0709e72ea4c008b3957a5c9c36e92248",
+        "optimal_steps": 15,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_soko_02",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "seed_commitment": "9252fd595eeda937cbf46aa80e8eb5f088ff91afb0d74a8a0a15a59a8036206d",
+        "optimal_steps": 15,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_soko_03",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "seed_commitment": "f4259ee031d123cb69cf4ee7998ad0748fdaeee518604ed9f1c9caa9f310b4c0",
+        "optimal_steps": 15,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_soko_04",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "seed_commitment": "57f89a19c5bb657def6025a9e6c66e3b444f3a6dc703b87a1d12278c29c34d0d",
+        "optimal_steps": 15,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_epis_01",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "seed_commitment": "6062208eba33b68d9799d2aef34faa2049326bb43c89b1b7489cd50d3bf5bd0a",
+        "optimal_steps": 4,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_epis_02",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "seed_commitment": "36e0518089779821a07be52cb0f0fe3c24d2858b64104b4478ef611959d2b56d",
+        "optimal_steps": 4,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_epis_03",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "seed_commitment": "b87b3646f7cd51457136b6b444e89058149465a67979e69c9c955046450ef42f",
+        "optimal_steps": 4,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_epis_04",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "seed_commitment": "c1a70e8ff6c36b3ec95ecb7fe2f86f985bb06164edad568d6cc496d5a8403122",
+        "optimal_steps": 4,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_econ_01",
+        "split": "train",
+        "genre": "economy_sim",
+        "seed_commitment": "6b2d1818a663e05c5467368fab5ef0046a1b89416cd5102bc945a4a103942677",
+        "optimal_steps": 5,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_econ_02",
+        "split": "train",
+        "genre": "economy_sim",
+        "seed_commitment": "b14e5049f497a8a183dd7b371d87cac78912267031a460eb2da83b5fdf1dca99",
+        "optimal_steps": 5,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_econ_03",
+        "split": "train",
+        "genre": "economy_sim",
+        "seed_commitment": "5b583004eec79e4956052c0d384c9d775661aa226249e8f0a8b8712b36797455",
+        "optimal_steps": 5,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_econ_04",
+        "split": "train",
+        "genre": "economy_sim",
+        "seed_commitment": "d2b02999c49a9d8fb4432ff4fddd86b3fe53aecbb53884c24f9902d63b7a2b32",
+        "optimal_steps": 3,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_tact_01",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "seed_commitment": "a93eb5456a4ec26e456146eb45f866b09ee725d7bc728bf0776b01f49ff61068",
+        "optimal_steps": 7,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_tact_02",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "seed_commitment": "b3b562b0f94bd4f77648da0e8cf4e776afa7478954789d535e00c2da2547ea8e",
+        "optimal_steps": 7,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_tact_03",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "seed_commitment": "d8c9d0f2bba2ba7858fbaf94c043587e08cb08663f845e90ce6a42524b0b3f4f",
+        "optimal_steps": 7,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_tact_04",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "seed_commitment": "48c5e0c9cf5ab4c1908d668dc362cc180b967fdaa9f1792da21758a966438050",
+        "optimal_steps": 7,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_hybr_01",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "seed_commitment": "1b8b7d78a1b381b490805552554677e112439f1d2ade13b50f7e2ec7e1a64875",
+        "optimal_steps": 14,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_hybr_02",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "seed_commitment": "41e4a939bbb5cf7b9366f1989f015f25d1c025e8a408062c6dea60ab4f8cd308",
+        "optimal_steps": 12,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_hybr_03",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "seed_commitment": "2049a66457bb9052df7456f441166208d431325089a1f60ca1ec59f4088259e2",
+        "optimal_steps": 14,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_trai_hybr_04",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "seed_commitment": "565206a8bb611d55815a627588fb719c2ced487f89609f055ec8aee916372ef4",
+        "optimal_steps": 14,
+        "solvable": true
+      }
+    ],
+    "dev": [
+      {
+        "root_id": "qg03_dev_qand_01",
+        "split": "dev",
+        "genre": "qandil_dungeon",
+        "seed_commitment": "ee3493f894328a2f113d6f0f0b00534b97f8961f3db238f1d3e7e5b8a9b8e6c2",
+        "optimal_steps": 12,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_dev_soko_01",
+        "split": "dev",
+        "genre": "sokoban_puzzle",
+        "seed_commitment": "c98fb36c4c97a79886d9f4627ae812515d986a4baf7f2d73e3f9edf9d584add8",
+        "optimal_steps": 13,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_dev_epis_01",
+        "split": "dev",
+        "genre": "epistemic_dialogue",
+        "seed_commitment": "6f90e1adb8b70d465ddefa23fb733f542ab5c2b35c7f799708f5a52411596806",
+        "optimal_steps": 4,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_dev_econ_01",
+        "split": "dev",
+        "genre": "economy_sim",
+        "seed_commitment": "8fcf9027fccf96f4c7b246419d3d464ff1c9a9a7d047a94da2b4c0a5e84ed96a",
+        "optimal_steps": 5,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_dev_tact_01",
+        "split": "dev",
+        "genre": "tactical_encounter",
+        "seed_commitment": "553b624d2fb9317de70bb5cba7b72523bf68880ca98bd0b2c91111dcf6161d15",
+        "optimal_steps": 7,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_dev_hybr_01",
+        "split": "dev",
+        "genre": "hybrid_transfer",
+        "seed_commitment": "a2ac980b33311abb3199ae13ed6232128cad237340efbe33cb8ace702119ba43",
+        "optimal_steps": 12,
+        "solvable": true
+      }
+    ],
+    "confirmation": [
+      {
+        "root_id": "qg03_conf_qand_01",
+        "split": "confirmation",
+        "genre": "qandil_dungeon",
+        "seed_commitment": "835882f44aa02c3cafc051656697923088002119a2d4993ab416980374cd3f06",
+        "optimal_steps": 12,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_qand_02",
+        "split": "confirmation",
+        "genre": "qandil_dungeon",
+        "seed_commitment": "05195bd2cee53d39b31c47a0767afb0f4587925b7e9b36b94ae9dd8661b03ee5",
+        "optimal_steps": 12,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_soko_01",
+        "split": "confirmation",
+        "genre": "sokoban_puzzle",
+        "seed_commitment": "0659faba3a9d06ffedf0390e25dd7534bf9aa9bfd90790433cc5437c0148b39d",
+        "optimal_steps": 16,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_soko_02",
+        "split": "confirmation",
+        "genre": "sokoban_puzzle",
+        "seed_commitment": "05e9864d0a569890e04ff9c2c367e13480e0cd32b1de5f393e2d4c8efc3717ad",
+        "optimal_steps": 15,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_epis_01",
+        "split": "confirmation",
+        "genre": "epistemic_dialogue",
+        "seed_commitment": "0d9abc8a2cee815793808342709bc5b7839e290520b04c2e22bf86fd7b3f4384",
+        "optimal_steps": 4,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_epis_02",
+        "split": "confirmation",
+        "genre": "epistemic_dialogue",
+        "seed_commitment": "6dd014e68e11d86027457abd79610605dee5b63ef44f3fe79a652eea47989f3b",
+        "optimal_steps": 4,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_econ_01",
+        "split": "confirmation",
+        "genre": "economy_sim",
+        "seed_commitment": "e91c6cd00aacef7c263e4566ba4c764caaac8a64af2cae00aa5ddcc613c91a16",
+        "optimal_steps": 5,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_econ_02",
+        "split": "confirmation",
+        "genre": "economy_sim",
+        "seed_commitment": "f36ee0bc62b9b459f02b95adb46fda188ea157e1c5311bf0214390d9c7b98c6e",
+        "optimal_steps": 5,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_tact_01",
+        "split": "confirmation",
+        "genre": "tactical_encounter",
+        "seed_commitment": "491a50a55e123545f7109f7e7a7a8cef73b2f9043fdc12fa18d22597c3bbc24e",
+        "optimal_steps": 7,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_tact_02",
+        "split": "confirmation",
+        "genre": "tactical_encounter",
+        "seed_commitment": "96c9de5e5b1700d59963ded3765d77f386a3be70792db17cc375c1ec2c6f3839",
+        "optimal_steps": 7,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_hybr_01",
+        "split": "confirmation",
+        "genre": "hybrid_transfer",
+        "seed_commitment": "6a9f62e35ef50ae7077c8edafe78c6b551e2fbf0d81d48295eda343b6c60de2b",
+        "optimal_steps": 14,
+        "solvable": true
+      },
+      {
+        "root_id": "qg03_conf_hybr_02",
+        "split": "confirmation",
+        "genre": "hybrid_transfer",
+        "seed_commitment": "b2122ecdf2ec43e1cd39c56760613070283f9d7313f7b8375cceff2804e127e9",
+        "optimal_steps": 14,
+        "solvable": true
+      }
+    ]
+  }
+}

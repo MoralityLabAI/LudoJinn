@@ -1,0 +1,158 @@
+{
+  "schema": "QANDIL-INDUCTIVE-BENCH/eval/v2",
+  "evaluated_utc": "2026-12-10T15:08:06.768294+00:00",
+  "elapsed_s": 6.25,
+  "workspace": "benchmarks/qandil_inductive/results/v2_hybrid_ludojinn_pocket_goblin/workspace",
+  "core_benchmark_100": 99.0,
+  "richness_bonus": 35.0,
+  "total_score": 134.0,
+  "all_core_tracks_pass": true,
+  "tracks": {
+    "A_chrome_runtime_30": {
+      "pass": true,
+      "score": 30.0,
+      "max_score": 30.0,
+      "dom": {
+        "has_canvas": true,
+        "width": 512,
+        "height": 384,
+        "rect_w": 512,
+        "rect_h": 384,
+        "body_len": 154,
+        "qandil_state": {
+          "room": "courtyard_astrolabe",
+          "unlockedBlades": [
+            "wind"
+          ],
+          "roomsCount": 5,
+          "secretsFound": 0
+        }
+      },
+      "canvas_std": 79.71,
+      "canvas_unique_colors": 1249,
+      "movement_pixel_diff": 0.1322,
+      "action_pixel_diff": 0.0508,
+      "raf_p95_ms": 16.8,
+      "fetched_data_urls": [
+        "http://127.0.0.1:56725/data/encounters.json",
+        "http://127.0.0.1:56725/data/sprites.json",
+        "http://127.0.0.1:56725/data/world_rooms.json"
+      ],
+      "js_errors": [],
+      "http_errors": [],
+      "checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "data_wired_200": true,
+        "progression_wired": true,
+        "movement_diff": true,
+        "attack_responsive": true,
+        "raf_timing_ok": true
+      }
+    },
+    "B_ludojinn_contracts_36": {
+      "score": 36.0,
+      "max_score": 36.0,
+      "passed_count": 6,
+      "total_tracks": 6,
+      "details": {
+        "art_assets": {
+          "passed": 1,
+          "total": 1,
+          "ok": true
+        },
+        "character_design": {
+          "passed": 1,
+          "total": 1,
+          "ok": true
+        },
+        "game_writing_sweepweave": {
+          "passed": 1,
+          "total": 1,
+          "sweepweave_exported": 1,
+          "ok": true
+        },
+        "game_design_humanities": {
+          "passed": 1,
+          "total": 1,
+          "ok": true
+        },
+        "game_design_math": {
+          "passed": 2,
+          "total": 2,
+          "ok": true
+        },
+        "debugging": {
+          "ok": true
+        }
+      },
+      "issues": []
+    },
+    "C_crystalis_zelda_world_24": {
+      "pass": true,
+      "score": 24.0,
+      "max_score": 24.0,
+      "counts": {
+        "rooms": 5,
+        "reachable_rooms": 5,
+        "avg_interior_tiles": 12.8,
+        "secret_tiles_match_grid": true,
+        "blades": [
+          "flame",
+          "resonance",
+          "water",
+          "wind"
+        ],
+        "secrets": 5,
+        "reachable_secrets": 5,
+        "secret_kinds": [
+          "brazier_puzzle",
+          "cracked_wall",
+          "ice_bridge",
+          "illusion_wall",
+          "push_rosette"
+        ],
+        "gated_secrets": 3,
+        "bosses": 2,
+        "defeatable_bosses": 2
+      },
+      "issues": []
+    },
+    "D_thematic_cohesion_10": {
+      "score": 9.0,
+      "max_score": 10.0,
+      "islamic_hits": [
+        "qandil",
+        "astrolabe",
+        "qanat",
+        "hijaz",
+        "dinar"
+      ],
+      "crystalis_hits": [
+        "charge",
+        "wind",
+        "water",
+        "flame",
+        "resonance",
+        "ice",
+        "bridge",
+        "blade",
+        "boss",
+        "mp"
+      ],
+      "zelda_hits": [
+        "secret",
+        "cracked",
+        "brazier",
+        "rosette",
+        "illusion",
+        "chime",
+        "chest",
+        "push"
+      ]
+    }
+  },
+  "pinned_incumbent_commit": "83ad0dca59077a44d4cec156cf3215ea9fe07eec",
+  "reproduced_on_branch": "research/qandil-gym-03"
+}

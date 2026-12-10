@@ -1,0 +1,146 @@
+{
+  "schema": "QANDIL-GYM-03/task/v1",
+  "root_id": "qg03_trai_econ_04",
+  "split": "train",
+  "genre": "economy_sim",
+  "seed_commitment": "d2b02999c49a9d8fb4432ff4fddd86b3fe53aecbb53884c24f9902d63b7a2b32",
+  "title": "Caravanserai Treasury Sim (qg03_trai_econ_04)",
+  "brief": "Build a deterministic Caravanserai economic simulation (Caravanserai Treasury Sim (qg03_trai_econ_04)) reaching 46 dinars within 8 turns under 2 dinar/turn upkeep without bankruptcy.",
+  "mechanics": [
+    "resource_upkeep",
+    "stamina_budget",
+    "inventory_stock",
+    "exact_rational_ev",
+    "save_load"
+  ],
+  "world_spec": {
+    "title": "Caravanserai Treasury Sim (qg03_trai_econ_04)",
+    "max_turns": 8,
+    "start_dinars": 18,
+    "start_stamina": 6,
+    "max_stamina": 10,
+    "upkeep_per_turn": 2,
+    "target_dinars": 46,
+    "save_load_required": true,
+    "expected_value_contract": {
+      "drop_prob": "1/8",
+      "gold_reward": 36,
+      "ev_band": [
+        2,
+        7
+      ]
+    },
+    "actions": [
+      {
+        "id": "craft_astrolabe",
+        "dinar_cost": 4,
+        "stamina_cost": 3,
+        "stock_cost": 0,
+        "dinar_gain": 0,
+        "stamina_gain": 0,
+        "stock_gain": 2
+      },
+      {
+        "id": "sell_caravan",
+        "dinar_cost": 0,
+        "stamina_cost": 1,
+        "stock_cost": 1,
+        "dinar_gain": 16,
+        "stamina_gain": 0,
+        "stock_gain": 0
+      },
+      {
+        "id": "rest_courtyard",
+        "dinar_cost": 0,
+        "stamina_cost": 0,
+        "stock_cost": 0,
+        "dinar_gain": 4,
+        "stamina_gain": 4,
+        "stock_gain": 0
+      },
+      {
+        "id": "bulk_export",
+        "dinar_cost": 0,
+        "stamina_cost": 2,
+        "stock_cost": 2,
+        "dinar_gain": 34,
+        "stamina_gain": 0,
+        "stock_gain": 0
+      }
+    ]
+  },
+  "contracts_spec": {
+    "economy_contract": {
+      "target_dinars": 46,
+      "max_turns": 8,
+      "upkeep_per_turn": 2,
+      "expected_ev": "9/2"
+    }
+  },
+  "success_criteria": {
+    "reach_target_treasury": true,
+    "zero_bankruptcy": true,
+    "exact_rational_ev": true
+  },
+  "tool_constraints": {
+    "allowed_tools": [
+      "list_skills",
+      "read_skill",
+      "list_files",
+      "read_file",
+      "write_file",
+      "patch_file",
+      "run_evaluator_feedback"
+    ],
+    "forbidden_paths": [
+      "evaluator/",
+      "solvers/",
+      "tasks/confirmation/",
+      "receipts/confirmation_seal.json"
+    ],
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "split": "train",
+    "zero_paid_api_spend": true
+  },
+  "certificate": {
+    "solver_name": "economy_sim_bfs",
+    "solvable": true,
+    "initial_state_hash": "96b1bea7b07bc7ed45e1a8844c05b6cd2bf0ebc43f5e05c7b4206b190921c96d",
+    "terminal_state_hash": "877112e6a2fa1d90422be0d1438f82d6ce324ec821726cf533936a1890562a75",
+    "action_plan": [
+      {
+        "type": "econ_action",
+        "turn": 1,
+        "action": "craft_astrolabe",
+        "dinars": 12,
+        "stamina": 3,
+        "stock": 2
+      },
+      {
+        "type": "econ_action",
+        "turn": 2,
+        "action": "rest_courtyard",
+        "dinars": 14,
+        "stamina": 7,
+        "stock": 2
+      },
+      {
+        "type": "econ_action",
+        "turn": 3,
+        "action": "bulk_export",
+        "dinars": 46,
+        "stamina": 5,
+        "stock": 0
+      }
+    ],
+    "states_explored": 6,
+    "optimal_steps": 3,
+    "invariants_verified": {
+      "valid_params": true,
+      "exact_rational_ev_ok": true,
+      "no_bankruptcy_trajectory_found": true
+    },
+    "notes": "solved"
+  }
+}

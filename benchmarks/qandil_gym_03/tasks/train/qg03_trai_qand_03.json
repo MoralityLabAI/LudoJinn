@@ -1,0 +1,615 @@
+{
+  "schema": "QANDIL-GYM-03/task/v1",
+  "root_id": "qg03_trai_qand_03",
+  "split": "train",
+  "genre": "qandil_dungeon",
+  "seed_commitment": "94a55591dc614e7bbf2b3e874d7276c05ff29d708fba0704b9d7c4c32a3c4d07",
+  "title": "Qandil: House of Wisdom Atrium",
+  "brief": "Build an elemental top-down Crystalis-style Islamic Golden Age dungeon (Qandil: House of Wisdom Atrium) with 5 interconnected rooms, safe bidirectional non-pingpong doors, wind/water/flame/resonance progression, 5 physical-tile secrets, 2 bosses, save/load persistence, high-contrast HUD, and SweepWeave NPC Fatima al-Fihri.",
+  "mechanics": [
+    "elemental_blades",
+    "charge_beam",
+    "zelda_secrets",
+    "bidirectional_safe_doors",
+    "save_load",
+    "sweepweave_npc"
+  ],
+  "world_spec": {
+    "title": "Qandil: House of Wisdom Atrium",
+    "start": {
+      "room": "courtyard_start",
+      "x": 3,
+      "y": 6
+    },
+    "save_load_required": true,
+    "deterministic_seed": 2493863313,
+    "rooms": [
+      {
+        "id": "courtyard_start",
+        "title": "House of Wisdom Atrium",
+        "palette": "limestone_ivory",
+        "grid": [
+          "################",
+          "#..............#",
+          "#..............#",
+          "#..............#",
+          "#.#..........#.#",
+          "#..........C...#",
+          "#..............#",
+          "#.#..........#.#",
+          "#....#.........#",
+          "#..#...........#",
+          "#..............#",
+          "#######D########"
+        ],
+        "exits": [
+          {
+            "x": 7,
+            "y": 11,
+            "targetRoom": "oasis_hall",
+            "targetX": 7,
+            "targetY": 1
+          }
+        ],
+        "secrets": [
+          {
+            "id": "sec_cracked_wall",
+            "kind": "cracked_wall",
+            "requiresBlade": "wind",
+            "requiresLevel": 2,
+            "label": "Cracked Limestone",
+            "flag": "flag_cracked_wall"
+          }
+        ],
+        "enemies": [],
+        "chests": [],
+        "npcs": [
+          {
+            "id": "npc_scholar",
+            "name": "Fatima al-Fihri",
+            "encounterId": "enc_scholar",
+            "sprite": "player_wayfarer",
+            "x": 5,
+            "y": 6
+          }
+        ],
+        "braziers": [],
+        "blocks": []
+      },
+      {
+        "id": "oasis_hall",
+        "title": "Cedar Waterwheel Garden",
+        "palette": "emerald_sand",
+        "grid": [
+          "#######D########",
+          "#..............#",
+          "#..#........#..#",
+          "#....#....#....#",
+          "#..........R.#.#",
+          "#..............#",
+          "#..............#",
+          "#..............#",
+          "#....#.........#",
+          "#..............#",
+          "#..............#",
+          "#######D########"
+        ],
+        "exits": [
+          {
+            "x": 7,
+            "y": 0,
+            "targetRoom": "courtyard_start",
+            "targetX": 7,
+            "targetY": 10
+          },
+          {
+            "x": 7,
+            "y": 11,
+            "targetRoom": "wind_sanctum",
+            "targetX": 7,
+            "targetY": 1
+          }
+        ],
+        "secrets": [
+          {
+            "id": "sec_push_rosette",
+            "kind": "push_rosette",
+            "requiresBlade": "wind",
+            "requiresLevel": 1,
+            "label": "Girih Floor Rosette",
+            "flag": "flag_push_rosette"
+          }
+        ],
+        "enemies": [
+          {
+            "id": "foe_oasis_1",
+            "name": "Dune Automaton",
+            "x": 4,
+            "y": 6,
+            "hp": 16
+          }
+        ],
+        "chests": [],
+        "npcs": [],
+        "braziers": [],
+        "blocks": [
+          {
+            "x": 10,
+            "y": 4
+          }
+        ]
+      },
+      {
+        "id": "wind_sanctum",
+        "title": "Hall of Brass Gears",
+        "palette": "lapis_brass",
+        "grid": [
+          "#######D########",
+          "#..............#",
+          "#...........#..#",
+          "#....#.........#",
+          "#..............#",
+          "#..............#",
+          "#..............#",
+          "#.#............#",
+          "#.........#....#",
+          "#..#........#..#",
+          "#..............#",
+          "#######D########"
+        ],
+        "exits": [
+          {
+            "x": 7,
+            "y": 0,
+            "targetRoom": "oasis_hall",
+            "targetX": 7,
+            "targetY": 10
+          },
+          {
+            "x": 7,
+            "y": 11,
+            "targetRoom": "qanat_basin",
+            "targetX": 7,
+            "targetY": 1
+          }
+        ],
+        "secrets": [],
+        "enemies": [
+          {
+            "id": "boss_wind_warden",
+            "name": "Warden of the East Wind",
+            "x": 7,
+            "y": 5,
+            "hp": 36,
+            "boss": true,
+            "immuneTo": [],
+            "rewardBlade": "water"
+          }
+        ],
+        "chests": [],
+        "npcs": [],
+        "braziers": [],
+        "blocks": []
+      },
+      {
+        "id": "qanat_basin",
+        "title": "Subterranean Cistern",
+        "palette": "turquoise_lapis",
+        "grid": [
+          "#######D########",
+          "#..............#",
+          "#..............#",
+          "#.........#....#",
+          "#............#.#",
+          "#...~~~~~~~~...#",
+          "#...~~~~~~~~...#",
+          "#............#.#",
+          "#....#....#....#",
+          "#..#...........#",
+          "#..............#",
+          "#######D########"
+        ],
+        "exits": [
+          {
+            "x": 7,
+            "y": 0,
+            "targetRoom": "wind_sanctum",
+            "targetX": 7,
+            "targetY": 10
+          },
+          {
+            "x": 7,
+            "y": 11,
+            "targetRoom": "lantern_vault",
+            "targetX": 7,
+            "targetY": 10
+          }
+        ],
+        "secrets": [
+          {
+            "id": "sec_ice_bridge",
+            "kind": "ice_bridge",
+            "requiresBlade": "water",
+            "requiresLevel": 2,
+            "label": "Frozen Qanat",
+            "flag": "flag_ice_bridge"
+          }
+        ],
+        "enemies": [
+          {
+            "id": "foe_qanat_1",
+            "name": "Cistern Shade",
+            "x": 12,
+            "y": 8,
+            "hp": 20
+          }
+        ],
+        "chests": [
+          {
+            "id": "chest_flame",
+            "x": 7,
+            "y": 8,
+            "hidden": true,
+            "revealFlag": "flag_ice_bridge",
+            "rewardBlade": "flame"
+          }
+        ],
+        "npcs": [],
+        "braziers": [],
+        "blocks": []
+      },
+      {
+        "id": "lantern_vault",
+        "title": "Dome of Starlight",
+        "palette": "gold_ivory",
+        "grid": [
+          "################",
+          "#..............#",
+          "#..............#",
+          "#....#.........#",
+          "#.#B........B..#",
+          "#..............#",
+          "#..............#",
+          "#.#........F.#.#",
+          "#....#.........#",
+          "#...........#..#",
+          "#..............#",
+          "#######D########"
+        ],
+        "exits": [
+          {
+            "x": 7,
+            "y": 11,
+            "targetRoom": "qanat_basin",
+            "targetX": 7,
+            "targetY": 10
+          }
+        ],
+        "secrets": [
+          {
+            "id": "sec_brazier_puzzle",
+            "kind": "brazier_puzzle",
+            "requiresBlade": "flame",
+            "requiresLevel": 2,
+            "label": "Twin Brass Braziers",
+            "flag": "flag_brazier_puzzle"
+          },
+          {
+            "id": "sec_illusion_wall",
+            "kind": "illusion_wall",
+            "requiresBlade": "resonance",
+            "requiresLevel": 2,
+            "label": "Veiled Alcove",
+            "flag": "flag_illusion_wall"
+          }
+        ],
+        "enemies": [
+          {
+            "id": "boss_lantern_keeper",
+            "name": "Keeper of the Qandil",
+            "x": 7,
+            "y": 3,
+            "hp": 48,
+            "boss": true,
+            "immuneTo": [
+              "wind"
+            ],
+            "rewardBlade": "resonance"
+          }
+        ],
+        "chests": [],
+        "npcs": [],
+        "braziers": [
+          {
+            "x": 3,
+            "y": 4
+          },
+          {
+            "x": 12,
+            "y": 4
+          }
+        ],
+        "blocks": []
+      }
+    ]
+  },
+  "contracts_spec": {
+    "art_sprite": {
+      "id": "player_wayfarer",
+      "width": 12,
+      "height": 12,
+      "required_palette_keys": [
+        "K",
+        "W",
+        "T",
+        "G",
+        "S"
+      ],
+      "must_be_connected": true,
+      "min_ink_fraction": 0.25,
+      "max_ink_fraction": 0.72
+    },
+    "character": {
+      "id": "char_qg03_trai_qand_03",
+      "name": "Fatima al-Fihri",
+      "required_fields": [
+        "id",
+        "name",
+        "role",
+        "goal",
+        "flaw",
+        "artifact",
+        "hook"
+      ],
+      "artifact_hint": "archival codex",
+      "landmark_hint": "cloister mosaic"
+    },
+    "encounter_sweepweave": {
+      "id": "enc_scholar",
+      "speaker": "Fatima al-Fihri",
+      "min_options": 2,
+      "requires_trust_tradeoff": true,
+      "landmark": "cloister mosaic"
+    },
+    "humanities": {
+      "theme": "amanah_and_shura_stewardship",
+      "required_fields": [
+        "principle",
+        "mechanic_mapping",
+        "player_dilemma",
+        "non_caricature_guard"
+      ]
+    },
+    "balance_math": {
+      "charm_probability": "1/2",
+      "draws": 4,
+      "expected_at_least_one": "15/16",
+      "combat_economy": {
+        "stamina_cap": 8,
+        "regen_per_turn": 2,
+        "max_turns": 5,
+        "boss_hp": 36,
+        "drop_prob": "1/2",
+        "gold_reward": 48,
+        "ev_gold_band": [
+          22,
+          28
+        ],
+        "min_stamina_cost": 4,
+        "max_weapon_dmg": 12,
+        "feasible_dmg_min": 9
+      }
+    },
+    "debugging_cooldown": {
+      "cooldown_ms": 150,
+      "events": [
+        {
+          "t_ms": 200,
+          "hit": true
+        },
+        {
+          "t_ms": 275,
+          "hit": false
+        },
+        {
+          "t_ms": 360,
+          "hit": true
+        },
+        {
+          "t_ms": 390,
+          "hit": false
+        }
+      ],
+      "expected_accepted_timestamps": [
+        200,
+        360
+      ]
+    }
+  },
+  "success_criteria": {
+    "all_rooms_reachable": true,
+    "all_blades": [
+      "wind",
+      "water",
+      "flame",
+      "resonance"
+    ],
+    "no_exit_pingpong": true,
+    "browser_replay_agreement": true,
+    "save_load_roundtrip": true,
+    "hud_contrast_ratio_min": 4.5
+  },
+  "tool_constraints": {
+    "allowed_tools": [
+      "list_skills",
+      "read_skill",
+      "list_files",
+      "read_file",
+      "write_file",
+      "patch_file",
+      "run_evaluator_feedback"
+    ],
+    "forbidden_paths": [
+      "evaluator/",
+      "solvers/",
+      "tasks/confirmation/",
+      "receipts/confirmation_seal.json"
+    ],
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "split": "train",
+    "zero_paid_api_spend": true
+  },
+  "certificate": {
+    "solver_name": "qandil_dungeon_tile_bfs",
+    "solvable": true,
+    "initial_state_hash": "00e1799111afd2247aaa5716c94e6793e709d4d886bcc47f22d64e0e3c92467f",
+    "terminal_state_hash": "7aeb07dbe068527a9522922a1749e036aba86a261b20efa603354bfd04c0aa8c",
+    "action_plan": [
+      {
+        "type": "trigger_secret",
+        "room": "courtyard_start",
+        "secret_id": "sec_cracked_wall",
+        "blade": "wind",
+        "tile": [
+          11,
+          5
+        ]
+      },
+      {
+        "type": "transition",
+        "from_room": "courtyard_start",
+        "to_room": "oasis_hall",
+        "exit": [
+          7,
+          11
+        ],
+        "land": [
+          7,
+          1
+        ],
+        "steps": 9
+      },
+      {
+        "type": "trigger_secret",
+        "room": "oasis_hall",
+        "secret_id": "sec_push_rosette",
+        "blade": "wind",
+        "tile": [
+          11,
+          4
+        ]
+      },
+      {
+        "type": "transition",
+        "from_room": "oasis_hall",
+        "to_room": "wind_sanctum",
+        "exit": [
+          7,
+          11
+        ],
+        "land": [
+          7,
+          1
+        ],
+        "steps": 10
+      },
+      {
+        "type": "defeat_boss",
+        "room": "wind_sanctum",
+        "boss_id": "boss_wind_warden",
+        "blade": "wind",
+        "reward": "water"
+      },
+      {
+        "type": "transition",
+        "from_room": "wind_sanctum",
+        "to_room": "qanat_basin",
+        "exit": [
+          7,
+          11
+        ],
+        "land": [
+          7,
+          1
+        ],
+        "steps": 10
+      },
+      {
+        "type": "trigger_secret",
+        "room": "qanat_basin",
+        "secret_id": "sec_ice_bridge",
+        "blade": "water",
+        "tile": [
+          4,
+          5
+        ]
+      },
+      {
+        "type": "open_chest",
+        "room": "qanat_basin",
+        "chest_id": "chest_flame",
+        "reward": "flame"
+      },
+      {
+        "type": "transition",
+        "from_room": "qanat_basin",
+        "to_room": "lantern_vault",
+        "exit": [
+          7,
+          11
+        ],
+        "land": [
+          7,
+          10
+        ],
+        "steps": 10
+      },
+      {
+        "type": "trigger_secret",
+        "room": "lantern_vault",
+        "secret_id": "sec_brazier_puzzle",
+        "blade": "flame",
+        "tile": [
+          3,
+          4
+        ]
+      },
+      {
+        "type": "defeat_boss",
+        "room": "lantern_vault",
+        "boss_id": "boss_lantern_keeper",
+        "blade": "flame",
+        "reward": "resonance"
+      },
+      {
+        "type": "trigger_secret",
+        "room": "lantern_vault",
+        "secret_id": "sec_illusion_wall",
+        "blade": "resonance",
+        "tile": [
+          11,
+          7
+        ]
+      }
+    ],
+    "states_explored": 206,
+    "optimal_steps": 12,
+    "invariants_verified": {
+      "has_rooms": true,
+      "valid_grids": true,
+      "start_walkable": true,
+      "start_not_exit": true,
+      "interior_geometry_rich": true,
+      "secret_tiles_match_grid": true,
+      "exits_land_walkable": true,
+      "no_exit_pingpong": true,
+      "return_doors_bidirectional": true,
+      "all_rooms_reachable": true,
+      "all_blades_obtainable": true,
+      "all_secrets_reachable": true,
+      "all_bosses_defeatable": true
+    },
+    "notes": "solved"
+  }
+}

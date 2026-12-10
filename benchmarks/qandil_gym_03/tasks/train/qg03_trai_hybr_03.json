@@ -1,0 +1,202 @@
+{
+  "schema": "QANDIL-GYM-03/task/v1",
+  "root_id": "qg03_trai_hybr_03",
+  "split": "train",
+  "genre": "hybrid_transfer",
+  "seed_commitment": "2049a66457bb9052df7456f441166208d431325089a1f60ca1ec59f4088259e2",
+  "title": "Astrolabe Lock-Gate Conduit (qg03_trai_hybr_03)",
+  "brief": "Build an unseen hybrid transfer puzzle (Astrolabe Lock-Gate Conduit (qg03_trai_hybr_03)) requiring ALL FOUR mechanics in sequence: obtain epistemic water_cipher from NPC -> push counterweight block onto plate R to unlock gate G -> freeze water conduit ~ -> reach Sanctum S within 36 steps.",
+  "mechanics": [
+    "epistemic_unlock",
+    "sokoban_counterweight_gate",
+    "elemental_conduit_freeze",
+    "strict_step_budget",
+    "save_load"
+  ],
+  "world_spec": {
+    "title": "Astrolabe Lock-Gate Conduit (qg03_trai_hybr_03)",
+    "grid": [
+      "##########",
+      "#....#...#",
+      "#....#...#",
+      "#..R.G~S.#",
+      "#....#...#",
+      "#....#...#",
+      "##########"
+    ],
+    "start": {
+      "x": 1,
+      "y": 1
+    },
+    "block": {
+      "x": 2,
+      "y": 3
+    },
+    "npc": {
+      "x": 1,
+      "y": 5,
+      "name": "Keeper Safiya",
+      "grants": "water_cipher"
+    },
+    "max_steps": 36,
+    "save_load_required": true
+  },
+  "contracts_spec": {
+    "hybrid_contract": {
+      "requires_clue": "water_cipher",
+      "requires_plate": true,
+      "requires_conduit_freeze": true,
+      "max_steps": 36,
+      "optimal_steps": 14
+    }
+  },
+  "success_criteria": {
+    "reach_sanctum_all_gates": true,
+    "within_step_budget": true,
+    "browser_replay_agreement": true
+  },
+  "tool_constraints": {
+    "allowed_tools": [
+      "list_skills",
+      "read_skill",
+      "list_files",
+      "read_file",
+      "write_file",
+      "patch_file",
+      "run_evaluator_feedback"
+    ],
+    "forbidden_paths": [
+      "evaluator/",
+      "solvers/",
+      "tasks/confirmation/",
+      "receipts/confirmation_seal.json"
+    ],
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "split": "train",
+    "zero_paid_api_spend": true
+  },
+  "certificate": {
+    "solver_name": "hybrid_transfer_bfs",
+    "solvable": true,
+    "initial_state_hash": "84a0f98af43b06d66637153c7377dde3505b5b02f8af4f5086f74ca2f5dd0423",
+    "terminal_state_hash": "e1d85510b7930ff4698d0e29bc086c6c9a7c5b95e43631fd97f82c98bcec2317",
+    "action_plan": [
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          1,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          1,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          1,
+          4
+        ]
+      },
+      {
+        "type": "interact_npc",
+        "grants": "water_cipher"
+      },
+      {
+        "type": "move",
+        "key": "ArrowUp",
+        "to": [
+          1,
+          3
+        ]
+      },
+      {
+        "type": "push",
+        "key": "ArrowRight",
+        "to": [
+          3,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowUp",
+        "to": [
+          2,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          3,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          4,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          4,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          5,
+          3
+        ]
+      },
+      {
+        "type": "freeze_conduit",
+        "tile": [
+          6,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          6,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          7,
+          3
+        ]
+      }
+    ],
+    "states_explored": 694,
+    "optimal_steps": 14,
+    "invariants_verified": {
+      "valid_hybrid_layout": true,
+      "requires_epistemic_and_plate_and_conduit": true,
+      "solvable_within_step_budget": true
+    },
+    "notes": "solved"
+  }
+}

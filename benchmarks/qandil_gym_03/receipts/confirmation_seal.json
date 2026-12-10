@@ -1,0 +1,82 @@
+{
+  "schema": "QANDIL-GYM-03/confirmation_seal/v1",
+  "sealed_utc": "2026-12-10T15:13:08.564349+00:00",
+  "confirmation_roots_count": 12,
+  "confirmation_materialized_in_repo": false,
+  "custody_mechanism": "external_local_custody_file_with_git_committed_sha256_hashes",
+  "commitments": [
+    {
+      "root_id": "qg03_conf_qand_01",
+      "genre": "qandil_dungeon",
+      "seed_commitment": "835882f44aa02c3cafc051656697923088002119a2d4993ab416980374cd3f06",
+      "spec_sha256": "47fa38d6af5c7c0dcc293176ed7ab5c8e7f2338b3ed11366ef35f36a2e838e42"
+    },
+    {
+      "root_id": "qg03_conf_qand_02",
+      "genre": "qandil_dungeon",
+      "seed_commitment": "05195bd2cee53d39b31c47a0767afb0f4587925b7e9b36b94ae9dd8661b03ee5",
+      "spec_sha256": "c46009a7a014b831df4fed79f42d3e526a6e36eac96c12907071832c2ee973db"
+    },
+    {
+      "root_id": "qg03_conf_soko_01",
+      "genre": "sokoban_puzzle",
+      "seed_commitment": "0659faba3a9d06ffedf0390e25dd7534bf9aa9bfd90790433cc5437c0148b39d",
+      "spec_sha256": "56a9e33193552cccaafe38d9fbef59bbee63e7889da619a5748623db834fc156"
+    },
+    {
+      "root_id": "qg03_conf_soko_02",
+      "genre": "sokoban_puzzle",
+      "seed_commitment": "05e9864d0a569890e04ff9c2c367e13480e0cd32b1de5f393e2d4c8efc3717ad",
+      "spec_sha256": "48dcaf073c1429aaf76848584e6601426ee04ae7a1b53417f2732f03ef05b0f3"
+    },
+    {
+      "root_id": "qg03_conf_epis_01",
+      "genre": "epistemic_dialogue",
+      "seed_commitment": "0d9abc8a2cee815793808342709bc5b7839e290520b04c2e22bf86fd7b3f4384",
+      "spec_sha256": "933ed699baaf9fce43b8a0e3735da0fee9b2cce40cf7bb4b40e43296961d97b4"
+    },
+    {
+      "root_id": "qg03_conf_epis_02",
+      "genre": "epistemic_dialogue",
+      "seed_commitment": "6dd014e68e11d86027457abd79610605dee5b63ef44f3fe79a652eea47989f3b",
+      "spec_sha256": "87065e621ba67d09267aa819272170b43053ed6482eb278dc9f7ba9af0aa3fef"
+    },
+    {
+      "root_id": "qg03_conf_econ_01",
+      "genre": "economy_sim",
+      "seed_commitment": "e91c6cd00aacef7c263e4566ba4c764caaac8a64af2cae00aa5ddcc613c91a16",
+      "spec_sha256": "b8de87a5f704dfb927e2711afa052958d428a2990d39211e946916846bb16146"
+    },
+    {
+      "root_id": "qg03_conf_econ_02",
+      "genre": "economy_sim",
+      "seed_commitment": "f36ee0bc62b9b459f02b95adb46fda188ea157e1c5311bf0214390d9c7b98c6e",
+      "spec_sha256": "f906e51aa6b92012adc4763c0cf568a1d8f0e8eed6d49b2a79258a3f4bfac995"
+    },
+    {
+      "root_id": "qg03_conf_tact_01",
+      "genre": "tactical_encounter",
+      "seed_commitment": "491a50a55e123545f7109f7e7a7a8cef73b2f9043fdc12fa18d22597c3bbc24e",
+      "spec_sha256": "b751d6657938da973d2e49b37a1f19f6d7a0bf58527b0b08542ef74528741053"
+    },
+    {
+      "root_id": "qg03_conf_tact_02",
+      "genre": "tactical_encounter",
+      "seed_commitment": "96c9de5e5b1700d59963ded3765d77f386a3be70792db17cc375c1ec2c6f3839",
+      "spec_sha256": "9a3dfcff3b4da310eb0eaf3c4cf01f0fdd6a47eb60835255f0cc58cef1893886"
+    },
+    {
+      "root_id": "qg03_conf_hybr_01",
+      "genre": "hybrid_transfer",
+      "seed_commitment": "6a9f62e35ef50ae7077c8edafe78c6b551e2fbf0d81d48295eda343b6c60de2b",
+      "spec_sha256": "5b4742f3ff65917b55ac7e624e6da586517727b6e6cd7bf521a3de814fffa63d"
+    },
+    {
+      "root_id": "qg03_conf_hybr_02",
+      "genre": "hybrid_transfer",
+      "seed_commitment": "b2122ecdf2ec43e1cd39c56760613070283f9d7313f7b8375cceff2804e127e9",
+      "spec_sha256": "ca71d344c3fc432f325d77550497b55d80a8290ae6054f3e1c4210ea19f738f6"
+    }
+  ],
+  "aggregate_seal_sha256": "3e0ae8a91da7e44079b3e7e2f51de4e7106cfde5555836e4f787cdf607608dee"
+}

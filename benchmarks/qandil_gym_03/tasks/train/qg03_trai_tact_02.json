@@ -1,0 +1,178 @@
+{
+  "schema": "QANDIL-GYM-03/task/v1",
+  "root_id": "qg03_trai_tact_02",
+  "split": "train",
+  "genre": "tactical_encounter",
+  "seed_commitment": "b3b562b0f94bd4f77648da0e8cf4e776afa7478954789d535e00c2da2547ea8e",
+  "title": "Tactical Trial of the Water Seal (qg03_trai_tact_02)",
+  "brief": "Build a deterministic 6x6 turn-based tactical encounter (Tactical Trial of the Water Seal (qg03_trai_tact_02)) with AP economy, 2-turn cooldown tracking, wind immunity, and water weakness exploitation.",
+  "mechanics": [
+    "turn_based_grid",
+    "ap_economy",
+    "cooldown_enforcement",
+    "elemental_weakness",
+    "deterministic_enemy_ai"
+  ],
+  "world_spec": {
+    "title": "Tactical Trial of the Water Seal (qg03_trai_tact_02)",
+    "grid_size": 6,
+    "max_turns": 12,
+    "walls": [
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      }
+    ],
+    "player": {
+      "x": 0,
+      "y": 0,
+      "hp": 36,
+      "ap": 4,
+      "max_ap": 6
+    },
+    "enemy": {
+      "x": 4,
+      "y": 4,
+      "hp": 32,
+      "dmg": 6,
+      "weakness": "water",
+      "immune": [
+        "wind"
+      ]
+    },
+    "skills": [
+      {
+        "id": "wind_slash",
+        "element": "wind",
+        "range": 2,
+        "ap_cost": 1,
+        "dmg": 6,
+        "cooldown": 0
+      },
+      {
+        "id": "water_lance",
+        "element": "water",
+        "range": 2,
+        "ap_cost": 2,
+        "dmg": 8,
+        "cooldown": 2
+      },
+      {
+        "id": "brass_strike",
+        "element": "physical",
+        "range": 1,
+        "ap_cost": 1,
+        "dmg": 7,
+        "cooldown": 0
+      }
+    ]
+  },
+  "contracts_spec": {
+    "tactical_contract": {
+      "grid_size": 6,
+      "enemy_hp": 32,
+      "weakness": "water",
+      "immune": [
+        "wind"
+      ],
+      "cooldown_turns": 2
+    }
+  },
+  "success_criteria": {
+    "defeat_guardian": true,
+    "player_alive": true,
+    "cooldown_enforced": true
+  },
+  "tool_constraints": {
+    "allowed_tools": [
+      "list_skills",
+      "read_skill",
+      "list_files",
+      "read_file",
+      "write_file",
+      "patch_file",
+      "run_evaluator_feedback"
+    ],
+    "forbidden_paths": [
+      "evaluator/",
+      "solvers/",
+      "tasks/confirmation/",
+      "receipts/confirmation_seal.json"
+    ],
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "split": "train",
+    "zero_paid_api_spend": true
+  },
+  "certificate": {
+    "solver_name": "tactical_encounter_bfs",
+    "solvable": true,
+    "initial_state_hash": "c38c750fac1f983ac8d3bd42997e1e1da8833d6afedc62497332f72acf4165b0",
+    "terminal_state_hash": "330dc1be7818224b771eaa8ab50970fa601ffa94dc95f412550a7997e8fd32b9",
+    "action_plan": [
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          0,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          0,
+          3
+        ]
+      },
+      {
+        "type": "skill",
+        "skill": "water_lance",
+        "dmg": 16,
+        "enemy_hp": 16
+      },
+      {
+        "type": "move",
+        "key": "ArrowUp",
+        "to": [
+          0,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowUp",
+        "to": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "skill",
+        "skill": "water_lance",
+        "dmg": 16,
+        "enemy_hp": 0
+      }
+    ],
+    "states_explored": 138,
+    "optimal_steps": 7,
+    "invariants_verified": {
+      "valid_board": true,
+      "tactical_victory_exists": true
+    },
+    "notes": "solved"
+  }
+}

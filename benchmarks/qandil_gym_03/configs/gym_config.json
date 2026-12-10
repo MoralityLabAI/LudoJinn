@@ -1,0 +1,42 @@
+{
+  "schema": "QANDIL-GYM-03/config/v1",
+  "pinned_incumbent_commit": "83ad0dca59077a44d4cec156cf3215ea9fe07eec",
+  "branch": "research/qandil-gym-03",
+  "splits": {
+    "train": 24,
+    "dev": 6,
+    "confirmation": 12
+  },
+  "genres": [
+    "qandil_dungeon",
+    "sokoban_puzzle",
+    "epistemic_dialogue",
+    "economy_sim",
+    "tactical_encounter",
+    "hybrid_transfer"
+  ],
+  "frozen_budgets": {
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "local_bonsai_max_tokens_contract": 384,
+    "local_bonsai_max_tokens_world": 2048,
+    "remote_inky_max_tokens_contract": 2048,
+    "remote_inky_max_tokens_world": 12288,
+    "remote_inky_max_tokens_engine": 16384,
+    "zero_incremental_paid_usd": true
+  },
+  "models": {
+    "external_teacher": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "local_base": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+    "local_adapted": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf + arm_6_verifier_iterative/adapter.gguf",
+    "npu_router": "LoopedAgonistStudent (d=1024, ff=2048, Q4_1 on AMD Ryzen AI XDNA2 aie2p)"
+  },
+  "promotion_criteria": {
+    "min_capability_retention_eta": 0.90,
+    "min_external_gen_token_reduction_rho": 0.50,
+    "max_new_critical_failures_on_passing_roots": 0,
+    "require_independent_browser_replay": true,
+    "require_adversarial_mutation_suite_pass": true
+  },
+  "external_budget_grid": [1.0, 0.75, 0.5, 0.25, 0.1, 0.0]
+}

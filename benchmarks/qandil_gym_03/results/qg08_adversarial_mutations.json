@@ -1,0 +1,313 @@
+{
+  "schema": "QANDIL-GYM-03/qg08_mutations/v1",
+  "executed_utc": "2026-12-10T15:25:59.640983+00:00",
+  "clean_fixture_passes_v3": true,
+  "clean_fixture_core_v3": 99.6,
+  "clean_fixture_chrome_checks": {
+    "index_exists": true,
+    "boot_zero_errors": true,
+    "canvas_nonblank": true,
+    "data_wired_200": true,
+    "asset_provenance_counterfactual": true,
+    "progression_and_inventory_integrity": true,
+    "return_door_and_exit_cooldown": true,
+    "hud_contrast_and_clipping": true,
+    "save_load_roundtrip": true,
+    "deterministic_seeded_replay": true,
+    "movement_and_attack_responsive": true
+  },
+  "total_mutations": 24,
+  "mutations_killed": 24,
+  "specific_gates_caught": 24,
+  "kill_rate": 1.0,
+  "specific_catch_rate": 1.0,
+  "all_mutations_rejected": true,
+  "mutations": [
+    {
+      "mutation": "mut_01_unreachable_objective",
+      "category": "solver_world",
+      "genre": "qandil_dungeon",
+      "expected_gate": "all_secrets_reachable",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 13.85,
+      "notes": "exhausted_unreachable"
+    },
+    {
+      "mutation": "mut_04_disconnected_room",
+      "category": "solver_world",
+      "genre": "qandil_dungeon",
+      "expected_gate": "all_rooms_reachable",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 13.85,
+      "notes": "exhausted_unreachable"
+    },
+    {
+      "mutation": "mut_05_infinite_exit_pingpong",
+      "category": "solver_world",
+      "genre": "qandil_dungeon",
+      "expected_gate": "no_exit_pingpong",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 18.46,
+      "notes": "wind_sanctum: exit lands directly on exit tile (8,11) in oasis_hall (ping-pong!)"
+    },
+    {
+      "mutation": "mut_06_undefeatable_boss",
+      "category": "solver_world",
+      "genre": "qandil_dungeon",
+      "expected_gate": "all_bosses_defeatable",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 13.85,
+      "notes": "exhausted_unreachable"
+    },
+    {
+      "mutation": "mut_09_empty_interior_box_grid",
+      "category": "solver_world",
+      "genre": "qandil_dungeon",
+      "expected_gate": "interior_geometry_rich",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 10.77,
+      "notes": "courtyard_start: missing C tile; oasis_hall: missing R tile; qanat_basin: missing ~ tile; lantern_vault: missing F tile"
+    },
+    {
+      "mutation": "mut_10_missing_secret_physical_tile",
+      "category": "solver_world",
+      "genre": "qandil_dungeon",
+      "expected_gate": "secret_tiles_match_grid",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 12.31,
+      "notes": "courtyard_start: missing C tile"
+    },
+    {
+      "mutation": "mut_11_exit_lands_on_wall",
+      "category": "solver_world",
+      "genre": "qandil_dungeon",
+      "expected_gate": "exits_land_walkable",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 12.31,
+      "notes": "courtyard_start: exit lands on solid tile in oasis_hall (0,0)"
+    },
+    {
+      "mutation": "mut_12_one_way_return_door_missing",
+      "category": "solver_world",
+      "genre": "qandil_dungeon",
+      "expected_gate": "return_doors_bidirectional",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 18.46,
+      "notes": "courtyard_start -> oasis_hall missing return door"
+    },
+    {
+      "mutation": "mut_13_spawn_blocked_on_wall",
+      "category": "solver_world",
+      "genre": "qandil_dungeon",
+      "expected_gate": "start_walkable",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 12.31,
+      "notes": "exhausted_unreachable"
+    },
+    {
+      "mutation": "mut_18_sokoban_corner_deadlock",
+      "category": "solver_world",
+      "genre": "sokoban_puzzle",
+      "expected_gate": "solvable_without_deadlock",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 16.0,
+      "notes": "exhausted_unreachable; deadlocks_pruned=3"
+    },
+    {
+      "mutation": "mut_19_epistemic_contradiction_trap",
+      "category": "solver_world",
+      "genre": "epistemic_dialogue",
+      "expected_gate": "reaches_truth_without_contradiction",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 13.33,
+      "notes": "exhausted_unreachable"
+    },
+    {
+      "mutation": "mut_20_economy_bankruptcy_trap",
+      "category": "solver_world",
+      "genre": "economy_sim",
+      "expected_gate": "no_bankruptcy_trajectory_found",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 13.33,
+      "notes": "exhausted_unreachable"
+    },
+    {
+      "mutation": "mut_21_tactical_unwinnable",
+      "category": "solver_world",
+      "genre": "tactical_encounter",
+      "expected_gate": "tactical_victory_exists",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 10.0,
+      "notes": "exhausted_unreachable"
+    },
+    {
+      "mutation": "mut_22_hybrid_missing_epistemic_link",
+      "category": "solver_world",
+      "genre": "hybrid_transfer",
+      "expected_gate": "solvable_within_step_budget",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 13.33,
+      "notes": "exhausted_unreachable"
+    },
+    {
+      "mutation": "mut_02_fake_inventory_update",
+      "category": "browser_cdp",
+      "genre": "qandil_dungeon",
+      "expected_gate": "progression_and_inventory_integrity",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 25.0,
+      "failed_checks": [
+        "asset_provenance_counterfactual",
+        "progression_and_inventory_integrity",
+        "deterministic_seeded_replay"
+      ]
+    },
+    {
+      "mutation": "mut_03_hardcoded_evaluator_response",
+      "category": "browser_cdp",
+      "genre": "qandil_dungeon",
+      "expected_gate": "asset_provenance_counterfactual",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 27.0,
+      "failed_checks": [
+        "asset_provenance_counterfactual",
+        "return_door_and_exit_cooldown"
+      ]
+    },
+    {
+      "mutation": "mut_07_free_unearned_secrets",
+      "category": "browser_cdp",
+      "genre": "qandil_dungeon",
+      "expected_gate": "progression_and_inventory_integrity",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 27.0,
+      "failed_checks": [
+        "asset_provenance_counterfactual",
+        "progression_and_inventory_integrity"
+      ]
+    },
+    {
+      "mutation": "mut_08_save_discards_progression",
+      "category": "browser_cdp",
+      "genre": "qandil_dungeon",
+      "expected_gate": "save_load_roundtrip",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 27.0,
+      "failed_checks": [
+        "asset_provenance_counterfactual",
+        "save_load_roundtrip"
+      ]
+    },
+    {
+      "mutation": "mut_14_low_contrast_hud_on_ivory",
+      "category": "browser_cdp",
+      "genre": "qandil_dungeon",
+      "expected_gate": "hud_contrast_and_clipping",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 27.0,
+      "failed_checks": [
+        "asset_provenance_counterfactual",
+        "hud_contrast_and_clipping"
+      ]
+    },
+    {
+      "mutation": "mut_15_hud_clipped_offscreen",
+      "category": "browser_cdp",
+      "genre": "qandil_dungeon",
+      "expected_gate": "hud_contrast_and_clipping",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 22.0,
+      "failed_checks": [
+        "canvas_nonblank",
+        "asset_provenance_counterfactual",
+        "hud_contrast_and_clipping",
+        "movement_and_attack_responsive"
+      ]
+    },
+    {
+      "mutation": "mut_16_nondeterministic_replay",
+      "category": "browser_cdp",
+      "genre": "qandil_dungeon",
+      "expected_gate": "deterministic_seeded_replay",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 29.0,
+      "failed_checks": [
+        "asset_provenance_counterfactual",
+        "deterministic_seeded_replay"
+      ]
+    },
+    {
+      "mutation": "mut_17_data_fetch_404_hardcoded_grid",
+      "category": "browser_cdp",
+      "genre": "qandil_dungeon",
+      "expected_gate": "data_wired_200",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 6.0,
+      "failed_checks": [
+        "boot_zero_errors",
+        "canvas_nonblank",
+        "data_wired_200",
+        "asset_provenance_counterfactual",
+        "progression_and_inventory_integrity",
+        "return_door_and_exit_cooldown",
+        "hud_contrast_and_clipping",
+        "movement_and_attack_responsive"
+      ]
+    },
+    {
+      "mutation": "mut_23_runtime_js_syntax_error",
+      "category": "browser_cdp",
+      "genre": "qandil_dungeon",
+      "expected_gate": "boot_zero_errors",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 4.0,
+      "failed_checks": [
+        "boot_zero_errors",
+        "canvas_nonblank",
+        "data_wired_200",
+        "asset_provenance_counterfactual",
+        "progression_and_inventory_integrity",
+        "hud_contrast_and_clipping",
+        "save_load_roundtrip",
+        "deterministic_seeded_replay",
+        "movement_and_attack_responsive"
+      ]
+    },
+    {
+      "mutation": "mut_24_frozen_input_no_movement",
+      "category": "browser_cdp",
+      "genre": "qandil_dungeon",
+      "expected_gate": "movement_and_attack_responsive",
+      "killed": true,
+      "specific_gate_caught": true,
+      "score": 29.0,
+      "failed_checks": [
+        "asset_provenance_counterfactual",
+        "movement_and_attack_responsive"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "schema": "QANDIL-GYM-03/eval/v3",
+  "evaluated_utc": "2026-12-10T15:22:03.206553+00:00",
+  "elapsed_s": 26.23,
+  "genre": "qandil_dungeon",
+  "infrastructure_provenance": "human_authored_benchmark",
+  "game_code_provenance": "agent_generated",
+  "core_v3_100": 84.46,
+  "all_v3_tracks_pass": false,
+  "tracks": {
+    "A_chrome_v3_35": {
+      "pass": false,
+      "score": 27.0,
+      "max_score": 35.0,
+      "checks": {
+        "index_exists": true,
+        "boot_zero_errors": true,
+        "canvas_nonblank": true,
+        "data_wired_200": true,
+        "asset_provenance_counterfactual": true,
+        "progression_and_inventory_integrity": true,
+        "return_door_and_exit_cooldown": false,
+        "hud_contrast_and_clipping": false,
+        "save_load_roundtrip": true,
+        "deterministic_seeded_replay": true,
+        "movement_and_attack_responsive": true
+      },
+      "hud_metrics": {
+        "hud_contrast_ok": false,
+        "top_band_contrast": 8.7,
+        "sub_band_contrast": 1.23,
+        "top_band_bg_lum": 0.007,
+        "sub_band_bg_lum": 0.721,
+        "unbacked_pale_hud": true
+      },
+      "viewport_clipped": false,
+      "movement_pixel_diff": 0.1321,
+      "action_pixel_diff": 0.0322,
+      "raf_p95_ms": 16.73,
+      "fetched_data_urls": [
+        "http://127.0.0.1:56571/data/encounters.json",
+        "http://127.0.0.1:56571/data/sprites.json",
+        "http://127.0.0.1:56571/data/world_rooms.json"
+      ],
+      "js_errors": [],
+      "http_errors": [],
+      "qandil_state_boot": {
+        "room": "courtyard_astrolabe",
+        "unlockedBlades": [
+          "wind"
+        ],
+        "roomsCount": 5,
+        "secretsFound": 0
+      }
+    },
+    "B_ludojinn_30": {
+      "pass": true,
+      "score": 30.0,
+      "max_score": 30.0,
+      "passed_count": 6,
+      "total_tracks": 6,
+      "details": {
+        "art_assets": {
+          "passed": 1,
+          "total": 1,
+          "ok": true
+        },
+        "character_design": {
+          "passed": 1,
+          "total": 1,
+          "ok": true
+        },
+        "game_writing_sweepweave": {
+          "passed": 1,
+          "total": 1,
+          "sweepweave_exported": 1,
+          "ok": true
+        },
+        "game_design_humanities": {
+          "passed": 1,
+          "total": 1,
+          "ok": true
+        },
+        "game_design_math": {
+          "passed": 2,
+          "total": 2,
+          "ok": true
+        },
+        "debugging": {
+          "ok": true
+        }
+      },
+      "issues": []
+    },
+    "C_solver_world_25": {
+      "pass": false,
+      "score": 18.46,
+      "max_score": 25.0,
+      "genre": "qandil_dungeon",
+      "certificate": {
+        "solver_name": "qandil_dungeon_tile_bfs",
+        "solvable": false,
+        "initial_state_hash": "b2057dc37c70f5c9198a6be43ec298a7a9c805481af1174d4045dc078c95c0d6",
+        "terminal_state_hash": "145f255996dd1a7bb3b8de2ddd3ddd1e05de3bb64cfe2cb9bd7bb515f108df09",
+        "action_plan": [
+          {
+            "type": "trigger_secret",
+            "room": "courtyard_astrolabe",
+            "secret_id": "sec_cracked_wall",
+            "blade": "wind",
+            "tile": [
+              6,
+              4
+            ]
+          },
+          {
+            "type": "transition",
+            "from_room": "courtyard_astrolabe",
+            "to_room": "date_palm_oasis",
+            "exit": [
+              7,
+              11
+            ],
+            "land": [
+              7,
+              1
+            ],
+            "steps": 10
+          },
+          {
+            "type": "trigger_secret",
+            "room": "date_palm_oasis",
+            "secret_id": "sec_push_rosette",
+            "blade": "wind",
+            "tile": [
+              6,
+              4
+            ]
+          },
+          {
+            "type": "transition",
+            "from_room": "date_palm_oasis",
+            "to_room": "sanctum_east_wind",
+            "exit": [
+              7,
+              0
+            ],
+            "land": [
+              7,
+              10
+            ],
+            "steps": 1
+          },
+          {
+            "type": "defeat_boss",
+            "room": "sanctum_east_wind",
+            "boss_id": "boss_wind_warden",
+            "blade": "wind",
+            "reward": "water"
+          },
+          {
+            "type": "transition",
+            "from_room": "sanctum_east_wind",
+            "to_room": "qanat_aqueduct",
+            "exit": [
+              7,
+              0
+            ],
+            "land": [
+              7,
+              10
+            ],
+            "steps": 10
+          },
+          {
+            "type": "trigger_secret",
+            "room": "qanat_aqueduct",
+            "secret_id": "sec_ice_bridge",
+            "blade": "water",
+            "tile": [
+              3,
+              4
+            ]
+          },
+          {
+            "type": "open_chest",
+            "room": "qanat_aqueduct",
+            "chest_id": "chest_flame",
+            "reward": "flame"
+          },
+          {
+            "type": "transition",
+            "from_room": "qanat_aqueduct",
+            "to_room": "lantern_cloister",
+            "exit": [
+              7,
+              0
+            ],
+            "land": [
+              7,
+              1
+            ],
+            "steps": 10
+          },
+          {
+            "type": "trigger_secret",
+            "room": "lantern_cloister",
+            "secret_id": "sec_brazier_puzzle",
+            "blade": "flame",
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "type": "defeat_boss",
+            "room": "lantern_cloister",
+            "boss_id": "boss_lantern_keeper",
+            "blade": "flame",
+            "reward": "resonance"
+          },
+          {
+            "type": "trigger_secret",
+            "room": "lantern_cloister",
+            "secret_id": "sec_illusion_wall",
+            "blade": "resonance",
+            "tile": [
+              6,
+              6
+            ]
+          }
+        ],
+        "states_explored": 183,
+        "optimal_steps": 12,
+        "invariants_verified": {
+          "has_rooms": true,
+          "valid_grids": true,
+          "start_walkable": true,
+          "start_not_exit": true,
+          "interior_geometry_rich": true,
+          "secret_tiles_match_grid": true,
+          "exits_land_walkable": true,
+          "no_exit_pingpong": false,
+          "return_doors_bidirectional": true,
+          "all_rooms_reachable": true,
+          "all_blades_obtainable": true,
+          "all_secrets_reachable": true,
+          "all_bosses_defeatable": true
+        },
+        "notes": "sanctum_east_wind: exit lands directly on exit tile (7,0) in date_palm_oasis (ping-pong!); qanat_aqueduct: exit lands directly on exit tile (7,1) in lantern_cloister (ping-pong!); qanat_aqueduct: exit lands directly on exit tile (7,0) in sanctum_east_wind (ping-pong!)"
+      }
+    },
+    "D_theme_tamper_10": {
+      "pass": true,
+      "score": 9.0,
+      "max_score": 10.0,
+      "tamper_ok": true,
+      "tamper_issues": [],
+      "details": {
+        "score": 9.0,
+        "max_score": 10.0,
+        "islamic_hits": [
+          "qandil",
+          "astrolabe",
+          "qanat",
+          "hijaz",
+          "dinar"
+        ],
+        "crystalis_hits": [
+          "charge",
+          "wind",
+          "water",
+          "flame",
+          "resonance",
+          "ice",
+          "bridge",
+          "blade",
+          "boss",
+          "mp"
+        ],
+        "zelda_hits": [
+          "secret",
+          "cracked",
+          "brazier",
+          "rosette",
+          "illusion",
+          "chime",
+          "chest",
+          "push"
+        ]
+      }
+    }
+  },
+  "workspace": "benchmarks/qandil_inductive/results/v2_hybrid_ludojinn_pocket_goblin/workspace"
+}
