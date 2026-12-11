@@ -1,0 +1,232 @@
+{
+  "schema": "LUDO-OMNI-01/phase0_replay_observation_receipt/v1",
+  "executed_utc": "2026-12-11T12:19:51.863012+00:00",
+  "total_render_wall_s": 116.92,
+  "historical_pr01_fixture": {
+    "fixture": "persuasive/pr01/player.html",
+    "captured_utc": "2026-12-11T12:17:40.574824+00:00",
+    "boot_png": "historical_pr01_player_boot.png",
+    "boot_sha256": "f54b6be8e41c0857b5b6d68441c5e49a5949535226a34b5b143c2fd7c047cc2a",
+    "after_click_png": "historical_pr01_player_after_click.png",
+    "after_click_sha256": "44ebffc10e4d1140f74faba5f210c0014bba87589e3b3e24d93b70488dedb34a",
+    "pixel_diff_after_click": 0.0759,
+    "live_stats_text": "SCORE 3   COST 2   STATE second",
+    "nonblank_and_interactive": true
+  },
+  "engine_pixel_parity_checks": [
+    {
+      "root_id": "lo01_trai_amber_cistern_01",
+      "initial_png_sha256": "966c657d124bff293fca39bcd05ea59a74580198ec2e2aeb79efd0fe3ae947a4",
+      "zero_hidden_pixel_leak": true,
+      "move_action_tested": "DOWN",
+      "old_cell_feat_diff": 0.20366,
+      "new_cell_feat_diff": 0.19219,
+      "move_reflected_in_pixels": true,
+      "blessed_shrine_reveal_diff": 0.06968,
+      "cursed_shrine_reveal_diff": 0.0,
+      "reveal_parity_ok": true,
+      "all_parity_checks_passed": true
+    },
+    {
+      "root_id": "lo01_trai_amber_cistern_02",
+      "initial_png_sha256": "fd9c5138f6010c66e8856b1c37c1afd7060159e65ef2c7ac8decf7e5d1358f83",
+      "zero_hidden_pixel_leak": true,
+      "move_action_tested": "UP",
+      "old_cell_feat_diff": 0.19218,
+      "new_cell_feat_diff": 0.20365,
+      "move_reflected_in_pixels": true,
+      "blessed_shrine_reveal_diff": 0.07307,
+      "cursed_shrine_reveal_diff": 0.0,
+      "reveal_parity_ok": true,
+      "all_parity_checks_passed": true
+    },
+    {
+      "root_id": "lo01_trai_amber_cistern_03",
+      "initial_png_sha256": "658d0245000f5aced4b54295548be1675b597605722fdc1eb165c6de9adf636f",
+      "zero_hidden_pixel_leak": true,
+      "move_action_tested": "DOWN",
+      "old_cell_feat_diff": 0.19218,
+      "new_cell_feat_diff": 0.22658,
+      "move_reflected_in_pixels": true,
+      "blessed_shrine_reveal_diff": 0.07303,
+      "cursed_shrine_reveal_diff": 0.0,
+      "reveal_parity_ok": true,
+      "all_parity_checks_passed": true
+    },
+    {
+      "root_id": "lo01_trai_amber_cistern_04",
+      "initial_png_sha256": "7ccdec67be334023fc7397a9db0a39c5069eb7bf8cde418ddab72de15b230adf",
+      "zero_hidden_pixel_leak": true,
+      "move_action_tested": "UP",
+      "old_cell_feat_diff": 0.20365,
+      "new_cell_feat_diff": 0.19218,
+      "move_reflected_in_pixels": true,
+      "blessed_shrine_reveal_diff": 0.06968,
+      "cursed_shrine_reveal_diff": 0.0,
+      "reveal_parity_ok": true,
+      "all_parity_checks_passed": true
+    },
+    {
+      "root_id": "lo01_dev_turquoise_bathhouse_01",
+      "initial_png_sha256": "75957eb3833bbf6d6dbc324476c4ac7b81c747e863a9d8bc1072a331f67557a0",
+      "zero_hidden_pixel_leak": true,
+      "move_action_tested": "LEFT",
+      "old_cell_feat_diff": 0.18505,
+      "new_cell_feat_diff": 0.20335,
+      "move_reflected_in_pixels": true,
+      "blessed_shrine_reveal_diff": 0.0671,
+      "cursed_shrine_reveal_diff": 0.0,
+      "reveal_parity_ok": true,
+      "all_parity_checks_passed": true
+    },
+    {
+      "root_id": "lo01_dev_turquoise_bathhouse_02",
+      "initial_png_sha256": "857d28b24590ff70bd51df1ea99484b42211f815b6579a7b229ff2d4ff8877fc",
+      "zero_hidden_pixel_leak": true,
+      "move_action_tested": "UP",
+      "old_cell_feat_diff": 0.18544,
+      "new_cell_feat_diff": 0.18505,
+      "move_reflected_in_pixels": true,
+      "blessed_shrine_reveal_diff": 0.06155,
+      "cursed_shrine_reveal_diff": 0.0,
+      "reveal_parity_ok": true,
+      "all_parity_checks_passed": true
+    },
+    {
+      "root_id": "lo01_conf_garnet_archive_01",
+      "initial_png_sha256": "12177bdf1d91fd29d13f7356db06846ea72925397bf4653672712eb0ab8c5935",
+      "zero_hidden_pixel_leak": true,
+      "move_action_tested": "RIGHT",
+      "old_cell_feat_diff": 0.20682,
+      "new_cell_feat_diff": 0.10666,
+      "move_reflected_in_pixels": true,
+      "blessed_shrine_reveal_diff": 0.07426,
+      "cursed_shrine_reveal_diff": 0.0,
+      "reveal_parity_ok": true,
+      "all_parity_checks_passed": true
+    },
+    {
+      "root_id": "lo01_conf_garnet_archive_02",
+      "initial_png_sha256": "53e0f29e524791d96375f5e10b519455df11009ab2bd077d36dfc3d86390c777",
+      "zero_hidden_pixel_leak": true,
+      "move_action_tested": "UP",
+      "old_cell_feat_diff": 0.19975,
+      "new_cell_feat_diff": 0.22352,
+      "move_reflected_in_pixels": true,
+      "blessed_shrine_reveal_diff": 0.07664,
+      "cursed_shrine_reveal_diff": 0.0,
+      "reveal_parity_ok": true,
+      "all_parity_checks_passed": true
+    }
+  ],
+  "all_parity_passed": true,
+  "showcase_screenshots": [
+    {
+      "label": "train_clean",
+      "file": "ludo_omni_train_clean.png",
+      "sha256": "192ece28c64f96bba66f8b1cf0cba932cc78905ea3fa86bc632afe49eb291264",
+      "bytes": 17117
+    },
+    {
+      "label": "dev_clean",
+      "file": "ludo_omni_dev_clean.png",
+      "sha256": "77d592cede5e4f3ff8764bb2a9773b67c59482951900dcd5d9dfd24170ba1eb1",
+      "bytes": 16447
+    },
+    {
+      "label": "dev_sprite_recolor",
+      "file": "ludo_omni_dev_sprite_recolor.png",
+      "sha256": "2dd252538ad1962fd7a3b302e38dc4609ece9a9638cae10afe7ef4f8909c4faf",
+      "bytes": 16877
+    },
+    {
+      "label": "dev_distractor",
+      "file": "ludo_omni_dev_distractor.png",
+      "sha256": "02caaed8a50ed1b0fa06c76943190edfb975c1ce99a04ddf51337de000a8ac29",
+      "bytes": 16687
+    }
+  ],
+  "splits": {
+    "train": {
+      "count": 4096,
+      "unique_roots": 48,
+      "unique_families": 12,
+      "spatial_shape": [
+        4096,
+        6,
+        6,
+        12
+      ],
+      "spatial_dtype": "float16",
+      "spatial_sha256": "8ae1af7b7387ca2ae4f192fd8e0d62a17b71e47cb49abba8254ba8dd5aefd695",
+      "transitions_sha256": "f691e97a2718ed29865df50b0cc689a2d8ddd82becda12a8ce9d508be31f9b04",
+      "images_merkle_sha256": "e02daea6d4a5dc0e6180e8157c3b250054d9e6ae8d3bfb8f496551ad3dc51463",
+      "stored_in_external_custody": false
+    },
+    "dev": {
+      "count": 512,
+      "unique_roots": 16,
+      "unique_families": 4,
+      "spatial_shape": [
+        512,
+        6,
+        6,
+        12
+      ],
+      "spatial_dtype": "float16",
+      "spatial_sha256": "81cc8b47bbb24028bc0776edddee54d1cbff999dfd439209c4d7bd79eca3b548",
+      "transitions_sha256": "11a45f60c329de2522dd0014a2f8bd72ba87a6005155382b5ecc67c611505c94",
+      "images_merkle_sha256": "b2a0d4c78b4168f3b023bab87114bf132bd35a4831568b7b68f121c0333eed2e",
+      "stored_in_external_custody": false
+    },
+    "confirm": {
+      "count": 512,
+      "unique_roots": 16,
+      "unique_families": 4,
+      "spatial_shape": [
+        512,
+        6,
+        6,
+        12
+      ],
+      "spatial_dtype": "float16",
+      "spatial_sha256": "3956bceefe19b22e737ca758a2c33ea537c984fa16732c639b8838b06af8a79c",
+      "transitions_sha256": "a69bd8d59ff9288624a939a230ff24fc46e27f72301ffa23517a15c22ffed58a",
+      "images_merkle_sha256": "13ecd99885ec9e1a4ce840c68795396a662d4741feff41397ba559125528230f",
+      "stored_in_external_custody": true
+    },
+    "dev_pert": {
+      "count": 160,
+      "unique_roots": 16,
+      "unique_families": 4,
+      "spatial_shape": [
+        160,
+        6,
+        6,
+        12
+      ],
+      "spatial_dtype": "float16",
+      "spatial_sha256": "2d2a54ae35e95aa4928338a4219eff8161eaa4fd6ee5dee2b39908618993b513",
+      "transitions_sha256": "01436875afef6dd0612eccd31b530ac31617e3a5563b5837e4705f645385046c",
+      "images_merkle_sha256": "833e4480374374570cc6340c812f8d419b00a8fc8924e9b505ac553b71b8bd92",
+      "stored_in_external_custody": false
+    },
+    "confirm_pert": {
+      "count": 160,
+      "unique_roots": 16,
+      "unique_families": 4,
+      "spatial_shape": [
+        160,
+        6,
+        6,
+        12
+      ],
+      "spatial_dtype": "float16",
+      "spatial_sha256": "46872dea78aa7c462ef065c9ac11612bb16cf4205356e184e84122bee3c12762",
+      "transitions_sha256": "147d33ecd0e26dcc1cadb91be9137a00f90433fb8de15105dc731c0365e201b6",
+      "images_merkle_sha256": "debbbdff320832bec82b242aa3632d3af3917688ed40324a69203bd5167c20a2",
+      "stored_in_external_custody": true
+    }
+  },
+  "confirmation_seal_sha256": "67fea350b21c93db828491c0b6e5f11da27d98f4f6f25be7803a65bfafa9dde1"
+}

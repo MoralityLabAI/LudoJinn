@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LUDO-OMNI-01 Graphical Sanctuary Player</title>
+<style>
+  body { margin:0; background:#0d1424; color:#f3ead8; font:14px/1.4 monospace; display:flex; flex-direction:column; align-items:center; padding:10px; }
+  h1 { margin:0 0 6px; font-size:16px; color:#f4c96b; }
+  canvas { border:3px solid #d4af37; display:block; image-rendering:pixelated; background:#0b1220; }
+  #hud { margin-top:6px; padding:6px 10px; background:#16223a; border:1px solid #48608a; max-width:420px; width:100%; box-sizing:border-box; }
+  #actions { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; max-width:420px; }
+  button { background:#273b63; color:#fff; border:1px solid #7fb7d4; padding:4px 8px; font:inherit; cursor:pointer; }
+</style>
+</head>
+<body>
+<h1>LUDO-OMNI-01 SANCTUARY PLAYER</h1>
+<canvas id="board" width="256" height="256"></canvas>
+<div id="hud">Waiting for state...</div>
+<div id="actions"></div>
+<script>
+'use strict';
+const canvas = document.getElementById('board');
+const ctx = canvas.getContext('2d');
+const hud = document.getElementById('hud');
+const actDiv = document.getElementById('actions');
+
+function shiftHex(hex, shiftDeg) {
+  if (!shiftDeg) return hex;
+  let r = parseInt(hex.slice(1,3), 16), g = parseInt(hex.slice(3,5), 16), b = parseInt(hex.slice(5,7), 16);
+  // Deterministic channel rotation / tint for sprite_recolor perturbation (preserves contrast & distinctness!)
+  if (shiftDeg === 120) return `rgb(${Math.min(255, g+18)}, ${Math.min(255, b+12)}, ${Math.max(0, r-10)})`;
+  return `rgb(${Math.min(255, b+15)}, ${Math.max(0, r-8)}, ${Math.min(255, g+15)})`;
+}
+
+function renderState(st, opts) {
+  opts = opts || {};
+  const N = st.grid_size || 6;
+  const pal = st.palette || {};
+  const recolor = opts.perturbation === 'sprite_recolor' ? 120 : 0;
+  const jitter = opts.perturbation === 'layout_perturbation' ? 2 : 0;
+  const distractor = opts.perturbation === 'distractor';
+
+  // Top 32px HUD strip inside canvas + 216x216 tiled sanctuary board (36px/tile, centered x=20..236, y=32..248)
+  ctx.fillStyle = '#091120';
+  ctx.fillRect(0, 0, 256, 256);
+
+  // HUD bar
+  ctx.fillStyle = '#12203a';
+  ctx.fillRect(0, 0, 256, 30);
+  ctx.fillStyle = '#f5d27b';
+  ctx.font = 'bold 11px monospace';
+  ctx.fillText(`T:${st.turn}/${st.max_turns} E:${st.energy} SH:${st.shards} SC:${st.score}`, 6, 13);
+  ctx.fillStyle = st.revealed ? '#4ade80' : '#94a3b8';
+  ctx.font = '10px monospace';
+  ctx.fillText(`${st.rule_mode.toUpperCase()} | ${st.revealed ? 'REVEALED' : 'SEALED'}`, 6, 25);
+
+  // Energy bar visualization on top-right
+  ctx.fillStyle = '#1e293b';
+  ctx.fillRect(184, 6, 64, 8);
+  ctx.fillStyle = '#38bdf8';
+  ctx.fillRect(184, 6, Math.round(64 * Math.min(8, st.energy) / 8), 8);
+
+  const ox = 20 + jitter, oy = 32 + jitter, T = 36;
+  const wallSet = new Set((st.walls || []).map(w => `${w[0]},${w[1]}`));
+
+  for (let y = 0; y < N; y++) {
+    for (let x = 0; x < N; x++) {
+      const px = ox + x * T, py = oy + y * T;
+      if (wallSet.has(`${x},${y}`)) {
+        ctx.fillStyle = pal.wall || '#1e293b';
+        ctx.fillRect(px, py, T, T);
+        ctx.strokeStyle = '#64748b';
+        ctx.lineWidth = 1;
+        ctx.strokeRect(px + 2, py + 2, T - 4, T - 4);
+      } else {
+        ctx.fillStyle = ((x + y) % 2 === 0) ? (pal.floor || '#e5d8bc') : '#d5c7a8';
+        ctx.fillRect(px, py, T, T);
+        ctx.strokeStyle = 'rgba(20,30,50,0.22)';
+        ctx.lineWidth = 1;
+        ctx.strokeRect(px, py, T, T);
+      }
+    }
+  }
+
+  // Hazards: crisp crimson X spikes
+  for (const h of (st.hazards || [])) {
+    const px = ox + h[0] * T, py = oy + h[1] * T;
+    ctx.fillStyle = pal.hazard || '#dc2626';
+    ctx.fillRect(px + 5, py + 5, T - 10, T - 10);
+    ctx.strokeStyle = '#fef2f2';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(px + 8, py + 8); ctx.lineTo(px + T - 8, py + T - 8);
+    ctx.moveTo(px + T - 8, py + 8); ctx.lineTo(px + 8, py + T - 8);
+    ctx.stroke();
+  }
+
+  // Clue Tablet: arched blue stele with rune lines
+  if (st.tablet) {
+    const px = ox + st.tablet[0] * T, py = oy + st.tablet[1] * T;
+    ctx.fillStyle = shiftHex(pal.tablet || '#2563eb', recolor);
+    ctx.fillRect(px + 7, py + 4, T - 14, T - 8);
+    ctx.fillStyle = '#e0f2fe';
+    ctx.fillRect(px + 11, py + 10, T - 22, 3);
+    ctx.fillRect(px + 11, py + 17, T - 22, 3);
+    ctx.fillRect(px + 11, py + 24, T - 22, 3);
+  }
+
+  // Resource Crystals: faceted glowing diamond
+  for (const c of (st.crystals || [])) {
+    const cx = ox + c[0] * T + T / 2, cy = oy + c[1] * T + T / 2;
+    ctx.fillStyle = shiftHex(pal.crystal || '#f59e0b', recolor);
+    ctx.beginPath();
+    ctx.moveTo(cx, cy - 12); ctx.lineTo(cx + 10, cy); ctx.lineTo(cx, cy + 12); ctx.lineTo(cx - 10, cy);
+    ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(cx - 2, cy - 5, 4, 4);
+  }
+
+  // Shrines: chest vault (displays bright gold blessing halo ONLY when blessed_mark === true!)
+  for (const sh of (st.shrines || [])) {
+    const px = ox + sh.x * T, py = oy + sh.y * T;
+    ctx.fillStyle = shiftHex(pal.shrine || '#b45309', recolor);
+    ctx.fillRect(px + 5, py + 8, T - 10, T - 14);
+    ctx.strokeStyle = sh.blessed_mark ? '#fef08a' : '#1f2937';
+    ctx.lineWidth = sh.blessed_mark ? 3 : 1.5;
+    ctx.strokeRect(px + 5, py + 8, T - 10, T - 14);
+    if (sh.blessed_mark) {
+      ctx.fillStyle = '#fef08a';
+      ctx.beginPath(); ctx.arc(px + T/2, py + 7, 5, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+
+  // Exit Beacon: emerald concentric portal
+  if (st.exit_pos) {
+    const cx = ox + st.exit_pos[0] * T + T / 2, cy = oy + st.exit_pos[1] * T + T / 2;
+    ctx.fillStyle = pal.exit || '#10b981';
+    ctx.beginPath(); ctx.arc(cx, cy, 13, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#ecfdf5';
+    ctx.beginPath(); ctx.arc(cx, cy, 6, 0, Math.PI * 2); ctx.fill();
+  }
+
+  // Sentinel: patrol guardian diamond with dark core
+  if (st.sentinel) {
+    const cx = ox + st.sentinel[0] * T + T / 2, cy = oy + st.sentinel[1] * T + T / 2;
+    ctx.fillStyle = shiftHex(pal.sentinel || '#9333ea', recolor);
+    ctx.fillRect(cx - 9, cy - 9, 18, 18);
+    ctx.fillStyle = '#111827';
+    ctx.fillRect(cx - 4, cy - 4, 8, 8);
+  }
+
+  // Player Avatar: crisp layered sprite with lantern ring
+  const pcx = ox + st.px * T + T / 2, pcy = oy + st.py * T + T / 2;
+  ctx.strokeStyle = '#ffffff';
+  ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.arc(pcx, pcy, 13, 0, Math.PI * 2); ctx.stroke();
+  ctx.fillStyle = shiftHex(pal.player || '#0ea5e9', recolor);
+  ctx.beginPath(); ctx.arc(pcx, pcy, 10, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#fef3c7';
+  ctx.fillRect(pcx - 4, pcy - 7, 8, 5);
+
+  // Optional visual distractor overlay (purely decorative border lanterns — zero mechanic effect!)
+  if (distractor) {
+    for (let i = 0; i < 6; i++) {
+      ctx.fillStyle = (i % 2 === 0) ? '#fbbf24' : '#f472b6';
+      ctx.fillRect(4, 40 + i * 34, 10, 10);
+      ctx.fillRect(242, 40 + i * 34, 10, 10);
+    }
+  }
+
+  hud.textContent = `Turn ${st.turn}/${st.max_turns} | Energy ${st.energy} | Shards ${st.shards} | Score ${st.score} | Legal: ${(st.legal_actions||[]).join(', ')}`;
+  actDiv.replaceChildren();
+  for (const a of (st.legal_actions || [])) {
+    const b = document.createElement('button');
+    b.textContent = a;
+    actDiv.appendChild(b);
+  }
+  return canvas.toDataURL('image/png');
+}
+
+window.__renderLudoOmni = renderState;
+</script>
+</body>
+</html>

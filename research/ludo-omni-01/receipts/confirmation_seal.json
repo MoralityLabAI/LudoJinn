@@ -1,0 +1,110 @@
+{
+  "schema": "LUDO-OMNI-01/confirmation_seal/v1",
+  "sealed_utc": "2026-12-11T12:17:37.826366+00:00",
+  "train_families": 12,
+  "train_roots": 48,
+  "dev_families": 4,
+  "dev_roots": 16,
+  "confirm_families": 4,
+  "confirm_roots": 16,
+  "confirm_labels_in_repo": false,
+  "commitments": [
+    {
+      "root_id": "lo01_conf_garnet_archive_01",
+      "family_id": "garnet_archive",
+      "seed_commitment": "3343e0ebdfc101daca769f87959fa8de9a376a764e2f88da41eb613274e46852",
+      "world_sha256": "0235bbe13c0465fcc22a886ccadc188153dd1af88121d03fcce604329faf760d"
+    },
+    {
+      "root_id": "lo01_conf_garnet_archive_02",
+      "family_id": "garnet_archive",
+      "seed_commitment": "ddb1ccc30def344aa88d6be3097f610967451f033a6d440b02d153653da9fa8a",
+      "world_sha256": "b418a88c8ffe22a44c226579f00876ecc251376709c9b9c5049a5c47faacfabe"
+    },
+    {
+      "root_id": "lo01_conf_garnet_archive_03",
+      "family_id": "garnet_archive",
+      "seed_commitment": "ba7bcae65d4678c0b4a3d844f81f70b44cde2eeb27c17dc57a71ae806f24f324",
+      "world_sha256": "f8253b392e5150b784ff0e9ef3932b46002a2eed481ddacb78078fc720f2cb0e"
+    },
+    {
+      "root_id": "lo01_conf_garnet_archive_04",
+      "family_id": "garnet_archive",
+      "seed_commitment": "9e1212cc70f85994f80d715cebf91740c2516b959ba201ea8d743910c11f672e",
+      "world_sha256": "7cf721b2a06f53ef1ba1933dacb42a5862aebd5af93fcdccadfb4cb5ff937d07"
+    },
+    {
+      "root_id": "lo01_conf_teal_conservatory_01",
+      "family_id": "teal_conservatory",
+      "seed_commitment": "dd71e983e5b339f0f8fd25ec2e82c2974930725e31cd2a9b83ae78846542ebee",
+      "world_sha256": "95bae438e043803ccb5d40fcac1d8229b9f21654804473c8e19e195ae3a2cd47"
+    },
+    {
+      "root_id": "lo01_conf_teal_conservatory_02",
+      "family_id": "teal_conservatory",
+      "seed_commitment": "dc515f7999c79a76da7a06fc2a20f6265cc1daf1de218af0b89a51daa779f08d",
+      "world_sha256": "fe92a99c03096c6220a4709ae2534011babe6cbd0048b380a182c1732b6ade79"
+    },
+    {
+      "root_id": "lo01_conf_teal_conservatory_03",
+      "family_id": "teal_conservatory",
+      "seed_commitment": "e08e58c972fc0a88bfe569c0e8bef0c4a528cbc57328afa83ccb576bde9d76b9",
+      "world_sha256": "c406f1b8734677a463e42e56b1346931282dee17d754a2f5042af7943c1caf64"
+    },
+    {
+      "root_id": "lo01_conf_teal_conservatory_04",
+      "family_id": "teal_conservatory",
+      "seed_commitment": "3ec2ddf805a913d0ca2e4cc819c1e35440b7a128b29ba003603f72e467021713",
+      "world_sha256": "c9d29b617b4444c409bc7be78212cd11f84e33f4e1cfed791723a6ca204ab440"
+    },
+    {
+      "root_id": "lo01_conf_bronze_lighthouse_01",
+      "family_id": "bronze_lighthouse",
+      "seed_commitment": "959284d42efd18810f0646bb5927c9f5d0003994c68c2422caa8d18d89b87eeb",
+      "world_sha256": "ba9291c2e96a0568f3c60e2293ab8f373a45c268f17f11876e74dd8b28f5c6c0"
+    },
+    {
+      "root_id": "lo01_conf_bronze_lighthouse_02",
+      "family_id": "bronze_lighthouse",
+      "seed_commitment": "4c8a997ddeef5ee34ed2e6fb0532a198f97d175aeced351a757fb219961295a5",
+      "world_sha256": "95d353009e5ed51c3d6a04b98a5d925d6047c63436f7d7d9f8ac14a1eb788cd1"
+    },
+    {
+      "root_id": "lo01_conf_bronze_lighthouse_03",
+      "family_id": "bronze_lighthouse",
+      "seed_commitment": "4e9bd7434a956e3bbc001349859cc4e4ee4425a8eb4b54d5135890c6089a73ba",
+      "world_sha256": "dc8dd4e1c85cc43a1f2dbd722537400d2aa804db80565660ded32fa84d6498c9"
+    },
+    {
+      "root_id": "lo01_conf_bronze_lighthouse_04",
+      "family_id": "bronze_lighthouse",
+      "seed_commitment": "7a77b3d691ad19ded87a64bc3e429229f9f62a74626185c6ed9eae7d34438ca5",
+      "world_sha256": "2b838113e6108ac52ea1f0ad45f2eb0d275cf9abf8eede09b5dec5393d8451e0"
+    },
+    {
+      "root_id": "lo01_conf_violet_cloister_01",
+      "family_id": "violet_cloister",
+      "seed_commitment": "996dfe0d7aa046a158e06693ebc4a04ab611168143f3e7827483223626f5871c",
+      "world_sha256": "5a32203c50c8d336597e5c0be12b847509b214af1c8e335bd884674d3471bbd4"
+    },
+    {
+      "root_id": "lo01_conf_violet_cloister_02",
+      "family_id": "violet_cloister",
+      "seed_commitment": "652b7c0cd20dad33af0b2851d9578bba725d258ab39b9d151421ba67d9cd5936",
+      "world_sha256": "b89f5020e83037991d30df2ea47089ae96b25d933a98e72ad87aa214ce95313f"
+    },
+    {
+      "root_id": "lo01_conf_violet_cloister_03",
+      "family_id": "violet_cloister",
+      "seed_commitment": "8a8f0bdef7ef51231a919993cfd9c449253889651ba50d9acc0d8c49705dbad3",
+      "world_sha256": "39bfb19884d9b0af06f844754ebfd50f5257ef36d4b5a2c21ad0a459c5a0473c"
+    },
+    {
+      "root_id": "lo01_conf_violet_cloister_04",
+      "family_id": "violet_cloister",
+      "seed_commitment": "e0d3d7dd0de0afa8d975f5353bc9dfded1009a6a7266dcfd924bb9874529a2c0",
+      "world_sha256": "c5190248c7c9b3826c8efea923a6f8a3c889b8227e716399ffe04c2c1cadaefd"
+    }
+  ],
+  "seal_digest_sha256": "67fea350b21c93db828491c0b6e5f11da27d98f4f6f25be7803a65bfafa9dde1"
+}
