@@ -1,0 +1,98 @@
+{
+  "shared_16K": {
+    "hardware_executed": true,
+    "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+    "tile_alignment_mult": 512,
+    "padded_layer_dims_in_out_K_N": [
+      [
+        64,
+        90,
+        512,
+        512
+      ],
+      [
+        90,
+        90,
+        512,
+        512
+      ],
+      [
+        90,
+        20,
+        512,
+        512
+      ]
+    ],
+    "batch_states": 144,
+    "npu_total_ms": 34.998,
+    "npu_ms_per_decision": 0.243,
+    "cpu_q4_total_ms": 4.769,
+    "cpu_fp32_total_ms": 0.342,
+    "npu_vs_cpu_fp32_overhead_ratio": 102.18,
+    "mean_q4_rel_l2_err": 0.07406,
+    "cosine_logits_npu_vs_cpu_q4": 0.999918,
+    "cosine_logits_npu_vs_cpu_fp32": 0.999799,
+    "max_prob_abs_diff_vs_fp32": 0.07945,
+    "binary_op_agreement_vs_cpu_q4": 1.0,
+    "binary_op_agreement_vs_cpu_fp32": 0.9972,
+    "npu_dispatches_delta": {
+      "dequant_calls": 3,
+      "mm_calls": 3,
+      "gemv_calls": 0
+    },
+    "gpu_vram_allocated_by_process_mib": 0,
+    "supported_ops_note": "Linear projections execute on XDNA2 Q4_1 via 512-aligned zero-padding (required by dequant.xclbin desired_k_dequant=512); bias add & SiLU run on host CPU between NPU dispatches.",
+    "schema": "QANDIL-GYM-04/xdna2_microskill_parity/v1",
+    "executed_utc": "2026-12-11T08:41:33.696457+00:00",
+    "skill_name": "shared_microskill_16K",
+    "params": 15860
+  },
+  "shared_29K": {
+    "hardware_executed": true,
+    "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+    "tile_alignment_mult": 512,
+    "padded_layer_dims_in_out_K_N": [
+      [
+        64,
+        134,
+        512,
+        512
+      ],
+      [
+        134,
+        134,
+        512,
+        512
+      ],
+      [
+        134,
+        20,
+        512,
+        512
+      ]
+    ],
+    "batch_states": 144,
+    "npu_total_ms": 31.108,
+    "npu_ms_per_decision": 0.216,
+    "cpu_q4_total_ms": 2.812,
+    "cpu_fp32_total_ms": 0.322,
+    "npu_vs_cpu_fp32_overhead_ratio": 96.55,
+    "mean_q4_rel_l2_err": 0.07566,
+    "cosine_logits_npu_vs_cpu_q4": 0.999945,
+    "cosine_logits_npu_vs_cpu_fp32": 0.999707,
+    "max_prob_abs_diff_vs_fp32": 0.09171,
+    "binary_op_agreement_vs_cpu_q4": 1.0,
+    "binary_op_agreement_vs_cpu_fp32": 0.9993,
+    "npu_dispatches_delta": {
+      "dequant_calls": 3,
+      "mm_calls": 3,
+      "gemv_calls": 0
+    },
+    "gpu_vram_allocated_by_process_mib": 0,
+    "supported_ops_note": "Linear projections execute on XDNA2 Q4_1 via 512-aligned zero-padding (required by dequant.xclbin desired_k_dequant=512); bias add & SiLU run on host CPU between NPU dispatches.",
+    "schema": "QANDIL-GYM-04/xdna2_microskill_parity/v1",
+    "executed_utc": "2026-12-11T08:41:39.666954+00:00",
+    "skill_name": "shared_microskill_29K",
+    "params": 29500
+  }
+}

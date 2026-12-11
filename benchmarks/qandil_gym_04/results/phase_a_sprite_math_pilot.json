@@ -1,0 +1,92 @@
+{
+  "schema": "QANDIL-GYM-04/phase_a_pilot/v1",
+  "executed_utc": "2026-12-11T08:39:45.374274+00:00",
+  "diagnostic_only_note": "Evaluates QG-03 confirmation failures strictly for Phase A diagnostics; fresh 64/16/64 roots are used for all QG-04 evaluation.",
+  "sprite_microskill_params": 15860,
+  "math_microskill_params": 15860,
+  "residual_failures_analyzed": 4,
+  "learned_microskill_recovered": 4,
+  "deterministic_constructive_recovered": 4,
+  "combined_recovered": 4,
+  "clean_diagnostic_cases_checked": 0,
+  "clean_cases_corrupted": 0,
+  "projected_armH_on_qg03_diag": "30/30 (learned only)",
+  "cases": [
+    {
+      "case_id": "qg03_conf_qand_01__balance_math",
+      "contract_kind": "balance_math",
+      "original_armH_valid": false,
+      "original_armA_teacher_valid": true,
+      "original_failures": [
+        "wrong_at_least_one_fraction",
+        "insufficient_total_damage",
+        "wrong_expected_gold_fraction"
+      ],
+      "learned_predicted_ops": [
+        "recompute_alo_fraction",
+        "recompute_ev_fraction",
+        "solve_stamina_dmg_feasible"
+      ],
+      "learned_apply_prob": 1.0,
+      "learned_microskill_passed": true,
+      "deterministic_constructive_passed": true,
+      "combined_passed": true,
+      "learned_latency_ms": 0.4528
+    },
+    {
+      "case_id": "qg03_conf_qand_01__art_sprite",
+      "contract_kind": "art_sprite",
+      "original_armH_valid": false,
+      "original_armA_teacher_valid": true,
+      "original_failures": [
+        "wrong_sprite_dimensions"
+      ],
+      "learned_predicted_ops": [
+        "normalize_dims",
+        "expand_silhouette",
+        "inject_palette_keys"
+      ],
+      "learned_apply_prob": 1.0,
+      "learned_microskill_passed": true,
+      "deterministic_constructive_passed": true,
+      "combined_passed": true,
+      "learned_latency_ms": 0.2036
+    },
+    {
+      "case_id": "qg03_conf_qand_02__balance_math",
+      "contract_kind": "balance_math",
+      "original_armH_valid": false,
+      "original_armA_teacher_valid": true,
+      "original_failures": [
+        "wrong_at_least_one_fraction"
+      ],
+      "learned_predicted_ops": [
+        "recompute_alo_fraction"
+      ],
+      "learned_apply_prob": 0.9957,
+      "learned_microskill_passed": true,
+      "deterministic_constructive_passed": true,
+      "combined_passed": true,
+      "learned_latency_ms": 0.1431
+    },
+    {
+      "case_id": "qg03_conf_qand_02__art_sprite",
+      "contract_kind": "art_sprite",
+      "original_armH_valid": false,
+      "original_armA_teacher_valid": false,
+      "original_failures": [
+        "wrong_sprite_dimensions"
+      ],
+      "learned_predicted_ops": [
+        "normalize_dims",
+        "expand_silhouette",
+        "inject_palette_keys"
+      ],
+      "learned_apply_prob": 1.0,
+      "learned_microskill_passed": true,
+      "deterministic_constructive_passed": true,
+      "combined_passed": true,
+      "learned_latency_ms": 0.1406
+    }
+  ]
+}

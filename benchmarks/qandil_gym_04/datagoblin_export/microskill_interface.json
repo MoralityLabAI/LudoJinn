@@ -1,0 +1,136 @@
+{
+  "schema": "datagoblin.reusable_microskill_interface.v1",
+  "exported_utc": "2026-12-11T08:40:08.770821+00:00",
+  "input_feature_dim": 64,
+  "output_vocabulary": [
+    "normalize_dims",
+    "expand_silhouette",
+    "bridge_components",
+    "trim_silhouette",
+    "inject_palette_keys",
+    "recompute_alo_fraction",
+    "recompute_ev_fraction",
+    "solve_stamina_dmg_feasible",
+    "fix_pingpong_landing",
+    "add_return_door",
+    "open_blocked_path",
+    "add_secret_tile",
+    "lock_unearned_blades",
+    "sync_chest_reveal_flag",
+    "fix_hud_dark_band",
+    "fix_save_load_persistence",
+    "trigger_local_repair",
+    "escalate_external",
+    "apply_gate",
+    "corruption_risk"
+  ],
+  "skills": {
+    "sprite_connectivity": {
+      "operators": [
+        "normalize_dims",
+        "expand_silhouette",
+        "bridge_components",
+        "trim_silhouette",
+        "inject_palette_keys"
+      ],
+      "recommended_budget": "16K",
+      "params_16K": 15860,
+      "memory_kb_fp32": 61.95,
+      "dev_strict_repair_success": 1.0,
+      "dev_clean_corruption_rate": 0.0
+    },
+    "balance_math": {
+      "operators": [
+        "recompute_alo_fraction",
+        "recompute_ev_fraction",
+        "solve_stamina_dmg_feasible"
+      ],
+      "recommended_budget": "16K",
+      "params_16K": 15860,
+      "memory_kb_fp32": 61.95,
+      "dev_strict_repair_success": 1.0,
+      "dev_clean_corruption_rate": 0.0
+    },
+    "spatial_topology": {
+      "operators": [
+        "fix_pingpong_landing",
+        "add_return_door",
+        "open_blocked_path",
+        "add_secret_tile"
+      ],
+      "recommended_budget": "16K",
+      "params_16K": 15860,
+      "memory_kb_fp32": 61.95,
+      "dev_strict_repair_success": 1.0,
+      "dev_clean_corruption_rate": 0.0
+    },
+    "inventory_progression": {
+      "operators": [
+        "lock_unearned_blades",
+        "sync_chest_reveal_flag"
+      ],
+      "recommended_budget": "16K",
+      "params_16K": 15860,
+      "memory_kb_fp32": 61.95,
+      "dev_strict_repair_success": 1.0,
+      "dev_clean_corruption_rate": 0.0
+    },
+    "browser_debugging": {
+      "operators": [
+        "fix_hud_dark_band",
+        "fix_save_load_persistence"
+      ],
+      "recommended_budget": "16K",
+      "params_16K": 15860,
+      "memory_kb_fp32": 61.95,
+      "dev_strict_repair_success": 1.0,
+      "dev_clean_corruption_rate": 0.0
+    },
+    "contract_verification": {
+      "operators": [
+        "trigger_local_repair",
+        "escalate_external"
+      ],
+      "recommended_budget": "16K",
+      "params_16K": 15860,
+      "memory_kb_fp32": 61.95,
+      "dev_strict_repair_success": 1.0,
+      "dev_clean_corruption_rate": 0.0
+    }
+  },
+  "budget_tiers": {
+    "1K": {
+      "hidden": 12,
+      "depth": 1,
+      "params_per_module": 1040
+    },
+    "4K": {
+      "hidden": 34,
+      "depth": 2,
+      "params_per_module": 4100
+    },
+    "8K": {
+      "hidden": 56,
+      "depth": 2,
+      "params_per_module": 7972
+    },
+    "16K": {
+      "hidden": 90,
+      "depth": 2,
+      "params_per_module": 15860
+    },
+    "29K": {
+      "hidden": 134,
+      "depth": 2,
+      "params_per_module": 29500
+    },
+    "64K": {
+      "hidden": 214,
+      "depth": 2,
+      "params_per_module": 64220
+    }
+  },
+  "python_entry_point": "benchmarks.qandil_gym_04.microskills.zoo:apply_predicted_microskill",
+  "constructive_ceiling_entry_point": "benchmarks.qandil_gym_04.solvers.constructive_solvers",
+  "xdna2_npu_adapter_entry_point": "benchmarks.qandil_gym_04.microskills.npu_microskill:benchmark_microskill_on_xdna2_npu"
+}

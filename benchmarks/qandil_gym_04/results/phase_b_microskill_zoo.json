@@ -1,0 +1,569 @@
+{
+  "schema": "QANDIL-GYM-04/phase_b_microskill_zoo/v1",
+  "executed_utc": "2026-12-11T08:39:57.535608+00:00",
+  "train_roots": 64,
+  "train_samples": 472,
+  "eval_roots": 16,
+  "eval_samples": 144,
+  "root_overlap": 0,
+  "compositional_router_params": 3130,
+  "compositional_router_accuracy": 0.9444,
+  "budget_sweep": {
+    "1K": {
+      "hidden": 12,
+      "depth": 1,
+      "params_per_module": 1040,
+      "memory_kb_fp32": 4.06,
+      "compositional_total_params": 9370,
+      "shared_adapter": {
+        "broken_cases": 102,
+        "strict_repair_success": 0.0,
+        "broken_repaired": 0,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 0.2917,
+        "mean_latency_ms": 0.0969
+      },
+      "compositional_specialized": {
+        "broken_cases": 102,
+        "strict_repair_success": 0.3824,
+        "broken_repaired": 39,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 0.5208,
+        "mean_latency_ms": 0.2407
+      },
+      "per_skill_compositional": {
+        "sprite_connectivity": {
+          "broken_cases": 18,
+          "strict_repair_success": 0.6667,
+          "broken_repaired": 12,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 0.5,
+          "mean_latency_ms": 0.2791
+        },
+        "balance_math": {
+          "broken_cases": 18,
+          "strict_repair_success": 0.6667,
+          "broken_repaired": 12,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 0.75,
+          "mean_latency_ms": 0.1562
+        },
+        "spatial_topology": {
+          "broken_cases": 23,
+          "strict_repair_success": 0.0,
+          "broken_repaired": 0,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 0.2581,
+          "mean_latency_ms": 0.1263
+        },
+        "inventory_progression": {
+          "broken_cases": 15,
+          "strict_repair_success": 0.0,
+          "broken_repaired": 0,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 0.3478,
+          "mean_latency_ms": 0.1153
+        },
+        "browser_debugging": {
+          "broken_cases": 14,
+          "strict_repair_success": 0.5,
+          "broken_repaired": 7,
+          "clean_cases": 4,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 0.6111,
+          "mean_latency_ms": 0.1095
+        },
+        "contract_verification": {
+          "broken_cases": 14,
+          "strict_repair_success": 0.5714,
+          "broken_repaired": 8,
+          "clean_cases": 10,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 0.75,
+          "mean_latency_ms": 0.1158
+        }
+      }
+    },
+    "4K": {
+      "hidden": 34,
+      "depth": 2,
+      "params_per_module": 4100,
+      "memory_kb_fp32": 16.02,
+      "compositional_total_params": 27730,
+      "shared_adapter": {
+        "broken_cases": 102,
+        "strict_repair_success": 0.1176,
+        "broken_repaired": 12,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 0.3472,
+        "mean_latency_ms": 0.1923
+      },
+      "compositional_specialized": {
+        "broken_cases": 102,
+        "strict_repair_success": 0.7059,
+        "broken_repaired": 72,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 0.7847,
+        "mean_latency_ms": 0.2607
+      },
+      "per_skill_compositional": {
+        "sprite_connectivity": {
+          "broken_cases": 18,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 18,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.2932
+        },
+        "balance_math": {
+          "broken_cases": 18,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 18,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 0.9583,
+          "mean_latency_ms": 0.1788
+        },
+        "spatial_topology": {
+          "broken_cases": 23,
+          "strict_repair_success": 0.0,
+          "broken_repaired": 0,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 0.2581,
+          "mean_latency_ms": 0.1378
+        },
+        "inventory_progression": {
+          "broken_cases": 15,
+          "strict_repair_success": 0.5333,
+          "broken_repaired": 8,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 0.6957,
+          "mean_latency_ms": 0.1319
+        },
+        "browser_debugging": {
+          "broken_cases": 14,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 14,
+          "clean_cases": 4,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.151
+        },
+        "contract_verification": {
+          "broken_cases": 14,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 14,
+          "clean_cases": 10,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1363
+        }
+      }
+    },
+    "8K": {
+      "hidden": 56,
+      "depth": 2,
+      "params_per_module": 7972,
+      "memory_kb_fp32": 31.14,
+      "compositional_total_params": 50962,
+      "shared_adapter": {
+        "broken_cases": 102,
+        "strict_repair_success": 0.2745,
+        "broken_repaired": 28,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 0.4028,
+        "mean_latency_ms": 0.1212
+      },
+      "compositional_specialized": {
+        "broken_cases": 102,
+        "strict_repair_success": 1.0,
+        "broken_repaired": 102,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 1.0,
+        "mean_latency_ms": 0.2896
+      },
+      "per_skill_compositional": {
+        "sprite_connectivity": {
+          "broken_cases": 18,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 18,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.3251
+        },
+        "balance_math": {
+          "broken_cases": 18,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 18,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1839
+        },
+        "spatial_topology": {
+          "broken_cases": 23,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 23,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1563
+        },
+        "inventory_progression": {
+          "broken_cases": 15,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 15,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1397
+        },
+        "browser_debugging": {
+          "broken_cases": 14,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 14,
+          "clean_cases": 4,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1544
+        },
+        "contract_verification": {
+          "broken_cases": 14,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 14,
+          "clean_cases": 10,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1461
+        }
+      }
+    },
+    "16K": {
+      "hidden": 90,
+      "depth": 2,
+      "params_per_module": 15860,
+      "memory_kb_fp32": 61.95,
+      "compositional_total_params": 98290,
+      "shared_adapter": {
+        "broken_cases": 102,
+        "strict_repair_success": 0.4216,
+        "broken_repaired": 43,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 0.5139,
+        "mean_latency_ms": 0.1414
+      },
+      "compositional_specialized": {
+        "broken_cases": 102,
+        "strict_repair_success": 1.0,
+        "broken_repaired": 102,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 1.0,
+        "mean_latency_ms": 0.1856
+      },
+      "per_skill_compositional": {
+        "sprite_connectivity": {
+          "broken_cases": 18,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 18,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.3127
+        },
+        "balance_math": {
+          "broken_cases": 18,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 18,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1797
+        },
+        "spatial_topology": {
+          "broken_cases": 23,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 23,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1422
+        },
+        "inventory_progression": {
+          "broken_cases": 15,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 15,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1475
+        },
+        "browser_debugging": {
+          "broken_cases": 14,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 14,
+          "clean_cases": 4,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1425
+        },
+        "contract_verification": {
+          "broken_cases": 14,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 14,
+          "clean_cases": 10,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1466
+        }
+      }
+    },
+    "29K": {
+      "hidden": 134,
+      "depth": 2,
+      "params_per_module": 29500,
+      "memory_kb_fp32": 115.23,
+      "compositional_total_params": 180130,
+      "shared_adapter": {
+        "broken_cases": 102,
+        "strict_repair_success": 0.9118,
+        "broken_repaired": 93,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 0.9097,
+        "mean_latency_ms": 0.1974
+      },
+      "compositional_specialized": {
+        "broken_cases": 102,
+        "strict_repair_success": 1.0,
+        "broken_repaired": 102,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 1.0,
+        "mean_latency_ms": 0.1872
+      },
+      "per_skill_compositional": {
+        "sprite_connectivity": {
+          "broken_cases": 18,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 18,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.3026
+        },
+        "balance_math": {
+          "broken_cases": 18,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 18,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1955
+        },
+        "spatial_topology": {
+          "broken_cases": 23,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 23,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1417
+        },
+        "inventory_progression": {
+          "broken_cases": 15,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 15,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1401
+        },
+        "browser_debugging": {
+          "broken_cases": 14,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 14,
+          "clean_cases": 4,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1417
+        },
+        "contract_verification": {
+          "broken_cases": 14,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 14,
+          "clean_cases": 10,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1393
+        }
+      }
+    },
+    "64K": {
+      "hidden": 214,
+      "depth": 2,
+      "params_per_module": 64220,
+      "memory_kb_fp32": 250.86,
+      "compositional_total_params": 388450,
+      "shared_adapter": {
+        "broken_cases": 102,
+        "strict_repair_success": 0.9804,
+        "broken_repaired": 100,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 0.9861,
+        "mean_latency_ms": 0.1584
+      },
+      "compositional_specialized": {
+        "broken_cases": 102,
+        "strict_repair_success": 1.0,
+        "broken_repaired": 102,
+        "clean_cases": 42,
+        "clean_case_corruption_rate": 0.0,
+        "clean_corrupted": 0,
+        "operator_exact_match": 1.0,
+        "mean_latency_ms": 0.2681
+      },
+      "per_skill_compositional": {
+        "sprite_connectivity": {
+          "broken_cases": 18,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 18,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.4309
+        },
+        "balance_math": {
+          "broken_cases": 18,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 18,
+          "clean_cases": 6,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1649
+        },
+        "spatial_topology": {
+          "broken_cases": 23,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 23,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1538
+        },
+        "inventory_progression": {
+          "broken_cases": 15,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 15,
+          "clean_cases": 8,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1476
+        },
+        "browser_debugging": {
+          "broken_cases": 14,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 14,
+          "clean_cases": 4,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1451
+        },
+        "contract_verification": {
+          "broken_cases": 14,
+          "strict_repair_success": 1.0,
+          "broken_repaired": 14,
+          "clean_cases": 10,
+          "clean_case_corruption_rate": 0.0,
+          "clean_corrupted": 0,
+          "operator_exact_match": 1.0,
+          "mean_latency_ms": 0.1823
+        }
+      }
+    }
+  },
+  "controls": {
+    "untrained_16K_adapter": {
+      "broken_cases": 102,
+      "strict_repair_success": 0.0,
+      "broken_repaired": 0,
+      "clean_cases": 42,
+      "clean_case_corruption_rate": 0.0,
+      "clean_corrupted": 0,
+      "operator_exact_match": 0.2917,
+      "mean_latency_ms": 0.1326
+    },
+    "deterministic_constructive_solver_ceiling": {
+      "broken_cases": 102,
+      "strict_repair_success": 1.0,
+      "broken_repaired": 102,
+      "clean_cases": 42,
+      "clean_case_corruption_rate": 0.0,
+      "clean_corrupted": 0,
+      "operator_exact_match": 0.3333,
+      "mean_latency_ms": 0.0008
+    }
+  }
+}

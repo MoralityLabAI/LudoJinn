@@ -1,0 +1,367 @@
+{
+  "schema": "QANDIL-GYM-04/arms_evaluation/v1",
+  "executed_utc": "2026-12-11T09:15:29.616006+00:00",
+  "split": "dev_16_roots",
+  "n_roots": 16,
+  "n_cases": 42,
+  "clean_case_audit_learned_microskill": {
+    "clean_local_cases": 26,
+    "clean_corrupted_by_learned_microskill": 0,
+    "clean_corruption_rate": 0.0
+  },
+  "arms": {
+    "A_inky_alone": {
+      "n_cases": 42,
+      "n_roots": 16,
+      "passed_cases": 36,
+      "strict_pass_rate": 0.8571,
+      "root_mean_pass_rate": 0.89167,
+      "root_ci95_low": 0.81667,
+      "root_ci95_high": 0.9625,
+      "iid_pass_rate": 0.9333,
+      "iid_cases": 30,
+      "unseen_composition_pass_rate": 0.6667,
+      "unseen_composition_cases": 12,
+      "retention_eta_vs_A": 1.0,
+      "ext_gen_token_reduction_rho": 0.0,
+      "external_calls": 42,
+      "external_prompt_tokens": 7111,
+      "external_gen_tokens": 26184,
+      "per_genre_pass_rate": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.8,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0,
+        "unseen_composition": 0.6667
+      }
+    },
+    "C_bonsai_lora_local": {
+      "n_cases": 42,
+      "n_roots": 16,
+      "passed_cases": 26,
+      "strict_pass_rate": 0.619,
+      "root_mean_pass_rate": 0.65833,
+      "root_ci95_low": 0.52078,
+      "root_ci95_high": 0.79375,
+      "iid_pass_rate": 0.7333,
+      "iid_cases": 30,
+      "unseen_composition_pass_rate": 0.3333,
+      "unseen_composition_cases": 12,
+      "retention_eta_vs_A": 0.7222,
+      "ext_gen_token_reduction_rho": 1.0,
+      "external_calls": 0,
+      "external_prompt_tokens": 0,
+      "external_gen_tokens": 0,
+      "per_genre_pass_rate": {
+        "economy_sim": 0.5,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.6,
+        "sokoban_puzzle": 0.5,
+        "tactical_encounter": 1.0,
+        "unseen_composition": 0.3333
+      }
+    },
+    "H_prev_qg03_pocket_goblin": {
+      "n_cases": 42,
+      "n_roots": 16,
+      "passed_cases": 29,
+      "strict_pass_rate": 0.6905,
+      "root_mean_pass_rate": 0.74167,
+      "root_ci95_low": 0.6,
+      "root_ci95_high": 0.87083,
+      "iid_pass_rate": 0.8,
+      "iid_cases": 30,
+      "unseen_composition_pass_rate": 0.4167,
+      "unseen_composition_cases": 12,
+      "retention_eta_vs_A": 0.8056,
+      "ext_gen_token_reduction_rho": 1.0,
+      "external_calls": 0,
+      "external_prompt_tokens": 0,
+      "external_gen_tokens": 0,
+      "per_genre_pass_rate": {
+        "economy_sim": 0.5,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.6,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0,
+        "unseen_composition": 0.4167
+      }
+    },
+    "H_learned_microskill_16K": {
+      "n_cases": 42,
+      "n_roots": 16,
+      "passed_cases": 40,
+      "strict_pass_rate": 0.9524,
+      "root_mean_pass_rate": 0.9375,
+      "root_ci95_low": 0.84375,
+      "root_ci95_high": 1.0,
+      "iid_pass_rate": 0.9333,
+      "iid_cases": 30,
+      "unseen_composition_pass_rate": 1.0,
+      "unseen_composition_cases": 12,
+      "retention_eta_vs_A": 1.1111,
+      "ext_gen_token_reduction_rho": 1.0,
+      "external_calls": 0,
+      "external_prompt_tokens": 0,
+      "external_gen_tokens": 0,
+      "per_genre_pass_rate": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 1.0,
+        "sokoban_puzzle": 0.5,
+        "tactical_encounter": 1.0,
+        "unseen_composition": 1.0
+      }
+    },
+    "H_det_constructive_ceiling": {
+      "n_cases": 42,
+      "n_roots": 16,
+      "passed_cases": 40,
+      "strict_pass_rate": 0.9524,
+      "root_mean_pass_rate": 0.9375,
+      "root_ci95_low": 0.84375,
+      "root_ci95_high": 1.0,
+      "iid_pass_rate": 0.9333,
+      "iid_cases": 30,
+      "unseen_composition_pass_rate": 1.0,
+      "unseen_composition_cases": 12,
+      "retention_eta_vs_A": 1.1111,
+      "ext_gen_token_reduction_rho": 1.0,
+      "external_calls": 0,
+      "external_prompt_tokens": 0,
+      "external_gen_tokens": 0,
+      "per_genre_pass_rate": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 1.0,
+        "sokoban_puzzle": 0.5,
+        "tactical_encounter": 1.0,
+        "unseen_composition": 1.0
+      }
+    },
+    "H_combined_cloud_disabled": {
+      "n_cases": 42,
+      "n_roots": 16,
+      "passed_cases": 42,
+      "strict_pass_rate": 1.0,
+      "root_mean_pass_rate": 1.0,
+      "root_ci95_low": 1.0,
+      "root_ci95_high": 1.0,
+      "iid_pass_rate": 1.0,
+      "iid_cases": 30,
+      "unseen_composition_pass_rate": 1.0,
+      "unseen_composition_cases": 12,
+      "retention_eta_vs_A": 1.1667,
+      "ext_gen_token_reduction_rho": 1.0,
+      "external_calls": 0,
+      "external_prompt_tokens": 0,
+      "external_gen_tokens": 0,
+      "per_genre_pass_rate": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 1.0,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0,
+        "unseen_composition": 1.0
+      }
+    },
+    "D_hybrid_deterministic": {
+      "n_cases": 42,
+      "n_roots": 16,
+      "passed_cases": 36,
+      "strict_pass_rate": 0.8571,
+      "root_mean_pass_rate": 0.89167,
+      "root_ci95_low": 0.81667,
+      "root_ci95_high": 0.9625,
+      "iid_pass_rate": 0.9333,
+      "iid_cases": 30,
+      "unseen_composition_pass_rate": 0.6667,
+      "unseen_composition_cases": 12,
+      "retention_eta_vs_A": 1.0,
+      "ext_gen_token_reduction_rho": 0.2358,
+      "external_calls": 16,
+      "external_prompt_tokens": 2984,
+      "external_gen_tokens": 20011,
+      "per_genre_pass_rate": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 0.8,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0,
+        "unseen_composition": 0.6667
+      }
+    },
+    "F_hybrid_microskill_escalate": {
+      "n_cases": 42,
+      "n_roots": 16,
+      "passed_cases": 42,
+      "strict_pass_rate": 1.0,
+      "root_mean_pass_rate": 1.0,
+      "root_ci95_low": 1.0,
+      "root_ci95_high": 1.0,
+      "iid_pass_rate": 1.0,
+      "iid_cases": 30,
+      "unseen_composition_pass_rate": 1.0,
+      "unseen_composition_cases": 12,
+      "retention_eta_vs_A": 1.1667,
+      "ext_gen_token_reduction_rho": 1.0,
+      "external_calls": 0,
+      "external_prompt_tokens": 0,
+      "external_gen_tokens": 0,
+      "per_genre_pass_rate": {
+        "economy_sim": 1.0,
+        "epistemic_dialogue": 1.0,
+        "hybrid_transfer": 1.0,
+        "qandil_dungeon": 1.0,
+        "sokoban_puzzle": 1.0,
+        "tactical_encounter": 1.0,
+        "unseen_composition": 1.0
+      }
+    }
+  },
+  "paired_root_comparisons": {
+    "H_combined_minus_A_inky": {
+      "n_roots": 16,
+      "mean": 0.10833,
+      "ci95": [
+        0.04167,
+        0.18333
+      ],
+      "pos": 6,
+      "neg": 0,
+      "ties": 10,
+      "sign_p": 0.03125,
+      "holm_sign_p": 0.09375
+    },
+    "H_learned_minus_A_inky": {
+      "n_roots": 16,
+      "mean": 0.04583,
+      "ci95": [
+        -0.08333,
+        0.1625
+      ],
+      "pos": 6,
+      "neg": 2,
+      "ties": 8,
+      "sign_p": 0.289062,
+      "holm_sign_p": 0.289062
+    },
+    "H_combined_minus_H_prev_qg03": {
+      "n_roots": 16,
+      "mean": 0.25833,
+      "ci95": [
+        0.125,
+        0.39375
+      ],
+      "pos": 8,
+      "neg": 0,
+      "ties": 8,
+      "sign_p": 0.007812,
+      "holm_sign_p": 0.03906
+    },
+    "H_learned_minus_C_bonsai": {
+      "n_roots": 16,
+      "mean": 0.27917,
+      "ci95": [
+        0.13958,
+        0.42292
+      ],
+      "pos": 8,
+      "neg": 0,
+      "ties": 8,
+      "sign_p": 0.007812,
+      "holm_sign_p": 0.03906
+    },
+    "F_hybrid_minus_A_inky": {
+      "n_roots": 16,
+      "mean": 0.10833,
+      "ci95": [
+        0.04167,
+        0.18333
+      ],
+      "pos": 6,
+      "neg": 0,
+      "ties": 10,
+      "sign_p": 0.03125,
+      "holm_sign_p": 0.09375
+    }
+  },
+  "compactification_frontier": [
+    {
+      "external_budget_pct": 100,
+      "external_token_cap": 26184,
+      "external_gen_tokens_used": 26184,
+      "external_calls_used": 42,
+      "strict_pass_rate": 1.0,
+      "retention_eta_vs_A": 1.1667,
+      "ext_gen_token_reduction_rho": 0.0
+    },
+    {
+      "external_budget_pct": 75,
+      "external_token_cap": 19638,
+      "external_gen_tokens_used": 0,
+      "external_calls_used": 0,
+      "strict_pass_rate": 1.0,
+      "retention_eta_vs_A": 1.1667,
+      "ext_gen_token_reduction_rho": 1.0
+    },
+    {
+      "external_budget_pct": 50,
+      "external_token_cap": 13092,
+      "external_gen_tokens_used": 0,
+      "external_calls_used": 0,
+      "strict_pass_rate": 1.0,
+      "retention_eta_vs_A": 1.1667,
+      "ext_gen_token_reduction_rho": 1.0
+    },
+    {
+      "external_budget_pct": 25,
+      "external_token_cap": 6546,
+      "external_gen_tokens_used": 0,
+      "external_calls_used": 0,
+      "strict_pass_rate": 1.0,
+      "retention_eta_vs_A": 1.1667,
+      "ext_gen_token_reduction_rho": 1.0
+    },
+    {
+      "external_budget_pct": 10,
+      "external_token_cap": 2618,
+      "external_gen_tokens_used": 0,
+      "external_calls_used": 0,
+      "strict_pass_rate": 1.0,
+      "retention_eta_vs_A": 1.1667,
+      "ext_gen_token_reduction_rho": 1.0
+    },
+    {
+      "external_budget_pct": 0,
+      "external_token_cap": 0,
+      "external_gen_tokens_used": 0,
+      "external_calls_used": 0,
+      "strict_pass_rate": 1.0,
+      "retention_eta_vs_A": 1.1667,
+      "ext_gen_token_reduction_rho": 1.0
+    }
+  ],
+  "promotion_criteria_check": {
+    "cloud_disabled_retention_ge_95pct": true,
+    "cloud_disabled_strict_acc_ge_90pct": true,
+    "pure_learned_microskill_strict_acc": 0.9524,
+    "pure_learned_microskill_retention_eta": 1.1111,
+    "five_transfer_genres_preserved": {
+      "sokoban_puzzle": 1.0,
+      "epistemic_dialogue": 1.0,
+      "economy_sim": 1.0,
+      "tactical_encounter": 1.0,
+      "hybrid_transfer": 1.0
+    },
+    "zero_regressions_vs_A_on_all_cases": true
+  }
+}

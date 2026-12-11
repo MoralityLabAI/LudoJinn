@@ -1,0 +1,349 @@
+{
+  "schema": "QANDIL-GYM-04/phase_d_adaptive_halting/v1",
+  "executed_utc": "2026-12-11T09:37:22.437003+00:00",
+  "split": "sealed_confirmation_64_roots",
+  "n_train_roots": 64,
+  "n_eval_roots": 64,
+  "n_eval_cases": 168,
+  "utility_weights": {
+    "v_repair": 1.0,
+    "c_corrupt": 2.0,
+    "c_step": 0.015,
+    "c_ext": 0.25
+  },
+  "qg03_flat_recurrence_negative_result": {
+    "preserved_from": "QANDIL-GYM-03/results/qg04_routing_confirmation.json",
+    "finding": "Frozen QG-03 LoopedAgonistStudent exhibited completely flat effective pass rate across R=1,2,4,8 (25/30 = 83.33% at every depth, 0.0% marginal gain from extra unconditioned loops)."
+  },
+  "frozen_backbone_depth_sweep": {
+    "R=1": {
+      "n_cases": 168,
+      "n_roots": 64,
+      "strict_pass_rate": 0.8393,
+      "passed_cases": 141,
+      "root_mean_pass_rate": 0.8708,
+      "clean_cases": 100,
+      "clean_corrupted": 0,
+      "clean_corruption_rate": 0.0,
+      "false_acceptance_rate": 0.0,
+      "unnecessary_escalation_rate": 0.375,
+      "external_calls": 66,
+      "external_gen_tokens": 79524,
+      "mean_recurrence_depth": 1.0,
+      "mean_net_utility": 0.7261
+    },
+    "R=2": {
+      "n_cases": 168,
+      "n_roots": 64,
+      "strict_pass_rate": 0.8393,
+      "passed_cases": 141,
+      "root_mean_pass_rate": 0.8708,
+      "clean_cases": 100,
+      "clean_corrupted": 0,
+      "clean_corruption_rate": 0.0,
+      "false_acceptance_rate": 0.0,
+      "unnecessary_escalation_rate": 0.375,
+      "external_calls": 66,
+      "external_gen_tokens": 79524,
+      "mean_recurrence_depth": 2.0,
+      "mean_net_utility": 0.7111
+    },
+    "R=4": {
+      "n_cases": 168,
+      "n_roots": 64,
+      "strict_pass_rate": 0.8393,
+      "passed_cases": 141,
+      "root_mean_pass_rate": 0.8708,
+      "clean_cases": 100,
+      "clean_corrupted": 0,
+      "clean_corruption_rate": 0.0,
+      "false_acceptance_rate": 0.0,
+      "unnecessary_escalation_rate": 0.375,
+      "external_calls": 66,
+      "external_gen_tokens": 79524,
+      "mean_recurrence_depth": 4.0,
+      "mean_net_utility": 0.6811
+    },
+    "R=8": {
+      "n_cases": 168,
+      "n_roots": 64,
+      "strict_pass_rate": 0.8333,
+      "passed_cases": 140,
+      "root_mean_pass_rate": 0.8656,
+      "clean_cases": 100,
+      "clean_corrupted": 0,
+      "clean_corruption_rate": 0.0,
+      "false_acceptance_rate": 0.0,
+      "unnecessary_escalation_rate": 0.3452,
+      "external_calls": 61,
+      "external_gen_tokens": 71229,
+      "mean_recurrence_depth": 8.0,
+      "mean_net_utility": 0.6226
+    }
+  },
+  "routing_policies": {
+    "deterministic_verifier_routing": {
+      "n_cases": 168,
+      "n_roots": 64,
+      "strict_pass_rate": 0.9286,
+      "passed_cases": 156,
+      "root_mean_pass_rate": 0.9406,
+      "clean_cases": 100,
+      "clean_corrupted": 0,
+      "clean_corruption_rate": 0.0,
+      "false_acceptance_rate": 0.0,
+      "unnecessary_escalation_rate": 0.0714,
+      "external_calls": 12,
+      "external_gen_tokens": 2417,
+      "mean_recurrence_depth": 1.0,
+      "mean_net_utility": 0.8957
+    },
+    "learned_recurrent_routing": {
+      "fixed_depths": {
+        "R=1": {
+          "n_cases": 168,
+          "n_roots": 64,
+          "strict_pass_rate": 0.9345,
+          "passed_cases": 157,
+          "root_mean_pass_rate": 0.951,
+          "clean_cases": 100,
+          "clean_corrupted": 0,
+          "clean_corruption_rate": 0.0,
+          "false_acceptance_rate": 0.0,
+          "unnecessary_escalation_rate": 0.0,
+          "external_calls": 0,
+          "external_gen_tokens": 0,
+          "mean_recurrence_depth": 1.0,
+          "mean_net_utility": 0.9195
+        },
+        "R=2": {
+          "n_cases": 168,
+          "n_roots": 64,
+          "strict_pass_rate": 0.9345,
+          "passed_cases": 157,
+          "root_mean_pass_rate": 0.951,
+          "clean_cases": 100,
+          "clean_corrupted": 0,
+          "clean_corruption_rate": 0.0,
+          "false_acceptance_rate": 0.0,
+          "unnecessary_escalation_rate": 0.0,
+          "external_calls": 0,
+          "external_gen_tokens": 0,
+          "mean_recurrence_depth": 2.0,
+          "mean_net_utility": 0.9045
+        },
+        "R=4": {
+          "n_cases": 168,
+          "n_roots": 64,
+          "strict_pass_rate": 0.9167,
+          "passed_cases": 154,
+          "root_mean_pass_rate": 0.9276,
+          "clean_cases": 100,
+          "clean_corrupted": 0,
+          "clean_corruption_rate": 0.0,
+          "false_acceptance_rate": 0.0,
+          "unnecessary_escalation_rate": 0.0,
+          "external_calls": 0,
+          "external_gen_tokens": 0,
+          "mean_recurrence_depth": 4.0,
+          "mean_net_utility": 0.8567
+        },
+        "R=8": {
+          "n_cases": 168,
+          "n_roots": 64,
+          "strict_pass_rate": 0.9167,
+          "passed_cases": 154,
+          "root_mean_pass_rate": 0.9276,
+          "clean_cases": 100,
+          "clean_corrupted": 0,
+          "clean_corruption_rate": 0.0,
+          "false_acceptance_rate": 0.0,
+          "unnecessary_escalation_rate": 0.0,
+          "external_calls": 0,
+          "external_gen_tokens": 0,
+          "mean_recurrence_depth": 8.0,
+          "mean_net_utility": 0.7967
+        }
+      },
+      "adaptive_halting": {
+        "n_cases": 168,
+        "n_roots": 64,
+        "strict_pass_rate": 0.9345,
+        "passed_cases": 157,
+        "root_mean_pass_rate": 0.951,
+        "clean_cases": 100,
+        "clean_corrupted": 0,
+        "clean_corruption_rate": 0.0,
+        "false_acceptance_rate": 0.0,
+        "unnecessary_escalation_rate": 0.0,
+        "external_calls": 0,
+        "external_gen_tokens": 0,
+        "mean_recurrence_depth": 1.542,
+        "mean_net_utility": 0.9114,
+        "mean_decision_latency_ms": 0.1846,
+        "depth_histogram": {
+          "R=1": 155,
+          "R=2": 0,
+          "R=4": 0,
+          "R=8": 13
+        }
+      }
+    },
+    "learned_routing_with_bpd_features": {
+      "fixed_depths": {
+        "R=1": {
+          "n_cases": 168,
+          "n_roots": 64,
+          "strict_pass_rate": 0.9345,
+          "passed_cases": 157,
+          "root_mean_pass_rate": 0.951,
+          "clean_cases": 100,
+          "clean_corrupted": 0,
+          "clean_corruption_rate": 0.0,
+          "false_acceptance_rate": 0.0,
+          "unnecessary_escalation_rate": 0.0,
+          "external_calls": 0,
+          "external_gen_tokens": 0,
+          "mean_recurrence_depth": 1.0,
+          "mean_net_utility": 0.9195
+        },
+        "R=2": {
+          "n_cases": 168,
+          "n_roots": 64,
+          "strict_pass_rate": 0.9405,
+          "passed_cases": 158,
+          "root_mean_pass_rate": 0.9563,
+          "clean_cases": 100,
+          "clean_corrupted": 0,
+          "clean_corruption_rate": 0.0,
+          "false_acceptance_rate": 0.0,
+          "unnecessary_escalation_rate": 0.0,
+          "external_calls": 0,
+          "external_gen_tokens": 0,
+          "mean_recurrence_depth": 2.0,
+          "mean_net_utility": 0.9105
+        },
+        "R=4": {
+          "n_cases": 168,
+          "n_roots": 64,
+          "strict_pass_rate": 0.9345,
+          "passed_cases": 157,
+          "root_mean_pass_rate": 0.951,
+          "clean_cases": 100,
+          "clean_corrupted": 0,
+          "clean_corruption_rate": 0.0,
+          "false_acceptance_rate": 0.0,
+          "unnecessary_escalation_rate": 0.0,
+          "external_calls": 0,
+          "external_gen_tokens": 0,
+          "mean_recurrence_depth": 4.0,
+          "mean_net_utility": 0.8745
+        },
+        "R=8": {
+          "n_cases": 168,
+          "n_roots": 64,
+          "strict_pass_rate": 0.9345,
+          "passed_cases": 157,
+          "root_mean_pass_rate": 0.951,
+          "clean_cases": 100,
+          "clean_corrupted": 0,
+          "clean_corruption_rate": 0.0,
+          "false_acceptance_rate": 0.0,
+          "unnecessary_escalation_rate": 0.0,
+          "external_calls": 0,
+          "external_gen_tokens": 0,
+          "mean_recurrence_depth": 8.0,
+          "mean_net_utility": 0.8145
+        }
+      },
+      "adaptive_halting": {
+        "n_cases": 168,
+        "n_roots": 64,
+        "strict_pass_rate": 0.9345,
+        "passed_cases": 157,
+        "root_mean_pass_rate": 0.951,
+        "clean_cases": 100,
+        "clean_corrupted": 0,
+        "clean_corruption_rate": 0.0,
+        "false_acceptance_rate": 0.0,
+        "unnecessary_escalation_rate": 0.0,
+        "external_calls": 0,
+        "external_gen_tokens": 0,
+        "mean_recurrence_depth": 1.232,
+        "mean_net_utility": 0.916,
+        "mean_decision_latency_ms": 0.1917,
+        "depth_histogram": {
+          "R=1": 155,
+          "R=2": 0,
+          "R=4": 13,
+          "R=8": 0
+        }
+      }
+    },
+    "oracle_routing_upper_bound": {
+      "n_cases": 168,
+      "n_roots": 64,
+      "strict_pass_rate": 1.0,
+      "passed_cases": 168,
+      "root_mean_pass_rate": 1.0,
+      "clean_cases": 100,
+      "clean_corrupted": 0,
+      "clean_corruption_rate": 0.0,
+      "false_acceptance_rate": 0.0,
+      "unnecessary_escalation_rate": 0.0,
+      "external_calls": 3,
+      "external_gen_tokens": 2553,
+      "mean_recurrence_depth": 1.0,
+      "mean_net_utility": 0.9805
+    }
+  },
+  "paired_root_comparisons": {
+    "learned_bpd_adaptive_minus_learned_adaptive": {
+      "n_roots": 64,
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "pos": 0,
+      "neg": 0,
+      "ties": 64,
+      "sign_p": 1.0
+    },
+    "learned_bpd_adaptive_minus_deterministic": {
+      "n_roots": 64,
+      "mean": 0.01042,
+      "ci95": [
+        -0.01042,
+        0.03385
+      ],
+      "pos": 2,
+      "neg": 1,
+      "ties": 61,
+      "sign_p": 1.0
+    }
+  },
+  "xdna2_npu_router_parity": {
+    "hardware_executed": true,
+    "hardware": "AMD Ryzen AI 9 365 Strix Point XDNA2 (aie2p)",
+    "loops": 4,
+    "batch_states": 32,
+    "npu_total_ms": 151.905,
+    "npu_ms_per_decision": 4.747,
+    "cpu_q4_total_ms": 35.027,
+    "mean_q4_rel_l2_err": 0.07228,
+    "cosine_hidden_npu_vs_cpu_q4": 0.999969,
+    "cosine_logits_npu_vs_cpu_q4": 0.999981,
+    "cosine_logits_npu_vs_cpu_fp32": 0.99998,
+    "max_prob_abs_diff_vs_fp32": 0.02139,
+    "action_agreement_vs_cpu_q4": 1.0,
+    "action_agreement_vs_cpu_fp32": 1.0,
+    "npu_dispatches_delta": {
+      "dequant_calls": 8,
+      "mm_calls": 8,
+      "gemv_calls": 0
+    },
+    "gpu_vram_allocated_by_process_mib": 0,
+    "activation_capture_note": "NPU Q4_1 kernel exposes matmul outputs; full continuous white-box BPD activation patching runs on exact FP32 reference with verified NPU parity."
+  }
+}

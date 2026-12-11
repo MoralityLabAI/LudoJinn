@@ -1,0 +1,106 @@
+{
+  "schema": "QANDIL-GYM-04/hardware_batching_receipt/v1",
+  "executed_utc": "2026-12-11T09:15:13.548788+00:00",
+  "vramorama": {
+    "available": false,
+    "note": "Command '['vramorama', 'status']' returned non-zero exit status 2."
+  },
+  "splits": {
+    "train": {
+      "split": "train",
+      "n_contracts": 161,
+      "n_uncached_live": 0,
+      "device_mode": "rtx5080_ngl99_np8",
+      "n_parallel": 8,
+      "batch_wall_s": 0.131,
+      "amortized_s_per_contract": 0.001,
+      "total_local_gen_tokens": 9261,
+      "amortized_tokens_per_s": 70694.66,
+      "individual_request_wall_s_mean": 11.992,
+      "individual_request_wall_s_p50": 9.449,
+      "individual_request_wall_s_p95": 22.104,
+      "gpu_before": {
+        "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+        "vram_used_mib": 9017.0,
+        "vram_total_mib": 16303.0,
+        "gpu_util_pct": 100.0,
+        "power_draw_w": 19.68,
+        "enforced_power_limit_w": 15.0,
+        "pstate": "P8"
+      },
+      "gpu_after": {
+        "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+        "vram_used_mib": 9017.0,
+        "vram_total_mib": 16303.0,
+        "gpu_util_pct": 100.0,
+        "power_draw_w": 20.36,
+        "enforced_power_limit_w": 15.0,
+        "pstate": "P8"
+      }
+    },
+    "dev": {
+      "split": "dev",
+      "n_contracts": 42,
+      "n_uncached_live": 0,
+      "device_mode": "rtx5080_ngl99_np8",
+      "n_parallel": 8,
+      "batch_wall_s": 0.047,
+      "amortized_s_per_contract": 0.001,
+      "total_local_gen_tokens": 2296,
+      "amortized_tokens_per_s": 48851.06,
+      "individual_request_wall_s_mean": 9.954,
+      "individual_request_wall_s_p50": 9.212,
+      "individual_request_wall_s_p95": 16.707,
+      "gpu_before": {
+        "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+        "vram_used_mib": 9017.0,
+        "vram_total_mib": 16303.0,
+        "gpu_util_pct": 100.0,
+        "power_draw_w": 20.7,
+        "enforced_power_limit_w": 15.0,
+        "pstate": "P8"
+      },
+      "gpu_after": {
+        "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+        "vram_used_mib": 9017.0,
+        "vram_total_mib": 16303.0,
+        "gpu_util_pct": 100.0,
+        "power_draw_w": 20.71,
+        "enforced_power_limit_w": 15.0,
+        "pstate": "P8"
+      }
+    },
+    "confirmation": {
+      "split": "confirmation",
+      "n_contracts": 168,
+      "n_uncached_live": 168,
+      "device_mode": "rtx5080_ngl99_np8",
+      "n_parallel": 8,
+      "batch_wall_s": 1077.321,
+      "amortized_s_per_contract": 6.413,
+      "total_local_gen_tokens": 8755,
+      "amortized_tokens_per_s": 8.13,
+      "individual_request_wall_s_mean": 51.091,
+      "individual_request_wall_s_p50": 10.872,
+      "individual_request_wall_s_p95": 334.694,
+      "gpu_before": {
+        "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+        "vram_used_mib": 9017.0,
+        "vram_total_mib": 16303.0,
+        "gpu_util_pct": 100.0,
+        "power_draw_w": 20.47,
+        "enforced_power_limit_w": 15.0,
+        "pstate": "P8"
+      },
+      "gpu_after": {
+        "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+        "vram_used_mib": 9877.0,
+        "vram_total_mib": 16303.0,
+        "gpu_util_pct": 98.0,
+        "power_draw_w": 79.75,
+        "enforced_power_limit_w": 80.0,
+        "pstate": "P4"
+      }
+    }
+  }
+}

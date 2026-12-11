@@ -1,0 +1,137 @@
+{
+  "schema": "QANDIL-GYM-04/phase_a_residual_analysis/v1",
+  "executed_utc": "2026-12-11T08:39:45.374274+00:00",
+  "reproduced_qg03_arms": {
+    "A_inky_alone": {
+      "capability_pass_rate": 0.9667,
+      "passed_cases": 29,
+      "total_cases": 30,
+      "retention_eta_vs_A": 1.0,
+      "ext_gen_token_reduction_rho": 0.0,
+      "external_gen_tokens": 20094
+    },
+    "F_hybrid_distilled_pocket_goblin": {
+      "capability_pass_rate": 0.9667,
+      "passed_cases": 29,
+      "total_cases": 30,
+      "retention_eta_vs_A": 1.0,
+      "ext_gen_token_reduction_rho": 0.5069,
+      "external_gen_tokens": 9908
+    },
+    "G_hybrid_bpd_causal_repair": {
+      "capability_pass_rate": 0.9667,
+      "passed_cases": 29,
+      "total_cases": 30,
+      "retention_eta_vs_A": 1.0,
+      "ext_gen_token_reduction_rho": 0.5069,
+      "external_gen_tokens": 9908
+    },
+    "H_fully_local_cloud_disabled": {
+      "capability_pass_rate": 0.8667,
+      "passed_cases": 26,
+      "total_cases": 30,
+      "retention_eta_vs_A": 0.8966,
+      "ext_gen_token_reduction_rho": 1.0,
+      "external_gen_tokens": 0
+    }
+  },
+  "residual_failure_summary": {
+    "count": 4,
+    "root_causes": [
+      "art_sprite: off-by-1 row widths (11 vs 12 chars), missing required palette keys (T/G/S), ink density < 0.25",
+      "balance_math: exact integer exponentiation slips in 1-(1-p)^n (169/512 vs 387/512; 621/625 vs 369/625), missing denominator in EV, and insufficient weapon_dmg"
+    ]
+  },
+  "pilot": {
+    "schema": "QANDIL-GYM-04/phase_a_pilot/v1",
+    "executed_utc": "2026-12-11T08:39:45.374274+00:00",
+    "diagnostic_only_note": "Evaluates QG-03 confirmation failures strictly for Phase A diagnostics; fresh 64/16/64 roots are used for all QG-04 evaluation.",
+    "sprite_microskill_params": 15860,
+    "math_microskill_params": 15860,
+    "residual_failures_analyzed": 4,
+    "learned_microskill_recovered": 4,
+    "deterministic_constructive_recovered": 4,
+    "combined_recovered": 4,
+    "clean_diagnostic_cases_checked": 0,
+    "clean_cases_corrupted": 0,
+    "projected_armH_on_qg03_diag": "30/30 (learned only)",
+    "cases": [
+      {
+        "case_id": "qg03_conf_qand_01__balance_math",
+        "contract_kind": "balance_math",
+        "original_armH_valid": false,
+        "original_armA_teacher_valid": true,
+        "original_failures": [
+          "wrong_at_least_one_fraction",
+          "insufficient_total_damage",
+          "wrong_expected_gold_fraction"
+        ],
+        "learned_predicted_ops": [
+          "recompute_alo_fraction",
+          "recompute_ev_fraction",
+          "solve_stamina_dmg_feasible"
+        ],
+        "learned_apply_prob": 1.0,
+        "learned_microskill_passed": true,
+        "deterministic_constructive_passed": true,
+        "combined_passed": true,
+        "learned_latency_ms": 0.4528
+      },
+      {
+        "case_id": "qg03_conf_qand_01__art_sprite",
+        "contract_kind": "art_sprite",
+        "original_armH_valid": false,
+        "original_armA_teacher_valid": true,
+        "original_failures": [
+          "wrong_sprite_dimensions"
+        ],
+        "learned_predicted_ops": [
+          "normalize_dims",
+          "expand_silhouette",
+          "inject_palette_keys"
+        ],
+        "learned_apply_prob": 1.0,
+        "learned_microskill_passed": true,
+        "deterministic_constructive_passed": true,
+        "combined_passed": true,
+        "learned_latency_ms": 0.2036
+      },
+      {
+        "case_id": "qg03_conf_qand_02__balance_math",
+        "contract_kind": "balance_math",
+        "original_armH_valid": false,
+        "original_armA_teacher_valid": true,
+        "original_failures": [
+          "wrong_at_least_one_fraction"
+        ],
+        "learned_predicted_ops": [
+          "recompute_alo_fraction"
+        ],
+        "learned_apply_prob": 0.9957,
+        "learned_microskill_passed": true,
+        "deterministic_constructive_passed": true,
+        "combined_passed": true,
+        "learned_latency_ms": 0.1431
+      },
+      {
+        "case_id": "qg03_conf_qand_02__art_sprite",
+        "contract_kind": "art_sprite",
+        "original_armH_valid": false,
+        "original_armA_teacher_valid": false,
+        "original_failures": [
+          "wrong_sprite_dimensions"
+        ],
+        "learned_predicted_ops": [
+          "normalize_dims",
+          "expand_silhouette",
+          "inject_palette_keys"
+        ],
+        "learned_apply_prob": 1.0,
+        "learned_microskill_passed": true,
+        "deterministic_constructive_passed": true,
+        "combined_passed": true,
+        "learned_latency_ms": 0.1406
+      }
+    ]
+  }
+}

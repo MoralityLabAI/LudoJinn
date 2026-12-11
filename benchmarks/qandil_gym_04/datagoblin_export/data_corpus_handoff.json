@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "handoff_id": "qandil-gym-04-microskills-v1",
+  "policy_version": "qandil-gym-04-policy-v1",
+  "policy_hash": "c2c8579b86a06fb094a985346010fbf49d1f30c75a4ec53c8586e42b95d5d87e",
+  "source_dataset_manifest_sha256": "da5dfbaafbf2619d35930a3f0247af238a75fa9a076acf21d152772fd4152130",
+  "sorter_evaluation_hash": "9f959277868aad3d0ec0498492c33a466f826510bc40c3230c1d71bb0ad23ad4",
+  "sorter_output_is_authority": false,
+  "released_lanes": {
+    "microskill_repair_train": {
+      "path": "qandil_gym_04_microskill_train_lane.jsonl",
+      "sha256": "da5dfbaafbf2619d35930a3f0247af238a75fa9a076acf21d152772fd4152130",
+      "record_count": 472,
+      "roots_count": 64,
+      "training_rights": "first_party_permissible"
+    },
+    "microskill_interface_spec": {
+      "path": "microskill_interface.json",
+      "sha256": "682c7c315ac5665ce74bcbd398b776ccb7deb059496695743cc2017bb2ab911f",
+      "skills_count": 6
+    }
+  },
+  "evaluation_item_count": 64,
+  "evaluation_commitment_hash": "f5c6bb19224cb142dd3637d3d9df6202976544b5e928a613bc1bea398aa9172c",
+  "evaluation_items_exported_to_training": false,
+  "raw_content_in_manifest": false,
+  "dedup_audit": "root_disjoint_verified:0_overlap_across_64_train_and_64_sealed_confirm_roots",
+  "deletion_audit": "zero_confirmation_rows_present_verified_by_runtime_guard",
+  "larger_model_training_permitted": false,
+  "next_gate": "datagoblin_agonist_admission_review"
+}

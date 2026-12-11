@@ -1,0 +1,106 @@
+{
+  "schema": "QANDIL-GYM-04/evaluator_v4_mutations/v1",
+  "executed_utc": "2026-12-11T09:01:34.126230+00:00",
+  "clean_v4_fixture_pass": true,
+  "clean_v4_fixture_core_100": 99.0,
+  "clean_v4_fixture_checks": {
+    "boot_zero_errors": true,
+    "canvas_nonblank_rich": true,
+    "data_wired_200": true,
+    "asset_provenance_counterfactual": true,
+    "visual_usability_and_room_scaling": true,
+    "responsive_viewport_layout": true,
+    "progression_boot_integrity": true,
+    "movement_and_action_responsive": true,
+    "live_return_door_cooldown": true,
+    "full_browser_progression": true,
+    "save_load_after_intermediate_objective": true,
+    "deterministic_seeded_replay": true,
+    "raf_smooth_60fps": true
+  },
+  "clean_v4_room_scaling": {
+    "coverage_ratio": 1.0,
+    "width_span_ratio": 1.0,
+    "height_span_ratio": 1.0,
+    "distinct_playfield_colors": 9,
+    "tl_colors": 7,
+    "br_colors": 4,
+    "room_scaling_ok": true
+  },
+  "inherited_v3_mutations_killed": "24/24",
+  "new_v4_mutations_killed": "8/8",
+  "total_mutations_killed": 32,
+  "total_mutations": 32,
+  "overall_kill_rate": 1.0,
+  "new_v4_mutation_details": [
+    {
+      "mutation_id": "mut_25_quadrant_shrunk_room_tile16",
+      "category": "chrome_v4_runtime",
+      "expected_failed_check": "visual_usability_and_room_scaling",
+      "killed": true,
+      "core_v4_100": 94.0,
+      "failed_checks": [
+        "visual_usability_and_room_scaling"
+      ]
+    },
+    {
+      "mutation_id": "mut_26_exit_cooldown_missing_zero",
+      "category": "chrome_v4_runtime",
+      "expected_failed_check": "live_return_door_cooldown",
+      "killed": true,
+      "core_v4_100": 95.0,
+      "failed_checks": [
+        "live_return_door_cooldown"
+      ]
+    },
+    {
+      "mutation_id": "mut_27_save_discards_intermediate_objective",
+      "category": "chrome_v4_runtime",
+      "expected_failed_check": "save_load_after_intermediate_objective",
+      "killed": true,
+      "core_v4_100": 95.0,
+      "failed_checks": [
+        "save_load_after_intermediate_objective"
+      ]
+    },
+    {
+      "mutation_id": "mut_28_responsive_viewport_overflow",
+      "category": "chrome_v4_runtime",
+      "expected_failed_check": "responsive_viewport_layout",
+      "killed": true,
+      "core_v4_100": 91.0,
+      "failed_checks": [
+        "visual_usability_and_room_scaling",
+        "responsive_viewport_layout"
+      ]
+    },
+    {
+      "mutation_id": "mut_29_sokoban_corner_deadlock",
+      "category": "genre_sokoban",
+      "expected_failed_check": "sokoban_solvable",
+      "killed": true,
+      "notes": "invalid geometry"
+    },
+    {
+      "mutation_id": "mut_30_epistemic_unobtainable_clue",
+      "category": "genre_epistemic",
+      "expected_failed_check": "epistemic_solvable",
+      "killed": true,
+      "notes": "exhausted_unreachable"
+    },
+    {
+      "mutation_id": "mut_31_economy_impossible_target",
+      "category": "genre_economy",
+      "expected_failed_check": "economy_solvable",
+      "killed": true,
+      "notes": "exhausted_unreachable"
+    },
+    {
+      "mutation_id": "mut_32_tactical_impossible_boss_hp",
+      "category": "genre_tactical",
+      "expected_failed_check": "tactical_solvable",
+      "killed": true,
+      "notes": "exhausted_unreachable"
+    }
+  ]
+}

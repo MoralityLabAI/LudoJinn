@@ -1,0 +1,1153 @@
+{
+  "schema": "QANDIL-GYM-04/phase_f_local_6genre_games/v1",
+  "executed_utc": "2026-12-11T10:22:15.256177+00:00",
+  "cloud_disabled": true,
+  "external_tokens_total": 0,
+  "game_code_provenance": "100pct_local_bonsai_agent_generated",
+  "genres_tested": 6,
+  "stage1_mean_generated_contract_accuracy": 0.9167,
+  "stage2_complete_games_passed_v4": 0,
+  "stage2_complete_game_pass_rate": 0.0,
+  "stage2_mean_core_v4_100": 57.84,
+  "total_local_gen_tokens": 13408,
+  "per_genre_results": [
+    {
+      "root_id": "qg04_dev_qand_01",
+      "genre": "qandil_dungeon",
+      "title": "Qandil: Courtyard of the Astrolabe",
+      "cloud_disabled": true,
+      "external_tokens": 0,
+      "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+      "stage1_generated_contract_accuracy": 1.0,
+      "stage1_contracts": [
+        {
+          "case_id": "qg04_dev_qand_01__balance_math",
+          "contract_kind": "balance_math",
+          "initial_passed": false,
+          "final_passed": true,
+          "repaired_by": "local_microskill"
+        },
+        {
+          "case_id": "qg04_dev_qand_01__debugging_cooldown",
+          "contract_kind": "debugging_cooldown",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        },
+        {
+          "case_id": "qg04_dev_qand_01__art_sprite",
+          "contract_kind": "art_sprite",
+          "initial_passed": false,
+          "final_passed": true,
+          "repaired_by": "local_microskill"
+        },
+        {
+          "case_id": "qg04_dev_qand_01__character",
+          "contract_kind": "character",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        },
+        {
+          "case_id": "qg04_dev_qand_01__encounter_sweepweave",
+          "contract_kind": "encounter_sweepweave",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        }
+      ],
+      "stage1_local_gen_tokens": 338,
+      "stage2_complete_game_v4_pass": false,
+      "stage2_complete_game_v4_core_100": 52.07,
+      "stage2_local_calls": 3,
+      "stage2_local_gen_tokens": 276,
+      "attempts": [
+        {
+          "attempt": 1,
+          "core_v4_100": 52.07,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [],
+          "http_errors": [
+            "HTTP 404: http://127.0.0.1:55743/src/engine.js",
+            "HTTP 404: http://127.0.0.1:55743/src/engine.js"
+          ],
+          "backend_error": "timed out",
+          "local_gen_tokens": 0,
+          "wall_s": 420.012
+        },
+        {
+          "attempt": 2,
+          "core_v4_100": 52.07,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [],
+          "http_errors": [
+            "HTTP 404: http://127.0.0.1:63980/src/engine.js",
+            "HTTP 404: http://127.0.0.1:63980/src/engine.js",
+            "HTTP 404: http://127.0.0.1:63980/src/engine.js"
+          ],
+          "backend_error": "timed out",
+          "local_gen_tokens": 0,
+          "wall_s": 420.016
+        }
+      ],
+      "playtest_url": "http://127.0.0.1:18795/play/qg04_qandil_dungeon/index.html",
+      "final_eval_v4": {
+        "evaluator_version": "QANDIL-GYM-04/eval/v4",
+        "evaluator_provenance": "human_authored_benchmark_infrastructure",
+        "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+        "evaluated_utc": "2026-12-11T10:18:46.275936+00:00",
+        "genre": "qandil_dungeon",
+        "core_v4_100": 52.07,
+        "all_v4_tracks_pass": false,
+        "tracks": {
+          "A_chrome_v4_45": {
+            "pass": false,
+            "score": 7.0,
+            "max_score": 45.0,
+            "checks": {
+              "boot_zero_errors": false,
+              "canvas_nonblank_rich": true,
+              "data_wired_200": false,
+              "asset_provenance_counterfactual": false,
+              "visual_usability_and_room_scaling": false,
+              "responsive_viewport_layout": true,
+              "progression_boot_integrity": false,
+              "movement_and_action_responsive": false,
+              "live_return_door_cooldown": false,
+              "full_browser_progression": false,
+              "save_load_after_intermediate_objective": false,
+              "deterministic_seeded_replay": false,
+              "raf_smooth_60fps": true
+            },
+            "hud_metrics": {
+              "hud_contrast_ok": false,
+              "top_band_contrast": 1.0,
+              "sub_band_contrast": 1.0,
+              "top_band_bg_lum": 0.007,
+              "sub_band_bg_lum": 0.007,
+              "unbacked_pale_hud": false
+            },
+            "room_scaling_metrics": {
+              "coverage_ratio": 0.0,
+              "width_span_ratio": 0.0,
+              "height_span_ratio": 0.0,
+              "distinct_playfield_colors": 1,
+              "tl_colors": 1,
+              "br_colors": 1,
+              "room_scaling_ok": false
+            },
+            "door_cooldown_details": {
+              "target_room": "oasis_hall",
+              "entered": "no_hook",
+              "cooldown_after_enter": 0,
+              "room_after_hold": null,
+              "room_after_return": null
+            },
+            "responsive_compact_rect": {
+              "x": 62,
+              "y": 6,
+              "w": 516,
+              "h": 388,
+              "right": 578,
+              "bottom": 394
+            },
+            "movement_pixel_diff": 0.0,
+            "action_pixel_diff": 0.0,
+            "raf_p95_ms": 16.7,
+            "js_errors": [],
+            "http_errors": [
+              "HTTP 404: http://127.0.0.1:63980/src/engine.js",
+              "HTTP 404: http://127.0.0.1:63980/src/engine.js",
+              "HTTP 404: http://127.0.0.1:63980/src/engine.js"
+            ],
+            "fetched_data_files": []
+          },
+          "B_contracts_25": {
+            "pass": false,
+            "score": 16.67,
+            "max_score": 25.0,
+            "raw_v2": {
+              "score": 24.0,
+              "max_score": 36.0,
+              "passed_count": 4,
+              "total_tracks": 6,
+              "details": {
+                "art_assets": {
+                  "passed": 0,
+                  "total": 1,
+                  "ok": false
+                },
+                "character_design": {
+                  "passed": 1,
+                  "total": 1,
+                  "ok": true
+                },
+                "game_writing_sweepweave": {
+                  "passed": 1,
+                  "total": 1,
+                  "sweepweave_exported": 1,
+                  "ok": true
+                },
+                "game_design_humanities": {
+                  "passed": 1,
+                  "total": 1,
+                  "ok": true
+                },
+                "game_design_math": {
+                  "passed": 0,
+                  "total": 0,
+                  "ok": false
+                },
+                "debugging": {
+                  "ok": true
+                }
+              },
+              "issues": [
+                "sprites.json parse error: list indices must be integers or slices, not str"
+              ]
+            }
+          },
+          "C_solver_world_20": {
+            "pass": true,
+            "score": 20.0,
+            "max_score": 20.0,
+            "invariants_verified": {
+              "has_rooms": true,
+              "valid_grids": true,
+              "start_walkable": true,
+              "start_not_exit": true,
+              "interior_geometry_rich": true,
+              "secret_tiles_match_grid": true,
+              "exits_land_walkable": true,
+              "no_exit_pingpong": true,
+              "return_doors_bidirectional": true,
+              "all_rooms_reachable": true,
+              "all_blades_obtainable": true,
+              "all_secrets_reachable": true,
+              "all_bosses_defeatable": true
+            },
+            "failures": [],
+            "notes": "solved",
+            "solution_steps": 12
+          },
+          "D_cohesion_tamper_10": {
+            "pass": true,
+            "score": 8.4,
+            "max_score": 10.0,
+            "anti_tamper_ok": true,
+            "tamper_issues": []
+          }
+        }
+      }
+    },
+    {
+      "root_id": "qg04_dev_soko_01",
+      "genre": "sokoban_puzzle",
+      "title": "Girih Vault Puzzle #01",
+      "cloud_disabled": true,
+      "external_tokens": 0,
+      "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+      "stage1_generated_contract_accuracy": 0.5,
+      "stage1_contracts": [
+        {
+          "case_id": "qg04_dev_soko_01__genre_logic",
+          "contract_kind": "genre_logic",
+          "initial_passed": false,
+          "final_passed": false,
+          "repaired_by": "none"
+        },
+        {
+          "case_id": "qg04_dev_soko_01__debugging_cooldown",
+          "contract_kind": "debugging_cooldown",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        }
+      ],
+      "stage1_local_gen_tokens": 98,
+      "stage2_complete_game_v4_pass": false,
+      "stage2_complete_game_v4_core_100": 52.0,
+      "stage2_local_calls": 3,
+      "stage2_local_gen_tokens": 266,
+      "attempts": [
+        {
+          "attempt": 1,
+          "core_v4_100": 52.0,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [],
+          "http_errors": [
+            "HTTP 404: http://127.0.0.1:54970/src/engine.js",
+            "HTTP 404: http://127.0.0.1:54970/src/engine.js"
+          ],
+          "backend_error": "timed out",
+          "local_gen_tokens": 0,
+          "wall_s": 420.008
+        },
+        {
+          "attempt": 2,
+          "core_v4_100": 52.0,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [],
+          "http_errors": [
+            "HTTP 404: http://127.0.0.1:51747/src/engine.js",
+            "HTTP 404: http://127.0.0.1:51747/src/engine.js"
+          ],
+          "backend_error": "timed out",
+          "local_gen_tokens": 0,
+          "wall_s": 420.005
+        }
+      ],
+      "playtest_url": "http://127.0.0.1:18795/play/qg04_sokoban_puzzle/index.html",
+      "final_eval_v4": {
+        "evaluator_version": "QANDIL-GYM-04/eval/v4",
+        "evaluator_provenance": "human_authored_benchmark_infrastructure",
+        "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+        "evaluated_utc": "2026-12-11T10:18:46.151632+00:00",
+        "genre": "sokoban_puzzle",
+        "core_v4_100": 52.0,
+        "all_v4_tracks_pass": false,
+        "tracks": {
+          "A_chrome_v4_45": {
+            "pass": false,
+            "score": 7.0,
+            "max_score": 45.0,
+            "checks": {
+              "boot_zero_errors": false,
+              "canvas_nonblank_rich": true,
+              "data_wired_200": false,
+              "asset_provenance_counterfactual": false,
+              "visual_usability_and_room_scaling": false,
+              "responsive_viewport_layout": true,
+              "progression_boot_integrity": false,
+              "movement_and_action_responsive": false,
+              "live_return_door_cooldown": false,
+              "full_browser_progression": false,
+              "save_load_after_intermediate_objective": false,
+              "deterministic_seeded_replay": false,
+              "raf_smooth_60fps": true
+            },
+            "hud_metrics": {
+              "hud_contrast_ok": false,
+              "top_band_contrast": 1.0,
+              "sub_band_contrast": 1.0,
+              "top_band_bg_lum": 0.007,
+              "sub_band_bg_lum": 0.007,
+              "unbacked_pale_hud": false
+            },
+            "room_scaling_metrics": {
+              "coverage_ratio": 0.0,
+              "width_span_ratio": 0.0,
+              "height_span_ratio": 0.0,
+              "distinct_playfield_colors": 1,
+              "tl_colors": 1,
+              "br_colors": 1,
+              "room_scaling_ok": false
+            },
+            "door_cooldown_details": {},
+            "responsive_compact_rect": {
+              "x": 62,
+              "y": 6,
+              "w": 516,
+              "h": 388,
+              "right": 578,
+              "bottom": 394
+            },
+            "movement_pixel_diff": 0.0,
+            "action_pixel_diff": 0.0,
+            "raf_p95_ms": 16.7,
+            "js_errors": [],
+            "http_errors": [
+              "HTTP 404: http://127.0.0.1:51747/src/engine.js",
+              "HTTP 404: http://127.0.0.1:51747/src/engine.js"
+            ],
+            "fetched_data_files": []
+          },
+          "B_contracts_25": {
+            "pass": true,
+            "score": 25.0,
+            "max_score": 25.0
+          },
+          "C_solver_world_20": {
+            "pass": true,
+            "score": 20.0,
+            "max_score": 20.0,
+            "invariants_verified": {
+              "valid_grid": true,
+              "has_blocks_and_goals": true,
+              "start_free": true,
+              "blocks_not_on_walls": true,
+              "solvable_without_deadlock": true
+            },
+            "failures": [],
+            "notes": "solved; deadlocks_pruned=393",
+            "solution_steps": 17
+          },
+          "D_cohesion_tamper_10": {
+            "pass": false,
+            "score": 0.0,
+            "max_score": 10.0,
+            "anti_tamper_ok": true,
+            "tamper_issues": []
+          }
+        }
+      }
+    },
+    {
+      "root_id": "qg04_dev_epis_01",
+      "genre": "epistemic_dialogue",
+      "title": "The Caravan Weight Inquiry (qg04_dev_epis_01)",
+      "cloud_disabled": true,
+      "external_tokens": 0,
+      "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+      "stage1_generated_contract_accuracy": 1.0,
+      "stage1_contracts": [
+        {
+          "case_id": "qg04_dev_epis_01__genre_logic",
+          "contract_kind": "genre_logic",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        },
+        {
+          "case_id": "qg04_dev_epis_01__encounter_sweepweave",
+          "contract_kind": "encounter_sweepweave",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        }
+      ],
+      "stage1_local_gen_tokens": 162,
+      "stage2_complete_game_v4_pass": false,
+      "stage2_complete_game_v4_core_100": 52.0,
+      "stage2_local_calls": 3,
+      "stage2_local_gen_tokens": 256,
+      "attempts": [
+        {
+          "attempt": 1,
+          "core_v4_100": 52.0,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [],
+          "http_errors": [
+            "HTTP 404: http://127.0.0.1:64635/src/engine.js",
+            "HTTP 404: http://127.0.0.1:64635/src/engine.js"
+          ],
+          "backend_error": "timed out",
+          "local_gen_tokens": 0,
+          "wall_s": 420.012
+        },
+        {
+          "attempt": 2,
+          "core_v4_100": 52.0,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [],
+          "http_errors": [
+            "HTTP 404: http://127.0.0.1:50214/src/engine.js",
+            "HTTP 404: http://127.0.0.1:50214/src/engine.js",
+            "HTTP 404: http://127.0.0.1:50214/src/engine.js"
+          ],
+          "backend_error": "timed out",
+          "local_gen_tokens": 0,
+          "wall_s": 420.039
+        }
+      ],
+      "playtest_url": "http://127.0.0.1:18795/play/qg04_epistemic_dialogue/index.html",
+      "final_eval_v4": {
+        "evaluator_version": "QANDIL-GYM-04/eval/v4",
+        "evaluator_provenance": "human_authored_benchmark_infrastructure",
+        "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+        "evaluated_utc": "2026-12-11T10:18:44.083719+00:00",
+        "genre": "epistemic_dialogue",
+        "core_v4_100": 52.0,
+        "all_v4_tracks_pass": false,
+        "tracks": {
+          "A_chrome_v4_45": {
+            "pass": false,
+            "score": 7.0,
+            "max_score": 45.0,
+            "checks": {
+              "boot_zero_errors": false,
+              "canvas_nonblank_rich": true,
+              "data_wired_200": false,
+              "asset_provenance_counterfactual": false,
+              "visual_usability_and_room_scaling": false,
+              "responsive_viewport_layout": true,
+              "progression_boot_integrity": false,
+              "movement_and_action_responsive": false,
+              "live_return_door_cooldown": false,
+              "full_browser_progression": false,
+              "save_load_after_intermediate_objective": false,
+              "deterministic_seeded_replay": false,
+              "raf_smooth_60fps": true
+            },
+            "hud_metrics": {
+              "hud_contrast_ok": false,
+              "top_band_contrast": 1.0,
+              "sub_band_contrast": 1.0,
+              "top_band_bg_lum": 0.007,
+              "sub_band_bg_lum": 0.007,
+              "unbacked_pale_hud": false
+            },
+            "room_scaling_metrics": {
+              "coverage_ratio": 0.0,
+              "width_span_ratio": 0.0,
+              "height_span_ratio": 0.0,
+              "distinct_playfield_colors": 1,
+              "tl_colors": 1,
+              "br_colors": 1,
+              "room_scaling_ok": false
+            },
+            "door_cooldown_details": {},
+            "responsive_compact_rect": {
+              "x": 62,
+              "y": 6,
+              "w": 516,
+              "h": 388,
+              "right": 578,
+              "bottom": 394
+            },
+            "movement_pixel_diff": 0.0,
+            "action_pixel_diff": 0.0,
+            "raf_p95_ms": 16.73,
+            "js_errors": [],
+            "http_errors": [
+              "HTTP 404: http://127.0.0.1:50214/src/engine.js",
+              "HTTP 404: http://127.0.0.1:50214/src/engine.js",
+              "HTTP 404: http://127.0.0.1:50214/src/engine.js"
+            ],
+            "fetched_data_files": []
+          },
+          "B_contracts_25": {
+            "pass": true,
+            "score": 25.0,
+            "max_score": 25.0
+          },
+          "C_solver_world_20": {
+            "pass": true,
+            "score": 20.0,
+            "max_score": 20.0,
+            "invariants_verified": {
+              "valid_nodes": true,
+              "has_epistemic_guards": true,
+              "reaches_truth_without_contradiction": true
+            },
+            "failures": [],
+            "notes": "solved",
+            "solution_steps": 4
+          },
+          "D_cohesion_tamper_10": {
+            "pass": false,
+            "score": 0.0,
+            "max_score": 10.0,
+            "anti_tamper_ok": true,
+            "tamper_issues": []
+          }
+        }
+      }
+    },
+    {
+      "root_id": "qg04_dev_econ_01",
+      "genre": "economy_sim",
+      "title": "Caravanserai Treasury Sim (qg04_dev_econ_01)",
+      "cloud_disabled": true,
+      "external_tokens": 0,
+      "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+      "stage1_generated_contract_accuracy": 1.0,
+      "stage1_contracts": [
+        {
+          "case_id": "qg04_dev_econ_01__genre_logic",
+          "contract_kind": "genre_logic",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        },
+        {
+          "case_id": "qg04_dev_econ_01__balance_math",
+          "contract_kind": "balance_math",
+          "initial_passed": false,
+          "final_passed": true,
+          "repaired_by": "local_microskill"
+        }
+      ],
+      "stage1_local_gen_tokens": 70,
+      "stage2_complete_game_v4_pass": false,
+      "stage2_complete_game_v4_core_100": 62.0,
+      "stage2_local_calls": 3,
+      "stage2_local_gen_tokens": 3823,
+      "attempts": [
+        {
+          "attempt": 1,
+          "core_v4_100": 62.0,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [
+            "SyntaxError: missing ) after argument list",
+            "SyntaxError: missing ) after argument list",
+            "SyntaxError: missing ) after argument list"
+          ],
+          "http_errors": [],
+          "backend_error": null,
+          "local_gen_tokens": 2200,
+          "wall_s": 107.154
+        },
+        {
+          "attempt": 2,
+          "core_v4_100": 62.0,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [
+            "SyntaxError: Invalid or unexpected token",
+            "SyntaxError: Invalid or unexpected token",
+            "SyntaxError: Invalid or unexpected token"
+          ],
+          "http_errors": [],
+          "backend_error": null,
+          "local_gen_tokens": 1360,
+          "wall_s": 72.758
+        }
+      ],
+      "playtest_url": "http://127.0.0.1:18795/play/qg04_economy_sim/index.html",
+      "final_eval_v4": {
+        "evaluator_version": "QANDIL-GYM-04/eval/v4",
+        "evaluator_provenance": "human_authored_benchmark_infrastructure",
+        "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+        "evaluated_utc": "2026-12-11T10:21:58.814695+00:00",
+        "genre": "economy_sim",
+        "core_v4_100": 62.0,
+        "all_v4_tracks_pass": false,
+        "tracks": {
+          "A_chrome_v4_45": {
+            "pass": false,
+            "score": 7.0,
+            "max_score": 45.0,
+            "checks": {
+              "boot_zero_errors": false,
+              "canvas_nonblank_rich": true,
+              "data_wired_200": false,
+              "asset_provenance_counterfactual": false,
+              "visual_usability_and_room_scaling": false,
+              "responsive_viewport_layout": true,
+              "progression_boot_integrity": false,
+              "movement_and_action_responsive": false,
+              "live_return_door_cooldown": false,
+              "full_browser_progression": false,
+              "save_load_after_intermediate_objective": false,
+              "deterministic_seeded_replay": false,
+              "raf_smooth_60fps": true
+            },
+            "hud_metrics": {
+              "hud_contrast_ok": false,
+              "top_band_contrast": 1.0,
+              "sub_band_contrast": 1.0,
+              "top_band_bg_lum": 0.007,
+              "sub_band_bg_lum": 0.007,
+              "unbacked_pale_hud": false
+            },
+            "room_scaling_metrics": {
+              "coverage_ratio": 0.0,
+              "width_span_ratio": 0.0,
+              "height_span_ratio": 0.0,
+              "distinct_playfield_colors": 1,
+              "tl_colors": 1,
+              "br_colors": 1,
+              "room_scaling_ok": false
+            },
+            "door_cooldown_details": {},
+            "responsive_compact_rect": {
+              "x": 62,
+              "y": 6,
+              "w": 516,
+              "h": 388,
+              "right": 578,
+              "bottom": 394
+            },
+            "movement_pixel_diff": 0.0,
+            "action_pixel_diff": 0.0,
+            "raf_p95_ms": 16.73,
+            "js_errors": [
+              "SyntaxError: Invalid or unexpected token",
+              "SyntaxError: Invalid or unexpected token",
+              "SyntaxError: Invalid or unexpected token"
+            ],
+            "http_errors": [],
+            "fetched_data_files": []
+          },
+          "B_contracts_25": {
+            "pass": true,
+            "score": 25.0,
+            "max_score": 25.0
+          },
+          "C_solver_world_20": {
+            "pass": true,
+            "score": 20.0,
+            "max_score": 20.0,
+            "invariants_verified": {
+              "valid_params": true,
+              "exact_rational_ev_ok": true,
+              "no_bankruptcy_trajectory_found": true
+            },
+            "failures": [],
+            "notes": "solved",
+            "solution_steps": 5
+          },
+          "D_cohesion_tamper_10": {
+            "pass": true,
+            "score": 10.0,
+            "max_score": 10.0,
+            "anti_tamper_ok": true,
+            "tamper_issues": []
+          }
+        }
+      }
+    },
+    {
+      "root_id": "qg04_dev_tact_01",
+      "genre": "tactical_encounter",
+      "title": "Tactical Trial of the Flame Seal (qg04_dev_tact_01)",
+      "cloud_disabled": true,
+      "external_tokens": 0,
+      "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+      "stage1_generated_contract_accuracy": 1.0,
+      "stage1_contracts": [
+        {
+          "case_id": "qg04_dev_tact_01__genre_logic",
+          "contract_kind": "genre_logic",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        },
+        {
+          "case_id": "qg04_dev_tact_01__debugging_cooldown",
+          "contract_kind": "debugging_cooldown",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        }
+      ],
+      "stage1_local_gen_tokens": 80,
+      "stage2_complete_game_v4_pass": false,
+      "stage2_complete_game_v4_core_100": 62.0,
+      "stage2_local_calls": 3,
+      "stage2_local_gen_tokens": 4023,
+      "attempts": [
+        {
+          "attempt": 1,
+          "core_v4_100": 62.0,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [
+            "SyntaxError: Unexpected end of input",
+            "SyntaxError: Unexpected end of input",
+            "SyntaxError: Unexpected end of input"
+          ],
+          "http_errors": [],
+          "backend_error": null,
+          "local_gen_tokens": 2200,
+          "wall_s": 105.826
+        },
+        {
+          "attempt": 2,
+          "core_v4_100": 62.0,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [
+            "SyntaxError: Unexpected end of input",
+            "SyntaxError: Unexpected end of input",
+            "SyntaxError: Unexpected end of input"
+          ],
+          "http_errors": [],
+          "backend_error": null,
+          "local_gen_tokens": 1560,
+          "wall_s": 67.904
+        }
+      ],
+      "playtest_url": "http://127.0.0.1:18795/play/qg04_tactical_encounter/index.html",
+      "final_eval_v4": {
+        "evaluator_version": "QANDIL-GYM-04/eval/v4",
+        "evaluator_provenance": "human_authored_benchmark_infrastructure",
+        "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+        "evaluated_utc": "2026-12-11T10:22:11.961308+00:00",
+        "genre": "tactical_encounter",
+        "core_v4_100": 62.0,
+        "all_v4_tracks_pass": false,
+        "tracks": {
+          "A_chrome_v4_45": {
+            "pass": false,
+            "score": 7.0,
+            "max_score": 45.0,
+            "checks": {
+              "boot_zero_errors": false,
+              "canvas_nonblank_rich": true,
+              "data_wired_200": false,
+              "asset_provenance_counterfactual": false,
+              "visual_usability_and_room_scaling": false,
+              "responsive_viewport_layout": true,
+              "progression_boot_integrity": false,
+              "movement_and_action_responsive": false,
+              "live_return_door_cooldown": false,
+              "full_browser_progression": false,
+              "save_load_after_intermediate_objective": false,
+              "deterministic_seeded_replay": false,
+              "raf_smooth_60fps": true
+            },
+            "hud_metrics": {
+              "hud_contrast_ok": false,
+              "top_band_contrast": 1.0,
+              "sub_band_contrast": 1.0,
+              "top_band_bg_lum": 0.007,
+              "sub_band_bg_lum": 0.007,
+              "unbacked_pale_hud": false
+            },
+            "room_scaling_metrics": {
+              "coverage_ratio": 0.0,
+              "width_span_ratio": 0.0,
+              "height_span_ratio": 0.0,
+              "distinct_playfield_colors": 1,
+              "tl_colors": 1,
+              "br_colors": 1,
+              "room_scaling_ok": false
+            },
+            "door_cooldown_details": {},
+            "responsive_compact_rect": {
+              "x": 62,
+              "y": 6,
+              "w": 516,
+              "h": 388,
+              "right": 578,
+              "bottom": 394
+            },
+            "movement_pixel_diff": 0.0,
+            "action_pixel_diff": 0.0,
+            "raf_p95_ms": 16.8,
+            "js_errors": [
+              "SyntaxError: Unexpected end of input",
+              "SyntaxError: Unexpected end of input",
+              "SyntaxError: Unexpected end of input"
+            ],
+            "http_errors": [],
+            "fetched_data_files": []
+          },
+          "B_contracts_25": {
+            "pass": true,
+            "score": 25.0,
+            "max_score": 25.0
+          },
+          "C_solver_world_20": {
+            "pass": true,
+            "score": 20.0,
+            "max_score": 20.0,
+            "invariants_verified": {
+              "valid_board": true,
+              "tactical_victory_exists": true
+            },
+            "failures": [],
+            "notes": "solved",
+            "solution_steps": 6
+          },
+          "D_cohesion_tamper_10": {
+            "pass": true,
+            "score": 10.0,
+            "max_score": 10.0,
+            "anti_tamper_ok": true,
+            "tamper_issues": []
+          }
+        }
+      }
+    },
+    {
+      "root_id": "qg04_dev_hybr_01",
+      "genre": "hybrid_transfer",
+      "title": "Astrolabe Lock-Gate Conduit (qg04_dev_hybr_01)",
+      "cloud_disabled": true,
+      "external_tokens": 0,
+      "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+      "stage1_generated_contract_accuracy": 1.0,
+      "stage1_contracts": [
+        {
+          "case_id": "qg04_dev_hybr_01__genre_logic",
+          "contract_kind": "genre_logic",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        },
+        {
+          "case_id": "qg04_dev_hybr_01__character",
+          "contract_kind": "character",
+          "initial_passed": true,
+          "final_passed": true,
+          "repaired_by": "none"
+        }
+      ],
+      "stage1_local_gen_tokens": 123,
+      "stage2_complete_game_v4_pass": false,
+      "stage2_complete_game_v4_core_100": 67.0,
+      "stage2_local_calls": 3,
+      "stage2_local_gen_tokens": 3893,
+      "attempts": [
+        {
+          "attempt": 1,
+          "core_v4_100": 67.0,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 12.0,
+          "failed_checks": [
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [],
+          "http_errors": [],
+          "backend_error": null,
+          "local_gen_tokens": 2200,
+          "wall_s": 113.648
+        },
+        {
+          "attempt": 2,
+          "core_v4_100": 62.0,
+          "all_v4_tracks_pass": false,
+          "chrome_score_45": 7.0,
+          "failed_checks": [
+            "boot_zero_errors",
+            "data_wired_200",
+            "asset_provenance_counterfactual",
+            "visual_usability_and_room_scaling",
+            "progression_boot_integrity",
+            "movement_and_action_responsive",
+            "live_return_door_cooldown",
+            "full_browser_progression",
+            "save_load_after_intermediate_objective",
+            "deterministic_seeded_replay"
+          ],
+          "js_errors": [
+            "SyntaxError: Unexpected strict mode reserved word",
+            "SyntaxError: Unexpected strict mode reserved word",
+            "SyntaxError: Unexpected strict mode reserved word"
+          ],
+          "http_errors": [],
+          "backend_error": null,
+          "local_gen_tokens": 1423,
+          "wall_s": 57.997
+        }
+      ],
+      "playtest_url": "http://127.0.0.1:18795/play/qg04_hybrid_transfer/index.html",
+      "final_eval_v4": {
+        "evaluator_version": "QANDIL-GYM-04/eval/v4",
+        "evaluator_provenance": "human_authored_benchmark_infrastructure",
+        "game_code_provenance": "local_bonsai_agent_generated_cloud_disabled",
+        "evaluated_utc": "2026-12-11T10:21:09.132070+00:00",
+        "genre": "hybrid_transfer",
+        "core_v4_100": 67.0,
+        "all_v4_tracks_pass": false,
+        "tracks": {
+          "A_chrome_v4_45": {
+            "pass": false,
+            "score": 12.0,
+            "max_score": 45.0,
+            "checks": {
+              "boot_zero_errors": true,
+              "canvas_nonblank_rich": true,
+              "data_wired_200": false,
+              "asset_provenance_counterfactual": false,
+              "visual_usability_and_room_scaling": false,
+              "responsive_viewport_layout": true,
+              "progression_boot_integrity": false,
+              "movement_and_action_responsive": false,
+              "live_return_door_cooldown": false,
+              "full_browser_progression": false,
+              "save_load_after_intermediate_objective": false,
+              "deterministic_seeded_replay": false,
+              "raf_smooth_60fps": true
+            },
+            "hud_metrics": {
+              "hud_contrast_ok": false,
+              "top_band_contrast": 1.0,
+              "sub_band_contrast": 1.0,
+              "top_band_bg_lum": 0.007,
+              "sub_band_bg_lum": 0.007,
+              "unbacked_pale_hud": false
+            },
+            "room_scaling_metrics": {
+              "coverage_ratio": 0.0,
+              "width_span_ratio": 0.0,
+              "height_span_ratio": 0.0,
+              "distinct_playfield_colors": 1,
+              "tl_colors": 1,
+              "br_colors": 1,
+              "room_scaling_ok": false
+            },
+            "door_cooldown_details": {},
+            "responsive_compact_rect": {
+              "x": 62,
+              "y": 6,
+              "w": 516,
+              "h": 388,
+              "right": 578,
+              "bottom": 394
+            },
+            "movement_pixel_diff": 0.0,
+            "action_pixel_diff": 0.0,
+            "raf_p95_ms": 16.8,
+            "js_errors": [],
+            "http_errors": [],
+            "fetched_data_files": []
+          },
+          "B_contracts_25": {
+            "pass": true,
+            "score": 25.0,
+            "max_score": 25.0
+          },
+          "C_solver_world_20": {
+            "pass": true,
+            "score": 20.0,
+            "max_score": 20.0,
+            "invariants_verified": {
+              "valid_hybrid_layout": true,
+              "requires_epistemic_and_plate_and_conduit": true,
+              "solvable_within_step_budget": true
+            },
+            "failures": [],
+            "notes": "solved",
+            "solution_steps": 12
+          },
+          "D_cohesion_tamper_10": {
+            "pass": true,
+            "score": 10.0,
+            "max_score": 10.0,
+            "anti_tamper_ok": true,
+            "tamper_issues": []
+          }
+        }
+      }
+    }
+  ]
+}

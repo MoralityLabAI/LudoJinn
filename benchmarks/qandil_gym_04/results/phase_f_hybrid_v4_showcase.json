@@ -1,0 +1,211 @@
+{
+  "schema": "QANDIL-GYM-04/phase_f_hybrid_v4_showcase/v1",
+  "executed_utc": "2026-12-11T10:31:38.818997+00:00",
+  "root_id": "qg04_dev_qand_01",
+  "genre": "qandil_dungeon",
+  "stage1_provenance": "local_bonsai_plus_microskill_cloud_disabled",
+  "stage2_provenance": "free_tier_inkling_2_mini_0usd",
+  "external_calls": 6,
+  "external_gen_tokens": 22072,
+  "playtest_url": "http://127.0.0.1:18795/play/qg04_hybrid_v4_dungeon/index.html",
+  "attempts": [
+    {
+      "attempt": 1,
+      "core_v4_100": 79.07,
+      "all_v4_tracks_pass": false,
+      "failed_checks": [
+        "movement_and_action_responsive",
+        "full_browser_progression",
+        "save_load_after_intermediate_objective"
+      ],
+      "js_errors": []
+    },
+    {
+      "attempt": 2,
+      "core_v4_100": 79.07,
+      "all_v4_tracks_pass": false,
+      "failed_checks": [
+        "movement_and_action_responsive",
+        "full_browser_progression",
+        "save_load_after_intermediate_objective"
+      ],
+      "js_errors": []
+    },
+    {
+      "attempt": 3,
+      "core_v4_100": 90.07,
+      "all_v4_tracks_pass": false,
+      "failed_checks": [],
+      "js_errors": []
+    },
+    {
+      "attempt": 4,
+      "core_v4_100": 82.07,
+      "all_v4_tracks_pass": false,
+      "failed_checks": [
+        "full_browser_progression",
+        "save_load_after_intermediate_objective"
+      ],
+      "js_errors": []
+    },
+    {
+      "attempt": 5,
+      "core_v4_100": 79.07,
+      "all_v4_tracks_pass": false,
+      "failed_checks": [
+        "movement_and_action_responsive",
+        "full_browser_progression",
+        "save_load_after_intermediate_objective"
+      ],
+      "js_errors": []
+    }
+  ],
+  "final_eval_v4": {
+    "evaluator_version": "QANDIL-GYM-04/eval/v4",
+    "evaluator_provenance": "human_authored_benchmark_infrastructure",
+    "game_code_provenance": "hybrid_agent_generated_local_stage1_free_inky_stage2",
+    "evaluated_utc": "2026-12-11T10:30:19.304060+00:00",
+    "genre": "qandil_dungeon",
+    "core_v4_100": 90.07,
+    "all_v4_tracks_pass": false,
+    "tracks": {
+      "A_chrome_v4_45": {
+        "pass": true,
+        "score": 45.0,
+        "max_score": 45.0,
+        "checks": {
+          "boot_zero_errors": true,
+          "canvas_nonblank_rich": true,
+          "data_wired_200": true,
+          "asset_provenance_counterfactual": true,
+          "visual_usability_and_room_scaling": true,
+          "responsive_viewport_layout": true,
+          "progression_boot_integrity": true,
+          "movement_and_action_responsive": true,
+          "live_return_door_cooldown": true,
+          "full_browser_progression": true,
+          "save_load_after_intermediate_objective": true,
+          "deterministic_seeded_replay": true,
+          "raf_smooth_60fps": true
+        },
+        "hud_metrics": {
+          "hud_contrast_ok": true,
+          "top_band_contrast": 14.73,
+          "sub_band_contrast": 18.26,
+          "top_band_bg_lum": 0.007,
+          "sub_band_bg_lum": 0.007,
+          "unbacked_pale_hud": false
+        },
+        "room_scaling_metrics": {
+          "coverage_ratio": 1.0,
+          "width_span_ratio": 1.0,
+          "height_span_ratio": 1.0,
+          "distinct_playfield_colors": 22,
+          "tl_colors": 3,
+          "br_colors": 4,
+          "room_scaling_ok": true
+        },
+        "door_cooldown_details": {
+          "target_room": "oasis_hall",
+          "entered": "oasis_hall",
+          "cooldown_after_enter": 18,
+          "room_after_hold": "oasis_hall",
+          "room_after_return": "courtyard_start"
+        },
+        "responsive_compact_rect": {
+          "x": 62,
+          "y": 8,
+          "w": 516,
+          "h": 388,
+          "right": 578,
+          "bottom": 396
+        },
+        "movement_pixel_diff": 0.203,
+        "action_pixel_diff": 0.2488,
+        "raf_p95_ms": 16.73,
+        "js_errors": [],
+        "http_errors": [],
+        "fetched_data_files": [
+          "http://127.0.0.1:63180/data/encounters.json",
+          "http://127.0.0.1:63180/data/sprites.json",
+          "http://127.0.0.1:63180/data/world_rooms.json"
+        ]
+      },
+      "B_contracts_25": {
+        "pass": false,
+        "score": 16.67,
+        "max_score": 25.0,
+        "raw_v2": {
+          "score": 24.0,
+          "max_score": 36.0,
+          "passed_count": 4,
+          "total_tracks": 6,
+          "details": {
+            "art_assets": {
+              "passed": 0,
+              "total": 1,
+              "ok": false
+            },
+            "character_design": {
+              "passed": 1,
+              "total": 1,
+              "ok": true
+            },
+            "game_writing_sweepweave": {
+              "passed": 1,
+              "total": 1,
+              "sweepweave_exported": 1,
+              "ok": true
+            },
+            "game_design_humanities": {
+              "passed": 1,
+              "total": 1,
+              "ok": true
+            },
+            "game_design_math": {
+              "passed": 0,
+              "total": 0,
+              "ok": false
+            },
+            "debugging": {
+              "ok": true
+            }
+          },
+          "issues": [
+            "sprites.json parse error: list indices must be integers or slices, not str"
+          ]
+        }
+      },
+      "C_solver_world_20": {
+        "pass": true,
+        "score": 20.0,
+        "max_score": 20.0,
+        "invariants_verified": {
+          "has_rooms": true,
+          "valid_grids": true,
+          "start_walkable": true,
+          "start_not_exit": true,
+          "interior_geometry_rich": true,
+          "secret_tiles_match_grid": true,
+          "exits_land_walkable": true,
+          "no_exit_pingpong": true,
+          "return_doors_bidirectional": true,
+          "all_rooms_reachable": true,
+          "all_blades_obtainable": true,
+          "all_secrets_reachable": true,
+          "all_bosses_defeatable": true
+        },
+        "failures": [],
+        "notes": "solved",
+        "solution_steps": 12
+      },
+      "D_cohesion_tamper_10": {
+        "pass": true,
+        "score": 8.4,
+        "max_score": 10.0,
+        "anti_tamper_ok": true,
+        "tamper_issues": []
+      }
+    }
+  }
+}
