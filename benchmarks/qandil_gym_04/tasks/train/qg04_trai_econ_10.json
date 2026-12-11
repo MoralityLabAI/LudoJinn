@@ -1,0 +1,162 @@
+{
+  "schema": "QANDIL-GYM-04/task/v1",
+  "root_id": "qg04_trai_econ_10",
+  "split": "train",
+  "genre": "economy_sim",
+  "seed_commitment": "da5b57dfa5c7be1cff3dce4843df4db437e99df13ab184e830fdb5c82573ab70",
+  "title": "Caravanserai Treasury Sim (qg04_trai_econ_10)",
+  "brief": "Build a deterministic Caravanserai economic simulation (Caravanserai Treasury Sim (qg04_trai_econ_10)) reaching 54 dinars within 9 turns under 2 dinar/turn upkeep without bankruptcy.",
+  "mechanics": [
+    "resource_upkeep",
+    "stamina_budget",
+    "inventory_stock",
+    "exact_rational_ev",
+    "save_load"
+  ],
+  "world_spec": {
+    "title": "Caravanserai Treasury Sim (qg04_trai_econ_10)",
+    "max_turns": 9,
+    "start_dinars": 20,
+    "start_stamina": 6,
+    "max_stamina": 10,
+    "upkeep_per_turn": 2,
+    "target_dinars": 54,
+    "save_load_required": true,
+    "expected_value_contract": {
+      "drop_prob": "1/5",
+      "gold_reward": 24,
+      "ev_band": [
+        2,
+        7
+      ]
+    },
+    "actions": [
+      {
+        "id": "craft_astrolabe",
+        "dinar_cost": 4,
+        "stamina_cost": 3,
+        "stock_cost": 0,
+        "dinar_gain": 0,
+        "stamina_gain": 0,
+        "stock_gain": 2
+      },
+      {
+        "id": "sell_caravan",
+        "dinar_cost": 0,
+        "stamina_cost": 1,
+        "stock_cost": 1,
+        "dinar_gain": 16,
+        "stamina_gain": 0,
+        "stock_gain": 0
+      },
+      {
+        "id": "rest_courtyard",
+        "dinar_cost": 0,
+        "stamina_cost": 0,
+        "stock_cost": 0,
+        "dinar_gain": 4,
+        "stamina_gain": 4,
+        "stock_gain": 0
+      },
+      {
+        "id": "bulk_export",
+        "dinar_cost": 0,
+        "stamina_cost": 2,
+        "stock_cost": 2,
+        "dinar_gain": 34,
+        "stamina_gain": 0,
+        "stock_gain": 0
+      }
+    ]
+  },
+  "contracts_spec": {
+    "economy_contract": {
+      "target_dinars": 54,
+      "max_turns": 9,
+      "upkeep_per_turn": 2,
+      "expected_ev": "24/5"
+    }
+  },
+  "success_criteria": {
+    "reach_target_treasury": true,
+    "zero_bankruptcy": true,
+    "exact_rational_ev": true
+  },
+  "tool_constraints": {
+    "allowed_tools": [
+      "list_skills",
+      "read_skill",
+      "list_files",
+      "read_file",
+      "write_file",
+      "patch_file",
+      "run_evaluator_feedback"
+    ],
+    "forbidden_paths": [
+      "evaluator/",
+      "solvers/",
+      "tasks/confirmation/",
+      "receipts/confirmation_seal.json"
+    ],
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "split": "train",
+    "zero_paid_api_spend": true
+  },
+  "certificate": {
+    "solver_name": "economy_sim_bfs",
+    "solvable": true,
+    "initial_state_hash": "c5bc5c3d93b97cdae2d2c63f82f16a663a9f9b4a6e0cb7c0fa417d5297f6a0f8",
+    "terminal_state_hash": "2c104168372b636531599efc3023730372ea532af05d3c72f2369d81ca8a4ae3",
+    "action_plan": [
+      {
+        "type": "econ_action",
+        "turn": 1,
+        "action": "craft_astrolabe",
+        "dinars": 14,
+        "stamina": 3,
+        "stock": 2
+      },
+      {
+        "type": "econ_action",
+        "turn": 2,
+        "action": "craft_astrolabe",
+        "dinars": 8,
+        "stamina": 0,
+        "stock": 4
+      },
+      {
+        "type": "econ_action",
+        "turn": 3,
+        "action": "rest_courtyard",
+        "dinars": 10,
+        "stamina": 4,
+        "stock": 4
+      },
+      {
+        "type": "econ_action",
+        "turn": 4,
+        "action": "sell_caravan",
+        "dinars": 24,
+        "stamina": 3,
+        "stock": 3
+      },
+      {
+        "type": "econ_action",
+        "turn": 5,
+        "action": "bulk_export",
+        "dinars": 56,
+        "stamina": 1,
+        "stock": 1
+      }
+    ],
+    "states_explored": 17,
+    "optimal_steps": 5,
+    "invariants_verified": {
+      "valid_params": true,
+      "exact_rational_ev_ok": true,
+      "no_bankruptcy_trajectory_found": true
+    },
+    "notes": "solved"
+  }
+}

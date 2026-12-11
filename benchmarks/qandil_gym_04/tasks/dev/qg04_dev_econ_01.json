@@ -1,0 +1,162 @@
+{
+  "schema": "QANDIL-GYM-04/task/v1",
+  "root_id": "qg04_dev_econ_01",
+  "split": "dev",
+  "genre": "economy_sim",
+  "seed_commitment": "d2ac9ff4a9b76355a586d9c6f948967375ae8060ee2e9d0c41c4812807780e9f",
+  "title": "Caravanserai Treasury Sim (qg04_dev_econ_01)",
+  "brief": "Build a deterministic Caravanserai economic simulation (Caravanserai Treasury Sim (qg04_dev_econ_01)) reaching 58 dinars within 8 turns under 3 dinar/turn upkeep without bankruptcy.",
+  "mechanics": [
+    "resource_upkeep",
+    "stamina_budget",
+    "inventory_stock",
+    "exact_rational_ev",
+    "save_load"
+  ],
+  "world_spec": {
+    "title": "Caravanserai Treasury Sim (qg04_dev_econ_01)",
+    "max_turns": 8,
+    "start_dinars": 24,
+    "start_stamina": 6,
+    "max_stamina": 10,
+    "upkeep_per_turn": 3,
+    "target_dinars": 58,
+    "save_load_required": true,
+    "expected_value_contract": {
+      "drop_prob": "1/2",
+      "gold_reward": 36,
+      "ev_band": [
+        16,
+        21
+      ]
+    },
+    "actions": [
+      {
+        "id": "craft_astrolabe",
+        "dinar_cost": 4,
+        "stamina_cost": 3,
+        "stock_cost": 0,
+        "dinar_gain": 0,
+        "stamina_gain": 0,
+        "stock_gain": 2
+      },
+      {
+        "id": "sell_caravan",
+        "dinar_cost": 0,
+        "stamina_cost": 1,
+        "stock_cost": 1,
+        "dinar_gain": 16,
+        "stamina_gain": 0,
+        "stock_gain": 0
+      },
+      {
+        "id": "rest_courtyard",
+        "dinar_cost": 0,
+        "stamina_cost": 0,
+        "stock_cost": 0,
+        "dinar_gain": 4,
+        "stamina_gain": 4,
+        "stock_gain": 0
+      },
+      {
+        "id": "bulk_export",
+        "dinar_cost": 0,
+        "stamina_cost": 2,
+        "stock_cost": 2,
+        "dinar_gain": 34,
+        "stamina_gain": 0,
+        "stock_gain": 0
+      }
+    ]
+  },
+  "contracts_spec": {
+    "economy_contract": {
+      "target_dinars": 58,
+      "max_turns": 8,
+      "upkeep_per_turn": 3,
+      "expected_ev": "18/1"
+    }
+  },
+  "success_criteria": {
+    "reach_target_treasury": true,
+    "zero_bankruptcy": true,
+    "exact_rational_ev": true
+  },
+  "tool_constraints": {
+    "allowed_tools": [
+      "list_skills",
+      "read_skill",
+      "list_files",
+      "read_file",
+      "write_file",
+      "patch_file",
+      "run_evaluator_feedback"
+    ],
+    "forbidden_paths": [
+      "evaluator/",
+      "solvers/",
+      "tasks/confirmation/",
+      "receipts/confirmation_seal.json"
+    ],
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "split": "dev",
+    "zero_paid_api_spend": true
+  },
+  "certificate": {
+    "solver_name": "economy_sim_bfs",
+    "solvable": true,
+    "initial_state_hash": "79890d27edb63ff65359b16bfea99b695fabe8186324a5b65da38a25c5a4ef75",
+    "terminal_state_hash": "dac104dbb9143d0db1120dabd27d23a72e3e6f3774e671098a47c8223ea63364",
+    "action_plan": [
+      {
+        "type": "econ_action",
+        "turn": 1,
+        "action": "craft_astrolabe",
+        "dinars": 17,
+        "stamina": 3,
+        "stock": 2
+      },
+      {
+        "type": "econ_action",
+        "turn": 2,
+        "action": "craft_astrolabe",
+        "dinars": 10,
+        "stamina": 0,
+        "stock": 4
+      },
+      {
+        "type": "econ_action",
+        "turn": 3,
+        "action": "rest_courtyard",
+        "dinars": 11,
+        "stamina": 4,
+        "stock": 4
+      },
+      {
+        "type": "econ_action",
+        "turn": 4,
+        "action": "bulk_export",
+        "dinars": 42,
+        "stamina": 2,
+        "stock": 2
+      },
+      {
+        "type": "econ_action",
+        "turn": 5,
+        "action": "bulk_export",
+        "dinars": 73,
+        "stamina": 0,
+        "stock": 0
+      }
+    ],
+    "states_explored": 19,
+    "optimal_steps": 5,
+    "invariants_verified": {
+      "valid_params": true,
+      "exact_rational_ev_ok": true,
+      "no_bankruptcy_trajectory_found": true
+    },
+    "notes": "solved"
+  }
+}

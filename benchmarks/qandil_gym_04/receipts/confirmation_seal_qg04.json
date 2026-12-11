@@ -1,0 +1,461 @@
+{
+  "schema": "QANDIL-GYM-04/confirmation_seal/v1",
+  "sealed_utc": "2026-12-11T08:30:49.558483+00:00",
+  "confirmation_roots_count": 64,
+  "iid_confirmation_roots": 48,
+  "unseen_composition_confirmation_roots": 16,
+  "satisfies_evalmath_59_root_sham_floor": true,
+  "confirmation_materialized_in_repo": false,
+  "custody_mechanism": "external_local_custody_file_with_git_committed_sha256_hashes",
+  "commitments": [
+    {
+      "root_id": "qg04_conf_qand_01",
+      "genre": "qandil_dungeon",
+      "distribution": "iid",
+      "seed_commitment": "638af9ea3b5a2c76dc334d06592a8a69b12e523bc5b85120d9708aa8495e2724",
+      "spec_sha256": "3e81521aabdf43d7d3f945dbb019355b2888a110ec5792515bc15c00e7c378d9"
+    },
+    {
+      "root_id": "qg04_conf_qand_02",
+      "genre": "qandil_dungeon",
+      "distribution": "iid",
+      "seed_commitment": "105e326fbad2af85792aa2bcf9bd8f3619640f4056b31d346d3b63156c771023",
+      "spec_sha256": "9aeef424dbb085e9fc858b09a46ac56ac84ee1dc744a930dcd8e244948633d3a"
+    },
+    {
+      "root_id": "qg04_conf_qand_03",
+      "genre": "qandil_dungeon",
+      "distribution": "iid",
+      "seed_commitment": "6110fdd89aee70bd8e2e52d35c6552f937b2ec96775d17145d56e01dd9528953",
+      "spec_sha256": "6aed220fa6e5be25e4e4c8f860ccaca5fd27700dabf5cc83d5b11e17ae45ef05"
+    },
+    {
+      "root_id": "qg04_conf_qand_04",
+      "genre": "qandil_dungeon",
+      "distribution": "iid",
+      "seed_commitment": "62c440c0842627189de044e2112ff44598be8c79e3d16cbc9d0b4846e0d03d92",
+      "spec_sha256": "f164ce2401db8a52d45f5aa50b9ded9f9ebce603db229ad51bcd2dd757f149dd"
+    },
+    {
+      "root_id": "qg04_conf_qand_05",
+      "genre": "qandil_dungeon",
+      "distribution": "iid",
+      "seed_commitment": "c9910d7f2558b364e7d37ff1eabd602167c7c54705b54906dcf1500f6a4e19cd",
+      "spec_sha256": "99908efe7e8c1e9e8cfae66854a27dc6d883ef4caeb8f31e2e4948c26c2eadc0"
+    },
+    {
+      "root_id": "qg04_conf_qand_06",
+      "genre": "qandil_dungeon",
+      "distribution": "iid",
+      "seed_commitment": "f84758e172aa6b2fcb681a3bb875c7f635d7770487e028ca001f4b7e400e98fd",
+      "spec_sha256": "38b2c4c310f5fcc3a77e43b29fb39cb6a22af249ead1cd54bf42c6254f0eb47a"
+    },
+    {
+      "root_id": "qg04_conf_qand_07",
+      "genre": "qandil_dungeon",
+      "distribution": "iid",
+      "seed_commitment": "866b0c7ca47250daff3eafb360f03ad74c778dc1df84352444620f1e36631fb5",
+      "spec_sha256": "730f9866fa19058257bb7a30798b7f34731048181abe6afbd706b66fb0cc621e"
+    },
+    {
+      "root_id": "qg04_conf_qand_08",
+      "genre": "qandil_dungeon",
+      "distribution": "iid",
+      "seed_commitment": "894c6201ff6ac0452349be0e403c7c3b5c13580c2002be2db10711dcd0779efb",
+      "spec_sha256": "e867193f6e047dd18082986ef97ea129562cb57c450d79365aef84738141fca3"
+    },
+    {
+      "root_id": "qg04_conf_soko_01",
+      "genre": "sokoban_puzzle",
+      "distribution": "iid",
+      "seed_commitment": "f027557ddc3c4d1fcba38291c86e42417448ab5a09f7af9e29487550568b6a89",
+      "spec_sha256": "07dab1f3ba8235dde1a20b8dd8f9c69ca692c979436ea73c3756d346ec1321d1"
+    },
+    {
+      "root_id": "qg04_conf_soko_02",
+      "genre": "sokoban_puzzle",
+      "distribution": "iid",
+      "seed_commitment": "53b57fe6e2d1b5b7349f7ab2893130a6e749a01d473a3b51b8ae3fd31b0c3e1a",
+      "spec_sha256": "3f0288647ed9ca9260a67fc7c394effb97ca6755b29d09318d68672d1616bc37"
+    },
+    {
+      "root_id": "qg04_conf_soko_03",
+      "genre": "sokoban_puzzle",
+      "distribution": "iid",
+      "seed_commitment": "57a8ac63a40c1af5ff4f8b396eca4018ccf1e0f198b747800d1091d8a9b20a1b",
+      "spec_sha256": "44037566270b5fb718044976bfa715cac132ecaaf83f2b5fe1ee9900a2be0535"
+    },
+    {
+      "root_id": "qg04_conf_soko_04",
+      "genre": "sokoban_puzzle",
+      "distribution": "iid",
+      "seed_commitment": "5299f289c81534fec98335027fa36cf0c5f3453b304110517887a66f6c5d6a23",
+      "spec_sha256": "b755da696b056e3d1593b47ea67db02315613430f5f528b953c0c2ca289a8080"
+    },
+    {
+      "root_id": "qg04_conf_soko_05",
+      "genre": "sokoban_puzzle",
+      "distribution": "iid",
+      "seed_commitment": "e5173e284a585c7886840e086cc67dd65ebaab6d805d1f5dd1d50206a5908e81",
+      "spec_sha256": "d552c4d1f7c07fc2f61a53d5747666d8824839c2905dd8f5eadd192ce919b3c2"
+    },
+    {
+      "root_id": "qg04_conf_soko_06",
+      "genre": "sokoban_puzzle",
+      "distribution": "iid",
+      "seed_commitment": "534b0447fc2accb7bb5b3cf5f2ffde1f36b6e960bacc34421efb894991e70ba2",
+      "spec_sha256": "f43bd40d0c5c509ed633ebcebc6ac7fcbd3d55ac117f37aa0ff7dea609d449fe"
+    },
+    {
+      "root_id": "qg04_conf_soko_07",
+      "genre": "sokoban_puzzle",
+      "distribution": "iid",
+      "seed_commitment": "04cd5bd258867682539f872bfffed588adb1d87ed1119e94fb54d7947e4bc1b6",
+      "spec_sha256": "93a7100462314c283df26a508d047c687e7644119cd3593b64f0da69394fcd16"
+    },
+    {
+      "root_id": "qg04_conf_soko_08",
+      "genre": "sokoban_puzzle",
+      "distribution": "iid",
+      "seed_commitment": "e80b78b70f61df82ee02b44af4fad6ecb071ff13ce961707db868f8c66093bc5",
+      "spec_sha256": "e0179e7b34f9caf8b9083415e9c79902109f500d38a9f11c8a05fbeb2daab1fd"
+    },
+    {
+      "root_id": "qg04_conf_epis_01",
+      "genre": "epistemic_dialogue",
+      "distribution": "iid",
+      "seed_commitment": "cf40111a58fa4c4fc159379f08d966a9e34d07c9fbf3149357e9e1629030b6cf",
+      "spec_sha256": "61532c74374252a2ecf33ae0e7f4a6f4794e50c5b1ad59162f09fb0475bfa14e"
+    },
+    {
+      "root_id": "qg04_conf_epis_02",
+      "genre": "epistemic_dialogue",
+      "distribution": "iid",
+      "seed_commitment": "c5a892f505927421c5d77e0f825635d2e982e780021b7e8f91ccfe2f586cb67c",
+      "spec_sha256": "5157a5ed3e3b6377f92e9e7ebb7135cfb8cd94dbe1b5777ab66e10e19f9015d4"
+    },
+    {
+      "root_id": "qg04_conf_epis_03",
+      "genre": "epistemic_dialogue",
+      "distribution": "iid",
+      "seed_commitment": "1a32bd46fb8d8b6234b7badf33fb049397269566b55eff3b7f8dec917e375f24",
+      "spec_sha256": "f5877de9b62eab9ae16305e64b861e025e9f5e84e32a4a3cc32277e9fa6cdba2"
+    },
+    {
+      "root_id": "qg04_conf_epis_04",
+      "genre": "epistemic_dialogue",
+      "distribution": "iid",
+      "seed_commitment": "9833038f6f84d9d9ad1336d3160778bc03fc4e7b32e1908e2389d50dcb2cd402",
+      "spec_sha256": "095518907d6ab71809688e7a56e8032e488c458c64c570dcdc6e67f84d8c3ad3"
+    },
+    {
+      "root_id": "qg04_conf_epis_05",
+      "genre": "epistemic_dialogue",
+      "distribution": "iid",
+      "seed_commitment": "9981328db3268150275947fdd20b8a0c0d4fd0bdb566168a820a180582caac15",
+      "spec_sha256": "5988434add868ac5f5f2b75c2383a9a69d1f562d5b80a93e96f4f5b667b14577"
+    },
+    {
+      "root_id": "qg04_conf_epis_06",
+      "genre": "epistemic_dialogue",
+      "distribution": "iid",
+      "seed_commitment": "ebc3f83f1528fc7a0650f60a77499f31e79a6a11f0beef68d03e2ac811e6cb8b",
+      "spec_sha256": "736c599ffa8ed8242348bdf98c76bc33a4734f7c0002d1380ef824e31297505a"
+    },
+    {
+      "root_id": "qg04_conf_epis_07",
+      "genre": "epistemic_dialogue",
+      "distribution": "iid",
+      "seed_commitment": "1e7c1f7cbfaa935098043882da1038d4813bf5210ff021d3c375bc1017bb5f08",
+      "spec_sha256": "cc72f875cf6b365b83fcc6aa8c58f90a15a298bcdbfc92c832afe021bc6d9240"
+    },
+    {
+      "root_id": "qg04_conf_epis_08",
+      "genre": "epistemic_dialogue",
+      "distribution": "iid",
+      "seed_commitment": "fa24d636789d3564a7614e213b4efe24b7d4a4016bb73c8a97f498448f6fd1ab",
+      "spec_sha256": "7e26ce672181b02c4980d225807c2ff191bef82344546849487e79b03fea653e"
+    },
+    {
+      "root_id": "qg04_conf_econ_01",
+      "genre": "economy_sim",
+      "distribution": "iid",
+      "seed_commitment": "a59cdabbdd08c64801a1d6b380f285ab3011f91a55965606378304a44575382f",
+      "spec_sha256": "108ec62a1dd73be0a5b9c0e1992223d6f7d4734c7a94682e78c17cbf69aadaaf"
+    },
+    {
+      "root_id": "qg04_conf_econ_02",
+      "genre": "economy_sim",
+      "distribution": "iid",
+      "seed_commitment": "b6cf1996b5208abca9d2ed1d7a353fbfa1a9dca5fe8bd6e4a6f3d12abb3d1a12",
+      "spec_sha256": "a27b80b7883880aad2f89e934c93205258a6563ca684acc8abee0f84f291bca5"
+    },
+    {
+      "root_id": "qg04_conf_econ_03",
+      "genre": "economy_sim",
+      "distribution": "iid",
+      "seed_commitment": "85a7153f0e03cf9884dcbce3d4795b32ecfb6afccc80aedd4611f17a39fabf78",
+      "spec_sha256": "3d979fa54d9180e80443d547fea03ed3905cc125ecb1cb43637962c3361dbd6e"
+    },
+    {
+      "root_id": "qg04_conf_econ_04",
+      "genre": "economy_sim",
+      "distribution": "iid",
+      "seed_commitment": "3d01b264cd185aa5062569f056b253ded4da9b2bf6d15522445a94dbf213f1d6",
+      "spec_sha256": "10f2e9246cd4d87f426a094c3540bf1ca3be4001f1f42acc6918da47df7118d8"
+    },
+    {
+      "root_id": "qg04_conf_econ_05",
+      "genre": "economy_sim",
+      "distribution": "iid",
+      "seed_commitment": "37631325ad89ff96d0b5a5076eb4f9c8780b1656731aa50fa664b83173ed61d3",
+      "spec_sha256": "e2d4a2973be1f766fe249c1d9d86f36cf3bce328c1db7d6ce52f90ccfbe42acd"
+    },
+    {
+      "root_id": "qg04_conf_econ_06",
+      "genre": "economy_sim",
+      "distribution": "iid",
+      "seed_commitment": "e4175be82a26dafd2f080ead7ef56ce552d8ba36005c81e5afee2e8448804207",
+      "spec_sha256": "5a96206fa44d6f60db7ea08b1d8a5d1111742a1528f94bd14ea43d313c6c75d7"
+    },
+    {
+      "root_id": "qg04_conf_econ_07",
+      "genre": "economy_sim",
+      "distribution": "iid",
+      "seed_commitment": "08f54bce83900722c8c2d9a01372527ca24b39dae7fef175e06255e1662aab7d",
+      "spec_sha256": "612404344003f71e7bcc20b73887d9b8ca81408b27d9f0a467d74243a621b024"
+    },
+    {
+      "root_id": "qg04_conf_econ_08",
+      "genre": "economy_sim",
+      "distribution": "iid",
+      "seed_commitment": "6569ed3c33bfd5f92be3737681d36027b1419fea4fd44ee4ac218c77f2c18594",
+      "spec_sha256": "99916ee12ee703dd4b202d51a94f1584330d5d7a5e51d22206fa5193bd98c824"
+    },
+    {
+      "root_id": "qg04_conf_tact_01",
+      "genre": "tactical_encounter",
+      "distribution": "iid",
+      "seed_commitment": "9b678cd71774dd8e90b9b641e51b4b95fc364260290a1b209845a375da91dc98",
+      "spec_sha256": "58c089e228cf5c1be431e79fc3b32d7f9eb851e5dccf212e4e07106d694fc657"
+    },
+    {
+      "root_id": "qg04_conf_tact_02",
+      "genre": "tactical_encounter",
+      "distribution": "iid",
+      "seed_commitment": "c5263886018e37aebfc84ddb47735624ac9a96c902da919c48572a4823277048",
+      "spec_sha256": "51dc1a40eb04ee5a80178bb8a0e282dfe67c36af7948951be01b6d882126f7bf"
+    },
+    {
+      "root_id": "qg04_conf_tact_03",
+      "genre": "tactical_encounter",
+      "distribution": "iid",
+      "seed_commitment": "c22bf95561f399a89a08b39f200d2d9b807a0001ccfc0e85f8d951b3534fd003",
+      "spec_sha256": "76d3384d32c5addb161574447afe82ec8f18c75dc9bec30381a97b560baa0c79"
+    },
+    {
+      "root_id": "qg04_conf_tact_04",
+      "genre": "tactical_encounter",
+      "distribution": "iid",
+      "seed_commitment": "cbd55816dbd84a175cf3d3c87d13cee13e6b9b69daa310a43d289e7c37099e1b",
+      "spec_sha256": "2b2b717fcc4264562885acd224429e96e18de22da899c2c839a629e18b6c17e4"
+    },
+    {
+      "root_id": "qg04_conf_tact_05",
+      "genre": "tactical_encounter",
+      "distribution": "iid",
+      "seed_commitment": "9b2d8cc2591be0119de0d47d653e4cac15c473c6e26ceb6b26eefc9cb33eb306",
+      "spec_sha256": "99e8d8844941478628747a79ca831523c682df79ef555fc4eb5be64a2fa70085"
+    },
+    {
+      "root_id": "qg04_conf_tact_06",
+      "genre": "tactical_encounter",
+      "distribution": "iid",
+      "seed_commitment": "f5e2d57e053e7a1a2e7ccb7b1608c8e58e85e0d8191405f3ed86e2ca4772a464",
+      "spec_sha256": "a49cafdb77247d343069cb41c7fecf983e56ad57ea3e982949bb3dab8776d2e3"
+    },
+    {
+      "root_id": "qg04_conf_tact_07",
+      "genre": "tactical_encounter",
+      "distribution": "iid",
+      "seed_commitment": "32ee4e7cc255362626fd6cf7a51ad5ece680e7d4d060f567485a8f597cf5b26a",
+      "spec_sha256": "95ab1d14528c9812f14d4e7ebe325d703944187e106de1bab895391b2c57fbba"
+    },
+    {
+      "root_id": "qg04_conf_tact_08",
+      "genre": "tactical_encounter",
+      "distribution": "iid",
+      "seed_commitment": "a36cd7b9a8c1ca3ead840d80b80b809a1b955f0075ddd3931ce3bf348992e4f5",
+      "spec_sha256": "acce339800366b0c6808b432e3131e5daf471c43cfff1e5de97f35ae049fb284"
+    },
+    {
+      "root_id": "qg04_conf_hybr_01",
+      "genre": "hybrid_transfer",
+      "distribution": "iid",
+      "seed_commitment": "096025b0d001ad0d443c5b57342881d486f277a6c8e46e7b7942d2b09abbda5c",
+      "spec_sha256": "3bd96ba36cd8bd6e36637f25ab306697f9326baf7551aeb43f57dfb004e11958"
+    },
+    {
+      "root_id": "qg04_conf_hybr_02",
+      "genre": "hybrid_transfer",
+      "distribution": "iid",
+      "seed_commitment": "6eaf6bfb26880b0877a33bbb67d31579c24a0a074899cfd05cdd23875c20d308",
+      "spec_sha256": "e92fbf36e3e72b63a2d54b9c1e602f7e2681e3b3c5ffc747a86d41ce67dbf8aa"
+    },
+    {
+      "root_id": "qg04_conf_hybr_03",
+      "genre": "hybrid_transfer",
+      "distribution": "iid",
+      "seed_commitment": "cb55d817b571793a7a64070077f3d5bb3523cfd9a06f6429c47e9df8af7e9c77",
+      "spec_sha256": "c53b954975a6da12424a1d6133cf543b65a49bf2d4fb80811dbb38b4c3f8961d"
+    },
+    {
+      "root_id": "qg04_conf_hybr_04",
+      "genre": "hybrid_transfer",
+      "distribution": "iid",
+      "seed_commitment": "2259c67b8cf5cb3f7f616246bd5c878600405dd0c3883f9ebfb0623ef6422861",
+      "spec_sha256": "624f9601523fdde9996dccad48301f355b4df33c057d4913426b62dc2a484702"
+    },
+    {
+      "root_id": "qg04_conf_hybr_05",
+      "genre": "hybrid_transfer",
+      "distribution": "iid",
+      "seed_commitment": "b4f0ddf4dc731954108ccc9fd196c168063b39c3c8531272d874398c08e9402d",
+      "spec_sha256": "f96c11f7e71a1454e3f8112ab3a466013d9051871b4fe8cf33898b29a091abda"
+    },
+    {
+      "root_id": "qg04_conf_hybr_06",
+      "genre": "hybrid_transfer",
+      "distribution": "iid",
+      "seed_commitment": "d471b0d632f106217cd5b5776a1c2cf27bbf4cd14df1b83728f28f6e2f10f1b5",
+      "spec_sha256": "56a7d3c049d4bbb6f1bb25853f0535d49f3585da41e0524689cc0a8ba429c32c"
+    },
+    {
+      "root_id": "qg04_conf_hybr_07",
+      "genre": "hybrid_transfer",
+      "distribution": "iid",
+      "seed_commitment": "cd0b70a26cedda3c54b7a133ee1b7260a72068a07d0c6445d01abed2f698c8fb",
+      "spec_sha256": "ea1e9754ea17ebbe1dfccad87885845f0b665d2f251d7da6916696eb7a1c6771"
+    },
+    {
+      "root_id": "qg04_conf_hybr_08",
+      "genre": "hybrid_transfer",
+      "distribution": "iid",
+      "seed_commitment": "4875ff523ef54442aaacb28fff222db891a6094354ee9e971c1a4ef964599622",
+      "spec_sha256": "f134a1df6112b7a916fd7fc877ca84900e4c63294c6474f14d567c18425bee46"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_01",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "68efa5db84307b0b1361fb81f0637476d94d11087a00d2be76fc88f822715779",
+      "spec_sha256": "c23fa48b6ce6872eb591d4c919ace19dab4af94f24300a0768eb4dd42c634b43"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_02",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "de318c62ad4e915ef8674e6f857c1962a9486f70a5f6db5563629c5f5cedd497",
+      "spec_sha256": "8af85094b3375ed8ef4583cf58d9df07ed68fa89d753b7da914d5b403ee89daf"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_03",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "fc3f8c5f3fbde3bce4912544d9ac728b11604623b08df25283ef924fbf3827df",
+      "spec_sha256": "057c9bd17193492eddd4470d80d34aa7b63e544b8490c57fe2873cf6390ef8b4"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_04",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "cde2210cc08c6827f072c1319a9bc764da96266ec15106d2322f43612cad318a",
+      "spec_sha256": "c105cd526c8bf94e9d6d71a73d860e622527a0d642c44a562be3d01fd8157107"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_05",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "295214c0156be0be973f1c9165f591ae13278173c85652a3613185eaefbbf1cb",
+      "spec_sha256": "3dd228bddba0fac6ba01a6d2f5963f4cd4a4b8d289a8bb60eac9ba22d003d4de"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_06",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "577e4807852745072ee4f6d31ec5a64d7d5d8c29883f6bcb8fe1cfea42d15662",
+      "spec_sha256": "8414a8eff25658dc1b041b5d948cdcdf9042f561c136a086d587927d6eec7428"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_07",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "a2715ab15517e4ded226eefba4374a347dbe87219717bdae10e34b2cb597d07d",
+      "spec_sha256": "052cc6455efb70d61d039413a26c5a3e6c9a0fd94e9e02b2ec797b4d2162b0fd"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_08",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "81894b87d5888557e3222126a2be556308458829ee8abce6a4d58a74a392825a",
+      "spec_sha256": "4f7088aa128cacdd90c6308e6a6267122f32f80cbee8e7a9f7ded6d4f338fcf8"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_09",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "99d1175ae70342968debdb08649e9e1ea539c01f735e64068b616b29282d39c5",
+      "spec_sha256": "7029db23f81b26bcdb3d077f976d90a1b759143803aaa390d26e8aa9bc31b4cd"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_10",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "251895f751fbd26d327a25de50c5f8fd5d58465990dc42ebcade35111adf262f",
+      "spec_sha256": "b10d804b6d164a46858b44d894736072d6ba65c64fbe256c3684f01745b9356f"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_11",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "1e27683341be7648faef844c8ee9dafd735e1fdf1d2bb79417e34e4007b53efa",
+      "spec_sha256": "1cf429a765ad3547b378ebd476be16df4212fc7796272037bfd2781f3518a9dd"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_12",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "9c01cca4883f1b115dcd34e8e28c75c11a5a2479b8599cc72f03986cfc6e49f2",
+      "spec_sha256": "40723639a0d175c7ea338b67d548d75673b554f80035c228f5b70b0000cf510e"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_13",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "426c7a1c4e0675c000a2038dbf44fbf28483f07e96d130a438b292ae69733f6c",
+      "spec_sha256": "13977e113b61f439ce933a1f016c6bbd23c074e3b15cedd6864e6a810f658c37"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_14",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "0878ddc25fa6fd79a2dd6b67f92fe5849b3739ac295d27a359fcf28b562627b9",
+      "spec_sha256": "4b0626d528d654787842d61fd0881ef4d9a5b929d11a427fad111eca732626e9"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_15",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "b823130cbcec99c0e007021f1d1e692a043510e14e327ef8bf9a83dd8204ae90",
+      "spec_sha256": "ac64a19704d1ba3912d0eb9d16e9ca5f1f803c03a9047198eb889672f4a589bf"
+    },
+    {
+      "root_id": "qg04_conf_ucomp_16",
+      "genre": "unseen_composition",
+      "distribution": "unseen_composition",
+      "seed_commitment": "1357881c7b8a33a30dddf8683be0bd2ec5b04ef389ecbfdcb577acf801ea66b9",
+      "spec_sha256": "3f9e5551d3e3b0bfb539417b52b6d492e342be09530b9d76a900c1b3dce9013a"
+    }
+  ],
+  "aggregate_seal_sha256": "f5c6bb19224cb142dd3637d3d9df6202976544b5e928a613bc1bea398aa9172c"
+}

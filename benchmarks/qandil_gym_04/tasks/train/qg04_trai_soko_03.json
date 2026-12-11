@@ -1,0 +1,263 @@
+{
+  "schema": "QANDIL-GYM-04/task/v1",
+  "root_id": "qg04_trai_soko_03",
+  "split": "train",
+  "genre": "sokoban_puzzle",
+  "seed_commitment": "1bdbcb67dfe781237a97273ab536a691008148eada154f777fff17d86b2b2df6",
+  "title": "Girih Vault Puzzle #03",
+  "brief": "Build a deterministic Sokoban-style Girih stone-pushing puzzle (Girih Vault Puzzle #03) where pushing all 2 blocks onto inlaid rosettes R solves the vault without corner deadlocks.",
+  "mechanics": [
+    "grid_movement",
+    "push_blocks",
+    "deadlock_detection",
+    "reset_undo",
+    "deterministic_replay"
+  ],
+  "world_spec": {
+    "title": "Girih Vault Puzzle #03",
+    "grid": [
+      "##########",
+      "#........#",
+      "#......R.#",
+      "#.....#R.#",
+      "#........#",
+      "#........#",
+      "#.###....#",
+      "##########"
+    ],
+    "start": {
+      "x": 1,
+      "y": 2
+    },
+    "blocks": [
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 3
+      }
+    ],
+    "deterministic_seed": 467389287
+  },
+  "contracts_spec": {
+    "spatial_contract": {
+      "grid_dims": [
+        8,
+        10
+      ],
+      "num_blocks": 2,
+      "min_optimal_steps": 16,
+      "zero_corner_deadlocks_on_solution": true
+    },
+    "balance_math": {
+      "par_moves": 16,
+      "gold_medal_moves": 18,
+      "efficiency_ratio": "16/18"
+    }
+  },
+  "success_criteria": {
+    "all_blocks_on_rosettes": true,
+    "browser_replay_agreement": true
+  },
+  "tool_constraints": {
+    "allowed_tools": [
+      "list_skills",
+      "read_skill",
+      "list_files",
+      "read_file",
+      "write_file",
+      "patch_file",
+      "run_evaluator_feedback"
+    ],
+    "forbidden_paths": [
+      "evaluator/",
+      "solvers/",
+      "tasks/confirmation/",
+      "receipts/confirmation_seal.json"
+    ],
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "split": "train",
+    "zero_paid_api_spend": true
+  },
+  "certificate": {
+    "solver_name": "sokoban_bfs",
+    "solvable": true,
+    "initial_state_hash": "b25032256a754f66d17b4ea7a8aaf4e8f04428dfd2eb138685762df7402e1663",
+    "terminal_state_hash": "ea5b3cbbf68c871f45f1eb244facc279c5129586c2f3bd7043bbb0d91ce114a2",
+    "action_plan": [
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          2,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          3,
+          2
+        ]
+      },
+      {
+        "type": "push",
+        "key": "ArrowRight",
+        "from": [
+          4,
+          2
+        ],
+        "to": [
+          5,
+          2
+        ]
+      },
+      {
+        "type": "push",
+        "key": "ArrowRight",
+        "from": [
+          5,
+          2
+        ],
+        "to": [
+          6,
+          2
+        ]
+      },
+      {
+        "type": "push",
+        "key": "ArrowRight",
+        "from": [
+          6,
+          2
+        ],
+        "to": [
+          7,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowLeft",
+        "to": [
+          5,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowLeft",
+        "to": [
+          4,
+          2
+        ]
+      },
+      {
+        "type": "push",
+        "key": "ArrowDown",
+        "from": [
+          4,
+          3
+        ],
+        "to": [
+          4,
+          4
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowLeft",
+        "to": [
+          3,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          3,
+          4
+        ]
+      },
+      {
+        "type": "push",
+        "key": "ArrowRight",
+        "from": [
+          4,
+          4
+        ],
+        "to": [
+          5,
+          4
+        ]
+      },
+      {
+        "type": "push",
+        "key": "ArrowRight",
+        "from": [
+          5,
+          4
+        ],
+        "to": [
+          6,
+          4
+        ]
+      },
+      {
+        "type": "push",
+        "key": "ArrowRight",
+        "from": [
+          6,
+          4
+        ],
+        "to": [
+          7,
+          4
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          6,
+          5
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          7,
+          5
+        ]
+      },
+      {
+        "type": "push",
+        "key": "ArrowUp",
+        "from": [
+          7,
+          4
+        ],
+        "to": [
+          7,
+          3
+        ]
+      }
+    ],
+    "states_explored": 8018,
+    "optimal_steps": 16,
+    "invariants_verified": {
+      "valid_grid": true,
+      "has_blocks_and_goals": true,
+      "start_free": true,
+      "blocks_not_on_walls": true,
+      "solvable_without_deadlock": true
+    },
+    "notes": "solved; deadlocks_pruned=95"
+  }
+}

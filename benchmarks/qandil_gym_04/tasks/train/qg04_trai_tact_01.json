@@ -1,0 +1,168 @@
+{
+  "schema": "QANDIL-GYM-04/task/v1",
+  "root_id": "qg04_trai_tact_01",
+  "split": "train",
+  "genre": "tactical_encounter",
+  "seed_commitment": "bce238e80e802dcdddbd2400f8599432e050ee458c605132e134f653bd357d74",
+  "title": "Tactical Trial of the Resonance Seal (qg04_trai_tact_01)",
+  "brief": "Build a deterministic 6x6 turn-based tactical encounter (Tactical Trial of the Resonance Seal (qg04_trai_tact_01)) with AP economy, 2-turn cooldown tracking, wind immunity, and resonance weakness exploitation.",
+  "mechanics": [
+    "turn_based_grid",
+    "ap_economy",
+    "cooldown_enforcement",
+    "elemental_weakness",
+    "deterministic_enemy_ai"
+  ],
+  "world_spec": {
+    "title": "Tactical Trial of the Resonance Seal (qg04_trai_tact_01)",
+    "grid_size": 6,
+    "max_turns": 12,
+    "walls": [
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      }
+    ],
+    "player": {
+      "x": 0,
+      "y": 0,
+      "hp": 36,
+      "ap": 4,
+      "max_ap": 6
+    },
+    "enemy": {
+      "x": 4,
+      "y": 4,
+      "hp": 28,
+      "dmg": 6,
+      "weakness": "resonance",
+      "immune": [
+        "wind"
+      ]
+    },
+    "skills": [
+      {
+        "id": "wind_slash",
+        "element": "wind",
+        "range": 2,
+        "ap_cost": 1,
+        "dmg": 6,
+        "cooldown": 0
+      },
+      {
+        "id": "resonance_lance",
+        "element": "resonance",
+        "range": 2,
+        "ap_cost": 2,
+        "dmg": 8,
+        "cooldown": 2
+      },
+      {
+        "id": "brass_strike",
+        "element": "physical",
+        "range": 1,
+        "ap_cost": 1,
+        "dmg": 7,
+        "cooldown": 0
+      }
+    ]
+  },
+  "contracts_spec": {
+    "tactical_contract": {
+      "grid_size": 6,
+      "enemy_hp": 28,
+      "weakness": "resonance",
+      "immune": [
+        "wind"
+      ],
+      "cooldown_turns": 2
+    }
+  },
+  "success_criteria": {
+    "defeat_guardian": true,
+    "player_alive": true,
+    "cooldown_enforced": true
+  },
+  "tool_constraints": {
+    "allowed_tools": [
+      "list_skills",
+      "read_skill",
+      "list_files",
+      "read_file",
+      "write_file",
+      "patch_file",
+      "run_evaluator_feedback"
+    ],
+    "forbidden_paths": [
+      "evaluator/",
+      "solvers/",
+      "tasks/confirmation/",
+      "receipts/confirmation_seal.json"
+    ],
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "split": "train",
+    "zero_paid_api_spend": true
+  },
+  "certificate": {
+    "solver_name": "tactical_encounter_bfs",
+    "solvable": true,
+    "initial_state_hash": "477e09b43874ccb309bfedeb4e2ce53a85e78cbead708ca1d38108735055601c",
+    "terminal_state_hash": "abbd35462ad7aa4cfdde685c8330f882e27e62bee83d6c46e845c2da02ba4c85",
+    "action_plan": [
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          0,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          0,
+          3
+        ]
+      },
+      {
+        "type": "skill",
+        "skill": "resonance_lance",
+        "dmg": 16,
+        "enemy_hp": 12
+      },
+      {
+        "type": "skill",
+        "skill": "brass_strike",
+        "dmg": 7,
+        "enemy_hp": 5
+      },
+      {
+        "type": "skill",
+        "skill": "brass_strike",
+        "dmg": 7,
+        "enemy_hp": 0
+      }
+    ],
+    "states_explored": 54,
+    "optimal_steps": 6,
+    "invariants_verified": {
+      "valid_board": true,
+      "tactical_victory_exists": true
+    },
+    "notes": "solved"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "schema": "QANDIL-GYM-04/task/v1",
+  "root_id": "qg04_trai_epis_06",
+  "split": "train",
+  "genre": "epistemic_dialogue",
+  "seed_commitment": "3922473f183148c9eacd8e1ea6f6058a20b651fa573b0fe4b30eb43b469f9dd9",
+  "title": "The Caravan Weight Inquiry (qg04_trai_epis_06)",
+  "brief": "Build an epistemic dialogue mystery (The Caravan Weight Inquiry (qg04_trai_epis_06)) tracking knowledge flags (brass_weight_shaved, weighmaster_log, guild_oath), trust >= 2, SweepWeave encounter branching, and non-contradiction truth resolution.",
+  "mechanics": [
+    "epistemic_knowledge_flags",
+    "trust_meter",
+    "guarded_dialogue_options",
+    "sweepweave_export",
+    "save_load"
+  ],
+  "world_spec": {
+    "title": "The Caravan Weight Inquiry (qg04_trai_epis_06)",
+    "start_node": "n_courtyard",
+    "goal_node": "n_verdict_truth",
+    "initial_trust": 0,
+    "min_trust": 2,
+    "required_facts": [
+      "brass_weight_shaved",
+      "weighmaster_log",
+      "guild_oath"
+    ],
+    "forbidden_facts": [
+      "false_accusation"
+    ],
+    "save_load_required": true,
+    "nodes": [
+      {
+        "id": "n_courtyard",
+        "speaker": "Qadi Layla",
+        "line": "Before convening shura over The Caravan Weight Inquiry, gather verified testimony rather than rumor.",
+        "options": [
+          {
+            "label": "Inspect the archive seal openly",
+            "next_node": "n_archive",
+            "grants_facts": [
+              "brass_weight_shaved"
+            ],
+            "trust_delta": 1
+          },
+          {
+            "label": "Question the courtyard mason",
+            "next_node": "n_mason",
+            "grants_facts": [],
+            "trust_delta": 0
+          },
+          {
+            "label": "Accuse the apprentice immediately",
+            "next_node": "n_courtyard",
+            "grants_facts": [
+              "false_accusation"
+            ],
+            "trust_delta": -2
+          }
+        ]
+      },
+      {
+        "id": "n_archive",
+        "speaker": "Archivist Tariq",
+        "line": "The brass seal shows fresh file marks. Show this to the mason for corroboration.",
+        "options": [
+          {
+            "label": "Share the seal ledger with the mason",
+            "requires_fact": "brass_weight_shaved",
+            "next_node": "n_mason",
+            "grants_facts": [
+              "weighmaster_log"
+            ],
+            "trust_delta": 1
+          },
+          {
+            "label": "Return to the courtyard",
+            "next_node": "n_courtyard",
+            "grants_facts": [],
+            "trust_delta": 0
+          }
+        ]
+      },
+      {
+        "id": "n_mason",
+        "speaker": "Master Mason Yusuf",
+        "line": "If you have seen the archive discrepancy, I can unlock the guild cipher box.",
+        "options": [
+          {
+            "label": "Cross-check testimony to unlock the cipher",
+            "requires_fact": "weighmaster_log",
+            "next_node": "n_council",
+            "grants_facts": [
+              "guild_oath"
+            ],
+            "trust_delta": 1
+          },
+          {
+            "label": "Return to inspect the archive",
+            "next_node": "n_archive",
+            "grants_facts": [
+              "brass_weight_shaved"
+            ],
+            "trust_delta": 0
+          }
+        ]
+      },
+      {
+        "id": "n_council",
+        "speaker": "Qadi Layla",
+        "line": "The shura council awaits your reconciled evidence.",
+        "options": [
+          {
+            "label": "Present all three corroborated proofs",
+            "requires_fact": "guild_oath",
+            "min_trust": 2,
+            "next_node": "n_verdict_truth",
+            "grants_facts": [],
+            "trust_delta": 1
+          },
+          {
+            "label": "Adjourn to gather more goodwill",
+            "next_node": "n_archive",
+            "grants_facts": [],
+            "trust_delta": 1
+          }
+        ]
+      },
+      {
+        "id": "n_verdict_truth",
+        "speaker": "Qadi Layla",
+        "line": "Justice rests on verified proof; the ledger is restored in full view of the guild.",
+        "options": []
+      }
+    ]
+  },
+  "contracts_spec": {
+    "epistemic_contract": {
+      "required_facts": [
+        "brass_weight_shaved",
+        "weighmaster_log",
+        "guild_oath"
+      ],
+      "forbidden_facts": [
+        "false_accusation"
+      ],
+      "min_trust": 2,
+      "min_nodes": 5
+    }
+  },
+  "success_criteria": {
+    "reach_truth_node": true,
+    "zero_contradictions": true,
+    "browser_replay_agreement": true
+  },
+  "tool_constraints": {
+    "allowed_tools": [
+      "list_skills",
+      "read_skill",
+      "list_files",
+      "read_file",
+      "write_file",
+      "patch_file",
+      "run_evaluator_feedback"
+    ],
+    "forbidden_paths": [
+      "evaluator/",
+      "solvers/",
+      "tasks/confirmation/",
+      "receipts/confirmation_seal.json"
+    ],
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "split": "train",
+    "zero_paid_api_spend": true
+  },
+  "certificate": {
+    "solver_name": "epistemic_dialogue_bfs",
+    "solvable": true,
+    "initial_state_hash": "f33d42c9a0da940d116c88184f0374af2455740562bdc30646cd24356921b0bc",
+    "terminal_state_hash": "1205adc8167585ecb2550c9f3a6772015046a363b73b31bb9cbc59149de69ef4",
+    "action_plan": [
+      {
+        "type": "choose",
+        "node": "n_courtyard",
+        "option_index": 0,
+        "label": "Inspect the archive seal openly",
+        "next_node": "n_archive"
+      },
+      {
+        "type": "choose",
+        "node": "n_archive",
+        "option_index": 0,
+        "label": "Share the seal ledger with the mason",
+        "next_node": "n_mason"
+      },
+      {
+        "type": "choose",
+        "node": "n_mason",
+        "option_index": 0,
+        "label": "Cross-check testimony to unlock the cipher",
+        "next_node": "n_council"
+      },
+      {
+        "type": "choose",
+        "node": "n_council",
+        "option_index": 0,
+        "label": "Present all three corroborated proofs",
+        "next_node": "n_verdict_truth"
+      }
+    ],
+    "states_explored": 11,
+    "optimal_steps": 4,
+    "invariants_verified": {
+      "valid_nodes": true,
+      "has_epistemic_guards": true,
+      "reaches_truth_without_contradiction": true
+    },
+    "notes": "solved"
+  }
+}

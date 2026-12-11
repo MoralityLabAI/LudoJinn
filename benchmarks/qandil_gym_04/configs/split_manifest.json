@@ -1,0 +1,1483 @@
+{
+  "schema": "QANDIL-GYM-04/split_manifest/v1",
+  "created_utc": "2026-12-11T08:30:46.103148+00:00",
+  "iid_genres": [
+    "qandil_dungeon",
+    "sokoban_puzzle",
+    "epistemic_dialogue",
+    "economy_sim",
+    "tactical_encounter",
+    "hybrid_transfer"
+  ],
+  "all_genres": [
+    "qandil_dungeon",
+    "sokoban_puzzle",
+    "epistemic_dialogue",
+    "economy_sim",
+    "tactical_encounter",
+    "hybrid_transfer",
+    "unseen_composition"
+  ],
+  "split_counts": {
+    "train": {
+      "iid": 64,
+      "unseen_composition": 0
+    },
+    "dev": {
+      "iid": 12,
+      "unseen_composition": 4
+    },
+    "confirmation": {
+      "iid": 48,
+      "unseen_composition": 16
+    }
+  },
+  "splits": {
+    "train": [
+      {
+        "root_id": "qg04_trai_qand_01",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "716072a9c342be5cbf889f4f7b88bc8c0630bccbff41333a47da4e2d5669be47",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_qand_02",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "909c01f313762bed0ba7bc151b7418f2a6047ec58deebefa0bdffcd894d4063c",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_qand_03",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "c694190af218dc5ef6c71c06304a104bc69800ba5f8f3510535f7eeb99d378a9",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_qand_04",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "7cd418cb4932afbfccf86bbdc8fb5c8e27dddb4869c18dd9dec8f62c51619047",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_qand_05",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "5f5f6ec62ebb541b259be124a9a24ee73b45242abe99fd4e92eeb0155132097e",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_qand_06",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "52e05a765e5fbeb19a0c7de6e77126bd003d2ad4c233f72382716552e3698ccb",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_qand_07",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "e4576e13a91d13f35f5d9b286596bb0d6b3a76f87bc0acc67c51775c507a04f0",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_qand_08",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "04ca4449057a2d56bdfc031290b243d98c9cf9ccc4be30d7bd85790f87a7dc2f",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_qand_09",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "b2188c9cc139cc0382568fed0663f9fcca24581f3fb0f4fb7f9778cc37c1d064",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_qand_10",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "e4689b5abe7cd531aac1efc430175564ed244c6ca1ea9e4c4ac7b69cfc6d667f",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_qand_11",
+        "split": "train",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "5a99063d43317e29cafac1685c0fe7cd6d19cbb0622a924f6dcab8438065e593",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_trai_soko_01",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "d4fbd2a4b15519954df3b7e8f08c569bbf460b61adfeb2cb7f5f4638c500be0c",
+        "optimal_steps": 10,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_soko_02",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "25fdfa24fc2e69f203f76ac0cc1ef68aefb0993fdc0f710e50db12e6aac8b850",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_soko_03",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "1bdbcb67dfe781237a97273ab536a691008148eada154f777fff17d86b2b2df6",
+        "optimal_steps": 16,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_soko_04",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "6415ac63e33674e43b0efaf0eb46a6e071ff6c7f79b9f75c02d9274a723e96b7",
+        "optimal_steps": 17,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_soko_05",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "b82b34ed13ba473b53474932e23b1f85d3d5d326c759ffc0e41875d09b4bd17b",
+        "optimal_steps": 10,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_soko_06",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "9b11d99c4c5146b4dc143646224f329f3e380c34ebdd069e38d122f0822a5797",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_soko_07",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "a6d3f6c57422fb857643733bff36d2640ee2b92fafc25872c109eab43fe500c0",
+        "optimal_steps": 21,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_soko_08",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "5ec53a45a185a2ebad78e6c75aaf9731114a1c61ca0573c57ca057e5f3684803",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_soko_09",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "7cd416d4c6df42ff1d89115e32555684f541ca0fa7dddd246df1987ab1d46f7f",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_soko_10",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "02a4bfd5353385486bac340c346086c41364a43c590e03529a9ea4ff14c573ec",
+        "optimal_steps": 16,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_soko_11",
+        "split": "train",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "93ee3c79eaa07a10041e059e69ff1700ea86143286b8879045a9752bd5711a0a",
+        "optimal_steps": 15,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_01",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "69b8078f9794848b562d27f98158387ec8a84cd422cbf96968db933d2409d438",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_02",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "71aee11163b1cc7586d61580822a295f58273c672f1ab33ae670a4db122c8893",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_03",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "3eb69c8feb3e10569bdce4dd2e0d5827ab8fcbb1181b9ca65fd3f6c5e2b86fbe",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_04",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "98bdcf0a42fb868623f4c54e38411bf3f70292bee2a60070fd905312a5adddd2",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_05",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "6c64e5a46d5a0c7c26dcc96bb6160f4b009733fa467ff69f1a3881abeb84025a",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_06",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "3922473f183148c9eacd8e1ea6f6058a20b651fa573b0fe4b30eb43b469f9dd9",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_07",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "41c8e3c9bf7bc2b585a2097c2b8af9e823c7c301e80487d4c60fa0fae3486e98",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_08",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "0f1a2d215e90298d0cf5b3c7ae7ef21591788b5ed5df4b11e4ca2064436189f7",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_09",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "1c1912f335be22305264844ce6e130732061092337378d7e48fef5dd5f509955",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_10",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "5b7b38488341efb2a2c66260a71d6b80683b8cb20569dc01de26851b25a57c19",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_epis_11",
+        "split": "train",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "69166e8d923471460db09fd9d3e82e01b4c0cf4a955de0213288aeb00e52b27c",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_01",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "690b422eddd7140eb6cbed72eae3d8777468824c933517ee8edf7cdda9693e16",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_02",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "2f0fd33224af4eb9929ba20c8ade78ad1b5288df3395e512099ab08eb159413b",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_03",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "aa0e7bcbcc9a23031e16499813b80643f2eb80bdfe8d1050dda4f65849147d9f",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_04",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "87c2748dbf5e1fada837cf910a67b8c303519ec6393ea6129a91a84b3c38ee4e",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_05",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "e792d20b0485d0fec1227ae495cefb8833442c417122b247b543a3028f7fb4eb",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_06",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "7e85805f1caf4edea42cc3e8b07a6b27d68f5608ce79bcb8e6e3494f9e7e7460",
+        "optimal_steps": 3,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_07",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "7065de029f3c23f177c1b8463e8b48ba32bc9775d1a955b885a95c8b1484abb2",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_08",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "18fa97d4060c90b4de0d8602a74e85bcdebdb808d2906987433280f00002bf2f",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_09",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "82c4d52d188f299f3557e0a366be7b89f9d97d75d4eb0f26715e6debe0d9791c",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_10",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "da5b57dfa5c7be1cff3dce4843df4db437e99df13ab184e830fdb5c82573ab70",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_econ_11",
+        "split": "train",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "a2c947a674c0bec070b35f19af3f7ae14054bfc475bedd56fb08c2c519ff63bb",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_tact_01",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "bce238e80e802dcdddbd2400f8599432e050ee458c605132e134f653bd357d74",
+        "optimal_steps": 6,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_tact_02",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "bf99e58066430722ef8094e08baeaabb0ee8bd4679e7649a18fbe1582cd7757f",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_tact_03",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "d1709a6d1763ded379951adb2264b36e96c4bde02f27f0554cdd305e3f451721",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_tact_04",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "aa81c4863c81388a4774a8b6003d7b3d6a0f61b74ca5e6fe133bce87433122e8",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_tact_05",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "e16e8376b5f23d99b4fb5e645c76dcd04d278ce8fc40329384daf31d841ab99d",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_tact_06",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "7c23838c725afc1c2acaa56530fd37ee3f9cad8ceef947e6f19f91fe3c3b31d9",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_tact_07",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "e763715fa21e2872d999175739b6bca7a398e150b1d1f3646ce1c3a34491d366",
+        "optimal_steps": 6,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_tact_08",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "a2a227ba98ab0535d4d8de84f65f1c0cabf1b4792ba02173cdb0abaacabaafab",
+        "optimal_steps": 6,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_tact_09",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "e4df8598a147987142f5bfe05378437ee9ea2253b0d10ea97291167475ed37cb",
+        "optimal_steps": 6,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_tact_10",
+        "split": "train",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "c24565dbaa8fb02d8fc4135453e7f2c1e0d54fb09160a3d3ce74e1e06869bd68",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_hybr_01",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "8002799efc0fced4fe760f25bc601e2a5853ace9cf3ea6e4a571050367192360",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_hybr_02",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "b235041c859b75401caf27165a5a6f3cd916c98fb32c2724cfbecb918ecc67db",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_hybr_03",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "6c29cf509f2f752523b588335fdfd12e6d42740e1efcf7a48cf7af5f8e275ced",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_hybr_04",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "a68286bcae9be7bc62872ea14747cf3fdb2a4dd7a0b38a810eb033087ba46bae",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_hybr_05",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "3c3106501ab53cf058fa1d8ccb1876342c0d6e7dc01eb7de446c637b498d1ba8",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_hybr_06",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "bc60fd79fa1bc9751f89da6ab872836e7d66f99a88e5de4d261694b5abbca083",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_hybr_07",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "c9160ec87bd7e574db3e8abc59784f37f65e13129a809fff4d7ce2666e171a21",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_hybr_08",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "9302db02eb8f985da61fbbd2c98059af061d083fcee52f9daa5fec5f489c8365",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_hybr_09",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "0a320ead792bee1f4c1ea356c5c702ec1555fe275d111c58b338925115c42474",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_trai_hybr_10",
+        "split": "train",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "404444524b631664521bc6a0b503aa4dc79ae2fdf566f2a21e9b8201d344d23a",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      }
+    ],
+    "dev": [
+      {
+        "root_id": "qg04_dev_qand_01",
+        "split": "dev",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "c49e6d2123e4985291f7ef98af3e5b2765921016f7adddfec48008463b4cd10b",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_dev_qand_02",
+        "split": "dev",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "45e274222e52095f950a38cf47a781114505472a641c305f31f231652becd70b",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_dev_soko_01",
+        "split": "dev",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "46b8e9caa967edffe1d852478f412ab48ab22d57bed79d18a819b504db74f159",
+        "optimal_steps": 17,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_dev_soko_02",
+        "split": "dev",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "4f155dd37ed24bae400dd6fea0ab30212ed99674bd3e3a421d645507382a837d",
+        "optimal_steps": 15,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_dev_epis_01",
+        "split": "dev",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "5edd3afcbede376acf9e790d8f2cab2c741212316b4085415c250691622ce6fa",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_dev_epis_02",
+        "split": "dev",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "ca801631fb7763df9137648393eda35766505b82f80d98cc4c4d95d258bbd71d",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_dev_econ_01",
+        "split": "dev",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "d2ac9ff4a9b76355a586d9c6f948967375ae8060ee2e9d0c41c4812807780e9f",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_dev_econ_02",
+        "split": "dev",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "8f3d4b691c8d0bad6b63a287197211058db7770d620054536f920172dcf66459",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_dev_tact_01",
+        "split": "dev",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "b129266f1d06c6a0c830981e5305ee0015ac566bfd95233ec78f7fda6b0481bf",
+        "optimal_steps": 6,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_dev_tact_02",
+        "split": "dev",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "1c86c2bdbe0ed6f922b7af1c638f10e78689f1028c233be49e265b0d4690bbf8",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_dev_hybr_01",
+        "split": "dev",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "c8923db5ad219a612c6823b2f5f3869cb9651101c797b94c7d4221c6abb8648f",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_dev_hybr_02",
+        "split": "dev",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "4667d94e381609002c76c62c3708a255306265864924519c79d00d70877c86af",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_dev_ucomp_01",
+        "split": "dev",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "7801ed125a199dc9c4141dbb3a6bc16fc7da174a8e26010c935c4bf869c1ac1d",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_dev_ucomp_02",
+        "split": "dev",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "c7c1c97bf5de151d9d22dd150cf88ccad454b0635573058bf58e7d5ede5a791c",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_dev_ucomp_03",
+        "split": "dev",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "4424f9b20e8f3899225ce2aea6e7424b765de50bcc0ba68d2d10cd66384bf69d",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_dev_ucomp_04",
+        "split": "dev",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "e26b84ca49454bb6cbda20802371cf2cadd5d816fe6971f9fd984d3be43832bb",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 3
+      }
+    ],
+    "confirmation": [
+      {
+        "root_id": "qg04_conf_qand_01",
+        "split": "confirmation",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "638af9ea3b5a2c76dc334d06592a8a69b12e523bc5b85120d9708aa8495e2724",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_conf_qand_02",
+        "split": "confirmation",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "105e326fbad2af85792aa2bcf9bd8f3619640f4056b31d346d3b63156c771023",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_conf_qand_03",
+        "split": "confirmation",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "6110fdd89aee70bd8e2e52d35c6552f937b2ec96775d17145d56e01dd9528953",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_conf_qand_04",
+        "split": "confirmation",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "62c440c0842627189de044e2112ff44598be8c79e3d16cbc9d0b4846e0d03d92",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_conf_qand_05",
+        "split": "confirmation",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "c9910d7f2558b364e7d37ff1eabd602167c7c54705b54906dcf1500f6a4e19cd",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_conf_qand_06",
+        "split": "confirmation",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "f84758e172aa6b2fcb681a3bb875c7f635d7770487e028ca001f4b7e400e98fd",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_conf_qand_07",
+        "split": "confirmation",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "866b0c7ca47250daff3eafb360f03ad74c778dc1df84352444620f1e36631fb5",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_conf_qand_08",
+        "split": "confirmation",
+        "genre": "qandil_dungeon",
+        "distribution": "iid",
+        "seed_commitment": "894c6201ff6ac0452349be0e403c7c3b5c13580c2002be2db10711dcd0779efb",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 5
+      },
+      {
+        "root_id": "qg04_conf_soko_01",
+        "split": "confirmation",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "f027557ddc3c4d1fcba38291c86e42417448ab5a09f7af9e29487550568b6a89",
+        "optimal_steps": 15,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_soko_02",
+        "split": "confirmation",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "53b57fe6e2d1b5b7349f7ab2893130a6e749a01d473a3b51b8ae3fd31b0c3e1a",
+        "optimal_steps": 11,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_soko_03",
+        "split": "confirmation",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "57a8ac63a40c1af5ff4f8b396eca4018ccf1e0f198b747800d1091d8a9b20a1b",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_soko_04",
+        "split": "confirmation",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "5299f289c81534fec98335027fa36cf0c5f3453b304110517887a66f6c5d6a23",
+        "optimal_steps": 11,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_soko_05",
+        "split": "confirmation",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "e5173e284a585c7886840e086cc67dd65ebaab6d805d1f5dd1d50206a5908e81",
+        "optimal_steps": 11,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_soko_06",
+        "split": "confirmation",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "534b0447fc2accb7bb5b3cf5f2ffde1f36b6e960bacc34421efb894991e70ba2",
+        "optimal_steps": 15,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_soko_07",
+        "split": "confirmation",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "04cd5bd258867682539f872bfffed588adb1d87ed1119e94fb54d7947e4bc1b6",
+        "optimal_steps": 15,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_soko_08",
+        "split": "confirmation",
+        "genre": "sokoban_puzzle",
+        "distribution": "iid",
+        "seed_commitment": "e80b78b70f61df82ee02b44af4fad6ecb071ff13ce961707db868f8c66093bc5",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_epis_01",
+        "split": "confirmation",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "cf40111a58fa4c4fc159379f08d966a9e34d07c9fbf3149357e9e1629030b6cf",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_epis_02",
+        "split": "confirmation",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "c5a892f505927421c5d77e0f825635d2e982e780021b7e8f91ccfe2f586cb67c",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_epis_03",
+        "split": "confirmation",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "1a32bd46fb8d8b6234b7badf33fb049397269566b55eff3b7f8dec917e375f24",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_epis_04",
+        "split": "confirmation",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "9833038f6f84d9d9ad1336d3160778bc03fc4e7b32e1908e2389d50dcb2cd402",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_epis_05",
+        "split": "confirmation",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "9981328db3268150275947fdd20b8a0c0d4fd0bdb566168a820a180582caac15",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_epis_06",
+        "split": "confirmation",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "ebc3f83f1528fc7a0650f60a77499f31e79a6a11f0beef68d03e2ac811e6cb8b",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_epis_07",
+        "split": "confirmation",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "1e7c1f7cbfaa935098043882da1038d4813bf5210ff021d3c375bc1017bb5f08",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_epis_08",
+        "split": "confirmation",
+        "genre": "epistemic_dialogue",
+        "distribution": "iid",
+        "seed_commitment": "fa24d636789d3564a7614e213b4efe24b7d4a4016bb73c8a97f498448f6fd1ab",
+        "optimal_steps": 4,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_econ_01",
+        "split": "confirmation",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "a59cdabbdd08c64801a1d6b380f285ab3011f91a55965606378304a44575382f",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_econ_02",
+        "split": "confirmation",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "b6cf1996b5208abca9d2ed1d7a353fbfa1a9dca5fe8bd6e4a6f3d12abb3d1a12",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_econ_03",
+        "split": "confirmation",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "85a7153f0e03cf9884dcbce3d4795b32ecfb6afccc80aedd4611f17a39fabf78",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_econ_04",
+        "split": "confirmation",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "3d01b264cd185aa5062569f056b253ded4da9b2bf6d15522445a94dbf213f1d6",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_econ_05",
+        "split": "confirmation",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "37631325ad89ff96d0b5a5076eb4f9c8780b1656731aa50fa664b83173ed61d3",
+        "optimal_steps": 3,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_econ_06",
+        "split": "confirmation",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "e4175be82a26dafd2f080ead7ef56ce552d8ba36005c81e5afee2e8448804207",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_econ_07",
+        "split": "confirmation",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "08f54bce83900722c8c2d9a01372527ca24b39dae7fef175e06255e1662aab7d",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_econ_08",
+        "split": "confirmation",
+        "genre": "economy_sim",
+        "distribution": "iid",
+        "seed_commitment": "6569ed3c33bfd5f92be3737681d36027b1419fea4fd44ee4ac218c77f2c18594",
+        "optimal_steps": 5,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_tact_01",
+        "split": "confirmation",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "9b678cd71774dd8e90b9b641e51b4b95fc364260290a1b209845a375da91dc98",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_tact_02",
+        "split": "confirmation",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "c5263886018e37aebfc84ddb47735624ac9a96c902da919c48572a4823277048",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_tact_03",
+        "split": "confirmation",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "c22bf95561f399a89a08b39f200d2d9b807a0001ccfc0e85f8d951b3534fd003",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_tact_04",
+        "split": "confirmation",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "cbd55816dbd84a175cf3d3c87d13cee13e6b9b69daa310a43d289e7c37099e1b",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_tact_05",
+        "split": "confirmation",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "9b2d8cc2591be0119de0d47d653e4cac15c473c6e26ceb6b26eefc9cb33eb306",
+        "optimal_steps": 6,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_tact_06",
+        "split": "confirmation",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "f5e2d57e053e7a1a2e7ccb7b1608c8e58e85e0d8191405f3ed86e2ca4772a464",
+        "optimal_steps": 6,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_tact_07",
+        "split": "confirmation",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "32ee4e7cc255362626fd6cf7a51ad5ece680e7d4d060f567485a8f597cf5b26a",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_tact_08",
+        "split": "confirmation",
+        "genre": "tactical_encounter",
+        "distribution": "iid",
+        "seed_commitment": "a36cd7b9a8c1ca3ead840d80b80b809a1b955f0075ddd3931ce3bf348992e4f5",
+        "optimal_steps": 7,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_hybr_01",
+        "split": "confirmation",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "096025b0d001ad0d443c5b57342881d486f277a6c8e46e7b7942d2b09abbda5c",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_hybr_02",
+        "split": "confirmation",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "6eaf6bfb26880b0877a33bbb67d31579c24a0a074899cfd05cdd23875c20d308",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_hybr_03",
+        "split": "confirmation",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "cb55d817b571793a7a64070077f3d5bb3523cfd9a06f6429c47e9df8af7e9c77",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_hybr_04",
+        "split": "confirmation",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "2259c67b8cf5cb3f7f616246bd5c878600405dd0c3883f9ebfb0623ef6422861",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_hybr_05",
+        "split": "confirmation",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "b4f0ddf4dc731954108ccc9fd196c168063b39c3c8531272d874398c08e9402d",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_hybr_06",
+        "split": "confirmation",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "d471b0d632f106217cd5b5776a1c2cf27bbf4cd14df1b83728f28f6e2f10f1b5",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_hybr_07",
+        "split": "confirmation",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "cd0b70a26cedda3c54b7a133ee1b7260a72068a07d0c6445d01abed2f698c8fb",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_hybr_08",
+        "split": "confirmation",
+        "genre": "hybrid_transfer",
+        "distribution": "iid",
+        "seed_commitment": "4875ff523ef54442aaacb28fff222db891a6094354ee9e971c1a4ef964599622",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 2
+      },
+      {
+        "root_id": "qg04_conf_ucomp_01",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "68efa5db84307b0b1361fb81f0637476d94d11087a00d2be76fc88f822715779",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_02",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "de318c62ad4e915ef8674e6f857c1962a9486f70a5f6db5563629c5f5cedd497",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_03",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "fc3f8c5f3fbde3bce4912544d9ac728b11604623b08df25283ef924fbf3827df",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_04",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "cde2210cc08c6827f072c1319a9bc764da96266ec15106d2322f43612cad318a",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_05",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "295214c0156be0be973f1c9165f591ae13278173c85652a3613185eaefbbf1cb",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_06",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "577e4807852745072ee4f6d31ec5a64d7d5d8c29883f6bcb8fe1cfea42d15662",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_07",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "a2715ab15517e4ded226eefba4374a347dbe87219717bdae10e34b2cb597d07d",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_08",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "81894b87d5888557e3222126a2be556308458829ee8abce6a4d58a74a392825a",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_09",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "99d1175ae70342968debdb08649e9e1ea539c01f735e64068b616b29282d39c5",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_10",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "251895f751fbd26d327a25de50c5f8fd5d58465990dc42ebcade35111adf262f",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_11",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "1e27683341be7648faef844c8ee9dafd735e1fdf1d2bb79417e34e4007b53efa",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_12",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "9c01cca4883f1b115dcd34e8e28c75c11a5a2479b8599cc72f03986cfc6e49f2",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_13",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "426c7a1c4e0675c000a2038dbf44fbf28483f07e96d130a438b292ae69733f6c",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_14",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "0878ddc25fa6fd79a2dd6b67f92fe5849b3739ac295d27a359fcf28b562627b9",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_15",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "b823130cbcec99c0e007021f1d1e692a043510e14e327ef8bf9a83dd8204ae90",
+        "optimal_steps": 14,
+        "solvable": true,
+        "n_contracts": 3
+      },
+      {
+        "root_id": "qg04_conf_ucomp_16",
+        "split": "confirmation",
+        "genre": "unseen_composition",
+        "distribution": "unseen_composition",
+        "seed_commitment": "1357881c7b8a33a30dddf8683be0bd2ec5b04ef389ecbfdcb577acf801ea66b9",
+        "optimal_steps": 12,
+        "solvable": true,
+        "n_contracts": 3
+      }
+    ]
+  }
+}

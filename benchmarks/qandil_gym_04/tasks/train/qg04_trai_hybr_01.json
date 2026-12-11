@@ -1,0 +1,186 @@
+{
+  "schema": "QANDIL-GYM-04/task/v1",
+  "root_id": "qg04_trai_hybr_01",
+  "split": "train",
+  "genre": "hybrid_transfer",
+  "seed_commitment": "8002799efc0fced4fe760f25bc601e2a5853ace9cf3ea6e4a571050367192360",
+  "title": "Astrolabe Lock-Gate Conduit (qg04_trai_hybr_01)",
+  "brief": "Build an unseen hybrid transfer puzzle (Astrolabe Lock-Gate Conduit (qg04_trai_hybr_01)) requiring ALL FOUR mechanics in sequence: obtain epistemic water_cipher from NPC -> push counterweight block onto plate R to unlock gate G -> freeze water conduit ~ -> reach Sanctum S within 36 steps.",
+  "mechanics": [
+    "epistemic_unlock",
+    "sokoban_counterweight_gate",
+    "elemental_conduit_freeze",
+    "strict_step_budget",
+    "save_load"
+  ],
+  "world_spec": {
+    "title": "Astrolabe Lock-Gate Conduit (qg04_trai_hybr_01)",
+    "grid": [
+      "##########",
+      "#....#...#",
+      "#....#...#",
+      "#....G~S.#",
+      "#..R.#...#",
+      "#....#...#",
+      "##########"
+    ],
+    "start": {
+      "x": 1,
+      "y": 1
+    },
+    "block": {
+      "x": 2,
+      "y": 4
+    },
+    "npc": {
+      "x": 1,
+      "y": 5,
+      "name": "Keeper Safiya",
+      "grants": "water_cipher"
+    },
+    "max_steps": 36,
+    "save_load_required": true
+  },
+  "contracts_spec": {
+    "hybrid_contract": {
+      "requires_clue": "water_cipher",
+      "requires_plate": true,
+      "requires_conduit_freeze": true,
+      "max_steps": 36,
+      "optimal_steps": 12
+    }
+  },
+  "success_criteria": {
+    "reach_sanctum_all_gates": true,
+    "within_step_budget": true,
+    "browser_replay_agreement": true
+  },
+  "tool_constraints": {
+    "allowed_tools": [
+      "list_skills",
+      "read_skill",
+      "list_files",
+      "read_file",
+      "write_file",
+      "patch_file",
+      "run_evaluator_feedback"
+    ],
+    "forbidden_paths": [
+      "evaluator/",
+      "solvers/",
+      "tasks/confirmation/",
+      "receipts/confirmation_seal.json"
+    ],
+    "max_retries_per_task": 3,
+    "max_tool_calls_per_task": 16,
+    "split": "train",
+    "zero_paid_api_spend": true
+  },
+  "certificate": {
+    "solver_name": "hybrid_transfer_bfs",
+    "solvable": true,
+    "initial_state_hash": "96b680c2a72eadc97a3ad47eff7bd50e55e32323e14a4c000a851c17733108a1",
+    "terminal_state_hash": "3d24ea9865ea821add5f7ac8f2e7d97d1a79ffceee69434d068f83feb3a7ed66",
+    "action_plan": [
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          1,
+          2
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          1,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowDown",
+        "to": [
+          1,
+          4
+        ]
+      },
+      {
+        "type": "interact_npc",
+        "grants": "water_cipher"
+      },
+      {
+        "type": "push",
+        "key": "ArrowRight",
+        "to": [
+          3,
+          4
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowUp",
+        "to": [
+          2,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          3,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          4,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          5,
+          3
+        ]
+      },
+      {
+        "type": "freeze_conduit",
+        "tile": [
+          6,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          6,
+          3
+        ]
+      },
+      {
+        "type": "move",
+        "key": "ArrowRight",
+        "to": [
+          7,
+          3
+        ]
+      }
+    ],
+    "states_explored": 405,
+    "optimal_steps": 12,
+    "invariants_verified": {
+      "valid_hybrid_layout": true,
+      "requires_epistemic_and_plate_and_conduit": true,
+      "solvable_within_step_budget": true
+    },
+    "notes": "solved"
+  }
+}
