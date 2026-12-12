@@ -1,0 +1,37 @@
+{
+  "schema": "LUDO-OMNI-01/step4_wemm35b_teacher_receipt/v1",
+  "executed_utc": "2026-12-12T08:42:00+00:00",
+  "model_id": "tencent/WeMM-Embedding-Omni-35B-A3B-GGUF",
+  "revision": "a7daa616338da5fa5f5d55b1e5e798deb6948084",
+  "upstream_runtime_repo": "Tencent/WeMM-Embedding@845ddf6d",
+  "pinned_llama_cpp_revision": "88aaf325a7026ac1127d0897394b0a3d6413dc2a",
+  "weight_format_evaluated": "Q4_K_M",
+  "artifact_footprint_gb": {
+    "language_q4_k_m_gguf": 23.26,
+    "frontend_safetensors": 3.03,
+    "total_required_gb": 26.29,
+    "resident_memory_note": "3B active MoE parameters do NOT imply 3B resident RAM; full 23.26 GB Q4_K_M weights plus 3.03 GB vision/audio frontend must be mapped/loaded."
+  },
+  "runtime_verified": false,
+  "inference_completed": false,
+  "active_encoder_retained": "tencent/WeMM-Embedding-Omni-0.9B@aa20360939990e711569a70294d68fe2ddef4094",
+  "empirical_checks_performed": [
+    {
+      "check": "upstream_runtime_audit",
+      "status": "passed_with_os_constraint",
+      "detail": "Audited runtime/gguf/{CMakeLists.txt, runtime.py, llama.cpp.rev}. CMake enforces exact llama.cpp commit 88aaf325a7026ac1127d0897394b0a3d6413dc2a; runtime.py GGUFEmbedder._expect() uses POSIX select.select([self._worker.stdout], ...) on subprocess pipes, which is unsupported on native Windows (WinError 10038) and requires Linux/WSL2."
+    },
+    {
+      "check": "wsl2_linux_cpp_build",
+      "status": "blocked_filesystem_exhaustion",
+      "detail": "Cloned llama.cpp@88aaf325a7026ac1127d0897394b0a3d6413dc2a in WSL2 Ubuntu-24.04 (hosted on D:\\wsl) and built ggml-base, ggml-cpu, and ggml cleanly to 50% before host volume D: exhausted free space (dropped to 0.01 GB free), causing Linux ext4 to remount read-only ('fatal error: error writing to /tmp/*.s: Read-only file system') and subsequent WSL2 invocations to fail with Wsl/Service/E_UNEXPECTED."
+    },
+    {
+      "check": "windows_host_storage_audit",
+      "status": "verified",
+      "detail": "C: has 74.23 GB free, D: (WSL2 ext4.vhdx host volume) has 0.01 GB free. Because native Windows lacks POSIX pipe select.select in upstream runtime/gguf/runtime.py and WSL2 on D: is unavailable without freeing disk space on D:, local WeMM-35B-A3B-GGUF execution is blocked on this host."
+    }
+  ],
+  "blocker": "Upstream wemm-gguf-embed runtime requires Linux/WSL2 (POSIX select.select on subprocess pipes), while WSL2 Ubuntu-24.04 hosted on D:\\wsl failed mid-compilation (50%) when volume D: reached 0.01 GB free (Read-only file system -> Wsl/Service/E_UNEXPECTED). Per PROTOCOL.md, WeMM-Embedding-Omni-0.9B is retained as the active encoder with zero fabricated 35B teacher metrics and zero paid API fallback.",
+  "remediation_for_future_linux_host": "Free >=40 GB on D: (or run on a Linux host with >=40 GB disk and >=32 GB RAM/swap), rebuild wemm-gguf-embed against llama.cpp@88aaf325a7026ac1127d0897394b0a3d6413dc2a, and run `python -m src.wemm35b_teacher --n-train 128 --n-dev 128`."
+}

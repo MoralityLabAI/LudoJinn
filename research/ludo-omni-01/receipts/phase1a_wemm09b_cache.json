@@ -1,0 +1,323 @@
+{
+  "schema": "LUDO-OMNI-01/phase1a_wemm09b_cache_receipt/v1",
+  "executed_utc": "2026-12-11T20:37:16.075555+00:00",
+  "model_id": "tencent/WeMM-Embedding-Omni-0.9B",
+  "revision": "aa20360939990e711569a70294d68fe2ddef4094",
+  "license": "Apache-2.0",
+  "separate_modality_encoding": true,
+  "batch_vs_single_max_diff": {
+    "text": 0.001831,
+    "image": 0.003418
+  },
+  "mrl_dimensions_cached": [
+    512,
+    256
+  ],
+  "vision_spatial_pca_fit_split": "train_only",
+  "peak_vram_allocated_gib": 2.023,
+  "peak_vram_reserved_gib": 2.088,
+  "post_unload_vram_allocated_gib": 0.0092,
+  "total_wall_s": 66.58,
+  "splits": {
+    "train": {
+      "count": 4096,
+      "wall_s": 0.0,
+      "resumed": true,
+      "files": {
+        "wemm_text_512_fp16.npy": {
+          "shape": [
+            4096,
+            512
+          ],
+          "dtype": "float16",
+          "bytes": 4194432,
+          "sha256": "0eafbb543732ed98dc37a151428f3bb154a23b7985d0284446c959f5b0e52adc"
+        },
+        "wemm_image_512_fp16.npy": {
+          "shape": [
+            4096,
+            512
+          ],
+          "dtype": "float16",
+          "bytes": 4194432,
+          "sha256": "af39eb6170a7c55393378d48747cbf2868f2681dafe2cc1350741c9a635a4b0d"
+        },
+        "wemm_text_256_fp16.npy": {
+          "shape": [
+            4096,
+            256
+          ],
+          "dtype": "float16",
+          "bytes": 2097280,
+          "sha256": "3d82c11e740ccce26ea22620d068e8450a33a4f9fb6ea5f876fd04c43d845408"
+        },
+        "wemm_image_256_fp16.npy": {
+          "shape": [
+            4096,
+            256
+          ],
+          "dtype": "float16",
+          "bytes": 2097280,
+          "sha256": "24c779ba344b32e156d2ce6e6259468a74b96eb3eac307b097d07c4420e66035"
+        },
+        "wemm_vis_grid_6x6x32_fp16.npy": {
+          "shape": [
+            4096,
+            6,
+            6,
+            32
+          ],
+          "dtype": "float16",
+          "bytes": 9437312,
+          "sha256": "10ac1432214a7cc5ae2fd57d66376feddfeb816fd412c7220930910b48f6d803"
+        }
+      },
+      "diagnostics": {
+        "text_to_image_recall_at_1": 0.0039,
+        "text_to_image_recall_at_5": 0.0352,
+        "text_to_image_recall_at_10": 0.0723,
+        "mean_matched_cosine": 0.516,
+        "mean_unmatched_cosine": 0.5042
+      },
+      "stored_in_external_custody": false
+    },
+    "dev": {
+      "count": 512,
+      "wall_s": 0.0,
+      "resumed": true,
+      "files": {
+        "wemm_text_512_fp16.npy": {
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "float16",
+          "bytes": 524416,
+          "sha256": "b6d21388acaea9a63299f91e856554d29f7a766244eeffb26733547d9f2edd97"
+        },
+        "wemm_image_512_fp16.npy": {
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "float16",
+          "bytes": 524416,
+          "sha256": "92793806f74621a700ec962731c0cb65fb0776a8cdc1fa0b04106ea38cb37508"
+        },
+        "wemm_text_256_fp16.npy": {
+          "shape": [
+            512,
+            256
+          ],
+          "dtype": "float16",
+          "bytes": 262272,
+          "sha256": "597bb7b0d01380f0347fc2b6a5abed12253801f67060d14289f7ee792e24774a"
+        },
+        "wemm_image_256_fp16.npy": {
+          "shape": [
+            512,
+            256
+          ],
+          "dtype": "float16",
+          "bytes": 262272,
+          "sha256": "0df9a5e81e67ad2e8dd8c78375f6808d4cc3903f94fa771ff9f0129583d7e185"
+        },
+        "wemm_vis_grid_6x6x32_fp16.npy": {
+          "shape": [
+            512,
+            6,
+            6,
+            32
+          ],
+          "dtype": "float16",
+          "bytes": 1179776,
+          "sha256": "8b54050b31babe212f9f4675ca952ee62d25a79ad2efc796b1c7395ece5993e0"
+        }
+      },
+      "diagnostics": {
+        "text_to_image_recall_at_1": 0.0137,
+        "text_to_image_recall_at_5": 0.0312,
+        "text_to_image_recall_at_10": 0.0703,
+        "mean_matched_cosine": 0.5121,
+        "mean_unmatched_cosine": 0.5011
+      },
+      "stored_in_external_custody": false
+    },
+    "dev_pert": {
+      "count": 160,
+      "wall_s": 0.0,
+      "resumed": true,
+      "files": {
+        "wemm_text_512_fp16.npy": {
+          "shape": [
+            160,
+            512
+          ],
+          "dtype": "float16",
+          "bytes": 163968,
+          "sha256": "ba9270d59ba07c1ecc330f2713119ee8766206896e70031f363fb614c7405534"
+        },
+        "wemm_image_512_fp16.npy": {
+          "shape": [
+            160,
+            512
+          ],
+          "dtype": "float16",
+          "bytes": 163968,
+          "sha256": "a34ed9eb2dd5098c5d48e0be1d0d58992151b4ec5b43c56c7aed7e498610ad60"
+        },
+        "wemm_text_256_fp16.npy": {
+          "shape": [
+            160,
+            256
+          ],
+          "dtype": "float16",
+          "bytes": 82048,
+          "sha256": "d7dcfff38cf4949b0b0a14b8c4c02e8118dc0380faeb52f95ece11a1e9eabf79"
+        },
+        "wemm_image_256_fp16.npy": {
+          "shape": [
+            160,
+            256
+          ],
+          "dtype": "float16",
+          "bytes": 82048,
+          "sha256": "729da64b40b779c812573e15cb7f5598acc7cdd5d23f241908d487d3d30257ba"
+        },
+        "wemm_vis_grid_6x6x32_fp16.npy": {
+          "shape": [
+            160,
+            6,
+            6,
+            32
+          ],
+          "dtype": "float16",
+          "bytes": 368768,
+          "sha256": "ef309828eefa2d1b1a8e66dce2810cc1393669153eb126ed4b27fa2d019c6a3b"
+        }
+      },
+      "diagnostics": {
+        "text_to_image_recall_at_1": 0.0437,
+        "text_to_image_recall_at_5": 0.1125,
+        "text_to_image_recall_at_10": 0.1812,
+        "mean_matched_cosine": 0.5033,
+        "mean_unmatched_cosine": 0.4892
+      },
+      "stored_in_external_custody": false
+    },
+    "confirm": {
+      "count": 512,
+      "wall_s": 27.88,
+      "files": {
+        "wemm_text_512_fp16.npy": {
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "float16",
+          "bytes": 524416,
+          "sha256": "266b508f5abafb23b3e447ce5167aa66e7a7f0774e4f6ecf8cb1e938dfa486db"
+        },
+        "wemm_image_512_fp16.npy": {
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "float16",
+          "bytes": 524416,
+          "sha256": "5aeb0457c8ab32aafa95f38dfb78bfdff97fb79d99b55b441f424dab982f2af4"
+        },
+        "wemm_text_256_fp16.npy": {
+          "shape": [
+            512,
+            256
+          ],
+          "dtype": "float16",
+          "bytes": 262272,
+          "sha256": "3addeb5b53c48d875d97e998309e50f4ca7b09b38ce980caa8672f0b1c749b85"
+        },
+        "wemm_image_256_fp16.npy": {
+          "shape": [
+            512,
+            256
+          ],
+          "dtype": "float16",
+          "bytes": 262272,
+          "sha256": "851e2a3a67cfcc0c387d458b489faefe3f9e40538741021d874ed6515d8db47e"
+        },
+        "wemm_vis_grid_6x6x32_fp16.npy": {
+          "shape": [
+            512,
+            6,
+            6,
+            32
+          ],
+          "dtype": "float16",
+          "bytes": 1179776,
+          "sha256": "30fc9e3442c2f864559f793699f4696cb61aece0e289764b31bcfd42a5e7df4b"
+        }
+      },
+      "diagnostics": {
+        "sealed": true
+      },
+      "stored_in_external_custody": true
+    },
+    "confirm_pert": {
+      "count": 160,
+      "wall_s": 17.62,
+      "files": {
+        "wemm_text_512_fp16.npy": {
+          "shape": [
+            160,
+            512
+          ],
+          "dtype": "float16",
+          "bytes": 163968,
+          "sha256": "c2ceaf31cb9bf72af9b6a513cf755f9f3e856870e7d23bbb90b8af5f935e3a91"
+        },
+        "wemm_image_512_fp16.npy": {
+          "shape": [
+            160,
+            512
+          ],
+          "dtype": "float16",
+          "bytes": 163968,
+          "sha256": "6f2c167684dd045de21db97caad88efc4f22e5d79b134eb6aa9ffa1fca6d8c53"
+        },
+        "wemm_text_256_fp16.npy": {
+          "shape": [
+            160,
+            256
+          ],
+          "dtype": "float16",
+          "bytes": 82048,
+          "sha256": "e1532f988397f4aaa15b32880bbf5dcc403fe55eb14869b2a177780f20355f58"
+        },
+        "wemm_image_256_fp16.npy": {
+          "shape": [
+            160,
+            256
+          ],
+          "dtype": "float16",
+          "bytes": 82048,
+          "sha256": "8f57b1f4b832bf7ccc77ae73e0083552f2e5c1dd4744f03540a540f891162989"
+        },
+        "wemm_vis_grid_6x6x32_fp16.npy": {
+          "shape": [
+            160,
+            6,
+            6,
+            32
+          ],
+          "dtype": "float16",
+          "bytes": 368768,
+          "sha256": "165befbb3915442d59661c2654c3c15543fbba6e2a70b2d856c4a703d3a80765"
+        }
+      },
+      "diagnostics": {
+        "sealed": true
+      },
+      "stored_in_external_custody": true
+    }
+  }
+}

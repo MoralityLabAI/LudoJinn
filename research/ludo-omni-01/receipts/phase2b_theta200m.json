@@ -1,0 +1,93 @@
+{
+  "schema": "LUDO-OMNI-01/phase2b_theta200m_receipt/v1",
+  "executed_utc": "2026-12-12T09:10:47.109251+00:00",
+  "theta_model_id": "weightspacelabs/theta-200M",
+  "theta_revision": "1ca50ef01360affdefa2f704371f9d51ba7291d8",
+  "target_layer": "backbone.layers.4.attn_out.weight",
+  "target_shape": [
+    2048,
+    2048
+  ],
+  "anchor_windows": 8,
+  "anchor_wall_s": 36.4,
+  "anchor_recon_rel_l2": 0.6738,
+  "anchor_recon_cosine": 0.7398,
+  "tangent_probe_k": 16,
+  "tangent_mean_norm": 15.242344,
+  "tangent_energy_capture_task_grad": 8e-06,
+  "tangent_energy_capture_lora_delta": 7e-06,
+  "zero_shot_bridge_grad_cosine": 0.00071,
+  "tangent_delivery_passed": false,
+  "matched_64step_comparison": {
+    "zero_delta_start": {
+      "dev": {
+        "count": 512,
+        "legal_action_acc": 0.5996,
+        "top1_acc": 0.293,
+        "mean_regret": 0.3363,
+        "unmasked_invalid_rate": 0.1992
+      },
+      "confirm": {
+        "count": 512,
+        "legal_action_acc": 0.7012,
+        "top1_acc": 0.3965,
+        "mean_regret": 0.253,
+        "unmasked_invalid_rate": 0.1836
+      }
+    },
+    "anchored_theta_200m": {
+      "dev": {
+        "count": 512,
+        "legal_action_acc": 0.6074,
+        "top1_acc": 0.3008,
+        "mean_regret": 0.3302,
+        "unmasked_invalid_rate": 0.1992
+      },
+      "confirm": {
+        "count": 512,
+        "legal_action_acc": 0.7031,
+        "top1_acc": 0.3984,
+        "mean_regret": 0.252,
+        "unmasked_invalid_rate": 0.1836
+      },
+      "trainable_params": 16,
+      "grad_alignment_cos": 0.00088
+    },
+    "rank8_pca_subspace": {
+      "dev": {
+        "count": 512,
+        "legal_action_acc": 0.5957,
+        "top1_acc": 0.2949,
+        "mean_regret": 0.3402,
+        "unmasked_invalid_rate": 0.1992
+      },
+      "confirm": {
+        "count": 512,
+        "legal_action_acc": 0.7031,
+        "top1_acc": 0.4023,
+        "mean_regret": 0.25,
+        "unmasked_invalid_rate": 0.1836
+      },
+      "trainable_params": 32768,
+      "grad_alignment_cos": 0.00102
+    },
+    "rank8_dense_lora": {
+      "dev": {
+        "count": 512,
+        "legal_action_acc": 0.5957,
+        "top1_acc": 0.2949,
+        "mean_regret": 0.3421,
+        "unmasked_invalid_rate": 0.1992
+      },
+      "confirm": {
+        "count": 512,
+        "legal_action_acc": 0.7031,
+        "top1_acc": 0.4043,
+        "mean_regret": 0.2499,
+        "unmasked_invalid_rate": 0.1836
+      },
+      "trainable_params": 32768,
+      "grad_alignment_cos": 0.0003
+    }
+  }
+}

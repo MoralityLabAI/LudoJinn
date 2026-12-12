@@ -1,0 +1,46 @@
+{
+  "schema": "DataCorpusHandoff/v1",
+  "corpus_id": "ludo-omni-01-first-party-experience-v1",
+  "created_utc": "2026-12-12T09:18:56.960187+00:00",
+  "provenance": {
+    "source_repo": "MoralityLabAI/LudoJinn",
+    "campaign": "LUDO-OMNI-01",
+    "data_origin": "first_party_synthetic_procedural_simulator",
+    "external_player_data": false,
+    "copyrighted_assets": false,
+    "paid_api_calls": 0,
+    "generator_policy": "fused_wemm_s17",
+    "generator_adapter_sha256": "948969940102935f5c23c40b9490eda67d876f5bd64cebc29f1372485ae27d99",
+    "training_rights": "Apache-2.0 / first-party permitted"
+  },
+  "split_isolation_audit": {
+    "allowed_split": "train_generated_only",
+    "dev_root_overlap": 0,
+    "confirm_root_overlap": 0,
+    "eval_family_overlap": 0,
+    "historical_pr01_overlap": 0,
+    "audit_passed": true
+  },
+  "quality_summary": {
+    "episodes_requested": 256,
+    "episodes_replay_verified": 256,
+    "episodes_terminal_success": 6,
+    "episodes_failed_tagged_honestly": 250,
+    "transitions_verified": 1896,
+    "transitions_rejected": 0,
+    "mean_step_regret": 0.3096,
+    "outcomes_separated_from_model_explanations": true,
+    "failed_attempts_relabeled": false
+  },
+  "shards": [
+    {
+      "filename": "ludo_omni_01_experience_train.jsonl",
+      "format": "jsonl",
+      "split": "train_generated_only",
+      "records": 256,
+      "transitions": 1896,
+      "bytes": 2134771,
+      "sha256": "d96e2b68c23d529077394f9064ee7e1b82bd8db8b64ead2f429bd53c178f8ed5"
+    }
+  ]
+}

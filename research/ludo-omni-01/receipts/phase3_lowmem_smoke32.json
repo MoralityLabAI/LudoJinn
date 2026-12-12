@@ -1,0 +1,49 @@
+{
+  "schema": "LUDO-OMNI-01/phase3_lowmem_3050_smoke_receipt/v1",
+  "executed_utc": "2026-12-12T09:37:34.434418+00:00",
+  "hardware_caveat": "Executed on local RTX 5080 16 GiB under 4-bit NF4 low-memory configuration (microbatch=1, grad_accum=2, gradient_checkpointing=True, FP16+GradScaler). This validates configuration feasibility and memory footprint ONLY and is NOT a physical RTX 3050 4 GiB hardware benchmark.",
+  "bundle_verified": {
+    "verified_files": 21,
+    "total_mib": 198.78,
+    "ok": true
+  },
+  "champion_arm": "fused_wemm",
+  "quantization": "bitsandbytes NF4 4-bit double-quant on attn/mlp projections; adaLN_modulation & loop_write.proj kept in FP16 (compute_dtype=float16)",
+  "naive_all_nf4_diagnostic_note": "Quantizing adaLN_modulation and loop_write.proj to 4-bit NF4 degraded BF16 masked action agreement to 0.0566 (mean_logit_abs_diff=0.7350, dev_acc=0.5117); keeping those recurrent modulation layers in FP16 restores >97% agreement at <=1.6 GiB allocated VRAM.",
+  "microbatch_size": 1,
+  "grad_accum_steps": 2,
+  "optimizer_steps": 32,
+  "fp16_gradscaler_overflow_skips": 0,
+  "fp16_final_grad_scale": 256.0,
+  "gradient_checkpointing": true,
+  "optimizer_state_restored_from_bundle": true,
+  "peak_vram_allocated_gib": 1.437,
+  "peak_vram_reserved_gib": 1.67,
+  "nvml_memory_used_gib_at_peak_check": 1.906,
+  "target_vram_ceiling_gib": 3.2,
+  "within_3_2_gib_allocated_target": true,
+  "host_rss_gib": 7.728,
+  "train_32step_wall_s": 59.19,
+  "steps_per_s": 0.54,
+  "losses_first4": [
+    1.7877,
+    0.5052,
+    1.3339,
+    0.2995
+  ],
+  "losses_last4": [
+    1.2502,
+    0.5895,
+    0.5873,
+    1.0903
+  ],
+  "all_grads_finite_nonzero": true,
+  "zero_base_weight_drift": true,
+  "parity_nf4_vs_bf16_dev": {
+    "bf16_dev_acc": 0.6074,
+    "nf4_pre_resume_dev_acc": 0.5957,
+    "nf4_post_32step_dev_acc": 0.582,
+    "masked_action_agreement_rate": 0.9727,
+    "mean_logit_abs_diff": 0.0178
+  }
+}

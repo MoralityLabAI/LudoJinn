@@ -1,0 +1,222 @@
+{
+  "schema": "LUDO-OMNI-01/portable_3050_bundle_manifest/v1",
+  "created_utc": "2026-12-12T09:35:40.367562+00:00",
+  "champion_arm": "fused_wemm",
+  "champion_checkpoint": "fused_wemm_s17",
+  "confirm_labels_excluded": true,
+  "confirm_seal_digest_sha256": "67fea350b21c93db828491c0b6e5f11da27d98f4f6f25be7803a65bfafa9dde1",
+  "total_files": 21,
+  "total_bytes": 208433983,
+  "total_mib": 198.78,
+  "seeds": [
+    17,
+    29,
+    41
+  ],
+  "pinned_models": {
+    "player_base": {
+      "repo_id": "Rhine-AI/basil-1b",
+      "revision": "4a6f256d268118832c62fa6e27aa2df9c3d3bd75"
+    },
+    "semantic_encoder": {
+      "repo_id": "tencent/WeMM-Embedding-Omni-0.9B",
+      "revision": "aa20360939990e711569a70294d68fe2ddef4094"
+    },
+    "theta_decoder": {
+      "repo_id": "weightspacelabs/theta-200M",
+      "revision": "1ca50ef01360affdefa2f704371f9d51ba7291d8"
+    }
+  },
+  "replay_and_resume_commands": {
+    "verify_bundle_checksums": "python -m src.bundle_3050 --mode verify_bundle --bundle-dir <BUNDLE_DIR>",
+    "low_mem_resume_smoke_32": "python -m src.bundle_3050 --mode smoke32_lowmem --basil-dir <LOCAL_BASIL_1B_DIR> --bundle-dir <BUNDLE_DIR> --receipts-dir research/ludo-omni-01/receipts --device cuda"
+  },
+  "files": [
+    {
+      "relpath": "caches/dev/spatial_tile_fp16.npy",
+      "bytes": 442496,
+      "sha256": "81cc8b47bbb24028bc0776edddee54d1cbff999dfd439209c4d7bd79eca3b548",
+      "shape": [
+        512,
+        6,
+        6,
+        12
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/dev/transitions.jsonl",
+      "bytes": 1204942,
+      "sha256": "11a45f60c329de2522dd0014a2f8bd72ba87a6005155382b5ecc67c611505c94"
+    },
+    {
+      "relpath": "caches/dev/wemm_image_512_fp16.npy",
+      "bytes": 524416,
+      "sha256": "92793806f74621a700ec962731c0cb65fb0776a8cdc1fa0b04106ea38cb37508",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/dev/wemm_text_512_fp16.npy",
+      "bytes": 524416,
+      "sha256": "b6d21388acaea9a63299f91e856554d29f7a766244eeffb26733547d9f2edd97",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/dev/wemm_vis_grid_6x6x32_fp16.npy",
+      "bytes": 1179776,
+      "sha256": "8b54050b31babe212f9f4675ca952ee62d25a79ad2efc796b1c7395ece5993e0",
+      "shape": [
+        512,
+        6,
+        6,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/dev_pert/spatial_tile_fp16.npy",
+      "bytes": 138368,
+      "sha256": "2d2a54ae35e95aa4928338a4219eff8161eaa4fd6ee5dee2b39908618993b513",
+      "shape": [
+        160,
+        6,
+        6,
+        12
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/dev_pert/transitions.jsonl",
+      "bytes": 383442,
+      "sha256": "01436875afef6dd0612eccd31b530ac31617e3a5563b5837e4705f645385046c"
+    },
+    {
+      "relpath": "caches/dev_pert/wemm_image_512_fp16.npy",
+      "bytes": 163968,
+      "sha256": "a34ed9eb2dd5098c5d48e0be1d0d58992151b4ec5b43c56c7aed7e498610ad60",
+      "shape": [
+        160,
+        512
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/dev_pert/wemm_text_512_fp16.npy",
+      "bytes": 163968,
+      "sha256": "ba9270d59ba07c1ecc330f2713119ee8766206896e70031f363fb614c7405534",
+      "shape": [
+        160,
+        512
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/dev_pert/wemm_vis_grid_6x6x32_fp16.npy",
+      "bytes": 368768,
+      "sha256": "ef309828eefa2d1b1a8e66dce2810cc1393669153eb126ed4b27fa2d019c6a3b",
+      "shape": [
+        160,
+        6,
+        6,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/train/spatial_tile_fp16.npy",
+      "bytes": 3539072,
+      "sha256": "8ae1af7b7387ca2ae4f192fd8e0d62a17b71e47cb49abba8254ba8dd5aefd695",
+      "shape": [
+        4096,
+        6,
+        6,
+        12
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/train/transitions.jsonl",
+      "bytes": 9648803,
+      "sha256": "f691e97a2718ed29865df50b0cc689a2d8ddd82becda12a8ce9d508be31f9b04"
+    },
+    {
+      "relpath": "caches/train/wemm_image_512_fp16.npy",
+      "bytes": 4194432,
+      "sha256": "af39eb6170a7c55393378d48747cbf2868f2681dafe2cc1350741c9a635a4b0d",
+      "shape": [
+        4096,
+        512
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/train/wemm_text_512_fp16.npy",
+      "bytes": 4194432,
+      "sha256": "0eafbb543732ed98dc37a151428f3bb154a23b7985d0284446c959f5b0e52adc",
+      "shape": [
+        4096,
+        512
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/train/wemm_vis_grid_6x6x32_fp16.npy",
+      "bytes": 9437312,
+      "sha256": "10ac1432214a7cc5ae2fd57d66376feddfeb816fd412c7220930910b48f6d803",
+      "shape": [
+        4096,
+        6,
+        6,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "relpath": "caches/worlds_dev.json",
+      "bytes": 28693,
+      "sha256": "c4533bcec2500ffcfc3ace1ab3846d2fab668b53d498b49ef167f451acbf98cc"
+    },
+    {
+      "relpath": "checkpoint/adapter.safetensors",
+      "bytes": 57393020,
+      "sha256": "948969940102935f5c23c40b9490eda67d876f5bd64cebc29f1372485ae27d99"
+    },
+    {
+      "relpath": "checkpoint/adapter_config.json",
+      "bytes": 561,
+      "sha256": "321487115e238309a49d576467be7509a4909d3e5517ada1323655eb14e921d5"
+    },
+    {
+      "relpath": "checkpoint/trainer_state.pt",
+      "bytes": 114897239,
+      "sha256": "ba39fa4ff89fcfa947c3cd7c0e042461e0fc929927faa4b4078676dce045cbd6"
+    },
+    {
+      "relpath": "confirmation_seal_checksums_only.json",
+      "bytes": 5033,
+      "sha256": "a2290822f10d0519dbd770f284f451df9b033b43bdf51f9f803e5c290429d26c"
+    },
+    {
+      "relpath": "dependencies_lock.json",
+      "bytes": 826,
+      "sha256": "cc1faa5bd64bfe98920970b58bd3333466955d6d667d348c57c8369e326a29f1"
+    }
+  ],
+  "hosting": {
+    "provider": "huggingface",
+    "repo_id": "AlephFunk/ludo-omni-01-3050-bundle",
+    "repo_type": "model",
+    "pinned_revision": "33eba5569988aa92711a92a23e65825448d9ecee",
+    "canonical_tree_uri": "https://huggingface.co/AlephFunk/ludo-omni-01-3050-bundle/tree/33eba5569988aa92711a92a23e65825448d9ecee",
+    "manifest_raw_uri": "https://huggingface.co/AlephFunk/ludo-omni-01-3050-bundle/resolve/33eba5569988aa92711a92a23e65825448d9ecee/manifest.json",
+    "verified_remote_file_count": 22
+  }
+}
