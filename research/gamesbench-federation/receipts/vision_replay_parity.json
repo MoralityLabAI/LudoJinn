@@ -1,0 +1,35 @@
+{
+  "schema": "LudoJinn/gamesbench_vision_replay_parity/v1",
+  "executed_utc": "2026-12-18T06:32:07.989988+00:00",
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "game": "hanoi",
+      "task_id": "gb_hanoi_tr_p3_d3",
+      "showcase_png": "showcase_hanoi.png",
+      "initial_png_sha256": "aa4c7ae0300c908c151b2a0fd5cc7569b7d2521d3b7975f0dfabf3ee60845918",
+      "after_move_png_sha256": "cf89e8ac70ecaac072867cf60c930f1ff364f140cf34de8f028504c3c6e9f59b",
+      "image_size": [
+        320,
+        180
+      ],
+      "spatial_6x6x12_max_abs_diff": 0.90723,
+      "tampered_solved_claim_rejected": true,
+      "passed": true
+    },
+    {
+      "game": "sokoban",
+      "task_id": "gb_soko_dev_auth_v1_1",
+      "showcase_png": "showcase_sokoban.png",
+      "initial_png_sha256": "f16eb9956ec5691d1d2a6f12e9533afa36f23a0c203a74025e11e2cf52b3f308",
+      "after_move_png_sha256": "ec623bbfd89d84b33b51f678b76aa86da496c13568d7dc45603afec8b641abc5",
+      "image_size": [
+        172,
+        116
+      ],
+      "spatial_6x6x12_max_abs_diff": 0.70276,
+      "tampered_solved_claim_rejected": true,
+      "passed": true
+    }
+  ]
+}

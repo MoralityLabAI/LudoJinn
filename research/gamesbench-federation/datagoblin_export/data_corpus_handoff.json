@@ -1,0 +1,38 @@
+{
+  "schema": "DataCorpusHandoff/v1",
+  "corpus_id": "ludojinn-gamesbench-federation-train-v1",
+  "created_utc": "2026-12-18T06:32:09.296142+00:00",
+  "provenance": {
+    "source_repo": "MoralityLabAI/LudoJinn",
+    "upstream_benchmark": "lmmontoya-ai/GamesBench@f9289d3a560c0e5e69798267b2f2758ea13b98b6",
+    "fork_benchmark": "patrickdugan/GamesBench@0f52f8d3184d21765ce396161fba1bfd69acff44",
+    "license": "MIT",
+    "paid_api_calls": 0,
+    "external_player_data": false
+  },
+  "split_isolation_audit": {
+    "allowed_split": "train_only",
+    "dev_overlap": 0,
+    "confirm_overlap": 0,
+    "audit_passed": true
+  },
+  "quality_summary": {
+    "episodes_exported": 64,
+    "episodes_solved": 55,
+    "episodes_failed_tagged_honestly": 9,
+    "transitions_verified": 1411,
+    "transitions_rejected": 0,
+    "outcomes_separated_from_diagnostics": true
+  },
+  "shards": [
+    {
+      "filename": "gamesbench_verified_train.jsonl",
+      "format": "jsonl",
+      "split": "train_only",
+      "records": 64,
+      "transitions": 1411,
+      "bytes": 660765,
+      "sha256": "fe5630e0fbeca5bf5151ab542281662b1f8dc88d83f6d8e88cf96947654f980b"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "LudoJinn/external_benchmark_provenance/v1",
+  "integration_id": "gamesbench-federation-v1",
+  "upstream": {
+    "repo": "https://github.com/lmmontoya-ai/GamesBench",
+    "pinned_commit": "f9289d3a560c0e5e69798267b2f2758ea13b98b6",
+    "license": "MIT",
+    "license_url": "https://opensource.org/licenses/MIT"
+  },
+  "user_fork": {
+    "repo": "https://github.com/patrickdugan/GamesBench",
+    "branch": "feat/cross-platform-deadlock-openai-compat",
+    "pinned_commit": "0f52f8d3184d21765ce396161fba1bfd69acff44",
+    "upstream_pr_status": "prepared_on_fork_awaiting_human_approval",
+    "substantive_improvements": [
+      "Added .gitattributes LF enforcement and LF-canonical SHA-256 verification in games_bench/games/sokoban/level_loader.py, fixing 29 cross-platform test failures on Windows while preserving strict tamper rejection.",
+      "Replaced incomplete same-axis AND freeze check in games_bench/games/sokoban/deadlock.py with sound Junghanns-Schaeffer recursive perpendicular freeze detection (catches 2x2 box squares, 2-box wall freezes, wall+goal-box freezes, and 3-box pinwheels; verified 0 false positives across 50 procedural solution paths).",
+      "Added zero-dependency stdlib OpenAICompatibleProvider (--provider openai-compatible, --base-url, --api-key) with image support and HTTP 400/422 prompt-JSON fallback for local servers (vLLM, llama.cpp, Ollama, AMD XDNA2 npu_deli)."
+    ]
+  },
+  "environments_federated": [
+    "hanoi",
+    "sokoban"
+  ],
+  "ludojinn_tracks": [
+    "LUDO-OMNI multimodal spatial+vision track",
+    "QANDIL tool-calling transfer track",
+    "DataGoblin DataCorpusHandoff/v1 replay-verified experience lane"
+  ]
+}

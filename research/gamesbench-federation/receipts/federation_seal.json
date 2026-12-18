@@ -1,0 +1,19 @@
+{
+  "schema": "LudoJinn/gamesbench_federation_seal/v1",
+  "created_utc": "2026-12-18T06:32:07.844599+00:00",
+  "confirm_solutions_in_repo": false,
+  "disjoint_verified": true,
+  "counts": {
+    "hanoi": {
+      "train": 8,
+      "dev": 4,
+      "confirm": 4
+    },
+    "sokoban": {
+      "train": 24,
+      "dev": 10,
+      "confirm": 10
+    }
+  },
+  "confirm_seal_sha256": "7bdd514076fe426acc9458b57a800cddd4e61487e9255fe0ab0a48112afc25ec"
+}

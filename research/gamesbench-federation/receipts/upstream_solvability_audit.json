@@ -1,0 +1,104 @@
+{
+  "schema": "LudoJinn/gamesbench_upstream_solvability_audit/v1",
+  "executed_utc": "2026-12-18T06:32:07.842555+00:00",
+  "total_bundled_levels": 11,
+  "solvable_count": 7,
+  "unsolvable_count": 4,
+  "unsolvable_level_ids": [
+    "starter-authored-v2:4",
+    "starter-authored-v2:6",
+    "starter-authored-v2:7",
+    "starter-authored-v2:8"
+  ],
+  "fixed_detector_exact_match_on_all_11": true,
+  "levels": [
+    {
+      "level_id": "starter-authored-v1:1",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 2,
+      "solvable": true,
+      "exact_optimal_moves": 1,
+      "init_deadlocked_by_fixed_detector": false
+    },
+    {
+      "level_id": "starter-authored-v1:2",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 3,
+      "solvable": true,
+      "exact_optimal_moves": 2,
+      "init_deadlocked_by_fixed_detector": false
+    },
+    {
+      "level_id": "starter-authored-v1:3",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 214,
+      "solvable": true,
+      "exact_optimal_moves": 9,
+      "init_deadlocked_by_fixed_detector": false
+    },
+    {
+      "level_id": "starter-authored-v2:1",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 2,
+      "solvable": true,
+      "exact_optimal_moves": 1,
+      "init_deadlocked_by_fixed_detector": false
+    },
+    {
+      "level_id": "starter-authored-v2:2",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 3,
+      "solvable": true,
+      "exact_optimal_moves": 2,
+      "init_deadlocked_by_fixed_detector": false
+    },
+    {
+      "level_id": "starter-authored-v2:3",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 9,
+      "solvable": true,
+      "exact_optimal_moves": 3,
+      "init_deadlocked_by_fixed_detector": false
+    },
+    {
+      "level_id": "starter-authored-v2:4",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 10,
+      "solvable": false,
+      "exact_optimal_moves": null,
+      "init_deadlocked_by_fixed_detector": true
+    },
+    {
+      "level_id": "starter-authored-v2:5",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 125,
+      "solvable": true,
+      "exact_optimal_moves": 12,
+      "init_deadlocked_by_fixed_detector": false
+    },
+    {
+      "level_id": "starter-authored-v2:6",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 614,
+      "solvable": false,
+      "exact_optimal_moves": null,
+      "init_deadlocked_by_fixed_detector": true
+    },
+    {
+      "level_id": "starter-authored-v2:7",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 287,
+      "solvable": false,
+      "exact_optimal_moves": null,
+      "init_deadlocked_by_fixed_detector": true
+    },
+    {
+      "level_id": "starter-authored-v2:8",
+      "exhaustive_bfs_completed": true,
+      "total_reachable_states": 52,
+      "solvable": false,
+      "exact_optimal_moves": null,
+      "init_deadlocked_by_fixed_detector": true
+    }
+  ]
+}
